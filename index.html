@@ -91,6 +91,15 @@
   .legenda i{display:inline-block;width:1.2vh;height:1.2vh;border-radius:3px;margin-right:.4vw;vertical-align:middle}
   .fonte{font-size:1.3vh;color:var(--suave);padding:0 1.2vw 1vh}
 
+  /* manchetes do Brasil e do mundo, discretas no rodapé */
+  .manchetes{flex:none;height:3vh;overflow:hidden;display:flex;align-items:center;font-size:1.5vh;color:var(--suave);opacity:.85;
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}
+  .manchetes[hidden]{display:none}
+  .manchetes .trilho{display:flex;white-space:nowrap;will-change:transform;animation:corre linear infinite}
+  .manchetes .trilho span{padding-right:3vw}
+  .manchetes .trilho em{font-style:normal;font-weight:600;font-size:1.2vh;text-transform:uppercase;letter-spacing:.08em;color:var(--laranja);opacity:.8;margin-right:.6vw}
+  @keyframes corre{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
   .lista{list-style:none;overflow:hidden;padding:0 1vw 1vh;display:flex;flex-direction:column}
   .lista li{padding:1.1vh 0;border-bottom:1px solid var(--borda)}
   .lista li:last-child{border-bottom:0}
@@ -222,6 +231,8 @@
   </section>
 </main>
 
+<div class="manchetes" id="manchetes" hidden><div class="trilho" id="trilho"></div></div>
+
 <script src="dados-anp.js"></script>
 <script>
 /* Ajustes por endereço: ?tempo=60 (segundos por tela)  ?pagina=2 (fica parado numa tela) */
@@ -339,6 +350,32 @@ async function carregaNoticias() {
   }
 }
 carregaNoticias(); setInterval(carregaNoticias, 20 * 60 * 1000);
+
+// manchetes do Brasil e do mundo (faixa discreta no rodapé)
+async function carregaManchetes() {
+  try {
+    let r = await fetch("/manchetes", { cache: "no-store" }).catch(() => null);
+    if (!r || !r.ok) r = await fetch("manchetes.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) return;
+    const itens = await r.json();
+    if (!itens.length) return;
+    const trilho = document.getElementById("trilho");
+    trilho.innerHTML = "";
+    for (let volta = 0; volta < 2; volta++) {   // duas cópias para a volta ser contínua
+      itens.forEach(n => {
+        const s = document.createElement("span");
+        s.innerHTML = "<em></em>";
+        s.querySelector("em").textContent = n.secao;
+        s.append(n.titulo);
+        trilho.appendChild(s);
+      });
+    }
+    document.getElementById("manchetes").hidden = false;
+    // velocidade de leitura constante: ~ 70 px por segundo
+    requestAnimationFrame(() => { trilho.style.animationDuration = (trilho.scrollWidth / 2 / 70) + "s"; });
+  } catch (e) { /* sem manchetes, a faixa fica escondida */ }
+}
+carregaManchetes(); setInterval(carregaManchetes, 30 * 60 * 1000);
 
 // mercado brasileiro (ANP)
 (function () {

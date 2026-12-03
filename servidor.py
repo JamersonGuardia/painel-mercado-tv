@@ -35,9 +35,14 @@ PALAVRAS = ("petróleo", "petroleo", "óleo", "oleo", "lubrific", "base oil", "s
             "brent", "opep", "opec", "rerrefin", "refinar", " anp", "gás natural")
 
 
-def _busca(q):
-    url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q)
-           + "&hl=pt-BR&gl=BR&ceid=BR:pt-419")
+LOCAL = "hl=pt-BR&gl=BR&ceid=BR:pt-419"
+# manchetes gerais da faixa do rodapé (seções do Google Notícias)
+SECOES = [("Brasil", "NATION"), ("Mundo", "WORLD")]
+_cache_m = {"quando": 0.0, "itens": []}
+
+
+def _busca(q=None, url=None):
+    url = url or ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&" + LOCAL)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     xml = urllib.request.urlopen(req, timeout=15).read()
     itens = []
@@ -73,10 +78,28 @@ def noticias():
     return _cache["itens"]
 
 
+def manchetes():
+    """Principais manchetes do Brasil e do mundo, intercaladas (8 de cada)."""
+    if time.time() - _cache_m["quando"] < CACHE_SEG and _cache_m["itens"]:
+        return _cache_m["itens"]
+    listas = []
+    for rotulo, topico in SECOES:
+        try:
+            itens = _busca(url=f"https://news.google.com/rss/headlines/section/topic/{topico}?{LOCAL}")[:8]
+            listas.append([dict(n, secao=rotulo) for n in itens])
+        except Exception as e:
+            print("Manchetes: não deu para buscar", rotulo, e)
+    todas = [n for par in zip(*listas) for n in par] if len(listas) == 2 else sum(listas, [])
+    if todas:
+        _cache_m.update(quando=time.time(), itens=todas)
+    return _cache_m["itens"]
+
+
 class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
-        if self.path.startswith("/noticias"):
-            corpo = json.dumps(noticias(), ensure_ascii=False).encode("utf-8")
+        if self.path.startswith(("/noticias", "/manchetes")):
+            dados = manchetes() if self.path.startswith("/manchetes") else noticias()
+            corpo = json.dumps(dados, ensure_ascii=False).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Cache-Control", "no-store")
