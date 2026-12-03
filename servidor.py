@@ -9,6 +9,7 @@ guardado por 20 minutos). Só lê da internet, não grava nada.
 import json
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -44,7 +45,14 @@ _cache_m = {"quando": 0.0, "itens": []}
 def _busca(q=None, url=None):
     url = url or ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&" + LOCAL)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    xml = urllib.request.urlopen(req, timeout=15).read()
+    for tentativa in range(3):   # o Google Notícias às vezes responde 429 (muitos pedidos): espera e tenta de novo
+        try:
+            xml = urllib.request.urlopen(req, timeout=15).read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or tentativa == 2:
+                raise
+            time.sleep(15 * (tentativa + 1))
     itens = []
     for i in ET.fromstring(xml).iter("item"):
         titulo = (i.findtext("title") or "").strip()
@@ -84,6 +92,7 @@ def manchetes():
         return _cache_m["itens"]
     listas = []
     for rotulo, topico in SECOES:
+        time.sleep(3)
         try:
             itens = _busca(url=f"https://news.google.com/rss/headlines/section/topic/{topico}?{LOCAL}")[:8]
             listas.append([dict(n, secao=rotulo) for n in itens])

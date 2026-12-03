@@ -20,11 +20,6 @@
   "ts": 1796300449.0
  },
  {
-  "titulo": "Petróleo cai mais de 1,5% com oferta recorde dos EUA e tensão no Irã",
-  "fonte": "ADVFN",
-  "ts": 1796298020.0
- },
- {
   "titulo": "Petróleo a US$ 95 reacende pressão para Petrobras reajustar o diesel",
   "fonte": "TV Sim Brasil",
   "ts": 1796296332.0
@@ -123,5 +118,10 @@
   "titulo": "Petróleo Brent sobe com novos ataques no Estreito de Ormuz",
   "fonte": "XTB.com",
   "ts": 1796230806.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) ameaça frear plano bilionário apenas seis meses após anúncio",
+  "fonte": "Guia do Investidor",
+  "ts": 1796230429.0
  }
 ]
