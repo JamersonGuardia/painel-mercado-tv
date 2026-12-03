@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercado de Lubrificantes · Energy Petro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0f13; --card:#151922; --borda:#252b36; --texto:#e8eaee; --suave:#8b93a3;
+    --laranja:#F26A21; --laranja15:rgba(242,106,33,.15);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:var(--texto);font-family:"Inter Tight",system-ui,sans-serif;overflow:hidden;cursor:none}
+  body{display:flex;flex-direction:column;padding:1.2vh 1.2vw;gap:1vh}
+
+  /* topo */
+  .topo{display:flex;align-items:center;gap:1.2vw;height:6.5vh;flex:none}
+  .marca{display:flex;align-items:center;gap:.8vw}
+  .logo{height:4.6vh;width:auto;display:block}
+  .titulo{font-size:2.6vh;font-weight:600;letter-spacing:-.01em}
+  .titulo small{display:block;font-size:1.5vh;font-weight:500;color:var(--suave);letter-spacing:0}
+  .abas{display:flex;gap:.6vw;margin-left:auto}
+  .aba{font-size:1.6vh;font-weight:500;color:var(--suave);padding:.7vh 1vw;border-radius:99px;border:1px solid var(--borda);position:relative;overflow:hidden}
+  .aba.ativa{color:var(--texto);border-color:var(--laranja);background:var(--laranja15)}
+  .aba .barra{position:absolute;left:0;bottom:0;height:2px;background:var(--laranja);width:0}
+  .relogio{text-align:right;min-width:13vw}
+  .relogio b{display:block;font-size:3vh;font-weight:600;font-variant-numeric:tabular-nums}
+  .relogio span{font-size:1.5vh;color:var(--suave)}
+
+  .fita{height:max(5.2vh,48px);flex:none;border-radius:12px;overflow:hidden;border:1px solid var(--borda)}
+
+  /* páginas */
+  .palco{position:relative;flex:1;min-height:0}
+  .pagina{position:absolute;inset:0;display:grid;gap:1vh 1vw;opacity:0;visibility:hidden;transition:opacity .8s}
+  .pagina.ativa{opacity:1;visibility:visible}
+  .card{background:var(--card);border:1px solid var(--borda);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-height:0}
+  .card h2{font-size:1.7vh;font-weight:600;color:var(--suave);text-transform:uppercase;letter-spacing:.06em;padding:1.1vh 1vw .4vh;flex:none;display:flex;gap:.5vw;align-items:center}
+  .card h2 u{text-decoration:none;text-transform:none;letter-spacing:0;font-weight:500;color:var(--laranja);margin-left:auto;padding-right:1.5vw}
+  .card h2 i{width:.8vh;height:.8vh;border-radius:50%;background:var(--laranja);display:inline-block}
+  .w{flex:1;min-height:0}
+  .w .tradingview-widget-container,.w .tradingview-widget-container__widget{height:100%!important;width:100%!important}
+
+  .p1{grid-template-columns:2.1fr 1fr 1.1fr;grid-template-rows:1fr 1fr 1fr}
+  .p1 .grande{grid-row:1/4}
+  .p1 .noticias{grid-column:3;grid-row:1/4}
+  .p2{grid-template-columns:1.6fr 1fr 1.1fr;grid-template-rows:1fr 1fr}
+  .p2 .grande{grid-row:1/3}
+  .p2 .agenda{grid-column:3;grid-row:1/3}
+
+  .p3{grid-template-columns:1.4fr 1fr;grid-template-rows:1.25fr 1fr}
+  .p3 .tabela{grid-column:1;grid-row:1}
+  .p3 .duplas{grid-column:1;grid-row:2;display:grid;grid-template-columns:1fr 1fr 1fr;gap:1vw;min-height:0}
+  .p3 .como{grid-column:2;grid-row:1/3}
+
+  .pb{grid-template-columns:repeat(5,1fr);grid-template-rows:1fr}
+  .grupo{padding:1.4vh 1vw 0;display:flex;flex-direction:column;gap:1vh}
+  .grupo .g{display:flex;align-items:baseline;gap:.7vw}
+  .grupo .g b{font-size:4.6vh;font-weight:700;color:var(--laranja);line-height:1}
+  .grupo .g span{font-size:1.9vh;font-weight:600}
+  .grupo dl{display:flex;flex-direction:column;gap:.9vh}
+  .grupo dt{font-size:1.3vh;font-weight:600;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+  .grupo dd{font-size:1.65vh;line-height:1.3}
+  .grupo .ref{font-size:1.3vh;color:var(--suave);border-top:1px solid var(--borda);padding-top:.8vh;margin-top:.2vh}
+  .grupo .ref u{text-decoration:none;color:var(--laranja)}
+  .pb .w{min-height:20vh}
+
+  .pm{grid-template-columns:1.25fr 1fr;grid-template-rows:auto 1fr}
+  .pm .rank{grid-row:1/3}
+  .ranking{list-style:none;padding:.4vh 1.2vw 1vh;display:flex;flex-direction:column;justify-content:space-between;flex:1;min-height:0}
+  .ranking li{display:grid;grid-template-columns:3vh 13vw 1fr 6vw 7vw;align-items:center;gap:.8vw;font-size:1.75vh;padding:.35vh .4vw;border-radius:8px}
+  .ranking li.nos{background:var(--laranja15);outline:1px solid var(--laranja)}
+  .ranking .p{color:var(--suave);font-weight:600;text-align:right}
+  .ranking .e{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ranking .b{height:1.5vh;border-radius:99px;background:var(--borda);overflow:hidden}
+  .ranking .b i{display:block;height:100%;background:var(--laranja);border-radius:99px}
+  .ranking li:not(.nos) .b i{opacity:.55}
+  .ranking .s{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+  .ranking .m{text-align:right;color:var(--suave);font-size:1.45vh;font-variant-numeric:tabular-nums}
+  .ranking .m.sobe{color:var(--laranja)}
+  .kpis{display:grid;grid-template-columns:1fr 1fr;gap:1vw}
+  .kpi{padding:1.4vh 1.2vw}
+  .kpi small{display:block;font-size:1.4vh;font-weight:600;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+  .kpi b{display:block;font-size:4.4vh;font-weight:700;letter-spacing:-.02em;margin:.5vh 0 .3vh;font-variant-numeric:tabular-nums}
+  .kpi b em{font-style:normal;color:var(--laranja)}
+  .kpi span{font-size:1.55vh;color:var(--suave)}
+  .grafico-mes{flex:1;min-height:0;padding:0 1vw 1vh}
+  .grafico-mes svg{width:100%;height:100%;display:block}
+  .legenda{display:flex;gap:1.2vw;font-size:1.4vh;color:var(--suave);padding:0 1.2vw}
+  .legenda i{display:inline-block;width:1.2vh;height:1.2vh;border-radius:3px;margin-right:.4vw;vertical-align:middle}
+  .fonte{font-size:1.3vh;color:var(--suave);padding:0 1.2vw 1vh}
+
+  .lista{list-style:none;overflow:hidden;padding:0 1vw 1vh;display:flex;flex-direction:column}
+  .lista li{padding:1.1vh 0;border-bottom:1px solid var(--borda)}
+  .lista li:last-child{border-bottom:0}
+  .lista .t{font-size:1.85vh;font-weight:500;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .lista .f{font-size:1.4vh;color:var(--suave);margin-top:.4vh}
+  .lista .f b{color:var(--laranja);font-weight:600}
+  .leitura{padding:.6vh 1.2vw 1.4vh;display:flex;flex-direction:column;gap:1.3vh;overflow:hidden}
+  .item{display:flex;gap:1vw;align-items:flex-start}
+  .item .n{flex:none;width:3.6vh;height:3.6vh;border-radius:10px;background:var(--laranja15);color:var(--laranja);font-weight:700;font-size:1.8vh;display:grid;place-items:center}
+  .item b{display:block;font-size:2vh;font-weight:600;margin-bottom:.3vh}
+  .item p{font-size:1.65vh;color:var(--suave);line-height:1.35}
+  .aviso{margin-top:auto;font-size:1.35vh;color:var(--suave);border-top:1px solid var(--borda);padding-top:1vh}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="marca">
+    <img class="logo" src="energy-logo.png" alt="">
+    <div class="titulo">Mercado de Lubrificantes<small>Energy Petro · óleo básico GI a GV e lubrificante acabado automotivo e industrial</small></div>
+  </div>
+  <nav class="abas" id="abas"></nav>
+  <div class="relogio"><b id="hora">--:--</b><span id="data"></span></div>
+</header>
+
+<div class="fita"><div class="w" id="fita"></div></div>
+
+<main class="palco">
+  <!-- 1. Petróleo e derivados -->
+  <section class="pagina p1" data-nome="Petróleo e insumos">
+    <div class="card grande"><h2><i></i>Brent · referência do óleo básico <u>US$ por barril</u></h2><div class="w" data-tv="grafico" data-simbolo="TVC:UKOIL"></div></div>
+    <div class="card"><h2><i></i>WTI <u>US$ por barril</u></h2><div class="w" data-tv="mini" data-simbolo="TVC:USOIL"></div></div>
+    <div class="card"><h2><i></i>Aditivos · NewMarket (Afton) <u>US$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="NYSE:NEU"></div></div>
+    <div class="card"><h2><i></i>Resina das embalagens · Braskem <u>R$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:BRKM5"></div></div>
+    <div class="card noticias"><h2><i></i>Notícias · lubrificantes e petróleo</h2><ul class="lista w" id="noticias"></ul></div>
+  </section>
+
+
+  <!-- 2. Óleo básico por grupo -->
+  <section class="pagina pb" data-nome="Óleo básico GI a GV">
+    <div class="card">
+      <div class="grupo">
+        <div class="g"><b>GI</b><span>Mineral parafínico</span></div>
+        <dl><dt>O que é</dt><dd>Refinado por solvente; mais enxofre, IV 80 a 120.</dd><dt>Quem produz</dt><dd>Petrobras (REDUC) no Brasil; refinarias antigas lá fora.</dd><dt>O que mexe no preço</dt><dd>Segue o petróleo e o óleo combustível; oferta caindo no mundo.</dd></dl>
+        <div class="ref">Termômetro: ação da Petrobras <u>R$ por ação</u></div>
+      </div>
+      <div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:PETR4"></div>
+    </div>
+    <div class="card">
+      <div class="grupo">
+        <div class="g"><b>GII</b><span>Mineral hidrotratado</span></div>
+        <dl><dt>O que é</dt><dd>Hidrotratado; baixo enxofre, ≥ 90% saturados, IV 80 a 120.</dd><dt>Quem produz</dt><dd>Chevron, ExxonMobil, SK, S-Oil, Motiva. Importado.</dd><dt>O que mexe no preço</dt><dd>Petróleo + dólar + frete; margem das refinarias dos EUA e Ásia.</dd></dl>
+        <div class="ref">Termômetro: ação da Chevron, maior produtora <u>US$ por ação</u></div>
+      </div>
+      <div class="w" data-tv="mini" data-simbolo="NYSE:CVX"></div>
+    </div>
+    <div class="card">
+      <div class="grupo">
+        <div class="g"><b>GIII</b><span>Mineral hidrocraqueado</span></div>
+        <dl><dt>O que é</dt><dd>Hidrocraqueado/isomerizado; IV ≥ 120. Inclui o GTL.</dd><dt>Quem produz</dt><dd>SK (Yubase), S-Oil, Neste (NEXBASE), Shell GTL. Importado.</dd><dt>O que mexe no preço</dt><dd>Petróleo + dólar; GTL depende do gás natural.</dd></dl>
+        <div class="ref">Termômetro: ação da Neste <u>€ por ação</u></div>
+      </div>
+      <div class="w" data-tv="mini" data-simbolo="OMXHEX:NESTE"></div>
+    </div>
+    <div class="card">
+      <div class="grupo">
+        <div class="g"><b>GIV</b><span>Sintético PAO</span></div>
+        <dl><dt>O que é</dt><dd>Polialfaolefina, feita a partir de alfa-olefinas (eteno).</dd><dt>Quem produz</dt><dd>ExxonMobil (SpectraSyn), Chevron Phillips, INEOS. Importado.</dd><dt>O que mexe no preço</dt><dd>Eteno e petroquímica, poucos fabricantes; anda menos com o Brent.</dd></dl>
+        <div class="ref">Termômetro: ação da ExxonMobil <u>US$ por ação</u></div>
+      </div>
+      <div class="w" data-tv="mini" data-simbolo="NYSE:XOM"></div>
+    </div>
+    <div class="card">
+      <div class="grupo">
+        <div class="g"><b>GV</b><span>Os demais</span></div>
+        <dl><dt>O que é</dt><dd>Naftênicos, ésteres, PAG e outros sintéticos.</dd><dt>Quem produz</dt><dd>Petrobras (Lubnor), Nynas, Ergon, Calumet; ésteres: Evonik e outros.</dd><dt>O que mexe no preço</dt><dd>Oferta concentrada; cada família tem preço próprio.</dd></dl>
+        <div class="ref">Termômetro: ação da Calumet, naftênicos <u>US$ por ação</u></div>
+      </div>
+      <div class="w" data-tv="mini" data-simbolo="NASDAQ:CLMT"></div>
+    </div>
+  </section>
+
+
+  <!-- Mercado brasileiro (ANP) -->
+  <section class="pagina pm" data-nome="Market share">
+    <div class="card rank">
+      <h2><i></i>Market share · lubrificante acabado no Brasil <u id="anp-periodo"></u></h2>
+      <ol class="ranking" id="anp-ranking"></ol>
+      <div class="fonte" id="anp-fonte"></div>
+    </div>
+    <div class="kpis">
+      <div class="card kpi" id="anp-mercado"></div>
+      <div class="card kpi" id="anp-nos"></div>
+    </div>
+    <div class="card">
+      <h2><i></i>Vendas do mercado por mês <u>milhões de litros</u></h2>
+      <div class="legenda"><span><i style="background:var(--laranja)"></i>2026</span><span><i style="background:var(--borda)"></i>2025</span></div>
+      <div class="grafico-mes" id="anp-mensal"></div>
+    </div>
+  </section>
+
+  <!-- 3. Câmbio e economia -->
+  <section class="pagina p2" data-nome="Câmbio e economia">
+    <div class="card grande"><h2><i></i>Dólar · encarece o básico importado <u>R$ por US$ 1</u></h2><div class="w" data-tv="grafico" data-simbolo="FX_IDC:USDBRL"></div></div>
+    <div class="card"><h2><i></i>Euro <u>R$ por € 1</u></h2><div class="w" data-tv="mini" data-simbolo="FX_IDC:EURBRL"></div></div>
+    <div class="card"><h2><i></i>Gás natural (Henry Hub) <u>US$ por MMBtu</u></h2><div class="w" data-tv="mini" data-simbolo="CAPITALCOM:NATURALGAS"></div></div>
+    <div class="card agenda"><h2><i></i>Agenda econômica · Brasil e EUA</h2><div class="w" data-tv="agenda"></div></div>
+  </section>
+
+  <!-- 4. Lubrificante acabado -->
+  <section class="pagina p3" data-nome="Lubrificante acabado">
+    <div class="card tabela"><h2><i></i>Quem vende lubrificante acabado <u>por ação: R$ na B3 · US$ em NY · € a Fuchs</u></h2><div class="w" data-tv="cotacoes"></div></div>
+    <div class="duplas">
+      <div class="card"><h2><i></i>Randon <u>R$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:RAPT4"></div></div>
+      <div class="card"><h2><i></i>Tupy <u>R$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:TUPY3"></div></div>
+      <div class="card"><h2><i></i>Marcopolo <u>R$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:POMO4"></div></div>
+    </div>
+    <div class="card como">
+      <h2><i></i>Como ler este painel</h2>
+      <div class="leitura">
+        <div class="item"><div class="n">1</div><div><b>Brent sobe, GI a GIII sobem depois</b><p>Os básicos minerais acompanham o petróleo com algumas semanas de atraso. Alta forte e contínua do Brent costuma virar reajuste dos fornecedores.</p></div></div>
+        <div class="item"><div class="n">2</div><div><b>Aditivos e embalagem também pesam</b><p>NewMarket (dona da Afton) é termômetro do mercado de aditivos; Braskem, da resina dos frascos e baldes.</p></div></div>
+        <div class="item"><div class="n">3</div><div><b>GIV e GV têm vida própria</b><p>PAO segue o eteno e a petroquímica; naftênicos e ésteres dependem de poucos fabricantes. Andam menos colados no Brent.</p></div></div>
+        <div class="item"><div class="n">4</div><div><b>Dólar pesa no importado</b><p>GII, GIII, GIV, boa parte do GV e dos aditivos vêm de fora: dólar alto encarece a compra mesmo com o Brent parado.</p></div></div>
+        <div class="item"><div class="n">5</div><div><b>Demanda: frota e indústria</b><p>Automotivo acompanha a frota rodando (Randon, Tupy, Marcopolo); industrial acompanha a produção das fábricas.</p></div></div>
+        <div class="aviso">Cotações com atraso de alguns minutos (TradingView). Preço oficial de óleo básico (ICIS/Argus) é por assinatura e não aparece aqui.</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="dados-anp.js"></script>
+<script>
+/* Ajustes por endereço: ?tempo=60 (segundos por tela)  ?pagina=2 (fica parado numa tela) */
+const qs = new URLSearchParams(location.search);
+const TEMPO = Math.max(15, Number(qs.get("tempo")) || 45) * 1000;
+const FIXA = Number(qs.get("pagina")) || 0;
+
+const BASE = "https://s3.tradingview.com/external-embedding/embed-widget-";
+const comum = { colorTheme: "dark", isTransparent: true, locale: "br", width: "100%", height: "100%" };
+
+function widget(alvo, tipo, cfg) {
+  const box = document.createElement("div");
+  box.className = "tradingview-widget-container";
+  const inner = document.createElement("div");
+  inner.className = "tradingview-widget-container__widget";
+  box.appendChild(inner);
+  const s = document.createElement("script");
+  s.src = BASE + tipo + ".js";
+  s.async = true;
+  s.innerHTML = JSON.stringify({ ...comum, ...cfg });
+  box.appendChild(s);
+  alvo.appendChild(box);
+}
+
+const EMPRESAS = [
+  { s: "BMFBOVESPA:PETR4", d: "Petrobras" },
+  { s: "BMFBOVESPA:CSAN3", d: "Cosan (Moove / Mobil)" },
+  { s: "BMFBOVESPA:VBBR3", d: "Vibra (Lubrax)" },
+  { s: "BMFBOVESPA:UGPA3", d: "Ultrapar (Ipiranga)" },
+  { s: "BMFBOVESPA:PRIO3", d: "PRIO" },
+  { s: "NYSE:XOM", d: "ExxonMobil" },
+  { s: "NYSE:SHEL", d: "Shell" },
+  { s: "NYSE:CVX", d: "Chevron (Texaco)" },
+  { s: "NYSE:BP", d: "BP (Castrol)" },
+  { s: "NYSE:TTE", d: "TotalEnergies" },
+  { s: "NYSE:VVV", d: "Valvoline" },
+  { s: "XETR:FPE3", d: "Fuchs" },
+];
+
+const CRIA = {
+  grafico: (el) => widget(el, "advanced-chart", {
+    symbol: el.dataset.simbolo, interval: "D", range: "6M", timezone: "America/Sao_Paulo",
+    theme: "dark", style: "3", hide_top_toolbar: true, hide_legend: false, allow_symbol_change: false,
+    save_image: false, calendar: false, hide_volume: true, backgroundColor: "rgba(0,0,0,0)",
+    gridColor: "rgba(255,255,255,0.05)", support_host: "https://www.tradingview.com",
+  }),
+  mini: (el) => widget(el, "mini-symbol-overview", {
+    symbol: el.dataset.simbolo, dateRange: "3M", trendLineColor: "#F26A21",
+    underLineColor: "rgba(242,106,33,0.25)", underLineBottomColor: "rgba(242,106,33,0)",
+    chartOnly: false, noTimeScale: false,
+  }),
+  noticias: (el) => widget(el, "timeline", {
+    feedMode: "market", market: "futures", displayMode: "regular",
+  }),
+  agenda: (el) => widget(el, "events", {
+    importanceFilter: "0,1", countryFilter: "br,us",
+  }),
+  cotacoes: (el) => widget(el, "market-quotes", {
+    showSymbolLogo: true,
+    symbolsGroups: [{ name: "Óleo e lubrificantes", symbols: EMPRESAS.map(e => ({ name: e.s, displayName: e.d })) }],
+  }),
+};
+
+// fita no topo
+widget(document.getElementById("fita"), "ticker-tape", {
+  displayMode: "regular", showSymbolLogo: true,
+  symbols: [
+    { proName: "TVC:UKOIL", title: "Brent" },
+    { proName: "TVC:USOIL", title: "WTI" },
+    { proName: "CAPITALCOM:NATURALGAS", title: "Gás natural" },
+    { proName: "FX_IDC:USDBRL", title: "Dólar" },
+    { proName: "FX_IDC:EURBRL", title: "Euro" },
+    { proName: "NYSE:NEU", title: "NewMarket (aditivos)" },
+    { proName: "BMFBOVESPA:BRKM5", title: "Braskem" },
+    { proName: "BMFBOVESPA:PETR4", title: "Petrobras" },
+    { proName: "BMFBOVESPA:IBOV", title: "Ibovespa" },
+  ],
+});
+
+document.querySelectorAll("[data-tv]").forEach(el => CRIA[el.dataset.tv](el));
+
+// notícias em português (rota /noticias do servidor.py); sem servidor, cai no TradingView
+const fQuando = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+function quando(ts) {
+  const min = Math.round((Date.now() / 1000 - ts) / 60);
+  if (min < 60) return `há ${Math.max(min, 1)} min`;
+  if (min < 24 * 60) return `há ${Math.round(min / 60)} h`;
+  return fQuando.format(new Date(ts * 1000));
+}
+let caiuNoTV = false;
+async function carregaNoticias() {
+  const ul = document.getElementById("noticias");
+  try {
+    // publicado (GitHub Pages): noticias.json, gerado de hora em hora; no PC: rota /noticias do servidor.py
+    let r = await fetch("/noticias", { cache: "no-store" }).catch(() => null);
+    if (!r || !r.ok) r = await fetch("noticias.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const itens = await r.json();
+    if (!itens.length) throw new Error("vazio");
+    ul.innerHTML = "";
+    itens.slice(0, 12).forEach(n => {
+      const li = document.createElement("li");
+      li.innerHTML = '<div class="t"></div><div class="f"><b></b> · <span></span></div>';
+      li.querySelector(".t").textContent = n.titulo;
+      li.querySelector("b").textContent = n.fonte || "Notícia";
+      li.querySelector("span").textContent = quando(n.ts);
+      ul.appendChild(li);
+    });
+  } catch (e) {
+    if (!caiuNoTV && !ul.children.length) {
+      caiuNoTV = true;
+      ul.classList.remove("lista");
+      widget(ul, "timeline", { feedMode: "symbol", symbol: "TVC:USOIL", displayMode: "regular" });
+    }
+  }
+}
+carregaNoticias(); setInterval(carregaNoticias, 20 * 60 * 1000);
+
+// mercado brasileiro (ANP)
+(function () {
+  const D = window.DADOS_ANP; if (!D) return;
+  const nf1 = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const nf2 = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const mi = l => nf1.format(l / 1e6);
+  document.getElementById("anp-periodo").textContent = D.periodo + " · % do volume vendido";
+  const max = D.ranking[0].litros;
+  const ol = document.getElementById("anp-ranking");
+  D.ranking.forEach((r, i) => {
+    const pos = i + 1, share = r.litros / D.totalLitros * 100;
+    let mov = r.pos2025 == null ? "entrou no top 20" : r.pos2025 === pos ? "= 2025" : (r.pos2025 > pos ? "▲ " : "▼ ") + (r.pos2025 > pos ? r.pos2025 - pos : pos - r.pos2025) + " pos.";
+    const li = document.createElement("li");
+    if (r.nos) li.className = "nos";
+    li.innerHTML = `<span class="p">${pos}º</span><span class="e"></span><span class="b"><i style="width:${(r.litros / max * 100).toFixed(1)}%"></i></span><span class="s">${nf2.format(share)}%</span><span class="m ${r.pos2025 > pos ? "sobe" : ""}">${mov}</span>`;
+    li.querySelector(".e").textContent = r.empresa;
+    ol.appendChild(li);
+  });
+  document.getElementById("anp-fonte").textContent = `Fonte: ANP (SIMP), Painel Dinâmico do Mercado de Lubrificantes. Sem óleos básicos. Copiado em ${D.copiadoEm}. Seta = mudança de posição contra ${D.periodoAnterior}.`;
+
+  const n = D.mensal2026.length;
+  const soma = a => a.reduce((x, y) => x + y, 0);
+  const atual = soma(D.mensal2026), antes = soma(D.mensal2025.slice(0, n));
+  const varMerc = (atual / antes - 1) * 100;
+  document.getElementById("anp-mercado").innerHTML = `<small>Mercado brasileiro · ${D.periodo}</small><b>${nf2.format(D.totalLitros / 1e9)} <em>bilhão de L</em></b><span>${varMerc >= 0 ? "+" : ""}${nf1.format(varMerc)}% contra o mesmo período de 2025</span>`;
+  const nos = D.ranking.find(r => r.nos), posNos = D.ranking.indexOf(nos) + 1;
+  document.getElementById("anp-nos").innerHTML = `<small>Energy Petro · acumulado ${D.periodo}</small><b>${posNos}º <em>· ${nf2.format(nos.litros / D.totalLitros * 100)}%</em></b><span>${D.nosUltimoMes ? `Só em ${D.nosUltimoMes.mes}: <b style="display:inline;font-size:inherit;color:var(--laranja)">${D.nosUltimoMes.posicao}º, ${nf2.format(D.nosUltimoMes.share)}%</b> · ` : ""}em 2025: ${D.nos2025.posicao}º, ${nf2.format(D.nos2025.share)}%</span>`;
+
+  const meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  const W = 600, H = 220, base = 190, topo = 22, teto = Math.max(...D.mensal2026, ...D.mensal2025) * 1.1;
+  const larg = W / 12, bw = larg * 0.34;
+  let svg = `<svg viewBox="0 0 ${W} ${H}">`;
+  meses.forEach((m, i) => {
+    const x = i * larg + larg / 2;
+    const a = D.mensal2025[i], b = D.mensal2026[i];
+    if (a != null) { const h = (a / teto) * (base - topo); svg += `<rect x="${x - bw - 1}" y="${base - h}" width="${bw}" height="${h}" rx="3" fill="var(--borda)"/>`; }
+    if (b != null) { const h = (b / teto) * (base - topo); svg += `<rect x="${x + 1}" y="${base - h}" width="${bw}" height="${h}" rx="3" fill="var(--laranja)"/><text x="${x + 1 + bw / 2}" y="${base - h - 5}" text-anchor="middle" font-size="11" fill="var(--texto)" font-weight="600">${b}</text>`; }
+    svg += `<text x="${x}" y="${H - 8}" text-anchor="middle" font-size="12" fill="var(--suave)">${m}</text>`;
+  });
+  document.getElementById("anp-mensal").innerHTML = svg + "</svg>";
+})();
+
+// rodízio das telas
+const paginas = [...document.querySelectorAll(".pagina")];
+const abas = document.getElementById("abas");
+paginas.forEach((p, i) => {
+  const a = document.createElement("div");
+  a.className = "aba";
+  a.innerHTML = p.dataset.nome + '<span class="barra"></span>';
+  abas.appendChild(a);
+});
+const listaAbas = [...abas.children];
+let atual = FIXA ? Math.min(FIXA, paginas.length) - 1 : 0;
+
+function mostra(i) {
+  paginas.forEach((p, k) => p.classList.toggle("ativa", k === i));
+  listaAbas.forEach((a, k) => {
+    a.classList.toggle("ativa", k === i);
+    const b = a.querySelector(".barra");
+    b.style.transition = "none"; b.style.width = "0";
+    if (k === i && !FIXA) { void b.offsetWidth; b.style.transition = `width ${TEMPO}ms linear`; b.style.width = "100%"; }
+  });
+}
+mostra(atual);
+if (!FIXA) setInterval(() => { atual = (atual + 1) % paginas.length; mostra(atual); }, TEMPO);
+
+// relógio de Brasília
+const fHora = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit" });
+const fData = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", weekday: "long", day: "2-digit", month: "long" });
+function relogio() {
+  const d = new Date();
+  document.getElementById("hora").textContent = fHora.format(d);
+  document.getElementById("data").textContent = fData.format(d);
+}
+relogio(); setInterval(relogio, 10000);
+
+// recarrega a cada 4 horas para a TV não acumular memória
+setTimeout(() => location.reload(), 4 * 60 * 60 * 1000);
+</script>
+</body>
+</html>
