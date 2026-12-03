@@ -5,6 +5,11 @@
   "ts": 1796311920.0
  },
  {
+  "titulo": "EUA omitem agravamento da situação no Estreito de Ormuz",
+  "fonte": "RTP",
+  "ts": 1796306500.0
+ },
+ {
   "titulo": "O ESTREITO DE ORMUZ VOLTA A VIVER DIAS TENSOS COM ATAQUES, EXPLOSÕES E NAVIOS AFUNDADOS, MAS PETRÓLEO SE MANTÉM ESTÁVEL",
   "fonte": "Petronotícias",
   "ts": 1796306400.0
@@ -18,6 +23,26 @@
   "titulo": "Irã intensifica ataques contra drones dos EUA e navios comerciais em Ormuz, diz jornal",
   "fonte": "Valor Econômico",
   "ts": 1796302096.0
+ },
+ {
+  "titulo": "Brent cai abaixo de US$94 enquanto mercado desconsidera riscos no Estreito de Hormuz",
+  "fonte": "TradingView",
+  "ts": 1796301999.0
+ },
+ {
+  "titulo": "Navios impedidos de passar e pescadores em dificuldades: CNN mostra a realidade no estreito de Ormuz",
+  "fonte": "CNN Portugal",
+  "ts": 1796296836.0
+ },
+ {
+  "titulo": "Irão: Teerão reclamou ataque contra petroleiro no Estreito de Ormuz",
+  "fonte": "Executive Digest",
+  "ts": 1796293500.0
+ },
+ {
+  "titulo": "O Irã afirma que um petroleiro explodiu e iniciou um incêndio após atingir uma mina no estreito de Ormuz",
+  "fonte": "Demócrata",
+  "ts": 1796290711.0
  },
  {
   "titulo": "Petroleiro explode após atingir mina marítima no Estreito de Ormuz",
@@ -40,11 +65,6 @@
   "ts": 1796263633.0
  },
  {
-  "titulo": "Os preços mundiais do petróleo continuam a subir devido a preocupações com o abastecimento no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796261484.0
- },
- {
   "titulo": "Petróleo fecha em alta pelo segundo dia com ataques a navios em Ormuz; Brent vai a US$ 95,33",
   "fonte": "A Crítica de Campo Grande",
   "ts": 1796250790.0
@@ -53,25 +73,5 @@
   "titulo": "Irã ataca navios comerciais e drones dos EUA em nova escalada no Estreito de Ormuz",
   "fonte": "InfoMoney",
   "ts": 1796249319.0
- },
- {
-  "titulo": "Irã atinge ao menos 15 navios, e EUA perdem 8 drones em Hormuz em novembro",
-  "fonte": "UOL Notícias",
-  "ts": 1796248354.0
- },
- {
-  "titulo": "Petróleo sobe de novo com ataques a navios em Ormuz e nova ameaça do Irã",
-  "fonte": "BPMoney",
-  "ts": 1796246100.0
- },
- {
-  "titulo": "Ataques do Irã expõem os limites do controle dos EUA no Estreito de Ormuz",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1796244960.0
- },
- {
-  "titulo": "Petróleo sobe com tensão em Ormuz e novas ameaças do Irã à infraestrutura energética",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1796244840.0
  }
 ]

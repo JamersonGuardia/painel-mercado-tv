@@ -10,6 +10,16 @@
   "ts": 1796315677.0
  },
  {
+  "titulo": "‘Petróleo precisa ir muito além dos royalties’, diz Frederico Paes em evento em Campos",
+  "fonte": "Clique Diário",
+  "ts": 1796305035.0
+ },
+ {
+  "titulo": "Brent cai abaixo de US$94 enquanto mercado desconsidera riscos no Estreito de Hormuz",
+  "fonte": "TradingView",
+  "ts": 1796301999.0
+ },
+ {
   "titulo": "Petrobras (PETR4) despenca na Bolsa: ações ficaram baratas ou ainda podem cair mais?",
   "fonte": "O Petróleo",
   "ts": 1796300798.0
@@ -30,6 +40,11 @@
   "ts": 1796296332.0
  },
  {
+  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
+  "fonte": "RTP",
+  "ts": 1796295608.0
+ },
+ {
   "titulo": "Petrobras aumenta preço do querosene de aviação",
   "fonte": "Terra",
   "ts": 1796294160.0
@@ -45,9 +60,19 @@
   "ts": 1796289524.0
  },
  {
+  "titulo": "O Ibex 35 desperta sem alterações em 19.640 pontos com o Brent perto de 95 dólares",
+  "fonte": "Demócrata",
+  "ts": 1796285923.0
+ },
+ {
   "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
   "fonte": "O Petróleo",
   "ts": 1796269567.0
+ },
+ {
+  "titulo": "Petrobras sinaliza dividendos extras após queda de 30% pós-eleição",
+  "fonte": "O Cafezinho",
+  "ts": 1796260500.0
  },
  {
   "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
@@ -60,6 +85,11 @@
   "ts": 1796256240.0
  },
  {
+  "titulo": "Preços dos combustíveis hoje (3 de dezembro): Os preços mundiais do petróleo sobem, como estarão os preços da gasolina esta tarde?",
+  "fonte": "Vietnam.vn",
+  "ts": 1796254499.0
+ },
+ {
   "titulo": "PRIO3: EQI vê potencial de valorização de 11% e geração de caixa de 15,3%, mesmo com petróleo em queda",
   "fonte": "Guia do Investidor",
   "ts": 1796253498.0
@@ -68,6 +98,11 @@
   "titulo": "Petróleo fecha em alta pelo segundo dia com ataques a navios em Ormuz; Brent vai a US$ 95,33",
   "fonte": "A Crítica de Campo Grande",
   "ts": 1796250790.0
+ },
+ {
+  "titulo": "Brent sobe 0,57% para 95,33 dólares após novos incidentes com petroleiros no Estreito de Ormuz",
+  "fonte": "pressnet.pt",
+  "ts": 1796250438.0
  },
  {
   "titulo": "Petróleo amplia alta com ataques a navios no Golfo Pérsico elevando temores sobre oferta",
@@ -88,40 +123,5 @@
   "titulo": "Petróleo sobe de novo com ataques a navios em Ormuz e nova ameaça do Irã",
   "fonte": "BPMoney",
   "ts": 1796246100.0
- },
- {
-  "titulo": "Petróleo fecha em alta com ataques a embarcações em Ormuz e novas ameaças do Irã",
-  "fonte": "InfoMoney",
-  "ts": 1796244820.0
- },
- {
-  "titulo": "Petróleo Brent avança ligeiramente enquanto exportadores do Golfo mantêm o fluxo e a oferta global segue em foco",
-  "fonte": "Traders Union",
-  "ts": 1796240978.0
- },
- {
-  "titulo": "Petrobras inicia perfuração do poço Mãe de Ouro, na Margem Equatorial",
-  "fonte": "Agência iNFRA",
-  "ts": 1796233651.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode revisar plano de negócios e voltar a pagar dividendos extras",
-  "fonte": "Investidor10",
-  "ts": 1796232608.0
- },
- {
-  "titulo": "Petrobras pode rever plano de 2027 a 2031 em até seis meses, diz CFO em Nova York",
-  "fonte": "BPMoney",
-  "ts": 1796230808.0
- },
- {
-  "titulo": "Petróleo Brent sobe com novos ataques no Estreito de Ormuz",
-  "fonte": "XTB.com",
-  "ts": 1796230806.0
- },
- {
-  "titulo": "Petrobras (PETR4) ameaça frear plano bilionário apenas seis meses após anúncio",
-  "fonte": "Guia do Investidor",
-  "ts": 1796230429.0
  }
 ]

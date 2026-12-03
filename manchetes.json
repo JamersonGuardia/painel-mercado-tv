@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Congresso promulga PEC da Segurança, condição colocada por Lula para recriação de ministério",
+  "titulo": "El Niño mais forte já registrado deve durar até pelo menos março de 2027, diz ONU",
   "fonte": "G1",
-  "ts": 1796308479.0,
+  "ts": 1796281201.0,
   "secao": "Brasil"
  },
  {
@@ -12,21 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "El Niño mais forte já registrado deve durar até pelo menos março de 2027, diz ONU",
-  "fonte": "G1",
-  "ts": 1796281201.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Organização do Mercosul divulga foto de Mauro Vieira com bigode; imagem teria sido editada com IA",
-  "fonte": "G1",
-  "ts": 1796308213.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Incêndio atinge supermercado no bairro Santa Efigênia, em BH; mais de mil pessoas são evacuadas de hospital devido à fumaça",
   "fonte": "G1",
   "ts": 1796314552.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mauro Vieira ganha bigode em foto oficial do Mercosul após uso de IA; veja antes e depois",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796309460.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Após promulgação de PEC, Lula assina criação do Ministério da Segurança",
+  "fonte": "CNN Brasil",
+  "ts": 1796310423.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Estudo identifica alta atípica nas transações via PIX em 66 cidades da Amazônia Legal",
-  "fonte": "G1",
-  "ts": 1796295608.0,
+  "titulo": "Leia quais ministros já foram definidos por Lula para o 4º mandato",
+  "fonte": "Poder360",
+  "ts": 1796288543.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Leia quais ministros já foram definidos por Lula para o 4º mandato",
+  "titulo": "Polícia Federal investiga fraudes na aprovação de financiamentos da Caixa no Ceará",
+  "fonte": "G1",
+  "ts": 1796300123.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula estuda acordo comercial com Canadá e México",
   "fonte": "Poder360",
-  "ts": 1796288543.0,
+  "ts": 1796229543.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula recua, derruba discussão de ajuste na saúde e educação e PEC já é chamada de ‘Plano Moretti 2’",
+  "fonte": "Estadão",
+  "ts": 1796300760.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia Federal investiga fraudes na aprovação de financiamentos da Caixa no Ceará",
+  "titulo": "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre 'riscos desconhecidos'",
   "fonte": "G1",
-  "ts": 1796300123.0,
+  "ts": 1796299156.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre 'riscos desconhecidos'",
-  "fonte": "G1",
-  "ts": 1796299156.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Brasileira encontra mulher trancada em quarto de seu triplex na China",
-  "fonte": "UOL",
-  "ts": 1796241616.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Dosimetria deve deixar 70% dos envolvidos no 8 de Janeiro de fora, diz estudo",
   "fonte": "Gazeta do Povo",
   "ts": 1796232120.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula estuda acordo comercial com Canadá e México",
-  "fonte": "Poder360",
-  "ts": 1796229543.0,
+  "titulo": "Brasileira encontra mulher trancada em quarto de seu triplex na China",
+  "fonte": "UOL",
+  "ts": 1796241616.0,
   "secao": "Mundo"
  }
 ]
