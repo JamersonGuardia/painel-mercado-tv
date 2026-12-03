@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Brent cai 2,3% com aumento dos stocks de petróleo nos EUA",
+  "fonte": "XTB.com",
+  "ts": 1796316398.0
+ },
+ {
+  "titulo": "Petrobras e CNOOC vão desenvolver tecnologias para exploração de petróleo em águas profundas",
+  "fonte": "China 2 Brazil",
+  "ts": 1796315677.0
+ },
+ {
+  "titulo": "‘Petróleo precisa ir muito além dos royalties’, diz Frederico Paes em evento em Campos",
+  "fonte": "Clique Diário",
+  "ts": 1796305035.0
+ },
+ {
+  "titulo": "Brent cai abaixo de US$94 enquanto mercado desconsidera riscos no Estreito de Hormuz",
+  "fonte": "TradingView",
+  "ts": 1796301999.0
+ },
+ {
   "titulo": "Petrobras (PETR4) despenca na Bolsa: ações ficaram baratas ou ainda podem cair mais?",
   "fonte": "O Petróleo",
   "ts": 1796300798.0
@@ -8,6 +28,16 @@
   "titulo": "Triumph lança linha oficial de lubrificantes no Brasil",
   "fonte": "Motociclismo Online",
   "ts": 1796300449.0
+ },
+ {
+  "titulo": "Petróleo a US$ 95 reacende pressão para Petrobras reajustar o diesel",
+  "fonte": "TV Sim Brasil",
+  "ts": 1796296332.0
+ },
+ {
+  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
+  "fonte": "RTP",
+  "ts": 1796295608.0
  },
  {
   "titulo": "Petrobras aumenta preço do querosene de aviação",
@@ -93,35 +123,5 @@
   "titulo": "Petróleo sobe de novo com ataques a navios em Ormuz e nova ameaça do Irã",
   "fonte": "BPMoney",
   "ts": 1796246100.0
- },
- {
-  "titulo": "Petróleo fecha em alta com ataques a embarcações em Ormuz e novas ameaças do Irã",
-  "fonte": "InfoMoney",
-  "ts": 1796244820.0
- },
- {
-  "titulo": "Petróleo Brent avança ligeiramente enquanto exportadores do Golfo mantêm o fluxo e a oferta global segue em foco",
-  "fonte": "Traders Union",
-  "ts": 1796240978.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode revisar plano de US$ 122 bilhões e pagar novos dividendos extraordinários em 2027",
-  "fonte": "Gazeta Mercantil",
-  "ts": 1796237701.0
- },
- {
-  "titulo": "Petrobras inicia perfuração do poço Mãe de Ouro, na Margem Equatorial",
-  "fonte": "Agência iNFRA",
-  "ts": 1796233651.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode revisar plano de negócios e voltar a pagar dividendos extras",
-  "fonte": "Investidor10",
-  "ts": 1796232608.0
- },
- {
-  "titulo": "Petrobras pode rever plano de 2027 a 2031 em até seis meses, diz CFO em Nova York",
-  "fonte": "BPMoney",
-  "ts": 1796230808.0
  }
 ]
