@@ -6,63 +6,39 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO mostra momento que projétil russo atinge centro de Kiev e causa explosão",
+  "titulo": "VÍDEO mostra momento que projétil russo cai perto da Ópera da Ucrânia, no centro de Kiev",
   "fonte": "G1",
   "ts": 1796306050.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Super El Niño mais intenso desde 1950 deve persistir até março de 2027, prevê agência da ONU",
-  "fonte": "CNN Brasil",
-  "ts": 1796281269.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Nepal eleva para 4 mil o número de mortos em avalanche no Himalaia",
-  "fonte": "O GLOBO",
-  "ts": 1796311679.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Facções estão em mais da metade das cidades da Amazônia Legal, diz estudo",
+  "titulo": "El Niño mais forte já registrado deve durar até pelo menos março de 2027, diz ONU",
   "fonte": "G1",
-  "ts": 1796295605.0,
+  "ts": 1796281201.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Atirador de Fort Hood recorre à Suprema Corte dos EUA para barrar execução",
-  "fonte": "CNN Brasil",
-  "ts": 1796277011.0,
+  "titulo": "Organização do Mercosul divulga foto de Mauro Vieira com bigode; imagem teria sido editada com IA",
+  "fonte": "G1",
+  "ts": 1796308213.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio atinge supermercado no bairro Santa Efigênia, em BH",
+  "titulo": "Incêndio atinge supermercado no bairro Santa Efigênia, em BH; mais de mil pessoas são evacuadas de hospital devido à fumaça",
   "fonte": "G1",
   "ts": 1796314552.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula estuda acordo comercial com Canadá e México",
-  "fonte": "Poder360",
-  "ts": 1796229543.0,
+  "titulo": "Sánchez renuncia à liderança de partido após derrota nas eleições da Espanha",
+  "fonte": "Terra",
+  "ts": 1796036820.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Leia quais ministros já foram definidos por Lula para o 4º mandato",
-  "fonte": "Poder360",
-  "ts": 1796288543.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Influenciadora se distrai durante live em rede social e bate de frente com outro veículo; veja",
-  "fonte": "R7",
-  "ts": 1796308728.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Polícia Federal investiga fraudes na aprovação de financiamentos da Caixa no Ceará",
+  "titulo": "Estudo identifica alta atípica nas transações via PIX em 66 cidades da Amazônia Legal",
   "fonte": "G1",
-  "ts": 1796300123.0,
+  "ts": 1796295608.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +48,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Taxa de R$ 15 para turistas no Rio pode atingir moradores de cidades vizinhas; projeto será votado nesta quinta",
-  "fonte": "G1",
-  "ts": 1796266800.0,
+  "titulo": "Leia quais ministros já foram definidos por Lula para o 4º mandato",
+  "fonte": "Poder360",
+  "ts": 1796288543.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasileira encontra mulher trancada em quarto de seu triplex na China",
-  "fonte": "UOL",
-  "ts": 1796241616.0,
+  "titulo": "Nepal eleva para 4 mil o número de mortos em avalanche no Himalaia",
+  "fonte": "O GLOBO",
+  "ts": 1796307363.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Polícia Federal investiga fraudes na aprovação de financiamentos da Caixa no Ceará",
+  "fonte": "G1",
+  "ts": 1796300123.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Tribunal nos EUA autoriza execução por fuzilamento de autor de massacre da base militar de Fort Hood",
+  "fonte": "R7",
+  "ts": 1796308728.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Sánchez renuncia à liderança de partido após derrota nas eleições da Espanha",
-  "fonte": "Terra",
-  "ts": 1796036820.0,
+  "titulo": "Brasileira encontra mulher trancada em quarto de seu triplex na China",
+  "fonte": "UOL",
+  "ts": 1796241616.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Dosimetria deve deixar 70% dos envolvidos no 8 de Janeiro de fora, diz estudo",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796232120.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula estuda acordo comercial com Canadá e México",
+  "fonte": "Poder360",
+  "ts": 1796229543.0,
   "secao": "Mundo"
  }
 ]

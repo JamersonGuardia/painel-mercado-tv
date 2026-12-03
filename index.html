@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -9,7 +9,8 @@
 <style>
   :root{
     --bg:#0d0f13; --card:#151922; --borda:#252b36; --texto:#e8eaee; --suave:#8b93a3;
-    --letra:1.3;   /* tamanho das letras: ?letra=1.5 no endereço deixa maior */
+    --letra:1.6;   /* letras: ?letra=1.8 no endereço deixa maior */
+    --graf:1.3;    /* gráficos: ?graf=1.5 */   /* tamanho das letras: ?letra=1.5 no endereço deixa maior */
     --laranja:#F26A21; --laranja15:rgba(242,106,33,.15);
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -22,7 +23,7 @@
   .logo{height:4.6vh;width:auto;display:block}
   .titulo{font-size:calc(2.6vh*var(--letra));font-weight:600;letter-spacing:-.01em}
   .titulo small{display:block;font-size:calc(1.5vh*var(--letra));font-weight:500;color:var(--suave);letter-spacing:0}
-  .abas{display:flex;gap:.6vw;margin-left:auto}
+  .abas{display:flex;gap:.5vw;margin-left:auto;white-space:nowrap}
   .aba{font-size:calc(1.6vh*var(--letra));font-weight:500;color:var(--suave);padding:.7vh 1vw;border-radius:99px;border:1px solid var(--borda);position:relative;overflow:hidden}
   .aba.ativa{color:var(--texto);border-color:var(--laranja);background:var(--laranja15)}
   .aba .barra{position:absolute;left:0;bottom:0;height:2px;background:var(--laranja);width:0}
@@ -41,9 +42,10 @@
   .card h2 u{text-decoration:none;text-transform:none;letter-spacing:0;font-weight:500;color:var(--laranja);margin-left:auto;padding-right:1.5vw}
   .card h2 i{width:.8vh;height:.8vh;border-radius:50%;background:var(--laranja);display:inline-block}
   .w{flex:1;min-height:0}
+  .w[data-tv]{zoom:var(--graf)}
   .w .tradingview-widget-container,.w .tradingview-widget-container__widget{height:100%!important;width:100%!important}
 
-  .p1{grid-template-columns:2.1fr 1fr 1.1fr;grid-template-rows:1fr 1fr 1fr}
+  .p1{grid-template-columns:1.7fr 1fr 1.5fr;grid-template-rows:1fr 1fr 1fr}
   .p1 .grande{grid-row:1/4}
   .p1 .noticias{grid-column:3;grid-row:1/4}
   .p2{grid-template-columns:1.6fr 1fr 1.1fr;grid-template-rows:1fr 1fr}
@@ -67,10 +69,13 @@
   .grupo .ref u{text-decoration:none;color:var(--laranja)}
   .pb .w{min-height:20vh}
 
+  .po{grid-template-columns:1.5fr 1fr;grid-template-rows:.8fr 1.3fr}
+  .po > .card:first-child{grid-row:1/3}
+  .lista-grande .t{font-size:calc(2.3vh*var(--letra))}
   .pm{grid-template-columns:1.25fr 1fr;grid-template-rows:auto 1fr}
   .pm .rank{grid-row:1/3}
   .ranking{list-style:none;padding:.4vh 1.2vw 1vh;display:flex;flex-direction:column;justify-content:space-between;flex:1;min-height:0}
-  .ranking li{display:grid;grid-template-columns:3vh 13vw 1fr 6vw 7vw;align-items:center;gap:.8vw;font-size:calc(1.75vh*var(--letra));padding:.35vh .4vw;border-radius:8px}
+  .ranking li{display:grid;grid-template-columns:4vh 15vw 1fr 6vw 7vw;align-items:center;gap:.8vw;font-size:calc(1.45vh*var(--letra));padding:.2vh .4vw;border-radius:8px}
   .ranking li.nos{background:var(--laranja15);outline:1px solid var(--laranja)}
   .ranking .p{color:var(--suave);font-weight:600;text-align:right}
   .ranking .e{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -78,19 +83,22 @@
   .ranking .b i{display:block;height:100%;background:var(--laranja);border-radius:99px}
   .ranking li:not(.nos) .b i{opacity:.55}
   .ranking .s{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
-  .ranking .m{text-align:right;color:var(--suave);font-size:calc(1.45vh*var(--letra));font-variant-numeric:tabular-nums}
+  .ranking .m{text-align:right;color:var(--suave);font-size:calc(1.2vh*var(--letra));white-space:nowrap;font-variant-numeric:tabular-nums}
   .ranking .m.sobe{color:var(--laranja)}
   .kpis{display:grid;grid-template-columns:1fr 1fr;gap:1vw}
   .kpi{padding:1.4vh 1.2vw}
   .kpi small{display:block;font-size:calc(1.4vh*var(--letra));font-weight:600;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
-  .kpi b{display:block;font-size:calc(4.4vh*var(--letra));font-weight:700;letter-spacing:-.02em;margin:.5vh 0 .3vh;font-variant-numeric:tabular-nums}
+  .kpi b{display:block;white-space:nowrap;font-size:calc(3.3vh*var(--letra));font-weight:700;letter-spacing:-.02em;margin:.5vh 0 .3vh;font-variant-numeric:tabular-nums}
   .kpi b em{font-style:normal;color:var(--laranja)}
+  .kpi.destaque{border-color:var(--laranja);background:linear-gradient(160deg,var(--laranja15),var(--card) 70%)}
+  .kpi.destaque strong{color:var(--texto);font-weight:600}
+  .kpi.destaque b{font-size:calc(3.6vh*var(--letra))}
   .kpi span{font-size:calc(1.55vh*var(--letra));color:var(--suave)}
   .grafico-mes{flex:1;min-height:0;padding:0 1vw 1vh}
   .grafico-mes svg{width:100%;height:100%;display:block}
   .legenda{display:flex;gap:1.2vw;font-size:calc(1.4vh*var(--letra));color:var(--suave);padding:0 1.2vw}
   .legenda i{display:inline-block;width:1.2vh;height:1.2vh;border-radius:3px;margin-right:.4vw;vertical-align:middle}
-  .fonte{font-size:calc(1.3vh*var(--letra));color:var(--suave);padding:0 1.2vw 1vh}
+  .fonte{font-size:calc(1.05vh*var(--letra));color:var(--suave);padding:0 1.2vw 1vh}
 
   /* manchetes do Brasil e do mundo, discretas no rodapé */
   .manchetes{flex:none;height:calc(3vh*var(--letra));overflow:hidden;display:flex;align-items:center;font-size:calc(1.5vh*var(--letra));color:var(--suave);opacity:.85;
@@ -104,7 +112,7 @@
   .lista{list-style:none;overflow:hidden;padding:0 1vw 1vh;display:flex;flex-direction:column}
   .lista li{padding:1.1vh 0;border-bottom:1px solid var(--borda)}
   .lista li:last-child{border-bottom:0}
-  .lista .t{font-size:calc(1.85vh*var(--letra));font-weight:500;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .lista .t{font-size:calc(2.1vh*var(--letra));font-weight:500;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .lista .f{font-size:calc(1.4vh*var(--letra));color:var(--suave);margin-top:.4vh}
   .lista .f b{color:var(--laranja);font-weight:600}
   .leitura{padding:.6vh 1.2vw 1.4vh;display:flex;flex-direction:column;gap:1.3vh;overflow:hidden}
@@ -120,7 +128,7 @@
 <header class="topo">
   <div class="marca">
     <img class="logo" src="energy-logo.png" alt="">
-    <div class="titulo">Mercado de Lubrificantes<small>Energy Petro · óleo básico e lubrificante acabado</small></div>
+    <div class="titulo">Mercado de Lubrificantes<small>Energy Petro</small></div>
   </div>
   <nav class="abas" id="abas"></nav>
   <div class="relogio"><b id="hora">--:--</b><span id="data"></span></div>
@@ -130,17 +138,17 @@
 
 <main class="palco">
   <!-- 1. Petróleo e derivados -->
-  <section class="pagina p1" data-nome="Petróleo e insumos">
-    <div class="card grande"><h2><i></i>Brent · referência do óleo básico <u>US$ por barril</u></h2><div class="w" data-tv="grafico" data-simbolo="TVC:UKOIL"></div></div>
+  <section class="pagina p1" data-nome="Petróleo">
+    <div class="card grande"><h2><i></i>Brent <u>US$ por barril</u></h2><div class="w" data-tv="grafico" data-simbolo="TVC:UKOIL"></div></div>
     <div class="card"><h2><i></i>WTI <u>US$ por barril</u></h2><div class="w" data-tv="mini" data-simbolo="TVC:USOIL"></div></div>
-    <div class="card"><h2><i></i>Aditivos · NewMarket (Afton) <u>US$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="NYSE:NEU"></div></div>
-    <div class="card"><h2><i></i>Resina das embalagens · Braskem <u>R$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:BRKM5"></div></div>
-    <div class="card noticias"><h2><i></i>Notícias · lubrificantes e petróleo</h2><ul class="lista w" id="noticias"></ul></div>
+    <div class="card"><h2><i></i>Aditivos · Afton <u>US$</u></h2><div class="w" data-tv="mini" data-simbolo="NYSE:NEU"></div></div>
+    <div class="card"><h2><i></i>Resina · Braskem <u>R$</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:BRKM5"></div></div>
+    <div class="card noticias"><h2><i></i>Notícias do setor</h2><ul class="lista w" id="noticias"></ul></div>
   </section>
 
 
   <!-- 2. Óleo básico por grupo -->
-  <section class="pagina pb" data-nome="Óleo básico GI a GV">
+  <section class="pagina pb" data-nome="Óleo básico">
     <div class="card">
       <div class="grupo">
         <div class="g"><b>GI</b><span>Mineral parafínico</span></div>
@@ -185,15 +193,15 @@
 
 
   <!-- Mercado brasileiro (ANP) -->
-  <section class="pagina pm" data-nome="Market share">
+  <section class="pagina pm" data-nome="Market share" data-peso="2.5">
     <div class="card rank">
-      <h2><i></i>Market share · lubrificante acabado no Brasil <u id="anp-periodo"></u></h2>
+      <h2><i></i>Market share · acabado no Brasil <u id="anp-periodo"></u></h2>
       <ol class="ranking" id="anp-ranking"></ol>
       <div class="fonte" id="anp-fonte"></div>
     </div>
     <div class="kpis">
-      <div class="card kpi" id="anp-mercado"></div>
       <div class="card kpi" id="anp-nos"></div>
+      <div class="card kpi" id="anp-mercado"></div>
     </div>
     <div class="card">
       <h2><i></i>Vendas do mercado por mês <u>milhões de litros</u></h2>
@@ -203,15 +211,15 @@
   </section>
 
   <!-- 3. Câmbio e economia -->
-  <section class="pagina p2" data-nome="Câmbio e economia">
+  <section class="pagina p2" data-nome="Câmbio">
     <div class="card grande"><h2><i></i>Dólar · encarece o básico importado <u>R$ por US$ 1</u></h2><div class="w" data-tv="grafico" data-simbolo="FX_IDC:USDBRL"></div></div>
     <div class="card"><h2><i></i>Euro <u>R$ por € 1</u></h2><div class="w" data-tv="mini" data-simbolo="FX_IDC:EURBRL"></div></div>
-    <div class="card"><h2><i></i>Gás natural (Henry Hub) <u>US$ por MMBtu</u></h2><div class="w" data-tv="mini" data-simbolo="CAPITALCOM:NATURALGAS"></div></div>
+    <div class="card"><h2><i></i>Gás natural <u>US$/MMBtu</u></h2><div class="w" data-tv="mini" data-simbolo="CAPITALCOM:NATURALGAS"></div></div>
     <div class="card agenda"><h2><i></i>Agenda econômica · Brasil e EUA</h2><div class="w" data-tv="agenda"></div></div>
   </section>
 
   <!-- 4. Lubrificante acabado -->
-  <section class="pagina p3" data-nome="Lubrificante acabado">
+  <section class="pagina p3" data-nome="Acabado">
     <div class="card tabela"><h2><i></i>Quem vende lubrificante acabado <u>por ação: R$ na B3 · US$ em NY · € a Fuchs</u></h2><div class="w" data-tv="cotacoes"></div></div>
     <div class="duplas">
       <div class="card"><h2><i></i>Randon <u>R$ por ação</u></h2><div class="w" data-tv="mini" data-simbolo="BMFBOVESPA:RAPT4"></div></div>
@@ -230,6 +238,17 @@
       </div>
     </div>
   </section>
+
+  <!-- 6. Estreito de Ormuz -->
+  <section class="pagina po" data-nome="Ormuz">
+    <div class="card"><h2><i></i>Estreito de Ormuz · últimas notícias</h2><ul class="lista lista-grande w" id="ormuz"></ul></div>
+    <div class="card"><h2><i></i>Brent agora <u>US$ por barril</u></h2><div class="w" data-tv="mini" data-simbolo="TVC:UKOIL"></div></div>
+    <div class="card"><h2><i></i>Por que importa</h2><div class="leitura">
+      <div class="item"><div class="n">1</div><div><b>Passagem do petróleo do Golfo</b><p>Cerca de um quinto do petróleo consumido no mundo passa por ali.</p></div></div>
+      <div class="item"><div class="n">2</div><div><b>Tensão sobe o Brent</b><p>Ameaça de bloqueio ou ataque a navios encarece o petróleo na hora.</p></div></div>
+      <div class="item"><div class="n">3</div><div><b>Chega no básico depois</b><p>Brent mais caro vira reajuste dos básicos minerais semanas depois.</p></div></div>
+    </div></div>
+  </section>
 </main>
 
 <div class="manchetes" id="manchetes" hidden><div class="trilho" id="trilho"></div></div>
@@ -238,7 +257,7 @@
 <script>
 /* Ajustes por endereço: ?tempo=60 (segundos por tela)  ?pagina=2 (fica parado numa tela) */
 const qs = new URLSearchParams(location.search);
-const TEMPO = Math.max(15, Number(qs.get("tempo")) || 45) * 1000;
+const TEMPO = Math.max(10, Number(qs.get("tempo")) || 30) * 1000;   // Market share fica 2,5 vezes mais (data-peso)
 const FIXA = Number(qs.get("pagina")) || 0;
 
 const BASE = "https://s3.tradingview.com/external-embedding/embed-widget-";
@@ -313,7 +332,8 @@ widget(document.getElementById("fita"), "ticker-tape", {
   ],
 });
 
-{ const l = parseFloat(new URLSearchParams(location.search).get("letra")); if (l > 0.5 && l < 3) document.documentElement.style.setProperty("--letra", l); }
+{ const l = parseFloat(new URLSearchParams(location.search).get("letra")); if (l > 0.5 && l < 3) document.documentElement.style.setProperty("--letra", l);
+  const g = parseFloat(new URLSearchParams(location.search).get("graf")); if (g > 0.5 && g < 3) document.documentElement.style.setProperty("--graf", g); }
 document.querySelectorAll("[data-tv]").forEach(el => CRIA[el.dataset.tv](el));
 
 // notícias em português (rota /noticias do servidor.py); sem servidor, cai no TradingView
@@ -335,7 +355,7 @@ async function carregaNoticias() {
     const itens = await r.json();
     if (!itens.length) throw new Error("vazio");
     ul.innerHTML = "";
-    itens.slice(0, 12).forEach(n => {
+    itens.slice(0, 6).forEach(n => {
       const li = document.createElement("li");
       li.innerHTML = '<div class="t"></div><div class="f"><b></b> · <span></span></div>';
       li.querySelector(".t").textContent = n.titulo;
@@ -352,6 +372,30 @@ async function carregaNoticias() {
   }
 }
 carregaNoticias(); setInterval(carregaNoticias, 20 * 60 * 1000);
+
+// Estreito de Ormuz
+async function carregaOrmuz() {
+  const ul = document.getElementById("ormuz");
+  try {
+    let r = await fetch("/ormuz", { cache: "no-store" }).catch(() => null);
+    if (!r || !r.ok) r = await fetch("ormuz.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const itens = await r.json();
+    if (!itens.length) throw new Error("vazio");
+    ul.innerHTML = "";
+    itens.slice(0, 6).forEach(n => {
+      const li = document.createElement("li");
+      li.innerHTML = '<div class="t"></div><div class="f"><b></b> · <span></span></div>';
+      li.querySelector(".t").textContent = n.titulo;
+      li.querySelector("b").textContent = n.fonte || "Notícia";
+      li.querySelector("span").textContent = quando(n.ts);
+      ul.appendChild(li);
+    });
+  } catch (e) {
+    if (!ul.children.length) ul.innerHTML = '<li><div class="t">Sem notícias de Ormuz agora.</div></li>';
+  }
+}
+carregaOrmuz(); setInterval(carregaOrmuz, 20 * 60 * 1000);
 
 // manchetes do Brasil e do mundo (faixa discreta no rodapé)
 async function carregaManchetes() {
@@ -403,9 +447,16 @@ carregaManchetes(); setInterval(carregaManchetes, 30 * 60 * 1000);
   const soma = a => a.reduce((x, y) => x + y, 0);
   const atual = soma(D.mensal2026), antes = soma(D.mensal2025.slice(0, n));
   const varMerc = (atual / antes - 1) * 100;
-  document.getElementById("anp-mercado").innerHTML = `<small>Mercado brasileiro · ${D.periodo}</small><b>${nf2.format(D.totalLitros / 1e9)} <em>bilhão de L</em></b><span>${varMerc >= 0 ? "+" : ""}${nf1.format(varMerc)}% contra o mesmo período de 2025</span>`;
+  document.getElementById("anp-mercado").innerHTML = `<small>Mercado brasileiro · ${D.periodo}</small><b>${nf2.format(D.totalLitros / 1e9)} <em>bi de L</em></b><span>${varMerc >= 0 ? "+" : ""}${nf1.format(varMerc)}% contra o mesmo período de 2025</span>`;
   const nos = D.ranking.find(r => r.nos), posNos = D.ranking.indexOf(nos) + 1;
-  document.getElementById("anp-nos").innerHTML = `<small>Energy Petro · acumulado ${D.periodo}</small><b>${posNos}º <em>· ${nf2.format(nos.litros / D.totalLitros * 100)}%</em></b><span>${D.nosUltimoMes ? `Só em ${D.nosUltimoMes.mes}: <b style="display:inline;font-size:inherit;color:var(--laranja)">${D.nosUltimoMes.posicao}º, ${nf2.format(D.nosUltimoMes.share)}%</b> · ` : ""}em 2025: ${D.nos2025.posicao}º, ${nf2.format(D.nos2025.share)}%</span>`;
+  const um = D.nosUltimoMes, shareAno = nf2.format(nos.litros / D.totalLitros * 100);
+  document.getElementById("anp-nos").innerHTML = um
+    ? `<small>Energy Petro · só em ${um.mes}</small><b><em>${um.posicao}º lugar</em></b><span><strong>${nf2.format(um.share)}% do mercado no mês</strong><br>No acumulado do ano: ${posNos}º, ${shareAno}% · em 2025: ${D.nos2025.posicao}º</span>`
+    : `<small>Energy Petro · acumulado ${D.periodo}</small><b>${posNos}º <em>· ${shareAno}%</em></b><span>em 2025: ${D.nos2025.posicao}º, ${nf2.format(D.nos2025.share)}%</span>`;
+  if (um) document.getElementById("anp-nos").classList.add("destaque");
+  // no ranking, a linha da Energy Petro também mostra o mês
+  const linhaNos = ol.querySelector("li.nos .m");
+  if (um && linhaNos) { linhaNos.textContent = `${um.posicao}º em ${um.mes.slice(0, 3)}`; linhaNos.classList.add("sobe"); }
 
   const meses = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
   const W = 600, H = 230, base = 196, topo = 26, teto = Math.max(...D.mensal2026, ...D.mensal2025) * 1.1;
@@ -439,11 +490,13 @@ function mostra(i) {
     a.classList.toggle("ativa", k === i);
     const b = a.querySelector(".barra");
     b.style.transition = "none"; b.style.width = "0";
-    if (k === i && !FIXA) { void b.offsetWidth; b.style.transition = `width ${TEMPO}ms linear`; b.style.width = "100%"; }
+    if (k === i && !FIXA) { void b.offsetWidth; b.style.transition = `width ${tempoDe(i)}ms linear`; b.style.width = "100%"; }
   });
 }
+function tempoDe(i) { return TEMPO * (Number(paginas[i].dataset.peso) || 1); }
+function proxima() { atual = (atual + 1) % paginas.length; mostra(atual); setTimeout(proxima, tempoDe(atual)); }
 mostra(atual);
-if (!FIXA) setInterval(() => { atual = (atual + 1) % paginas.length; mostra(atual); }, TEMPO);
+if (!FIXA) setTimeout(proxima, tempoDe(atual));
 
 // relógio de Brasília
 const fHora = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", hour: "2-digit", minute: "2-digit" });

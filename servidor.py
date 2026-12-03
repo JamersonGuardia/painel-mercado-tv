@@ -86,6 +86,38 @@ def noticias():
     return _cache["itens"]
 
 
+_cache_o = {"quando": 0.0, "itens": []}
+# só o que mexe com o petróleo (fora curiosidades da Ilha de Ormuz)
+ORMUZ_SIM = ("petról", "petroleiro", "navio", "estreito", "bloque", "brent", "ataque", "combate", "drone", "marinha",
+             "militar", "tráfego", "transporte", "golfo", "opep", "gás")
+ORMUZ_NAO = ("praia", "ilha de ormuz", "vermelh", "turis")
+
+
+def _ormuz_relevante(t):
+    return ("ormuz" in t or "hormuz" in t) and any(p in t for p in ORMUZ_SIM) and not any(p in t for p in ORMUZ_NAO)
+
+
+def ormuz():
+    """Notícias do Estreito de Ormuz (rota do petróleo do Golfo)."""
+    if time.time() - _cache_o["quando"] < CACHE_SEG and _cache_o["itens"]:
+        return _cache_o["itens"]
+    todas, vistos = [], set()
+    for q in ('"Estreito de Ormuz" OR Ormuz when:7d', 'Hormuz (petróleo OR navios OR Irã) when:7d'):
+        time.sleep(2)
+        try:
+            for n in _busca(q):
+                chave = n["titulo"].lower()
+                if chave not in vistos and _ormuz_relevante(chave):
+                    vistos.add(chave)
+                    todas.append(n)
+        except Exception as e:
+            print("Ormuz: não deu para buscar:", e)
+    todas.sort(key=lambda n: n["ts"], reverse=True)
+    if todas:
+        _cache_o.update(quando=time.time(), itens=todas[:15])
+    return _cache_o["itens"]
+
+
 def manchetes():
     """Principais manchetes do Brasil e do mundo, intercaladas (8 de cada)."""
     if time.time() - _cache_m["quando"] < CACHE_SEG and _cache_m["itens"]:
@@ -106,8 +138,10 @@ def manchetes():
 
 class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
-        if self.path.startswith(("/noticias", "/manchetes")):
-            dados = manchetes() if self.path.startswith("/manchetes") else noticias()
+        rotas = {"/noticias": noticias, "/manchetes": manchetes, "/ormuz": ormuz}
+        rota = urllib.parse.urlsplit(self.path).path
+        if rota in rotas:
+            dados = rotas[rota]()
             corpo = json.dumps(dados, ensure_ascii=False).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")

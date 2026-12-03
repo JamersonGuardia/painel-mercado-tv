@@ -45,11 +45,6 @@
   "ts": 1796289524.0
  },
  {
-  "titulo": "O mercado de petróleo está em uma disputa acirrada.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796287661.0
- },
- {
   "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
   "fonte": "O Petróleo",
   "ts": 1796269567.0
@@ -123,5 +118,10 @@
   "titulo": "Petróleo Brent sobe com novos ataques no Estreito de Ormuz",
   "fonte": "XTB.com",
   "ts": 1796230806.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) ameaça frear plano bilionário apenas seis meses após anúncio",
+  "fonte": "Guia do Investidor",
+  "ts": 1796230429.0
  }
 ]
