@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Estudo identifica alta atípica nas transações via PIX em 66 cidades da Amazônia Legal",
+  "titulo": "Facções estão em mais da metade das cidades da Amazônia Legal, diz estudo",
   "fonte": "G1",
-  "ts": 1796295608.0,
+  "ts": 1796295605.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Atirador de Fort Hood recorre à Suprema Corte dos EUA para barrar execução",
+  "fonte": "CNN Brasil",
+  "ts": 1796277011.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Incêndio atinge supermercado no bairro Santa Efigênia, em BH",
+  "fonte": "G1",
+  "ts": 1796314552.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio atinge supermercado no bairro Santa Efigênia, em BH",
+  "titulo": "Polícia Federal investiga fraudes na aprovação de financiamentos da Caixa no Ceará",
   "fonte": "G1",
-  "ts": 1796314552.0,
+  "ts": 1796300123.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia Federal investiga fraudes na aprovação de financiamentos da Caixa no Ceará",
+  "titulo": "Taxa de R$ 15 para turistas no Rio pode atingir moradores de cidades vizinhas; projeto será votado nesta quinta",
   "fonte": "G1",
-  "ts": 1796300123.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Atirador de Fort Hood recorre à Suprema Corte dos EUA para barrar execução",
-  "fonte": "CNN Brasil",
-  "ts": 1796277011.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre 'riscos desconhecidos'",
-  "fonte": "G1",
-  "ts": 1796299156.0,
+  "ts": 1796266800.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Celina comemora aprovação da PEC do FCDF: \"Encurtar as discussões\"",
-  "fonte": "Metrópoles",
-  "ts": 1796277180.0,
+  "titulo": "Corrida com lama que teve casos suspeitos de leptospirose cobrava até R$ 439 e exigia que atletas assinassem termo sobre 'riscos desconhecidos'",
+  "fonte": "G1",
+  "ts": 1796299156.0,
   "secao": "Brasil"
  },
  {
