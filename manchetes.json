@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
+  "titulo": "Durante cúpula do Mercosul, Milei é o único líder a não parabenizar Lula por reeleição",
   "fonte": "G1",
-  "ts": 1796399593.0,
+  "ts": 1796398240.0,
   "secao": "Mundo"
  },
  {
@@ -30,27 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Alemanha convoca embaixador russo após ataque perto de embaixada em Kiev",
-  "fonte": "CNN Brasil",
-  "ts": 1796290771.0,
+  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
+  "fonte": "G1",
+  "ts": 1796331906.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Toffoli segue Moraes e vota para validar Lei da Dosimetria",
-  "fonte": "R7",
-  "ts": 1796395390.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ex-Nasa admite roubo de roda de veículo lunar avaliada em quase R$ 230 mil",
-  "fonte": "UOL",
-  "ts": 1796386856.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Herdeiros de ex-presidente do Senado morto aos 74 anos devem receber R$ 1,5 mi da Câmara; entenda o pecúlio parlamentar",
-  "fonte": "O GLOBO",
-  "ts": 1796392478.0,
+  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
+  "fonte": "Migalhas",
+  "ts": 1796393538.0,
   "secao": "Brasil"
  },
  {
@@ -66,33 +54,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
+  "titulo": "Nepal confirma 3.915 mortes em deslizamentos e estima R$ 28 bilhões para reconstrução",
+  "fonte": "R7",
+  "ts": 1796312500.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o deixa inelegível",
   "fonte": "G1",
-  "ts": 1796331906.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "TRE-CE confirma inelegibilidade de Ciro Gomes após condenação por violência política de gênero",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796397060.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Nepal eleva para 4 mil o número de mortos em avalanche no Himalaia",
-  "fonte": "O GLOBO",
-  "ts": 1796307363.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "MANIFESTO. Agências reguladoras não são cabides de emprego político",
-  "fonte": "Brazil Journal",
-  "ts": 1796307540.0,
+  "ts": 1796398946.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
   "fonte": "CNN Brasil",
   "ts": 1796352925.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Douglas Ruas anuncia três novos secretários para o governo do RJ; veja perfis",
+  "fonte": "G1",
+  "ts": 1796386989.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
+  "fonte": "G1",
+  "ts": 1796307881.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Senado aprova Estatuto do Aprendiz com novas regras de contratação e mudanças nas cotas de vagas",
+  "fonte": "G1",
+  "ts": 1796306647.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ex-Nasa admite roubo de roda de veículo lunar avaliada em quase R$ 230 mil",
+  "fonte": "UOL",
+  "ts": 1796386856.0,
   "secao": "Mundo"
  }
 ]
