@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
-  "fonte": "G1",
-  "ts": 1796412839.0,
+  "titulo": "Jato sobrevoa Havana e Cuba denuncia violação do espaço aéreo",
+  "fonte": "CNN Brasil",
+  "ts": 1796399916.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Jato sobrevoa Havana e Cuba denuncia violação do espaço aéreo",
-  "fonte": "CNN Brasil",
-  "ts": 1796399916.0,
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796386588.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796386588.0,
+  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+  "fonte": "G1",
+  "ts": 1796371201.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
   "fonte": "G1",
-  "ts": 1796371201.0,
+  "ts": 1796331906.0,
   "secao": "Mundo"
  },
  {
@@ -72,21 +72,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o deixa inelegível",
-  "fonte": "G1",
-  "ts": 1796398946.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
-  "fonte": "G1",
-  "ts": 1796331906.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "PGR denuncia ex-presidente do INSS e outras 19 pessoas por fraude em descontos de aposentados",
   "fonte": "CartaCapital",
   "ts": 1796417460.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
+  "fonte": "G1",
+  "ts": 1796412839.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
+  "fonte": "Climatempo",
+  "ts": 1796396760.0,
   "secao": "Brasil"
  },
  {
