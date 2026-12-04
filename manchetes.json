@@ -6,15 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "AO VIVO: Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+  "titulo": "Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
   "fonte": "G1",
-  "ts": 1796330237.0,
+  "ts": 1796364000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Operações miram esquema de lavagem de dinheiro ligado ao Comando Vermelho em SP; Justiça determina bloqueio de até R$ 2,2 bilhões",
-  "fonte": "G1",
-  "ts": 1796376298.0,
+  "titulo": "STF julga Lei da Dosimetria em meio à disputa pelo comando do Congresso e à pressão por impeachment",
+  "fonte": "Estadão",
+  "ts": 1796373000.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio em supermercado em Belo Horizonte deixa 14 hospitalizados",
+  "titulo": "Lula quebra protocolo e deixa Alckmin discursar no Senado",
+  "fonte": "Poder360",
+  "ts": 1796317767.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
   "fonte": "CNN Brasil",
-  "ts": 1796330212.0,
+  "ts": 1796352925.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Operações miram esquema de lavagem de dinheiro ligado ao Comando Vermelho em SP; Justiça determina bloqueio de até R$ 2,2 bilhões",
+  "fonte": "G1",
+  "ts": 1796376298.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
+  "fonte": "G1",
+  "ts": 1796307881.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Bombeiros acham corpo nos escombros após incêndio atingir mercado e academia em BH",
+  "fonte": "G1",
+  "ts": 1796389299.0,
   "secao": "Brasil"
  },
  {
@@ -42,51 +66,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796307881.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "STF começa a julgar dosimetria que pode beneficiar 455 condenados",
-  "fonte": "Poder360",
-  "ts": 1796374958.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Israel autoriza envio à Faixa de Gaza de tropas estrangeiras; missão é iniciativa do Conselho da Paz, criado pelo governo americano",
   "fonte": "G1",
   "ts": 1796088846.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Acidente com ao menos cinco veículos interdita totalmente a BR-381 nos dois sentidos na Grande BH",
-  "fonte": "O Tempo",
-  "ts": 1796383659.0,
+  "titulo": "BR-381: batida frontal interdita os dois sentido na Grande BH; veja vídeo",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1796380530.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "É #FAKE que vídeo mostre afegã chorando após ter nome excluído de documentos oficiais; cena exibe paquistanesa pedindo doação",
-  "fonte": "G1",
-  "ts": 1796322354.0,
+  "titulo": "Rússia acusa Reino Unido e França de planejar confronto nuclear",
+  "fonte": "CNN Brasil",
+  "ts": 1796381661.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Gil, Daniela e Fresno: quem mais vai tocar de graça na posse de Lula",
-  "fonte": "Metrópoles",
-  "ts": 1796321340.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China apresenta soldados-robôs, caças furtivos e armas antissubmarino em feira - 04/12/2026 - Tec",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796386800.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Professor espancado no Centro do Rio recebe alta da UTI e volta a falar",
-  "fonte": "O GLOBO",
-  "ts": 1796331581.0,
+  "titulo": "Dupla é assassinada enquanto bebia caldo de cana na Grande BH",
+  "fonte": "Estado de Minas",
+  "ts": 1796375160.0,
   "secao": "Brasil"
  },
  {
