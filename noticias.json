@@ -100,6 +100,11 @@
   "ts": 1796298020.0
  },
  {
+  "titulo": "CNAE 4732-6/00: Lojas de Lubrificantes, salários 2026",
+  "fonte": "Portal Salário",
+  "ts": 1796295600.0
+ },
+ {
   "titulo": "Petrobras aumenta preço do querosene de aviação",
   "fonte": "Terra",
   "ts": 1796294160.0
@@ -118,10 +123,5 @@
   "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
   "fonte": "Jornal Grande Bahia",
   "ts": 1796257813.0
- },
- {
-  "titulo": "Petróleo fecha em alta pelo segundo dia com ataques a navios em Ormuz; Brent vai a US$ 95,33",
-  "fonte": "A Crítica de Campo Grande",
-  "ts": 1796250790.0
  }
 ]

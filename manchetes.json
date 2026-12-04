@@ -12,21 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "STF começa a julgar dosimetria que pode beneficiar 455 condenados",
+  "titulo": "Lula quebra protocolo e deixa Alckmin discursar no Senado",
   "fonte": "Poder360",
-  "ts": 1796374958.0,
+  "ts": 1796317767.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Incêndio em centro nuclear russo deixa cinco mortos, dizem autoridades",
+  "titulo": "O que é o centro nuclear russo de Sarov, onde cinco morreram em incêndio?",
   "fonte": "CNN Brasil",
-  "ts": 1796374811.0,
+  "ts": 1796379584.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio em supermercado em Belo Horizonte deixa 14 hospitalizados",
-  "fonte": "CNN Brasil",
-  "ts": 1796330212.0,
+  "titulo": "STF julga Lei da Dosimetria em meio à disputa pelo comando do Congresso e à pressão por impeachment",
+  "fonte": "Estadão",
+  "ts": 1796373000.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Boletim UOL em 8: suspeita de cartel em SP e apoio de futuro ministro a Flávio",
-  "fonte": "UOL Notícias",
-  "ts": 1796381778.0,
+  "titulo": "Incêndio em supermercado em Belo Horizonte deixa 14 hospitalizados",
+  "fonte": "CNN Brasil",
+  "ts": 1796330212.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Gil, Daniela e Fresno: quem mais vai tocar de graça na posse de Lula",
-  "fonte": "Metrópoles",
-  "ts": 1796321340.0,
+  "titulo": "Boletim UOL em 8: suspeita de cartel em SP e apoio de futuro ministro a Flávio",
+  "fonte": "UOL Notícias",
+  "ts": 1796381778.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Innovare: conheça os vencedores da 23ª edição do prêmio que reconhece contribuições para aprimorar a Justiça brasileira",
-  "fonte": "G1",
-  "ts": 1796314186.0,
+  "titulo": "Acidente com ao menos cinco veículos interdita totalmente a BR-381 nos dois sentidos na Grande BH",
+  "fonte": "O Tempo",
+  "ts": 1796383659.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PEC da Segurança: Modelo de segurança pública do Brasil facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
-  "fonte": "BBC",
-  "ts": 1796322216.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kim Jong-un visita cidade chinesa antes de retornar à Coreia do Norte",
-  "fonte": "CNN Brasil",
-  "ts": 1796266751.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Em meio a pressão, Lula diz que vai indicar \"muitas mulheres\" ao STF",
+  "titulo": "Gil, Daniela e Fresno: quem mais vai tocar de graça na posse de Lula",
   "fonte": "Metrópoles",
-  "ts": 1796314680.0,
+  "ts": 1796321340.0,
   "secao": "Brasil"
  },
  {
   "titulo": "China apresenta soldados-robôs, caças furtivos e armas antissubmarino em feira - 04/12/2026 - Tec",
   "fonte": "Folha de S.Paulo",
   "ts": 1796386800.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Onde serão os maiores impactos do El Niño no Brasil até o fim do ano",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1796292149.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Kim Jong-un visita cidade chinesa antes de retornar à Coreia do Norte",
+  "fonte": "CNN Brasil",
+  "ts": 1796266751.0,
   "secao": "Mundo"
  }
 ]
