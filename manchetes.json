@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796386588.0,
+  "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
+  "fonte": "G1",
+  "ts": 1796412839.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
   "fonte": "G1",
-  "ts": 1796371201.0,
+  "ts": 1796331906.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
+  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
   "fonte": "G1",
-  "ts": 1796331906.0,
+  "ts": 1796371201.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes vota para validar lei da dosimetria; Toffoli e Gilmar acompanham",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796393100.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque perto de embaixada em Kiev acirra atrito entre Berlim e Moscou",
+  "fonte": "G1",
+  "ts": 1796309246.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Inmet emite alerta de tempestade com possibilidade de granizo para 69 cidades da Paraíba; veja lista",
+  "fonte": "G1",
+  "ts": 1796391224.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Nepal eleva para 4 mil o número de mortos em avalanche no Himalaia",
+  "fonte": "O GLOBO",
+  "ts": 1796307363.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ex-Nasa admite roubo de roda de veículo lunar avaliada em quase R$ 230 mil",
-  "fonte": "UOL",
-  "ts": 1796386856.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
-  "fonte": "Migalhas",
-  "ts": 1796393538.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Estudante que matou mulher inspirado na série 'Dexter' pega prisão perpétua",
-  "fonte": "UOL Notícias",
-  "ts": 1796392105.0,
+  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
+  "fonte": "CNN Brasil",
+  "ts": 1796352925.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Nidal Hasan vai ser executado este sábado por um pelotão de fuzilamento",
-  "fonte": "Público",
-  "ts": 1796332760.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Douglas Ruas anuncia três novos secretários para o governo do RJ; veja perfis",
-  "fonte": "G1",
-  "ts": 1796386989.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796307881.0,
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796386588.0,
   "secao": "Mundo"
  }
 ]
