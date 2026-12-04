@@ -6,15 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Durante cúpula do Mercosul, Milei é o único líder a não parabenizar Lula por reeleição",
+  "titulo": "Lula diz que 'ficou feliz' com derrotas da extrema direita no Brasil, de Trump nos EUA e de Netanyahu em Israel",
   "fonte": "G1",
-  "ts": 1796398240.0,
+  "ts": 1796399593.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
-  "fonte": "Migalhas",
-  "ts": 1796393538.0,
+  "titulo": "Veja destruição causada por incêndio em supermercado de BH",
+  "fonte": "G1",
+  "ts": 1796407389.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
-  "fonte": "CNN Brasil",
-  "ts": 1796390696.0,
+  "titulo": "IBGE: pobreza atinge menor valor da série histórica",
+  "fonte": "Agência Brasil",
+  "ts": 1796392020.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
-  "fonte": "G1",
-  "ts": 1796389201.0,
+  "titulo": "Toffoli segue Moraes e vota para validar Lei da Dosimetria",
+  "fonte": "R7",
+  "ts": 1796395390.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Para MDB, Isnaldo na SRI será cota de Lula, não do partido",
-  "fonte": "Metrópoles",
-  "ts": 1796371200.0,
+  "titulo": "Herdeiros de ex-presidente do Senado morto aos 74 anos devem receber R$ 1,5 mi da Câmara; entenda o pecúlio parlamentar",
+  "fonte": "O GLOBO",
+  "ts": 1796392478.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796386588.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "O tempo ficou curto pois faltou a garantia de que o nome ao STF seria o que Alcolumbre quer",
+  "fonte": "Estadão",
+  "ts": 1796338800.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Pecúlio parlamentar: herdeiros de Eunício Oliveira devem receber R$ 1,58 mi da Câmara dos Deputados",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796317943.0,
+  "titulo": "MANIFESTO. Agências reguladoras não são cabides de emprego político",
+  "fonte": "Brazil Journal",
+  "ts": 1796307540.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
   "fonte": "CNN Brasil",
   "ts": 1796352925.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Douglas Ruas anuncia três novos secretários para o governo do RJ; veja perfis",
-  "fonte": "G1",
-  "ts": 1796386989.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796386588.0,
   "secao": "Mundo"
  }
 ]
