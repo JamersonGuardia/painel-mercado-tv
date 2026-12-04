@@ -50,6 +50,11 @@
   "ts": 1796381700.0
  },
  {
+  "titulo": "Petróleo dispara quase 5% após ataques em Ormuz e pressiona combustíveis no Brasil",
+  "fonte": "Jornal Opinião",
+  "ts": 1796380000.0
+ },
+ {
   "titulo": "Irã diz que 3 petroleiros atingiram minas no Estreito de Hormuz",
   "fonte": "UOL Notícias",
   "ts": 1796376851.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã afirma ter abatido um drone de reconhecimento a oeste do Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796362812.0
- },
- {
-  "titulo": "Irã ataca navios e drones dos EUA no estreito de Hormuz em escalada da guerra",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796349600.0
  }
 ]
