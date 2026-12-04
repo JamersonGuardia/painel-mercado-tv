@@ -30,11 +30,6 @@
   "ts": 1796370000.0
  },
  {
-  "titulo": "Preços dos combustíveis hoje (4 de dezembro): Os preços mundiais do petróleo caem acentuadamente, os preços domésticos atingem novos mínimos históricos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796353168.0
- },
- {
   "titulo": "Os preços do petróleo inverteram inesperadamente a sua tendência e caíram mais de 2% após uma série de aumentos acentuados.",
   "fonte": "Vietnam.vn",
   "ts": 1796350524.0
@@ -45,24 +40,9 @@
   "ts": 1796342580.0
  },
  {
-  "titulo": "Produção recorde nos EUA derruba preços do petróleo no mercado internacional",
-  "fonte": "www.plantaobrasil.net",
-  "ts": 1796340475.0
- },
- {
-  "titulo": "Brent cai 2,51% para 92,94 dólares com receios de excesso de oferta",
-  "fonte": "pressnet.pt",
-  "ts": 1796340440.0
- },
- {
   "titulo": "Petróleo fecha em queda com expectativa de oferta maior com aumento do fluxo no Oriente Médio",
   "fonte": "agência eixos",
   "ts": 1796336624.0
- },
- {
-  "titulo": "Petróleo cai US$ 2 e mercado analisa o aumento da oferta",
-  "fonte": "Itamaraju Notícias",
-  "ts": 1796334578.0
  },
  {
   "titulo": "Petróleo fecha com queda de US$ 2, enquanto mercado avalia aumento da oferta",
@@ -110,18 +90,38 @@
   "ts": 1796316266.0
  },
  {
-  "titulo": "‘Petróleo precisa ir muito além dos royalties’, diz Frederico Paes em evento em Campos",
-  "fonte": "Clique Diário",
-  "ts": 1796305035.0
- },
- {
-  "titulo": "Brent cai abaixo de US$94 enquanto mercado desconsidera riscos no Estreito de Hormuz",
-  "fonte": "TradingView",
-  "ts": 1796301999.0
- },
- {
   "titulo": "Petrobras (PETR4) despenca na Bolsa: ações ficaram baratas ou ainda podem cair mais?",
   "fonte": "O Petróleo",
   "ts": 1796300798.0
+ },
+ {
+  "titulo": "Petróleo cai mais de 1,5% com oferta recorde dos EUA e tensão no Irã",
+  "fonte": "ADVFN",
+  "ts": 1796298020.0
+ },
+ {
+  "titulo": "Petrobras aumenta preço do querosene de aviação",
+  "fonte": "Terra",
+  "ts": 1796294160.0
+ },
+ {
+  "titulo": "O preço do petróleo Brent romperá a resistência em meio ao esgotamento da pressão vendedora e ao momentum misto?",
+  "fonte": "Traders Union",
+  "ts": 1796289524.0
+ },
+ {
+  "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
+  "fonte": "O Petróleo",
+  "ts": 1796269567.0
+ },
+ {
+  "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
+  "fonte": "Jornal Grande Bahia",
+  "ts": 1796257813.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta pelo segundo dia com ataques a navios em Ormuz; Brent vai a US$ 95,33",
+  "fonte": "A Crítica de Campo Grande",
+  "ts": 1796250790.0
  }
 ]
