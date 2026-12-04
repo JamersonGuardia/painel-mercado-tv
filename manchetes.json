@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Governo Lula deixa novo pacote fiscal para 2ª feira",
-  "fonte": "Poder360",
-  "ts": 1796394841.0,
+  "titulo": "Governo rejeita mudanças em salário mínimo, previdência, BPC e pisos constitucionais",
+  "fonte": "Valor Econômico",
+  "ts": 1796371200.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Veja destruição causada por incêndio em supermercado de BH",
-  "fonte": "G1",
-  "ts": 1796407389.0,
+  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
+  "fonte": "CNN Brasil",
+  "ts": 1796390696.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
-  "fonte": "Poder360",
-  "ts": 1796405194.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
-  "fonte": "G1",
-  "ts": 1796331906.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Inmet emite alerta de tempestade com possibilidade de granizo para 69 cidades da Paraíba; veja lista",
-  "fonte": "G1",
-  "ts": 1796391224.0,
+  "titulo": "PGR denuncia ex-presidente do INSS e outras 19 pessoas por fraude em descontos de aposentados",
+  "fonte": "CartaCapital",
+  "ts": 1796417460.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +60,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PGR denuncia ex-presidente do INSS e outras 19 pessoas por fraude em descontos de aposentados",
-  "fonte": "CartaCapital",
-  "ts": 1796417460.0,
+  "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
+  "fonte": "Poder360",
+  "ts": 1796405194.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
   "fonte": "G1",
   "ts": 1796412839.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Inmet emite alerta de tempestade com possibilidade de granizo para 69 cidades da Paraíba; veja lista",
+  "fonte": "G1",
+  "ts": 1796391224.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
+  "fonte": "G1",
+  "ts": 1796331906.0,
   "secao": "Mundo"
  },
  {

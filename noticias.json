@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Petróleo fecha em queda pressionado por dados negativos do mercado de trabalho nos EUA",
+  "fonte": "Plantão Brasil",
+  "ts": 1796426657.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1796420820.0
+  "fonte": "Now Canal",
+  "ts": 1796422080.0
  },
  {
   "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
@@ -118,10 +123,5 @@
   "titulo": "Produção recorde nos EUA derruba preços do petróleo no mercado internacional",
   "fonte": "www.plantaobrasil.net",
   "ts": 1796340475.0
- },
- {
-  "titulo": "Petróleo fecha em queda com expectativa de oferta maior com aumento do fluxo no Oriente Médio",
-  "fonte": "agência eixos",
-  "ts": 1796336624.0
  }
 ]
