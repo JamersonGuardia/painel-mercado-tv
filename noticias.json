@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796388066.0
+ },
+ {
+  "titulo": "Petróleo amplia queda com aumento da oferta dos EUA e interrupções no Oriente Médio",
+  "fonte": "NovaCana",
+  "ts": 1796385607.0
+ },
+ {
   "titulo": "Preço do petróleo cai mais de 2% com alta dos estoques nos EUA; Brent recua para US$ 91",
   "fonte": "ADVFN",
   "ts": 1796383159.0
@@ -15,11 +25,6 @@
   "ts": 1796380275.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796376954.0
- },
- {
   "titulo": "Preço do petróleo Brent cai com pressão dos vendedores no curto prazo sobre o contrato",
   "fonte": "Traders Union",
   "ts": 1796375919.0
@@ -28,11 +33,6 @@
   "titulo": "OPEP+ aumenta produção de petróleo em 188.000 barris por dia a partir de agosto",
   "fonte": "RTP",
   "ts": 1796371978.0
- },
- {
-  "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
-  "fonte": "Money Times",
-  "ts": 1796370000.0
  },
  {
   "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
@@ -80,11 +80,6 @@
   "ts": 1796334433.0
  },
  {
-  "titulo": "Petróleo brent e economia global: impactos de junho",
-  "fonte": "Acionista.com.br",
-  "ts": 1796331870.0
- },
- {
   "titulo": "Carro com mais de 150 mil km pede óleo mais grosso? Entenda o que importa na troca de óleo",
   "fonte": "Perfil Brasil",
   "ts": 1796331729.0
@@ -123,5 +118,10 @@
   "titulo": "Petrobras e CNOOC vão desenvolver tecnologias para exploração de petróleo em águas profundas",
   "fonte": "China 2 Brazil",
   "ts": 1796316266.0
+ },
+ {
+  "titulo": "‘Petróleo precisa ir muito além dos royalties’, diz Frederico Paes em evento em Campos",
+  "fonte": "Clique Diário",
+  "ts": 1796305035.0
  }
 ]

@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "STF começa a julgar dosimetria que pode beneficiar 455 condenados",
-  "fonte": "Poder360",
-  "ts": 1796374958.0,
+  "titulo": "STF começa a julgar lei da dosimetria nesta sexta-feira",
+  "fonte": "Migalhas",
+  "ts": 1796383920.0,
   "secao": "Brasil"
  },
  {
@@ -18,21 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O que é o centro nuclear russo de Sarov, onde cinco morreram em incêndio?",
+  "titulo": "Conheça o misterioso centro nuclear russo de Sarov, atingindo por incêndio",
   "fonte": "CNN Brasil",
   "ts": 1796379584.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Força-tarefa faz ação contra lavagem de R$ 2,2 bilhões do Comando Vermelho; 25 pessoas são presas",
-  "fonte": "Terra",
-  "ts": 1796380380.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796307881.0,
   "secao": "Mundo"
  },
  {
@@ -48,6 +36,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Operação mira lavagem de dinheiro do CV; esposa de \"TH Joias\" é alvo",
+  "fonte": "CNN Brasil",
+  "ts": 1796378412.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ex-funcionário da Nasa rouba roda de robô lunar avaliada em mais de US$ 40 mil e tenta vender no Facebook",
+  "fonte": "G1",
+  "ts": 1796381626.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "O tempo ficou curto pois faltou a garantia de que o nome ao STF seria o que Alcolumbre quer",
   "fonte": "Estadão",
   "ts": 1796338800.0,
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Boletim UOL em 8: suspeita de cartel em SP e apoio de futuro ministro a Flávio",
-  "fonte": "UOL Notícias",
-  "ts": 1796381778.0,
+  "titulo": "Pobreza cai ao menor nível desde 2012, mas ainda atinge 13 milhões de trabalhadores",
+  "fonte": "G1",
+  "ts": 1796389201.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Acidente com ao menos cinco veículos interdita totalmente a BR-381 nos dois sentidos na Grande BH",
-  "fonte": "O Tempo",
-  "ts": 1796383659.0,
+  "titulo": "Boletim UOL em 8: suspeita de cartel em SP e apoio de futuro ministro a Flávio",
+  "fonte": "UOL Notícias",
+  "ts": 1796381778.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
+  "fonte": "G1",
+  "ts": 1796307881.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Veja o calendário de feriados de 2027 no Ceará",
+  "fonte": "G1",
+  "ts": 1796383241.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Rússia acusa Reino Unido e França de planejar confronto nuclear",
   "fonte": "CNN Brasil",
   "ts": 1796381661.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Saiba quais ministros já foram definidos por Lula para o 4º mandato",
-  "fonte": "Poder360",
-  "ts": 1796375111.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel autoriza envio à Faixa de Gaza de tropas estrangeiras; missão é iniciativa do Conselho da Paz, criado pelo governo americano",
-  "fonte": "G1",
-  "ts": 1796088846.0,
   "secao": "Mundo"
  }
 ]
