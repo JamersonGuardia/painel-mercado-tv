@@ -1,18 +1,28 @@
 [
  {
+  "titulo": "Resultados mistos, com o número de plataformas nos EUA se mantendo estável e os ataques no Estreito de Ormuz continuando",
+  "fonte": "TradingView",
+  "ts": 1796420144.0
+ },
+ {
+  "titulo": "Irã transforma costa de Omã em frente de batalha pela disputa do Estreito de Ormuz",
+  "fonte": "A Referência",
+  "ts": 1796415831.0
+ },
+ {
   "titulo": "Paquistão e Irã retomam contatos para tentar desbloquear negociações sobre Ormuz",
   "fonte": "UOL Notícias",
   "ts": 1796409252.0
  },
  {
+  "titulo": "Reino Unido planeja “coalizão” no Estreito de Ormuz, diz porta-voz",
+  "fonte": "CNN Brasil",
+  "ts": 1796401322.0
+ },
+ {
   "titulo": "Preços do petróleo bruto 4 Dec 2026: ataques de minas em Ormuz versus excedente",
   "fonte": "CMB News",
   "ts": 1796400728.0
- },
- {
-  "titulo": "Irã transforma costa de Omã em frente de batalha pela disputa do Estreito de Ormuz",
-  "fonte": "A Referência",
-  "ts": 1796399306.0
  },
  {
   "titulo": "Irã denuncia que três petroleiros colidiram com minas navais no Estreito de Ormuz",
@@ -60,18 +70,8 @@
   "ts": 1796376851.0
  },
  {
-  "titulo": "Arábia Saudita restaura oleoduto vital perto de Ormuz após ataques",
-  "fonte": "CNN Brasil",
-  "ts": 1796375584.0
- },
- {
   "titulo": "O Irã afirma ter abatido um drone de reconhecimento a oeste do Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796362812.0
- },
- {
-  "titulo": "Irã ataca navios e drones dos EUA no estreito de Hormuz em escalada da guerra",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796349600.0
  }
 ]

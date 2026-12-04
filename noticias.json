@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796420820.0
+ },
+ {
+  "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1796420700.0
+ },
+ {
   "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
   "fonte": "UOL Notícias",
   "ts": 1796418228.0
@@ -113,15 +123,5 @@
   "titulo": "Petróleo fecha em queda com expectativa de oferta maior com aumento do fluxo no Oriente Médio",
   "fonte": "agência eixos",
   "ts": 1796336624.0
- },
- {
-  "titulo": "Petróleo cai US$ 2 e mercado analisa o aumento da oferta",
-  "fonte": "Itamaraju Notícias",
-  "ts": 1796334578.0
- },
- {
-  "titulo": "Petróleo fecha com queda de US$ 2, enquanto mercado avalia aumento da oferta",
-  "fonte": "InfoMoney",
-  "ts": 1796334433.0
  }
 ]
