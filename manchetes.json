@@ -1,38 +1,38 @@
 [
  {
-  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
-  "fonte": "Migalhas",
-  "ts": 1796393538.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cúpula do Mercosul inverte ordem de chegada de presidentes e evita encontro entre Lula e Milei",
-  "fonte": "G1",
-  "ts": 1796397416.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Governo Lula deixa novo pacote fiscal para 2ª feira",
   "fonte": "Poder360",
   "ts": 1796394841.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Conheça o misterioso centro nuclear russo de Sarov, atingindo por incêndio",
-  "fonte": "CNN Brasil",
-  "ts": 1796379584.0,
+  "titulo": "Durante cúpula do Mercosul, Milei é o único líder a não parabenizar Lula por reeleição",
+  "fonte": "G1",
+  "ts": 1796398240.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia encontra corpo após incêndio em supermercado de Belo Horizonte",
+  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
+  "fonte": "Migalhas",
+  "ts": 1796393538.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+  "fonte": "G1",
+  "ts": 1796371201.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
   "fonte": "CNN Brasil",
   "ts": 1796390696.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque russo atinge shopping na capital da Ucrânia e deixa 4 mortos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796307881.0,
+  "titulo": "Alemanha convoca embaixador russo após ataque perto de embaixada em Kiev",
+  "fonte": "CNN Brasil",
+  "ts": 1796290771.0,
   "secao": "Mundo"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "TRE-CE confirma inelegibilidade de Ciro Gomes após condenação por violência política de gênero",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796397060.0,
+  "titulo": "Para MDB, Isnaldo na SRI será cota de Lula, não do partido",
+  "fonte": "Metrópoles",
+  "ts": 1796371200.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "MANIFESTO. Agências reguladoras não são cabides de emprego político",
-  "fonte": "Brazil Journal",
-  "ts": 1796307540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
-  "fonte": "CNN Brasil",
-  "ts": 1796352925.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Douglas Ruas anuncia três novos secretários para o governo do RJ; veja perfis",
-  "fonte": "G1",
-  "ts": 1796386989.0,
+  "titulo": "TRE-CE confirma inelegibilidade de Ciro Gomes após condenação por violência política de gênero",
+  "fonte": "Diário do Nordeste",
+  "ts": 1796397060.0,
   "secao": "Brasil"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Netanyahu desiste de atacar Irã esta semana após não obter apoio dos EUA",
-  "fonte": "UOL Notícias",
-  "ts": 1796067440.0,
+  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
+  "fonte": "CNN Brasil",
+  "ts": 1796352925.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Douglas Ruas anuncia três novos secretários para o governo do RJ; veja perfis",
+  "fonte": "G1",
+  "ts": 1796386989.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796386588.0,
   "secao": "Mundo"
  }
 ]

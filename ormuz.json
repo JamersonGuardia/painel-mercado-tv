@@ -15,9 +15,9 @@
   "ts": 1796386920.0
  },
  {
-  "titulo": "Irão afirma que outros três navios colidiram com minas no Estreito de Ormuz",
-  "fonte": "Observador",
-  "ts": 1796385060.0
+  "titulo": "Irã informa sobre ataque a petroleiros no Estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1796386920.0
  },
  {
   "titulo": "A BP utiliza a estratégia de xisto dos EUA para elevar a produção de gás de Omã a um nível recorde em meio à crise do Estreito de Ormuz",
@@ -30,9 +30,24 @@
   "ts": 1796384760.0
  },
  {
+  "titulo": "Irão diz que três petroleiros atingiram minas navais no estreito de Ormuz",
+  "fonte": "CNN Portugal",
+  "ts": 1796384475.0
+ },
+ {
   "titulo": "Irã não fará concessões aos EUA sobre abertura do estreito de Ormuz, diz secretário iraniano",
   "fonte": "Tribuna do Sertão",
   "ts": 1796384280.0
+ },
+ {
+  "titulo": "Guarda Revolucionária afirma que três navios colidiram com minas em Ormuz",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796383440.0
+ },
+ {
+  "titulo": "NYT diz que EUA omitem agravamento da situação no Estreito de Ormuz",
+  "fonte": "Diario de Pernambuco",
+  "ts": 1796381700.0
  },
  {
   "titulo": "Petróleo dispara quase 5% após ataques em Ormuz e pressiona combustíveis no Brasil",
@@ -43,11 +58,6 @@
   "titulo": "Irã diz que 3 petroleiros atingiram minas no Estreito de Hormuz",
   "fonte": "UOL Notícias",
   "ts": 1796376851.0
- },
- {
-  "titulo": "Arábia Saudita restaura oleoduto vital perto de Ormuz após ataques",
-  "fonte": "CNN Brasil",
-  "ts": 1796375584.0
  },
  {
   "titulo": "O Irã afirma ter abatido um drone de reconhecimento a oeste do Estreito de Ormuz.",
@@ -63,15 +73,5 @@
   "titulo": "Petróleo cai com perspectiva de aumento na oferta, apesar de novas tensões em Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1796329675.0
- },
- {
-  "titulo": "Combates em Ormuz se intensificam e Irã ataca drones americanos de US$ 20 milhões e navios",
-  "fonte": "Estadão",
-  "ts": 1796311920.0
- },
- {
-  "titulo": "EUA omitem agravamento da situação no Estreito de Ormuz",
-  "fonte": "RTP",
-  "ts": 1796306500.0
  }
 ]
