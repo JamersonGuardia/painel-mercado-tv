@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
+  "fonte": "Money Times",
+  "ts": 1796415900.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
+  "fonte": "Money Times",
+  "ts": 1796414580.0
+ },
+ {
   "titulo": "Erro simples na verificação do óleo pode condenar o motor",
   "fonte": "AutoPapo",
   "ts": 1796403600.0
@@ -18,11 +28,6 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796388066.0
- },
- {
-  "titulo": "Futuros do petróleo Brent recuam 2,6% com excesso de oferta nos EUA",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1796387820.0
  },
  {
   "titulo": "Preço do petróleo cai mais de 2% com alta dos estoques nos EUA; Brent recua para US$ 91",
@@ -118,10 +123,5 @@
   "titulo": "Triumph lança linha oficial de lubrificantes no Brasil",
   "fonte": "Motociclismo Online",
   "ts": 1796300449.0
- },
- {
-  "titulo": "Petróleo cai mais de 1,5% com oferta recorde dos EUA e tensão no Irã",
-  "fonte": "ADVFN",
-  "ts": 1796298020.0
  }
 ]
