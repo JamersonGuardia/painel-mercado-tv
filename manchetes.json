@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Bombeiros acham corpo nos escombros após incêndio atingir mercado e academia em BH",
-  "fonte": "G1",
-  "ts": 1796389299.0,
+  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
+  "fonte": "CNN Brasil",
+  "ts": 1796390696.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo Lula anuncia novo pacote de ajuste fiscal na 6ª feira",
-  "fonte": "Poder360",
-  "ts": 1796314467.0,
+  "titulo": "Lula descarta limitar previdência, BPC e pisos de saúde e educação na PEC do ajuste",
+  "fonte": "Valor Econômico",
+  "ts": 1796330865.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Veja o calendário de feriados de 2027 no Ceará",
-  "fonte": "G1",
-  "ts": 1796383241.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
-  "fonte": "CNN Brasil",
-  "ts": 1796352925.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Pecúlio parlamentar: herdeiros de Eunício Oliveira devem receber R$ 1,58 mi da Câmara dos Deputados",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796317943.0,
+  "titulo": "512 deputados terão R$ 3 mil descontados do salário após morte de Eunício Oliveira; família deve receber R$ 1,58 milhão",
+  "fonte": "ND Mais",
+  "ts": 1796301690.0,
   "secao": "Brasil"
  },
  {
@@ -78,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Nepal eleva para 4 mil o número de mortos em avalanche no Himalaia",
-  "fonte": "O GLOBO",
-  "ts": 1796307363.0,
+  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
+  "fonte": "CNN Brasil",
+  "ts": 1796352925.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula diz que indicará “muitas” mulheres ao STF",
+  "fonte": "Poder360",
+  "ts": 1796337174.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Nepal confirma 3.915 mortes em deslizamentos e estima R$ 28 bilhões para reconstrução",
+  "fonte": "R7",
+  "ts": 1796312500.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
-  "fonte": "G1",
-  "ts": 1796371201.0,
+  "titulo": "Netanyahu desiste de atacar Irã esta semana após não obter apoio dos EUA",
+  "fonte": "UOL Notícias",
+  "ts": 1796067440.0,
   "secao": "Mundo"
  }
 ]

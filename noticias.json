@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Erro simples na verificação do óleo pode condenar o motor",
+  "fonte": "AutoPapo",
+  "ts": 1796403600.0
+ },
+ {
   "titulo": "O óleo usado do seu carro pode ter uma nova vida",
   "fonte": "Quatro Rodas",
   "ts": 1796401260.0
@@ -118,10 +123,5 @@
   "titulo": "O preço do petróleo Brent romperá a resistência em meio ao esgotamento da pressão vendedora e ao momentum misto?",
   "fonte": "Traders Union",
   "ts": 1796289524.0
- },
- {
-  "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
-  "fonte": "O Petróleo",
-  "ts": 1796269567.0
  }
 ]

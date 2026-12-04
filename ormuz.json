@@ -15,6 +15,16 @@
   "ts": 1796386920.0
  },
  {
+  "titulo": "Irã informa sobre ataque a petroleiros no Estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1796386920.0
+ },
+ {
+  "titulo": "Irão afirma que outros três navios colidiram com minas no Estreito de Ormuz",
+  "fonte": "Observador",
+  "ts": 1796385060.0
+ },
+ {
   "titulo": "A BP utiliza a estratégia de xisto dos EUA para elevar a produção de gás de Omã a um nível recorde em meio à crise do Estreito de Ormuz",
   "fonte": "TradingView",
   "ts": 1796384953.0
@@ -40,11 +50,6 @@
   "ts": 1796383440.0
  },
  {
-  "titulo": "Irão afirma que outros três navios colidiram com minas em Ormuz",
-  "fonte": "Lusa",
-  "ts": 1796383440.0
- },
- {
   "titulo": "NYT diz que EUA omitem agravamento da situação no Estreito de Ormuz",
   "fonte": "Diario de Pernambuco",
   "ts": 1796381700.0
@@ -60,18 +65,13 @@
   "ts": 1796376851.0
  },
  {
-  "titulo": "Arábia Saudita restaura oleoduto vital perto de Ormuz após ataques",
-  "fonte": "CNN Brasil",
-  "ts": 1796375584.0
- },
- {
-  "titulo": "Conflito no Oriente Médio: aumento da instabilidade no Estreito de Ormuz",
-  "fonte": "Vietnam.vn",
-  "ts": 1796372209.0
- },
- {
   "titulo": "O Irã afirma ter abatido um drone de reconhecimento a oeste do Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796362812.0
+ },
+ {
+  "titulo": "Irã ataca navios e drones dos EUA no estreito de Hormuz em escalada da guerra",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796349600.0
  }
 ]
