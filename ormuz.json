@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã afirma que 3 petroleiros atingiram minas no Estreito de Ormuz, e outras notícias do Oriente Médio.",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1796389140.0
+ },
+ {
   "titulo": "Irã afirma que três petroleiros atingiram minas no Estreito de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1796386920.0
@@ -68,10 +73,5 @@
   "titulo": "Petróleo cai com perspectiva de aumento na oferta, apesar de novas tensões em Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1796329675.0
- },
- {
-  "titulo": "Combates em Ormuz se intensificam e Irã ataca drones americanos de US$ 20 milhões e navios",
-  "fonte": "Estadão",
-  "ts": 1796311920.0
  }
 ]

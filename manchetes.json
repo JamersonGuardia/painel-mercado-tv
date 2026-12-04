@@ -8,13 +8,13 @@
  {
   "titulo": "AO VIVO: Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
   "fonte": "G1",
-  "ts": 1796353564.0,
+  "ts": 1796330237.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula quebra protocolo e deixa Alckmin discursar no Senado",
-  "fonte": "Poder360",
-  "ts": 1796317767.0,
+  "titulo": "Operações miram esquema de lavagem de dinheiro ligado ao Comando Vermelho em SP; Justiça determina bloqueio de até R$ 2,2 bilhões",
+  "fonte": "G1",
+  "ts": 1796376298.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "STF julga Lei da Dosimetria em meio à disputa pelo comando do Congresso e à pressão por impeachment",
-  "fonte": "Estadão",
-  "ts": 1796373000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
-  "fonte": "G1",
-  "ts": 1796371201.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Incêndio em supermercado em Belo Horizonte deixa 14 hospitalizados",
   "fonte": "CNN Brasil",
   "ts": 1796330212.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "China apresenta soldados-robôs, caças furtivos e armas antissubmarino em feira - 04/12/2026 - Tec",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796386800.0,
+  "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
+  "fonte": "G1",
+  "ts": 1796371201.0,
   "secao": "Mundo"
  },
  {
@@ -60,6 +48,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "STF começa a julgar dosimetria que pode beneficiar 455 condenados",
+  "fonte": "Poder360",
+  "ts": 1796374958.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Israel autoriza envio à Faixa de Gaza de tropas estrangeiras; missão é iniciativa do Conselho da Paz, criado pelo governo americano",
+  "fonte": "G1",
+  "ts": 1796088846.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Acidente com ao menos cinco veículos interdita totalmente a BR-381 nos dois sentidos na Grande BH",
   "fonte": "O Tempo",
   "ts": 1796383659.0,
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Celina confirma \"decretão\" com exonerações e nomeações para 15 de janeiro",
+  "titulo": "Gil, Daniela e Fresno: quem mais vai tocar de graça na posse de Lula",
   "fonte": "Metrópoles",
-  "ts": 1796334000.0,
+  "ts": 1796321340.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel autoriza envio à Faixa de Gaza de tropas estrangeiras; missão é iniciativa do Conselho da Paz, criado pelo governo americano",
-  "fonte": "G1",
-  "ts": 1796088846.0,
+  "titulo": "China apresenta soldados-robôs, caças furtivos e armas antissubmarino em feira - 04/12/2026 - Tec",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796386800.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Apesar de promessa de 'muitas mulheres' ao STF, Lula indicou apenas uma ministra em 10 escolhas",
+  "titulo": "Professor espancado no Centro do Rio recebe alta da UTI e volta a falar",
   "fonte": "O GLOBO",
-  "ts": 1796365800.0,
+  "ts": 1796331581.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
-  "fonte": "CNN Brasil",
-  "ts": 1796352925.0,
+  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+  "fonte": "G1",
+  "ts": 1796371201.0,
   "secao": "Mundo"
  }
 ]
