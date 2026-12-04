@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
+  "fonte": "UOL Notícias",
+  "ts": 1796418228.0
+ },
+ {
   "titulo": "Petrobras (PETR4) pagará R$ 15,6 bilhões em dividendos: prazo para garantir proventos termina dia 7",
   "fonte": "O Petróleo",
   "ts": 1796416588.0
@@ -11,13 +16,18 @@
  },
  {
   "titulo": "Petróleo cai com alívio nas preocupações com a oferta e Oriente Médio no radar",
-  "fonte": "Money Times",
-  "ts": 1796415900.0
+  "fonte": "InfoMoney",
+  "ts": 1796416242.0
  },
  {
   "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
   "fonte": "Money Times",
   "ts": 1796414580.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796411345.0
  },
  {
   "titulo": "Erro simples na verificação do óleo pode condenar o motor",
@@ -33,11 +43,6 @@
   "titulo": "O óleo usado do seu carro pode ter uma nova vida",
   "fonte": "Quatro Rodas",
   "ts": 1796401260.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796388066.0
  },
  {
   "titulo": "Preço do petróleo cai mais de 2% com alta dos estoques nos EUA; Brent recua para US$ 91",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha com queda de US$ 2, enquanto mercado avalia aumento da oferta",
   "fonte": "InfoMoney",
   "ts": 1796334433.0
- },
- {
-  "titulo": "Carro com mais de 150 mil km pede óleo mais grosso? Entenda o que importa na troca de óleo",
-  "fonte": "Perfil Brasil",
-  "ts": 1796331729.0
  }
 ]

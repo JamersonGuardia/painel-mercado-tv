@@ -42,21 +42,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796386588.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
+  "fonte": "Poder360",
+  "ts": 1796405194.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
   "fonte": "G1",
   "ts": 1796371201.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes vota para validar lei da dosimetria; Toffoli e Gilmar acompanham",
-  "fonte": "Gazeta do Povo",
-  "ts": 1796393100.0,
+  "titulo": "PGR faz a primeira denúncia da Operação Sem Desconto, que mirou fraudes no INSS",
+  "fonte": "G1",
+  "ts": 1796413234.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque perto de embaixada em Kiev acirra atrito entre Berlim e Moscou",
-  "fonte": "G1",
-  "ts": 1796309246.0,
+  "titulo": "Telegrama que alertava Washington sobre o ataque a Pearl Harbor é recuperado 85 anos depois",
+  "fonte": "Estadão",
+  "ts": 1796396400.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Nepal eleva para 4 mil o número de mortos em avalanche no Himalaia",
-  "fonte": "O GLOBO",
-  "ts": 1796307363.0,
+  "titulo": "Otan não tem defesas aéreas suficientes para conter ataques russos, diz líder militar da Polônia",
+  "fonte": "G1",
+  "ts": 1796319620.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Edmundo González, figura da oposição que desafiou Maduro, volta à Venezuela",
-  "fonte": "CNN Brasil",
-  "ts": 1796352925.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
-  "fonte": "Climatempo",
-  "ts": 1796396760.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796386588.0,
+  "titulo": "Alemanha convoca embaixador russo após ataque com drone danificar embaixada em Kiev",
+  "fonte": "O GLOBO",
+  "ts": 1796294406.0,
   "secao": "Mundo"
  }
 ]
