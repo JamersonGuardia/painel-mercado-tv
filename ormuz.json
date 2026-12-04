@@ -15,9 +15,29 @@
   "ts": 1796384760.0
  },
  {
+  "titulo": "Irão diz que três petroleiros atingiram minas navais no estreito de Ormuz",
+  "fonte": "CNN Portugal",
+  "ts": 1796384475.0
+ },
+ {
   "titulo": "Irã não fará concessões aos EUA sobre abertura do estreito de Ormuz, diz secretário iraniano",
   "fonte": "Tribuna do Sertão",
   "ts": 1796384312.0
+ },
+ {
+  "titulo": "Guarda Revolucionária afirma que três navios colidiram com minas em Ormuz",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796383440.0
+ },
+ {
+  "titulo": "Irão afirma que outros três navios colidiram com minas em Ormuz",
+  "fonte": "Lusa",
+  "ts": 1796383440.0
+ },
+ {
+  "titulo": "NYT diz que EUA omitem agravamento da situação no Estreito de Ormuz",
+  "fonte": "Diario de Pernambuco",
+  "ts": 1796381700.0
  },
  {
   "titulo": "Petróleo dispara quase 5% após ataques em Ormuz e pressiona combustíveis no Brasil",
@@ -53,25 +73,5 @@
   "titulo": "Combates em Ormuz se intensificam e Irã ataca drones americanos de US$ 20 milhões e navios",
   "fonte": "Estadão",
   "ts": 1796311920.0
- },
- {
-  "titulo": "O ESTREITO DE ORMUZ VOLTA A VIVER DIAS TENSOS COM ATAQUES, EXPLOSÕES E NAVIOS AFUNDADOS, MAS PETRÓLEO SE MANTÉM ESTÁVEL",
-  "fonte": "Petronotícias",
-  "ts": 1796306400.0
- },
- {
-  "titulo": "Irã diz que petroleiro explodiu e pegou fogo após atingir mina naval em Ormuz",
-  "fonte": "Valor Econômico",
-  "ts": 1796305316.0
- },
- {
-  "titulo": "Irã intensifica ataques contra drones dos EUA e navios comerciais em Ormuz, diz jornal",
-  "fonte": "Valor Econômico",
-  "ts": 1796302096.0
- },
- {
-  "titulo": "Brent cai abaixo de US$94 enquanto mercado desconsidera riscos no Estreito de Hormuz",
-  "fonte": "TradingView",
-  "ts": 1796301999.0
  }
 ]
