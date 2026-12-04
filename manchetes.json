@@ -1,56 +1,44 @@
 [
  {
-  "titulo": "Incêndio em supermercado e academia em BH: o que se sabe e o que falta esclarecer",
-  "fonte": "G1",
-  "ts": 1796367601.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
-  "fonte": "G1",
-  "ts": 1796364000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Apesar de promessa de 'muitas mulheres' ao STF, Lula indicou apenas uma ministra em 10 escolhas",
+  "titulo": "Com vetos de Lula, novo pacote fiscal desagrada ao mercado antes mesmo de ser apresentado: entenda por quê",
   "fonte": "O GLOBO",
-  "ts": 1796365800.0,
+  "ts": 1796353200.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "China revela “soldado robô” que poderá atuar em combates; veja vídeo",
-  "fonte": "CNN Brasil",
-  "ts": 1796343576.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Governo Lula anuncia novo pacote de ajuste fiscal na 6ª feira",
-  "fonte": "Poder360",
-  "ts": 1796314467.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kim Jong-un visita cidade chinesa antes de retornar à Coreia do Norte",
-  "fonte": "CNN Brasil",
-  "ts": 1796266751.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "STF deve validar regra para redução de penas do 8/1 e pode ao mesmo tempo restringir alcance da norma",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796335980.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA remarcam para sábado execução por fuzilamento de autor de massacre em base militar",
+  "titulo": "AO VIVO: Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
   "fonte": "G1",
-  "ts": 1796290316.0,
+  "ts": 1796353564.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabuco precisa montar o time e entrar em campo pelo ajuste fiscal",
-  "fonte": "Estadão",
-  "ts": 1796338800.0,
+  "titulo": "STF começa a julgar dosimetria que pode beneficiar 455 condenados",
+  "fonte": "Poder360",
+  "ts": 1796374958.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Incêndio em centro nuclear russo deixa cinco mortos, dizem autoridades",
+  "fonte": "CNN Brasil",
+  "ts": 1796374811.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Incêndio em supermercado em Belo Horizonte deixa 14 hospitalizados",
+  "fonte": "CNN Brasil",
+  "ts": 1796330212.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Como mistério envolvendo marinheiro pode mudar o número oficial de vítimas do Titanic",
+  "fonte": "G1",
+  "ts": 1796371201.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Boletim UOL em 8: suspeita de cartel em SP e apoio de futuro ministro a Flávio",
+  "fonte": "UOL Notícias",
+  "ts": 1796381778.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula assina medida provisória que cria Ministério da Segurança Pública",
-  "fonte": "Agência Brasil",
-  "ts": 1796315880.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rutte lembra a Putin que “a NATO é mais poderosa” do que a Rússia | Guerra na Ucrânia",
-  "fonte": "Público",
-  "ts": 1796144176.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "As escolhas de Lula que embaralham as fronteiras entre direita e esquerda",
-  "fonte": "CNN Brasil",
-  "ts": 1796281255.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após onda azul nas Américas, vitória na Espanha abre caminho para direita varrer esquerda na Europa",
-  "fonte": "Gazeta do Povo",
-  "ts": 1796256060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Justiça autoriza Discord a retomar lives para maiores de 18 anos",
+  "titulo": "Innovare: conheça os vencedores da 23ª edição do prêmio que reconhece contribuições para aprimorar a Justiça brasileira",
   "fonte": "G1",
-  "ts": 1796343726.0,
+  "ts": 1796314186.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Turista atacado por crocodilo no México precisou amputar dois dedos; entenda o caso",
-  "fonte": "O GLOBO",
-  "ts": 1796367601.0,
+  "titulo": "Israel autoriza envio à Faixa de Gaza de tropas estrangeiras; missão é iniciativa do Conselho da Paz, criado pelo governo americano",
+  "fonte": "G1",
+  "ts": 1796088846.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PEC da Segurança: Modelo de segurança pública do Brasil facilita a expansão das facções e novo ministério precisa mudar essa concepção, diz sociólogo",
+  "fonte": "BBC",
+  "ts": 1796322216.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "É #FAKE que vídeo mostre afegã chorando após ter nome excluído de documentos oficiais; cena exibe paquistanesa pedindo doação",
+  "fonte": "G1",
+  "ts": 1796322354.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Em meio a pressão, Lula diz que vai indicar \"muitas mulheres\" ao STF",
+  "fonte": "Metrópoles",
+  "ts": 1796314680.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Kim Jong-un visita cidade chinesa antes de retornar à Coreia do Norte",
+  "fonte": "CNN Brasil",
+  "ts": 1796266751.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PGR pede fim de inquérito sobre suposta interferência de Bolsonaro na PF",
+  "fonte": "UOL Notícias",
+  "ts": 1796262240.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "China apresenta soldados-robôs, caças furtivos e armas antissubmarino em feira - 04/12/2026 - Tec",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796386800.0,
   "secao": "Mundo"
  }
 ]

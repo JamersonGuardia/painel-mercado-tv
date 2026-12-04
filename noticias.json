@@ -1,8 +1,23 @@
 [
  {
+  "titulo": "Preço do petróleo cai mais de 2% com alta dos estoques nos EUA; Brent recua para US$ 91",
+  "fonte": "ADVFN",
+  "ts": 1796383159.0
+ },
+ {
+  "titulo": "Mercados nesta sexta, minério, petróleo, JCP da Suzano, produção da Prio, notícia da Randoncorp, Itaú e de outras companhias",
+  "fonte": "Finance News",
+  "ts": 1796381585.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1796374994.0
+  "ts": 1796376954.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent cai com pressão dos vendedores no curto prazo sobre o contrato",
+  "fonte": "Traders Union",
+  "ts": 1796375919.0
  },
  {
   "titulo": "OPEP+ aumenta produção de petróleo em 188.000 barris por dia a partir de agosto",
@@ -13,16 +28,6 @@
   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1796370000.0
- },
- {
-  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
-  "fonte": "Acionista.com.br",
-  "ts": 1796359929.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (4 de dezembro): Os preços mundiais do petróleo caem acentuadamente, os preços domésticos atingem novos mínimos históricos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796353168.0
  },
  {
   "titulo": "Os preços do petróleo inverteram inesperadamente a sua tendência e caíram mais de 2% após uma série de aumentos acentuados.",
@@ -38,11 +43,6 @@
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 2,51% para 92,94 dólares",
   "fonte": "Now Canal",
   "ts": 1796342580.0
- },
- {
-  "titulo": "Brent cai 2,51% para 92,94 dólares com receios de excesso de oferta",
-  "fonte": "pressnet.pt",
-  "ts": 1796340440.0
  },
  {
   "titulo": "Petróleo fecha em queda com expectativa de oferta maior com aumento do fluxo no Oriente Médio",
@@ -95,16 +95,6 @@
   "ts": 1796316266.0
  },
  {
-  "titulo": "‘Petróleo precisa ir muito além dos royalties’, diz Frederico Paes em evento em Campos",
-  "fonte": "Clique Diário",
-  "ts": 1796305035.0
- },
- {
-  "titulo": "Brent cai abaixo de US$94 enquanto mercado desconsidera riscos no Estreito de Hormuz",
-  "fonte": "TradingView",
-  "ts": 1796301999.0
- },
- {
   "titulo": "Petrobras (PETR4) despenca na Bolsa: ações ficaram baratas ou ainda podem cair mais?",
   "fonte": "O Petróleo",
   "ts": 1796300798.0
@@ -123,5 +113,15 @@
   "titulo": "O preço do petróleo Brent romperá a resistência em meio ao esgotamento da pressão vendedora e ao momentum misto?",
   "fonte": "Traders Union",
   "ts": 1796289524.0
+ },
+ {
+  "titulo": "PETR4 despenca quase 30%: ação da Petrobras ficou barata ou pode cair ainda mais?",
+  "fonte": "O Petróleo",
+  "ts": 1796269567.0
+ },
+ {
+  "titulo": "Dólar fecha a R$ 5,586, Ibovespa cai 2,08% e petróleo sobe quase 5% com tensão no Oriente Médio",
+  "fonte": "Jornal Grande Bahia",
+  "ts": 1796257813.0
  }
 ]
