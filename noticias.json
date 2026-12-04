@@ -1,10 +1,5 @@
 [
  {
-  "titulo": "Petróleo amplia queda com aumento da oferta dos EUA e interrupções no Oriente Médio",
-  "fonte": "NovaCana",
-  "ts": 1796385607.0
- },
- {
   "titulo": "Preço do petróleo cai mais de 2% com alta dos estoques nos EUA; Brent recua para US$ 91",
   "fonte": "ADVFN",
   "ts": 1796383159.0
@@ -35,9 +30,19 @@
   "ts": 1796371978.0
  },
  {
+  "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
+  "fonte": "Money Times",
+  "ts": 1796370000.0
+ },
+ {
   "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
   "fonte": "Acionista.com.br",
   "ts": 1796359929.0
+ },
+ {
+  "titulo": "Preços do petróleo recuam apesar do agravamento do conflito entre EUA e Irão no Estreito de Ormuz",
+  "fonte": "IDNFinancials",
+  "ts": 1796359200.0
  },
  {
   "titulo": "Preços dos combustíveis hoje (4 de dezembro): Os preços mundiais do petróleo caem acentuadamente, os preços domésticos atingem novos mínimos históricos.",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras e CNOOC vão desenvolver tecnologias para exploração de petróleo em águas profundas",
   "fonte": "China 2 Brazil",
   "ts": 1796316266.0
- },
- {
-  "titulo": "‘Petróleo precisa ir muito além dos royalties’, diz Frederico Paes em evento em Campos",
-  "fonte": "Clique Diário",
-  "ts": 1796305035.0
  }
 ]

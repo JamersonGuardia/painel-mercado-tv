@@ -35,6 +35,11 @@
   "ts": 1796376851.0
  },
  {
+  "titulo": "Arábia Saudita restaura oleoduto vital perto de Ormuz após ataques",
+  "fonte": "CNN Brasil",
+  "ts": 1796375584.0
+ },
+ {
   "titulo": "O Irã afirma ter abatido um drone de reconhecimento a oeste do Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796362812.0
@@ -68,10 +73,5 @@
   "titulo": "Irã diz que petroleiro explodiu e pegou fogo após atingir mina naval em Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1796305316.0
- },
- {
-  "titulo": "Irã intensifica ataques contra drones dos EUA e navios comerciais em Ormuz, diz jornal",
-  "fonte": "Valor Econômico",
-  "ts": 1796302096.0
  }
 ]
