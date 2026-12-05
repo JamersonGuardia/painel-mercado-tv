@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
+  "titulo": "VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
   "fonte": "G1",
-  "ts": 1796411513.0,
+  "ts": 1796425648.0,
   "secao": "Mundo"
  },
  {
@@ -24,33 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "IBGE: pobreza atinge menor valor da série histórica",
-  "fonte": "Agência Brasil",
-  "ts": 1796392020.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796386588.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não precisa 'pressa', porque terá 4 indicações a fazer",
   "fonte": "G1",
   "ts": 1796409796.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Telegrama que alertava Washington sobre o ataque a Pearl Harbor é recuperado 85 anos depois",
-  "fonte": "Estadão",
-  "ts": 1796396400.0,
+  "titulo": "Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
+  "fonte": "G1",
+  "ts": 1796426013.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Inmet emite alerta de tempestade com possibilidade de granizo para 69 cidades da Paraíba; veja lista",
-  "fonte": "G1",
-  "ts": 1796391224.0,
+  "titulo": "IBGE: pobreza atinge menor valor da série histórica",
+  "fonte": "Agência Brasil",
+  "ts": 1796392020.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
-  "fonte": "Poder360",
-  "ts": 1796405194.0,
+  "titulo": "Justiça marca audiência sobre Estátua da Liberdade da Havan no Maranhão; MP pede retirada e indenização de R$ 500 mil",
+  "fonte": "O GLOBO",
+  "ts": 1796419252.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
-  "fonte": "G1",
-  "ts": 1796371201.0,
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796417380.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "PGR denuncia ex-presidente do INSS e outras 19 pessoas por fraude em descontos de aposentados",
-  "fonte": "CartaCapital",
-  "ts": 1796417460.0,
+  "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
+  "fonte": "Poder360",
+  "ts": 1796405194.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "PGR denuncia ex-presidente do INSS e outras 19 pessoas por fraude em descontos de aposentados",
+  "fonte": "CartaCapital",
+  "ts": 1796417460.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "John Bolton, ex-conselheiro de Trump tornado seu crítico, condenado a seis meses de prisão",
+  "fonte": "Público",
+  "ts": 1796410064.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
   "fonte": "Climatempo",
   "ts": 1796396760.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Otan não tem defesas aéreas suficientes para conter ataques russos, diz líder militar da Polônia",
+  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
   "fonte": "G1",
-  "ts": 1796319620.0,
+  "ts": 1796371201.0,
   "secao": "Mundo"
  }
 ]

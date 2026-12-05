@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços dos combustíveis hoje (5 de dezembro): Os preços mundiais do petróleo continuam a cair.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796430274.0
+ },
+ {
   "titulo": "Petróleo fecha em queda pressionado por dados negativos do mercado de trabalho nos EUA",
   "fonte": "Plantão Brasil",
   "ts": 1796426657.0
@@ -85,14 +90,14 @@
   "ts": 1796379277.0
  },
  {
+  "titulo": "OPEP+ aumenta produção de petróleo em 188.000 barris por dia a partir de agosto",
+  "fonte": "RTP",
+  "ts": 1796376747.0
+ },
+ {
   "titulo": "Preço do petróleo Brent cai com pressão dos vendedores no curto prazo sobre o contrato",
   "fonte": "Traders Union",
   "ts": 1796375919.0
- },
- {
-  "titulo": "OPEP+ aumenta produção de petróleo em 188.000 barris por dia a partir de agosto",
-  "fonte": "RTP",
-  "ts": 1796371978.0
  },
  {
   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
@@ -118,10 +123,5 @@
   "titulo": "Os preços do petróleo inverteram inesperadamente a sua tendência e caíram mais de 2% após uma série de aumentos acentuados.",
   "fonte": "Vietnam.vn",
   "ts": 1796350524.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em fevereiro baixa 2,51% para 92,94 dólares",
-  "fonte": "Now Canal",
-  "ts": 1796342580.0
  }
 ]
