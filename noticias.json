@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Triumph lança linha própria de óleo para motos com produção no Brasil",
+  "fonte": "MOTOO",
+  "ts": 1796463660.0
+ },
+ {
+  "titulo": "Os preços do petróleo estão oscilando entre a perspectiva de demanda fraca e os riscos de oferta.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796449042.0
+ },
+ {
+  "titulo": "Os preços do petróleo encerraram uma semana de negociações voláteis em meio a fatores conflitantes.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796443276.0
+ },
+ {
+  "titulo": "Óleo Vulcan 15W40 é confiável? Confira as especificações e os testes",
+  "fonte": "Brasil do Trecho",
+  "ts": 1796434738.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje (5 de dezembro): Os preços mundiais do petróleo continuam a cair.",
   "fonte": "Vietnam.vn",
   "ts": 1796430274.0
@@ -16,8 +36,8 @@
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
-  "fonte": "Now Canal",
-  "ts": 1796422080.0
+  "fonte": "Jornal Económico",
+  "ts": 1796421552.0
  },
  {
   "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
@@ -26,8 +46,8 @@
  },
  {
   "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
-  "fonte": "UOL Notícias",
-  "ts": 1796418228.0
+  "fonte": "Terra",
+  "ts": 1796418240.0
  },
  {
   "titulo": "Petrobras (PETR4) pagará R$ 15,6 bilhões em dividendos: prazo para garantir proventos termina dia 7",
@@ -103,25 +123,5 @@
   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1796370000.0
- },
- {
-  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
-  "fonte": "Acionista.com.br",
-  "ts": 1796359929.0
- },
- {
-  "titulo": "Preços do petróleo recuam apesar do agravamento do conflito entre EUA e Irão no Estreito de Ormuz",
-  "fonte": "IDNFinancials",
-  "ts": 1796359200.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (4 de dezembro): Os preços mundiais do petróleo caem acentuadamente, os preços domésticos atingem novos mínimos históricos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796353168.0
- },
- {
-  "titulo": "Os preços do petróleo inverteram inesperadamente a sua tendência e caíram mais de 2% após uma série de aumentos acentuados.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796350524.0
  }
 ]

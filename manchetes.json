@@ -1,50 +1,26 @@
 [
  {
-  "titulo": "Governo rejeita mudanças em salário mínimo, previdência, BPC e pisos constitucionais",
-  "fonte": "Valor Econômico",
-  "ts": 1796371200.0,
+  "titulo": "Camilo Santana vai relatar PEC de ajuste fiscal no Senado; Jaques Wagner vai apresentar texto",
+  "fonte": "Terra",
+  "ts": 1796421300.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
+  "titulo": "'Uma linha vermelha está sendo cruzada': como a imprensa argentina repercutiu o atrito entre Lula e Milei no Mercosul",
   "fonte": "G1",
-  "ts": 1796425648.0,
+  "ts": 1796454002.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
-  "fonte": "CNN Brasil",
-  "ts": 1796390696.0,
+  "titulo": "STF tem 5 X 0 para validar Lei da Dosimetria",
+  "fonte": "Poder360",
+  "ts": 1796434792.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Jato sobrevoa Havana e Cuba denuncia violação do espaço aéreo",
-  "fonte": "CNN Brasil",
-  "ts": 1796399916.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula lê cartaz com pedido por ministra negra no STF, mas diz que não precisa 'pressa', porque terá 4 indicações a fazer",
+  "titulo": "EUA fazem hoje execução por fuzilamento: saiba quais países adotam o método pelo mundo",
   "fonte": "G1",
-  "ts": 1796409796.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
-  "fonte": "G1",
-  "ts": 1796426013.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "IBGE: pobreza atinge menor valor da série histórica",
-  "fonte": "Agência Brasil",
-  "ts": 1796392020.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Suprema Corte dos EUA rejeita pedido para suspender execução por fuzilamento marcada para amanhã",
-  "fonte": "G1",
-  "ts": 1796412839.0,
+  "ts": 1796454000.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +30,69 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796417380.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "STF tem 4 X 0 para validar Lei da Dosimetria",
-  "fonte": "Poder360",
-  "ts": 1796405194.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Guerra até 2029': suposto telefonema de Macron causa crise com a Rússia; França fala em falsificação grosseira",
-  "fonte": "G1",
-  "ts": 1796331906.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PGR denuncia ex-presidente do INSS e outras 19 pessoas por fraude em descontos de aposentados",
-  "fonte": "CartaCapital",
-  "ts": 1796417460.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "John Bolton, ex-conselheiro de Trump tornado seu crítico, condenado a seis meses de prisão",
+  "titulo": "Taliban e médicos negam que nomes das mulheres tenham sido banidos no Afeganistão",
   "fonte": "Público",
-  "ts": 1796410064.0,
+  "ts": 1796387593.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "São Paulo e Minas Gerais em alerta de perigo para os próximos dias",
-  "fonte": "Climatempo",
-  "ts": 1796396760.0,
+  "titulo": "Chacina em festa infantil na Grande BH termina com quatro condenados e quatro absolvidos",
+  "fonte": "G1",
+  "ts": 1796432729.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países",
+  "titulo": "Britânico inspirado na série de TV \"Dexter\" é preso por assassinato brutal",
+  "fonte": "CNN Brasil",
+  "ts": 1796417803.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PT e Moraes resistem a Lincoln Gakiya como nº 2 de Alckmin no Ministério de Segurança",
+  "fonte": "Diário do Poder",
+  "ts": 1796439600.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Veja quais são os oito novos países onde o PCC foi identificado e a lista dos 36 com presença da facção",
   "fonte": "G1",
-  "ts": 1796371201.0,
+  "ts": 1796439600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Leonardo Sakamoto: Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem",
+  "fonte": "UOL Notícias",
+  "ts": 1796435261.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba mobiliza caça após avião lançar panfletos sobre Havana; veja vídeo",
+  "fonte": "CNN Brasil",
+  "ts": 1796434896.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabuco é aconselhado a acelerar formação de equipe na Fazenda e recebe indicações; veja nomes",
+  "fonte": "Estadão",
+  "ts": 1796423880.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Festa para Santa Bárbara e Iansã lota o Pelourinho, em Salvador - 04/12/2026 - Cotidiano",
+  "fonte": "UOL",
+  "ts": 1796419980.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Elmano anuncia permanência de secretário Fabrízio Gomes na Sefaz-CE para novo mandato",
+  "fonte": "Diário do Nordeste",
+  "ts": 1796407860.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump confirma queda de avião de combate dos EUA no Estreito de Ormuz e sugere que ele teria sido abatido",
+  "fonte": "O GLOBO",
+  "ts": 1796433657.0,
   "secao": "Mundo"
  }
 ]
