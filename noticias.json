@@ -10,6 +10,11 @@
   "ts": 1796449042.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796448944.0
+ },
+ {
   "titulo": "Os preços do petróleo encerraram uma semana de negociações voláteis em meio a fatores conflitantes.",
   "fonte": "Vietnam.vn",
   "ts": 1796443276.0
@@ -36,8 +41,8 @@
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796421552.0
+  "fonte": "Now Canal",
+  "ts": 1796422080.0
  },
  {
   "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
@@ -65,14 +70,9 @@
   "ts": 1796416242.0
  },
  {
-  "titulo": "Petrobras (PETR4) planeja nova perfuração na Foz do Amazonas no 1º tri para avaliar viabilidade",
-  "fonte": "Money Times",
-  "ts": 1796414580.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796411345.0
+  "titulo": "Petrobras avalia apenas mais um poço para verificar comercialidade de descobertas na Foz",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1796414123.0
  },
  {
   "titulo": "Erro simples na verificação do óleo pode condenar o motor",
@@ -115,13 +115,13 @@
   "ts": 1796376747.0
  },
  {
-  "titulo": "Preço do petróleo Brent cai com pressão dos vendedores no curto prazo sobre o contrato",
-  "fonte": "Traders Union",
-  "ts": 1796375919.0
- },
- {
   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1796370000.0
+ },
+ {
+  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
+  "fonte": "Acionista.com.br",
+  "ts": 1796359929.0
  }
 ]

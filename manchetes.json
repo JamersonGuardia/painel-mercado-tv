@@ -1,68 +1,32 @@
 [
  {
-  "titulo": "Camilo Santana vai relatar PEC de ajuste fiscal no Senado; Jaques Wagner vai apresentar texto",
-  "fonte": "Terra",
-  "ts": 1796421300.0,
+  "titulo": "Lula bate o martelo sobre PEC de ajuste fiscal com foco na redução de despesas",
+  "fonte": "Valor Econômico",
+  "ts": 1796492925.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'Uma linha vermelha está sendo cruzada': como a imprensa argentina repercutiu o atrito entre Lula e Milei no Mercosul",
+  "titulo": "Pelotão, 70 testemunhas, mesma base militar: como será o 1º fuzilamento nos EUA desde a 2ª Guerra Mundial",
   "fonte": "G1",
-  "ts": 1796454002.0,
+  "ts": 1796469333.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "STF tem 5 X 0 para validar Lei da Dosimetria",
-  "fonte": "Poder360",
-  "ts": 1796434792.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA fazem hoje execução por fuzilamento: saiba quais países adotam o método pelo mundo",
+  "titulo": "Ônibus capota e deixa quatro mortos e 23 feridos na BR-040, em Juiz de Fora",
   "fonte": "G1",
-  "ts": 1796454000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Justiça marca audiência sobre Estátua da Liberdade da Havan no Maranhão; MP pede retirada e indenização de R$ 500 mil",
-  "fonte": "O GLOBO",
-  "ts": 1796419252.0,
+  "ts": 1796473346.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Taliban e médicos negam que nomes das mulheres tenham sido banidos no Afeganistão",
-  "fonte": "Público",
-  "ts": 1796387593.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Chacina em festa infantil na Grande BH termina com quatro condenados e quatro absolvidos",
+  "titulo": "Incêndio dentro de túnel deixa 26 mortos na China",
   "fonte": "G1",
-  "ts": 1796432729.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Britânico inspirado na série de TV \"Dexter\" é preso por assassinato brutal",
-  "fonte": "CNN Brasil",
-  "ts": 1796417803.0,
+  "ts": 1796437098.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "PT e Moraes resistem a Lincoln Gakiya como nº 2 de Alckmin no Ministério de Segurança",
-  "fonte": "Diário do Poder",
-  "ts": 1796439600.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Veja quais são os oito novos países onde o PCC foi identificado e a lista dos 36 com presença da facção",
+  "titulo": "Amazonas contesta acusações de omissão ao combate à fumaça no STF e volta a apontar incêndios no Pará",
   "fonte": "G1",
-  "ts": 1796439600.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Leonardo Sakamoto: Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem",
-  "fonte": "UOL Notícias",
-  "ts": 1796435261.0,
+  "ts": 1796474470.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabuco é aconselhado a acelerar formação de equipe na Fazenda e recebe indicações; veja nomes",
-  "fonte": "Estadão",
-  "ts": 1796423880.0,
+  "titulo": "Bolsonaro continua na UTI após pneumonia e problema intestinal; veja atualização médica",
+  "fonte": "NSC Total",
+  "ts": 1796430336.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Festa para Santa Bárbara e Iansã lota o Pelourinho, em Salvador - 04/12/2026 - Cotidiano",
-  "fonte": "UOL",
-  "ts": 1796419980.0,
+  "titulo": "Tumbas intactas da civilização maia são descobertas na Guatemala",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796482800.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano anuncia permanência de secretário Fabrízio Gomes na Sefaz-CE para novo mandato",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796407860.0,
+  "titulo": "Programa para vulneráveis em SP paga comissionados da gestão Nunes, pessoas de fora e empresários",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796484600.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump confirma queda de avião de combate dos EUA no Estreito de Ormuz e sugere que ele teria sido abatido",
-  "fonte": "O GLOBO",
-  "ts": 1796433657.0,
+  "titulo": "Milei quebra martelo do Mercosul ao encerrar cúpula no Uruguai",
+  "fonte": "Poder360",
+  "ts": 1796472337.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
+  "fonte": "CNN Brasil",
+  "ts": 1796390696.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump concede perdão póstumo a Billie Holiday",
+  "fonte": "CNN Portugal",
+  "ts": 1796463642.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Alckmin nomeia Wellington César Lima ministro interino da Segurança",
+  "fonte": "Poder360",
+  "ts": 1796474373.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump anuncia Michael Waltz como novo porta-voz da Casa Branca a partir de janeiro de 2027",
+  "fonte": "G1",
+  "ts": 1796444399.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
+  "fonte": "Migalhas",
+  "ts": 1796393538.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
+  "fonte": "BBC",
+  "ts": 1796417380.0,
   "secao": "Mundo"
  }
 ]
