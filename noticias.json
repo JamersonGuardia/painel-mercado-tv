@@ -5,6 +5,11 @@
   "ts": 1796426657.0
  },
  {
+  "titulo": "Petróleo recua com enfraquecimento do emprego e alta dos estoques nos EUA",
+  "fonte": "Brasil 247",
+  "ts": 1796426318.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
   "fonte": "Now Canal",
   "ts": 1796422080.0
@@ -118,10 +123,5 @@
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 2,51% para 92,94 dólares",
   "fonte": "Now Canal",
   "ts": 1796342580.0
- },
- {
-  "titulo": "Produção recorde nos EUA derruba preços do petróleo no mercado internacional",
-  "fonte": "www.plantaobrasil.net",
-  "ts": 1796340475.0
  }
 ]
