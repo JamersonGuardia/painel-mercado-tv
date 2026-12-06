@@ -1,56 +1,20 @@
 [
  {
-  "titulo": "Lula bate o martelo sobre PEC de ajuste fiscal com foco na redução de despesas",
-  "fonte": "Valor Econômico",
-  "ts": 1796492925.0,
+  "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+  "fonte": "G1",
+  "ts": 1796511591.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Pelotão, 70 testemunhas, mesma base militar: como será o 1º fuzilamento nos EUA desde a 2ª Guerra Mundial",
+  "titulo": "Trump se manifesta após execução por fuzilamento de ex-major nos EUA",
   "fonte": "G1",
-  "ts": 1796469333.0,
+  "ts": 1796505716.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ônibus capota e deixa quatro mortos e 23 feridos na BR-040, em Juiz de Fora",
-  "fonte": "G1",
-  "ts": 1796473346.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Incêndio dentro de túnel deixa 26 mortos na China",
-  "fonte": "G1",
-  "ts": 1796437098.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Amazonas contesta acusações de omissão ao combate à fumaça no STF e volta a apontar incêndios no Pará",
-  "fonte": "G1",
-  "ts": 1796474470.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba mobiliza caça após avião lançar panfletos sobre Havana; veja vídeo",
+  "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP",
   "fonte": "CNN Brasil",
-  "ts": 1796434896.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Bolsonaro continua na UTI após pneumonia e problema intestinal; veja atualização médica",
-  "fonte": "NSC Total",
-  "ts": 1796430336.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Tumbas intactas da civilização maia são descobertas na Guatemala",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796482800.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Programa para vulneráveis em SP paga comissionados da gestão Nunes, pessoas de fora e empresários",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796484600.0,
+  "ts": 1796505414.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +24,57 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo é encontrado após incêndio em supermercado de Belo Horizonte",
-  "fonte": "CNN Brasil",
-  "ts": 1796390696.0,
+  "titulo": "Lula bate o martelo sobre PEC com foco em gatilhos de contenção de despesas associados à alta da dívida pública",
+  "fonte": "Valor Econômico",
+  "ts": 1796492925.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump concede perdão póstumo a Billie Holiday",
-  "fonte": "CNN Portugal",
-  "ts": 1796463642.0,
+  "titulo": "Míssil russo atinge shopping em Kiev e mata quatro pessoas",
+  "fonte": "UOL Notícias",
+  "ts": 1796447234.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Alckmin nomeia Wellington César Lima ministro interino da Segurança",
-  "fonte": "Poder360",
-  "ts": 1796474373.0,
+  "titulo": "Cleitinho promete ser ‘pior que Bukele’, ‘matar criminoso’ e ‘ressuscitar homem’",
+  "fonte": "Jovem Pan",
+  "ts": 1796490745.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Conflito entre EUA e Irão em Ormuz atinge “níveis não vistos há meses”",
+  "fonte": "Público",
+  "ts": 1796293308.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Queimadas no Pará: Santarém registra 434 atendimentos por intoxicação pela fumaça",
+  "fonte": "G1",
+  "ts": 1796515117.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Russos e bielorrussos enfrentam nova ameaça de veto na Europa",
+  "fonte": "TenisBrasil",
+  "ts": 1796503020.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Seguindo relator, Nunes Marques vota a favor da Lei da Dosimetria",
+  "fonte": "Agência Brasil",
+  "ts": 1796483820.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Comitiva de opositora María Corina Machado é atacada na Venezuela",
+  "fonte": "UOL Notícias",
+  "ts": 1796493500.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "'Fiquei suspenso pelo cinto de segurança', diz passageiro que sobreviveu a capotamento de ônibus na BR-040",
+  "fonte": "G1",
+  "ts": 1796495917.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes vota para validar lei da dosimetria; norma pode beneficiar Jair Bolsonaro",
-  "fonte": "Migalhas",
-  "ts": 1796393538.0,
+  "titulo": "Alckmin nomeia Wellington César Lima ministro interino da Segurança",
+  "fonte": "Poder360",
+  "ts": 1796474373.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Incêndio em centro nuclear na Rússia: o que se sabe sobre incidente que matou 5 pessoas",
-  "fonte": "BBC",
-  "ts": 1796417380.0,
+  "titulo": "Ataque a projeto de mina no Paquistão faz reféns estrangeiros",
+  "fonte": "UOL Notícias",
+  "ts": 1796455484.0,
   "secao": "Mundo"
  }
 ]

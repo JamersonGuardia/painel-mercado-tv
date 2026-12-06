@@ -110,11 +110,6 @@
   "ts": 1796379277.0
  },
  {
-  "titulo": "OPEP+ aumenta produção de petróleo em 188.000 barris por dia a partir de agosto",
-  "fonte": "RTP",
-  "ts": 1796376747.0
- },
- {
   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1796370000.0
@@ -123,5 +118,10 @@
   "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
   "fonte": "Acionista.com.br",
   "ts": 1796359929.0
+ },
+ {
+  "titulo": "Preços do petróleo recuam apesar do agravamento do conflito entre EUA e Irão no Estreito de Ormuz",
+  "fonte": "IDNFinancials",
+  "ts": 1796359200.0
  }
 ]
