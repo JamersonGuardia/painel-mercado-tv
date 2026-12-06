@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Preços dos combustíveis hoje, 6 de dezembro: Os preços mundiais do petróleo caem, a gasolina E5 agora custa 17.840 VND/litro.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796529870.0
+ },
+ {
+  "titulo": "O petróleo é nosso - 75 anos do início da Petrobras",
+  "fonte": "O POVO+",
+  "ts": 1796529600.0
+ },
+ {
   "titulo": "Triumph lança linha própria de óleo para motos com produção no Brasil",
   "fonte": "MOTOO",
   "ts": 1796463660.0
@@ -28,11 +38,6 @@
   "titulo": "Preços dos combustíveis hoje (5 de dezembro): Os preços mundiais do petróleo continuam a cair.",
   "fonte": "Vietnam.vn",
   "ts": 1796430274.0
- },
- {
-  "titulo": "Petróleo fecha em queda pressionado por dados negativos do mercado de trabalho nos EUA",
-  "fonte": "Plantão Brasil",
-  "ts": 1796426657.0
  },
  {
   "titulo": "Petróleo recua com enfraquecimento do emprego e alta dos estoques nos EUA",
@@ -110,18 +115,13 @@
   "ts": 1796379277.0
  },
  {
+  "titulo": "Preço do petróleo Brent cai com pressão dos vendedores no curto prazo sobre o contrato",
+  "fonte": "Traders Union",
+  "ts": 1796375919.0
+ },
+ {
   "titulo": "Petróleo amplia queda com aumento da oferta dos EUA compensando interrupções no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1796370000.0
- },
- {
-  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
-  "fonte": "Acionista.com.br",
-  "ts": 1796359929.0
- },
- {
-  "titulo": "Preços do petróleo recuam apesar do agravamento do conflito entre EUA e Irão no Estreito de Ormuz",
-  "fonte": "IDNFinancials",
-  "ts": 1796359200.0
  }
 ]
