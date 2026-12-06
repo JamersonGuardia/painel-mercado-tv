@@ -1,8 +1,80 @@
 [
  {
-  "titulo": "Bolsonaro recebe alta e deixa hospital após 15 dias de internação",
+  "titulo": "PT vê ‘retrocesso’ em maioria no STF para validar Lei da Dosimetria",
+  "fonte": "CartaCapital",
+  "ts": 1796568000.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Israel diz ter matado chefe militar do Hamas em Gaza",
+  "fonte": "G1",
+  "ts": 1796550189.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Em live, Lula defende regulação das big techs e punição para quem 'avacalha a vida das pessoas' nas redes sociais",
   "fonte": "O GLOBO",
-  "ts": 1796511101.0,
+  "ts": 1796568781.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: drone russo atinge pessoas perto de árvore de Natal gigante na Ucrânia; ataque 'vil e brutal' deixou crianças feridas, diz Zelensky",
+  "fonte": "G1",
+  "ts": 1796553135.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Redação da Fuvest 2027 propõe reflexão sobre mortalidade e narrativa inspirada em Clarice Lispector",
+  "fonte": "G1",
+  "ts": 1796579863.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+  "fonte": "G1",
+  "ts": 1796571423.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+  "fonte": "Agência Brasil",
+  "ts": 1796514840.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
+  "fonte": "G1",
+  "ts": 1796570445.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Diretório Estadual do PT é invadido e tem televisão furtada na Zona Oeste de SP",
+  "fonte": "G1",
+  "ts": 1796563641.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo escorpião é descoberto no deserto do Atacama e chama atenção de pesquisadores; espécie foi encontrada em ambientes vulcânicos",
+  "fonte": "CNN Brasil",
+  "ts": 1796509780.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
+  "fonte": "G1",
+  "ts": 1796571158.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Torre Al Faisaliah, em Riad, é atingida por drone, diz agência",
+  "fonte": "G1",
+  "ts": 1796569994.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ajuste fiscal, reformas, transição energética: o que Trabuco defendeu em 6 anos de coluna no Estadão",
+  "fonte": "Estadão",
+  "ts": 1796545800.0,
   "secao": "Brasil"
  },
  {
@@ -12,87 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula bate o martelo sobre PEC com foco em gatilhos de contenção de despesas associados à alta da dívida pública",
-  "fonte": "Valor Econômico",
-  "ts": 1796492925.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel anuncia que matou chefe militar do Hamas em Gaza",
-  "fonte": "O GLOBO",
-  "ts": 1796539731.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula retira lesão no braço e passa por cirurgia nas pálpebras",
-  "fonte": "Poder360",
-  "ts": 1796510090.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Remigração': o que a nova exigência da direita radical significa para os brasileiros que vivem na Espanha",
-  "fonte": "G1",
-  "ts": 1796544001.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vou matar o criminoso e ressuscitar o homem, diz Cleitinho sobre segurança",
+  "titulo": "Vídeo: Helicóptero cai e pega fogo em Gabriel Monteiro, no interior de SP",
   "fonte": "CNN Brasil",
-  "ts": 1796491363.0,
+  "ts": 1796563113.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Satélite chinês disparou contra míssil lançado da Terra, dizem fontes",
-  "fonte": "UOL Notícias",
-  "ts": 1796408218.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alckmin assumirá Segurança após 10 planos nacionais em 26 anos",
-  "fonte": "Poder360",
-  "ts": 1796475807.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China tenta proibir que pessoas se apaixonem por robôs",
-  "fonte": "BBC",
-  "ts": 1796419104.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Pobreza no Brasil é a menor da história, afirma IBGE",
-  "fonte": "G1",
-  "ts": 1796431465.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Milei quebra martelo do Mercosul ao encerrar cúpula no Uruguai",
-  "fonte": "Poder360",
-  "ts": 1796472337.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Bombeiros e equipamentos reforçam combate a incêndios em comunidade do Amazonas e no Pará",
-  "fonte": "G1",
-  "ts": 1796513388.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Míssil russo atinge shopping em Kiev e mata quatro pessoas",
-  "fonte": "UOL Notícias",
-  "ts": 1796447234.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Deputado federal José Rocha é encontrado após desaparecer em trilha",
-  "fonte": "G1",
-  "ts": 1796525635.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump celebra vitória da direita na Espanha e volta a criticar Sanchez: 'Desastre de liderança'",
-  "fonte": "G1",
-  "ts": 1796028971.0,
+  "titulo": "Homem viraliza ao decidir tirar o umbigo. Mas, afinal, para que ele serve?",
+  "fonte": "O GLOBO",
+  "ts": 1796542200.0,
   "secao": "Mundo"
  }
 ]
