@@ -25,6 +25,11 @@
   "ts": 1796673660.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796670404.0
+ },
+ {
   "titulo": "Nova plataforma da petrobras chega ao pré-sal e deve ampliar produção de petróleo em búzios",
   "fonte": "nn1.com.br",
   "ts": 1796668200.0
@@ -108,11 +113,6 @@
   "titulo": "Petrobras terá novo navio capaz de operar a 3 mil metros de profundidade e carregar 2.650 toneladas de dutos em contrato de US$ 410 milhões",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796647920.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796647447.0
  },
  {
   "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
