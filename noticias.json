@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Nova plataforma da petrobras chega ao pré-sal e deve ampliar produção de petróleo em búzios",
+  "fonte": "nn1.com.br",
+  "ts": 1796668200.0
+ },
+ {
+  "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris de petróleo do campo de Búzios em leilão da PPSA",
+  "fonte": "agência eixos",
+  "ts": 1796667933.0
+ },
+ {
   "titulo": "Petrobras instala plataforma P-80 no maior campo de petróleo do Brasil",
   "fonte": "Tribuna do Paraná",
   "ts": 1796666820.0
@@ -33,6 +43,11 @@
   "titulo": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
   "fonte": "Agência Brasil",
   "ts": 1796663880.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent cai quase 4% com pressão vendedora persistente e indicadores técnicos fracos",
+  "fonte": "Traders Union",
+  "ts": 1796662011.0
  },
  {
   "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
@@ -80,19 +95,14 @@
   "ts": 1796643711.0
  },
  {
-  "titulo": "Preço do petróleo hoje: Brent sobe após ataques a petroleiros nos Emirados",
-  "fonte": "Invezz",
-  "ts": 1796643090.0
- },
- {
-  "titulo": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio",
-  "fonte": "Valor Econômico",
-  "ts": 1796642174.0
- },
- {
   "titulo": "Produtores de petróleo acordam corte de 9,7 milhões de barris diários",
   "fonte": "RTP",
   "ts": 1796641918.0
+ },
+ {
+  "titulo": "Preço do petróleo hoje: Brent sobe após ataques a petroleiros nos Emirados",
+  "fonte": "TradingView",
+  "ts": 1796641647.0
  },
  {
   "titulo": "Perspectiva para o preço do petróleo Brent: consolidação provável com viés de alta perto do suporte",
@@ -113,15 +123,5 @@
   "titulo": "Preços globais do petróleo bruto, 7 Dec 2026: Curva baixista sinaliza excedente",
   "fonte": "CMB News",
   "ts": 1796630394.0
- },
- {
-  "titulo": "Petróleo sobe mais de US$ 1 por barril em meio a preocupações com o abastecimento e ataques a petroleiros",
-  "fonte": "Money Times",
-  "ts": 1796630280.0
- },
- {
-  "titulo": "Preços do petróleo estáveis em torno de US$92 por barril apesar do excedente de oferta",
-  "fonte": "IDNFinancials",
-  "ts": 1796617200.0
  }
 ]
