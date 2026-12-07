@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
+  "fonte": "RTP",
+  "ts": 1796652260.0
+ },
+ {
   "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
   "fonte": "Brasil 247",
   "ts": 1796652214.0
@@ -55,6 +60,11 @@
   "ts": 1796641307.0
  },
  {
+  "titulo": "Perspectiva para o preço do petróleo Brent: consolidação provável com viés de alta perto do suporte",
+  "fonte": "Traders Union",
+  "ts": 1796635911.0
+ },
+ {
   "titulo": "Garantia de fábrica é mantida mesmo com troca de óleo fora da concessionária",
   "fonte": "Fato Paulista",
   "ts": 1796635123.0
@@ -85,11 +95,6 @@
   "ts": 1796555940.0
  },
  {
-  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
-  "fonte": "RTP",
-  "ts": 1796543902.0
- },
- {
   "titulo": "Preços dos combustíveis hoje, 6 de dezembro: Os preços mundiais do petróleo caem, a gasolina E5 agora custa 17.840 VND/litro.",
   "fonte": "Vietnam.vn",
   "ts": 1796529870.0
@@ -118,10 +123,5 @@
   "titulo": "Os preços do petróleo encerraram uma semana de negociações voláteis em meio a fatores conflitantes.",
   "fonte": "Vietnam.vn",
   "ts": 1796443276.0
- },
- {
-  "titulo": "Óleo Vulcan 15W40 é confiável? Confira as especificações e os testes",
-  "fonte": "Brasil do Trecho",
-  "ts": 1796434738.0
  }
 ]
