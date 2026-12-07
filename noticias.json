@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Bitcoin enfrenta teste do Fed após alta do petróleo",
+  "fonte": "Webitcoin",
+  "ts": 1796644887.0
+ },
+ {
   "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
   "fonte": "BiodieselBR",
   "ts": 1796643711.0
@@ -35,11 +40,6 @@
   "ts": 1796632920.0
  },
  {
-  "titulo": "Petróleo sobe mais de US$ 1 por barril em meio a preocupações com o abastecimento e ataques a petroleiros",
-  "fonte": "Money Times",
-  "ts": 1796630280.0
- },
- {
   "titulo": "A MB Securities (MBS) sugere 6 ações de empresas de petróleo e gás que se beneficiarão da nova onda de investimentos.",
   "fonte": "Vietnam.vn",
   "ts": 1796618555.0
@@ -53,11 +53,6 @@
   "titulo": "Os preços do petróleo bruto apresentaram pouca variação, uma vez que os riscos de conflito compensaram a recuperação da oferta.",
   "fonte": "Vietnam.vn",
   "ts": 1796608127.0
- },
- {
-  "titulo": "CIA diz que Irã ficará sem receita de petróleo em dezembro",
-  "fonte": "TV Sim Brasil",
-  "ts": 1796561016.0
  },
  {
   "titulo": "Além do diesel, caminhoneiros enfrentam aumento no preço do óleo do motor",
@@ -123,5 +118,10 @@
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
   "fonte": "Jornal Económico",
   "ts": 1796421552.0
+ },
+ {
+  "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1796420700.0
  }
 ]
