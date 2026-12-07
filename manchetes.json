@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
-  "fonte": "G1",
-  "ts": 1796677094.0,
+  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
+  "fonte": "CNN Brasil",
+  "ts": 1796645151.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Felipe Salto integrará equipe de Trabuco, diz fonte",
-  "fonte": "Valor Econômico",
-  "ts": 1796652790.0,
+  "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
+  "fonte": "G1",
+  "ts": 1796677094.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Alvo no coração, capuz preto: como foi a execução por fuzilamento nos EUA, testemunhada por repórter",
   "fonte": "G1",
   "ts": 1796655765.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Felipe Salto integrará equipe de Trabuco, diz fonte",
+  "fonte": "Valor Econômico",
+  "ts": 1796652790.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
+  "fonte": "G1",
+  "ts": 1796671820.0,
   "secao": "Mundo"
  },
  {
@@ -57,18 +69,6 @@
   "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
   "fonte": "G1",
   "ts": 1796643563.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
-  "fonte": "CNN Brasil",
-  "ts": 1796645151.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
-  "fonte": "G1",
-  "ts": 1796671820.0,
   "secao": "Mundo"
  },
  {
