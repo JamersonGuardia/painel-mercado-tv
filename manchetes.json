@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Dólar cai mais de 1% à espera de novo pacote fiscal do governo; Ibovespa sobe",
-  "fonte": "G1",
-  "ts": 1796644800.0,
+  "titulo": "Lula se reúne com Trabuco e equipe econômica para discutir nova etapa do pacote fiscal",
+  "fonte": "O GLOBO",
+  "ts": 1796658873.0,
   "secao": "Brasil"
  },
  {
@@ -15,18 +15,6 @@
   "titulo": "Saiba como devem ficar as penas do 8 de Janeiro após Lei da Dosimetria",
   "fonte": "Poder360",
   "ts": 1796634275.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Milei volta a criticar Lula e diz que brasileiro prejudica o Mercosul ‘em favor de seus amigos’",
-  "fonte": "Estadão",
-  "ts": 1796587260.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Breu total: cidade da Grande SP tem 100% dos imóveis sem luz após temporal",
-  "fonte": "Estadão",
-  "ts": 1796648065.0,
   "secao": "Brasil"
  },
  {
@@ -48,15 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
-  "fonte": "CNN Brasil",
-  "ts": 1796645151.0,
+  "titulo": "Daniela Lima: Projeto que blinda políticos de bloqueio de contas beneficia até traficante",
+  "fonte": "UOL Notícias",
+  "ts": 1796649470.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Republicanos mudam postura e avaliam impor limites a Trump",
-  "fonte": "CNN Brasil",
-  "ts": 1796598439.0,
+  "titulo": "Milei diz que Lula “abraçou” os que puseram duas bombas na Argentina",
+  "fonte": "Poder360",
+  "ts": 1796594223.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Malásia retoma buscas por voo desaparecido MH370",
-  "fonte": "G1",
-  "ts": 1796634529.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Filho do sucessor de Pablo Escobar é preso por espancar estudante de Direito na saída de bar na Lagoa",
-  "fonte": "O GLOBO",
-  "ts": 1796648992.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
-  "fonte": "G1",
-  "ts": 1796643563.0,
+  "titulo": "Republicanos mudam postura e avaliam impor limites a Trump",
+  "fonte": "CNN Brasil",
+  "ts": 1796598439.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
+  "titulo": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
+  "fonte": "CNN Brasil",
+  "ts": 1796580002.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Filho do sucessor de Pablo Escobar é preso por espancar estudante de Direito na saída de bar na Lagoa",
+  "fonte": "O GLOBO",
+  "ts": 1796648992.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Malásia retoma buscas por voo desaparecido MH370",
   "fonte": "G1",
-  "ts": 1796641786.0,
+  "ts": 1796634529.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Breu total: cidade da Grande SP tem 100% dos imóveis sem luz após temporal",
+  "fonte": "Estadão",
+  "ts": 1796648065.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
+  "fonte": "G1",
+  "ts": 1796643563.0,
   "secao": "Mundo"
  }
 ]

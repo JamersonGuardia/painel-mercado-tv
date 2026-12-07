@@ -1,10 +1,5 @@
 [
  {
-  "titulo": "Incidente com navio-tanque no Estreito de Ormuz é reportado pela UKMTO",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796663040.0
- },
- {
   "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
   "fonte": "VEJA",
   "ts": 1796662922.0
@@ -25,14 +20,14 @@
   "ts": 1796649141.0
  },
  {
+  "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
+  "fonte": "Rede Novo Tempo de Comunicação",
+  "ts": 1796647721.0
+ },
+ {
   "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se os EUA atenderem às exigências",
   "fonte": "Jovem Pan",
   "ts": 1796646050.0
- },
- {
-  "titulo": "Irã condiciona reabertura do Estreito de Ormuz a novas exigências dos EUA",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796644140.0
  },
  {
   "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
@@ -40,29 +35,9 @@
   "ts": 1796633820.0
  },
  {
-  "titulo": "Irã captura décimo drone dos EUA no Estreito de Ormuz",
-  "fonte": "Brasil 247",
-  "ts": 1796629075.0
- },
- {
-  "titulo": "Irã intercepta drone de vigilância dos EUA no estreito de Ormuz",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796625360.0
- },
- {
-  "titulo": "Guarda Revolucionária do Irã relata fogo em cinco petroleiros em Ormuz",
-  "fonte": "O Cafezinho",
-  "ts": 1796592000.0
- },
- {
   "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796574899.0
- },
- {
-  "titulo": "Fim do bloqueio americano não basta para reabrir Ormuz, diz Teerã",
-  "fonte": "O Cafezinho",
-  "ts": 1796568000.0
  },
  {
   "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
@@ -73,5 +48,30 @@
   "titulo": "O Irã alega que seu caça F-16 caiu no Estreito de Ormuz devido a fogo amigo.",
   "fonte": "Vietnam.vn",
   "ts": 1796560329.0
+ },
+ {
+  "titulo": "Irã afirma que petroleiro pegou fogo após atingir mina perto de Ormuz",
+  "fonte": "Jovem Pan",
+  "ts": 1796555100.0
+ },
+ {
+  "titulo": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+  "fonte": "G1",
+  "ts": 1796552301.0
+ },
+ {
+  "titulo": "Navio-petroleiro pega fogo após atingir mina no Estreito de Ormuz",
+  "fonte": "avozdocampo.com",
+  "ts": 1796552301.0
+ },
+ {
+  "titulo": "Petroleiros são atingidos perto de Ormuz, e EUA investigam a queda de um caça F-16 na região",
+  "fonte": "diariodenoticias.com.br",
+  "ts": 1796536610.0
+ },
+ {
+  "titulo": "O Irã alega que cinco petroleiros pegaram fogo no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796523037.0
  }
 ]
