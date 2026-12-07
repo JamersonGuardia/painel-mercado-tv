@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Saiba como devem ficar as penas do 8 de Janeiro após Lei da Dosimetria",
-  "fonte": "Poder360",
-  "ts": 1796634269.0,
+  "titulo": "STF manda recado sobre ilegalidade de 'anistia' a Bolsonaro ao validar Lei da Dosimetria",
+  "fonte": "O GLOBO",
+  "ts": 1796625000.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem é Gadi Eisenkot, o general que tenta tirar Netanyahu do poder",
-  "fonte": "CNN Brasil",
-  "ts": 1796637352.0,
+  "titulo": "Após Eisenkot anunciar coalizão, Netanyahu acusa opositor de se unir a 'inimigos de Israel que apoiam o terrorismo'",
+  "fonte": "G1",
+  "ts": 1796637285.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Pacote fiscal deve incluir taxação maior para bancos e para o agronegócio",
-  "fonte": "O GLOBO",
-  "ts": 1796626800.0,
+  "titulo": "Governo deve enviar PEC do ajuste fiscal ao Congresso nesta segunda (7)",
+  "fonte": "CNN Brasil",
+  "ts": 1796627437.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Dia 8 de dezembro é feriado? Veja quais capitais terão folga na terça-feira",
-  "fonte": "G1",
-  "ts": 1796612400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riade",
-  "fonte": "Jovem Pan",
-  "ts": 1796580420.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Alcolumbre pauta projeto para punir discriminação de bancos contra políticos",
   "fonte": "Folha de S.Paulo",
   "ts": 1796593680.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Houthis atacam torre de 250 metros na Arábia Saudita após ofensiva no Iêmen",
+  "fonte": "CNN Brasil",
+  "ts": 1796575460.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Dia 8 de dezembro é feriado? Veja quais capitais terão folga na terça-feira",
+  "fonte": "G1",
+  "ts": 1796612400.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Defesa Civil de SP emite alerta para rajadas de vento na Grande SP",
-  "fonte": "CNN Brasil",
-  "ts": 1796634963.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Piloto que sobrevoou Cuba lançando panfletos está desaparecido após sumiço de avião",
-  "fonte": "O GLOBO",
-  "ts": 1796616206.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fuvest 2027 aplica provas do segundo dia da segunda fase nesta segunda-feira",
+  "titulo": "Ventania derruba árvores, atinge veículos e provoca transtornos em SP; Defesa Civil emite alerta severo",
   "fonte": "G1",
-  "ts": 1796612400.0,
+  "ts": 1796635411.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ministério da Segurança precisará de dinheirinho extra da Fazenda, diz Lula",
-  "fonte": "CNN Brasil",
-  "ts": 1796575193.0,
+  "titulo": "Fuvest 2027 aplica provas do segundo dia da segunda fase nesta segunda-feira",
+  "fonte": "G1",
+  "ts": 1796612400.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governador de Alagoas renuncia a um mês do fim do mandato",
-  "fonte": "Poder360",
-  "ts": 1796609352.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1796633976.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Lula reconhece que ficou nervoso com a atitude de países do Mercosul",
   "fonte": "Poder360",
   "ts": 1796574144.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vai e vem da Esplanada: Lula 4 tem dois ministérios anunciados, oito definidos e 22 em negociação; veja todos os cotados",
+  "fonte": "O GLOBO",
+  "ts": 1796612400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump reage à execução de Nidal Hasan por fuzilamento nos EUA",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796561760.0,
   "secao": "Mundo"
  }
 ]
