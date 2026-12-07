@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
+  "fonte": "VEJA",
+  "ts": 1796657522.0
+ },
+ {
+  "titulo": "Crise em Ormuz atrasa expansão da produção de gás do Catar",
+  "fonte": "UOL Notícias",
+  "ts": 1796656591.0
+ },
+ {
   "titulo": "Estreito de Ormuz: Irã propõe reabertura em dois dias",
   "fonte": "ES Brasil",
   "ts": 1796655378.0
@@ -15,6 +25,11 @@
   "ts": 1796646050.0
  },
  {
+  "titulo": "Irã condiciona reabertura do Estreito de Ormuz a novas exigências dos EUA",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1796644140.0
+ },
+ {
   "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
   "fonte": "Tribuna do Sertão",
   "ts": 1796633820.0
@@ -25,14 +40,19 @@
   "ts": 1796629075.0
  },
  {
+  "titulo": "Guarda Revolucionária do Irã relata fogo em cinco petroleiros em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1796592000.0
+ },
+ {
   "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796574899.0
  },
  {
-  "titulo": "Uma série de navios-tanque explodiram e pegaram fogo no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796565860.0
+  "titulo": "Fim do bloqueio americano não basta para reabrir Ormuz, diz Teerã",
+  "fonte": "O Cafezinho",
+  "ts": 1796568000.0
  },
  {
   "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
@@ -53,25 +73,5 @@
   "titulo": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
   "fonte": "G1",
   "ts": 1796552301.0
- },
- {
-  "titulo": "Navio-petroleiro pega fogo após atingir mina no Estreito de Ormuz",
-  "fonte": "avozdocampo.com",
-  "ts": 1796552301.0
- },
- {
-  "titulo": "Petroleiros são atingidos perto de Ormuz, e EUA investigam a queda de um caça F-16 na região",
-  "fonte": "diariodenoticias.com.br",
-  "ts": 1796536610.0
- },
- {
-  "titulo": "O Irã alega que cinco petroleiros pegaram fogo no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796523037.0
- },
- {
-  "titulo": "O Irã afirma que os EUA abateram por engano um caça F-16 perto do Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796522655.0
  }
 ]

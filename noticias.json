@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
+  "fonte": "RTP",
+  "ts": 1796652260.0
+ },
+ {
   "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
   "fonte": "Brasil 247",
   "ts": 1796652214.0
@@ -8,6 +13,11 @@
   "titulo": "OPEP e IRU realizam primeira reunião de alto nível do diálogo energético no Secretariado da OPEP",
   "fonte": "IndexBox",
   "ts": 1796651434.0
+ },
+ {
+  "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
+  "fonte": "Finance News",
+  "ts": 1796651180.0
  },
  {
   "titulo": "Petrobras e estatal chinesa CNOOC colaboram com tecnologia avançada para extração de petróleo do pré-sal",
@@ -35,11 +45,6 @@
   "ts": 1796643711.0
  },
  {
-  "titulo": "Preço do petróleo hoje: Brent sobe após ataques a petroleiros nos Emirados",
-  "fonte": "Invezz",
-  "ts": 1796643090.0
- },
- {
   "titulo": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio",
   "fonte": "Valor Econômico",
   "ts": 1796642174.0
@@ -50,9 +55,9 @@
   "ts": 1796641918.0
  },
  {
-  "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
-  "fonte": "Finance News",
-  "ts": 1796641307.0
+  "titulo": "Preço do petróleo hoje: Brent sobe após ataques a petroleiros nos Emirados",
+  "fonte": "TradingView",
+  "ts": 1796641647.0
  },
  {
   "titulo": "Perspectiva para o preço do petróleo Brent: consolidação provável com viés de alta perto do suporte",
@@ -88,11 +93,6 @@
   "titulo": "Além do diesel, caminhoneiros enfrentam aumento no preço do óleo do motor",
   "fonte": "Brasil do Trecho",
   "ts": 1796555940.0
- },
- {
-  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
-  "fonte": "RTP",
-  "ts": 1796543902.0
  },
  {
   "titulo": "Preços dos combustíveis hoje, 6 de dezembro: Os preços mundiais do petróleo caem, a gasolina E5 agora custa 17.840 VND/litro.",
