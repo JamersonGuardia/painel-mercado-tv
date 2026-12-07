@@ -1,7 +1,7 @@
 [
  {
   "titulo": "Petrobras e Prio garantem novos lotes de petróleo em leilão da PPSA",
-  "fonte": "www.plantaobrasil.net",
+  "fonte": "Plantão Brasil",
   "ts": 1796680769.0
  },
  {
@@ -18,6 +18,11 @@
   "titulo": "Petróleo fecha com queda de quase 2% diante de perspectivas sobre a oferta",
   "fonte": "UOL Economia",
   "ts": 1796678929.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) está preparada para uma nova escalada no Oriente Médio?",
+  "fonte": "Acionista.com.br",
+  "ts": 1796678478.0
  },
  {
   "titulo": "Petróleo recua com sinal de diálogo entre EUA e Irã",
@@ -118,10 +123,5 @@
   "titulo": "OPEP e IRU realizam primeira reunião de alto nível do diálogo energético no Secretariado da OPEP",
   "fonte": "IndexBox",
   "ts": 1796651434.0
- },
- {
-  "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
-  "fonte": "Finance News",
-  "ts": 1796651180.0
  }
 ]

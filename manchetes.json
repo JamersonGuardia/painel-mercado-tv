@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump ameaça retirar apoio à Ucrânia caso governo dos EUA tenha paralisação",
+  "titulo": "Israelenses expressam incertezas sobre governo proposto por Eisenkot",
   "fonte": "CNN Brasil",
-  "ts": 1796673857.0,
+  "ts": 1796669147.0,
   "secao": "Mundo"
  },
  {
@@ -18,15 +18,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Após Eisenkot anunciar coalizão, Netanyahu acusa opositor de se unir a 'inimigos de Israel que apoiam o terrorismo'",
-  "fonte": "G1",
-  "ts": 1796637285.0,
+  "titulo": "Trump ameaça retirar apoio à Ucrânia caso governo dos EUA tenha paralisação",
+  "fonte": "CNN Brasil",
+  "ts": 1796673857.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho quer criar secretaria anticorrupção em MG e convida irmão",
-  "fonte": "Poder360",
-  "ts": 1796656583.0,
+  "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
+  "fonte": "G1",
+  "ts": 1796677094.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mais de 100 estados assinam declaração para defender regras de guerra",
+  "fonte": "CNN Brasil",
+  "ts": 1796673137.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Felipe Salto integrará equipe de Trabuco, diz fonte",
+  "fonte": "Valor Econômico",
+  "ts": 1796652790.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PM lotado em batalhão que recebeu coroa de flores e cabeça humana é morto a tiros na Taquara",
+  "titulo": "Cleitinho quer criar secretaria anticorrupção em MG e convida irmão",
+  "fonte": "Poder360",
+  "ts": 1796656583.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
   "fonte": "G1",
-  "ts": 1796677094.0,
+  "ts": 1796643563.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
+  "fonte": "CNN Brasil",
+  "ts": 1796645151.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
+  "fonte": "G1",
+  "ts": 1796671820.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fortaleza terá corredores verdes em quatro avenidas em 2027; veja quais",
+  "fonte": "O POVO",
+  "ts": 1796663220.0,
   "secao": "Brasil"
  },
  {
@@ -54,45 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
-  "fonte": "G1",
-  "ts": 1796643563.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fortaleza terá corredores verdes em quatro avenidas em 2027; veja quais",
-  "fonte": "O POVO",
-  "ts": 1796663220.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
-  "fonte": "G1",
-  "ts": 1796671820.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Gilmar Mendes diverge de Zanin e Moraes e vota para que STF discuta ação do PSD sobre 2º turno no RJ",
-  "fonte": "G1",
-  "ts": 1796670717.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE",
   "fonte": "CNN Brasil",
   "ts": 1796582979.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Daniela Lima: Projeto que blinda políticos de bloqueio de contas beneficia até traficante",
-  "fonte": "UOL Notícias",
-  "ts": 1796649470.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin está sendo enganado sobre a situação no campo de batalha, diz diretor da CIA",
-  "fonte": "R7",
-  "ts": 1796662602.0,
   "secao": "Mundo"
  }
 ]
