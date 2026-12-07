@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho quer criar secretaria anticorrupção e convida irmão Gleidson para comandar a pasta",
-  "fonte": "O Tempo",
-  "ts": 1796646705.0,
+  "titulo": "Economista Felipe Salto integrará equipe de transição de Trabuco na Fazenda",
+  "fonte": "Estadão",
+  "ts": 1796651760.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
-  "fonte": "Estadão",
-  "ts": 1796658240.0,
+  "titulo": "Cleitinho defende criação de secretaria 'anticorrupção' em Minas e convida irmão gêmeo para assumir a pasta",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1796647979.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mais de 30 criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
-  "fonte": "G1",
-  "ts": 1796644702.0,
+  "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
+  "fonte": "O GLOBO",
+  "ts": 1796654169.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Daniela Lima: Projeto que blinda políticos de bloqueio de contas beneficia até traficante",
-  "fonte": "UOL Notícias",
-  "ts": 1796649470.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Piloto que sobrevoou Cuba e lançou panfletos desaparece após queda de avião nos EUA",
-  "fonte": "Estadão",
-  "ts": 1796624460.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ministro do Centrão não terá \"vida própria\", diz Teresa Leitão",
-  "fonte": "Poder360",
-  "ts": 1796640927.0,
+  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
+  "fonte": "CNN Brasil",
+  "ts": 1796645151.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Breu total: cidade da Grande SP tem 100% dos imóveis sem luz após temporal",
+  "titulo": "Defesas civis da Serra do Rio alertam para chuva, Sumidouro tem RJ-242 interditada e Inmet prevê temporais com ventos e granizo: veja a previsão",
+  "fonte": "G1",
+  "ts": 1796610243.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Piloto que sobrevoou Cuba e lançou panfletos desaparece após queda de avião nos EUA",
   "fonte": "Estadão",
-  "ts": 1796648065.0,
+  "ts": 1796624460.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Daniela Lima: Projeto que blinda políticos de bloqueio de contas beneficia até traficante",
+  "fonte": "UOL Notícias",
+  "ts": 1796649470.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Defesas civis da Serra do Rio alertam para chuva, Sumidouro tem RJ-242 interditada e Inmet prevê temporais com ventos e granizo: veja a previsão",
-  "fonte": "G1",
-  "ts": 1796610243.0,
+  "titulo": "Ministro do Centrão não terá \"vida própria\", diz Teresa Leitão",
+  "fonte": "Poder360",
+  "ts": 1796640927.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
-  "fonte": "CNN Brasil",
-  "ts": 1796580002.0,
+  "titulo": "Governo dos EUA usou secretamente US$ 300 milhões de acordo judicial com o TikTok em projetos de Trump",
+  "fonte": "O GLOBO",
+  "ts": 1796605741.0,
   "secao": "Mundo"
  }
 ]

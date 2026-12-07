@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petrobras recebe plataforma P-80 com capacidade para 225 mil barris por dia",
+  "fonte": "ISTOÉ Independente",
+  "ts": 1796674017.0
+ },
+ {
+  "titulo": "Petrobras recebe plataforma P-80 no pré-sal e prevê início da produção em 2027",
+  "fonte": "Rede 98",
+  "ts": 1796673660.0
+ },
+ {
   "titulo": "Nova plataforma da petrobras chega ao pré-sal e deve ampliar produção de petróleo em búzios",
   "fonte": "nn1.com.br",
   "ts": 1796668200.0
@@ -8,11 +18,6 @@
   "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris de petróleo do campo de Búzios em leilão da PPSA",
   "fonte": "agência eixos",
   "ts": 1796667933.0
- },
- {
-  "titulo": "Plataforma P-80 da Petrobras chega a Búzios, no pré-sal, com capacidade de 225 mil barris por dia",
-  "fonte": "A Crítica de Campo Grande",
-  "ts": 1796667600.0
  },
  {
   "titulo": "Petrobras instala plataforma P-80 no maior campo de petróleo do Brasil",
@@ -95,14 +100,14 @@
   "ts": 1796647447.0
  },
  {
+  "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
+  "fonte": "Revista RPA NEWS",
+  "ts": 1796645331.0
+ },
+ {
   "titulo": "Bitcoin enfrenta teste do Fed após alta do petróleo",
   "fonte": "Webitcoin",
   "ts": 1796644887.0
- },
- {
-  "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
-  "fonte": "BiodieselBR",
-  "ts": 1796643711.0
  },
  {
   "titulo": "Produtores de petróleo acordam corte de 9,7 milhões de barris diários",
@@ -118,10 +123,5 @@
   "titulo": "Perspectiva para o preço do petróleo Brent: consolidação provável com viés de alta perto do suporte",
   "fonte": "Traders Union",
   "ts": 1796635911.0
- },
- {
-  "titulo": "Garantia de fábrica é mantida mesmo com troca de óleo fora da concessionária",
-  "fonte": "Fato Paulista",
-  "ts": 1796635169.0
  }
 ]
