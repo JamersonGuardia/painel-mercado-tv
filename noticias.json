@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Petróleo sobe com novos ataques que geram preocupações sobre abastecimento no Oriente Médio",
+  "fonte": "Valor Econômico",
+  "ts": 1796642174.0
+ },
+ {
   "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
-  "fonte": "financenews.com.br",
-  "ts": 1796641332.0
+  "fonte": "Finance News",
+  "ts": 1796641307.0
  },
  {
   "titulo": "Garantia de fábrica é mantida mesmo com troca de óleo fora da concessionária",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras (PETR4) pagará R$ 15,6 bilhões em dividendos: prazo para garantir proventos termina dia 7",
   "fonte": "O Petróleo",
   "ts": 1796416588.0
- },
- {
-  "titulo": "Petrobras (PETR4) vai distribuir R$ 15,6 bilhões antes do Natal; veja até quando comprar ações",
-  "fonte": "O Petróleo",
-  "ts": 1796416289.0
  }
 ]
