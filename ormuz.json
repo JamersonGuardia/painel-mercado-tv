@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Caça F-16 dos EUA foi derrubado por fogo amigo perto de Ormuz, dizem militares",
+  "fonte": "Valor Econômico",
+  "ts": 1796649141.0
+ },
+ {
   "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se EUA atenderem exigências",
   "fonte": "O Liberal",
   "ts": 1796645337.0
@@ -18,6 +23,11 @@
   "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796574899.0
+ },
+ {
+  "titulo": "Uma série de navios-tanque explodiram e pegaram fogo no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796565860.0
  },
  {
   "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Incêndios e explosões em 5 petroleiros no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796522415.0
- },
- {
-  "titulo": "Estreito de Ormuz: caça dos EUA cai e Irã alega fogo amigo",
-  "fonte": "40graus.com.br",
-  "ts": 1796509324.0
- },
- {
-  "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
-  "fonte": "VEJA",
-  "ts": 1796508081.0
  }
 ]

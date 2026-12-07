@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "VW Jetta Comfortline 250 TSI 2019 antes da próxima viagem: quanto reservar para óleo, filtros e os serviços previstos no plano de manutenção",
+  "fonte": "Folha BV",
+  "ts": 1796649060.0
+ },
+ {
+  "titulo": "Seagems fecha contrato de US$ 410 milhões com a Petrobras",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796647920.0
+ },
+ {
+  "titulo": "Weatherford amplia contrato de intervenção submarina com a Petrobras no Brasil - Notícias e Estatísticas",
+  "fonte": "IndexBox",
+  "ts": 1796647245.0
+ },
+ {
   "titulo": "Bitcoin enfrenta teste do Fed após alta do petróleo",
   "fonte": "Webitcoin",
   "ts": 1796644887.0
@@ -32,12 +47,17 @@
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1796634105.0
+  "ts": 1796634188.0
  },
  {
   "titulo": "Trocar óleo fora da concessionária cancela a garantia? Veja o que diz a lei",
   "fonte": "Terra",
   "ts": 1796632920.0
+ },
+ {
+  "titulo": "Preços globais do petróleo bruto, 7 Dec 2026: Curva baixista sinaliza excedente",
+  "fonte": "CMB News",
+  "ts": 1796630394.0
  },
  {
   "titulo": "A MB Securities (MBS) sugere 6 ações de empresas de petróleo e gás que se beneficiarão da nova onda de investimentos.",
@@ -103,25 +123,5 @@
   "titulo": "Preços dos combustíveis hoje (5 de dezembro): Os preços mundiais do petróleo continuam a cair.",
   "fonte": "Vietnam.vn",
   "ts": 1796430274.0
- },
- {
-  "titulo": "Petróleo recua com enfraquecimento do emprego e alta dos estoques nos EUA",
-  "fonte": "Brasil 247",
-  "ts": 1796426318.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,41% para 91,63 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796421552.0
- },
- {
-  "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1796420700.0
- },
- {
-  "titulo": "Petrobras (PETR4) pagará R$ 15,6 bilhões em dividendos: prazo para garantir proventos termina dia 7",
-  "fonte": "O Petróleo",
-  "ts": 1796416588.0
  }
 ]
