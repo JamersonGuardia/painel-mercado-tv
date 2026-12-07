@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "Petrobras e Prio garantem novos lotes de petróleo em leilão da PPSA",
+  "fonte": "www.plantaobrasil.net",
+  "ts": 1796680769.0
+ },
+ {
+  "titulo": "Brent para entrega em fevereiro baixa e fecha abaixo dos 90 USD",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796680080.0
+ },
+ {
+  "titulo": "Petróleo cai quase 2% com oferta global e revisão de sanções",
+  "fonte": "SpaceMoney",
+  "ts": 1796679780.0
+ },
+ {
+  "titulo": "Petróleo fecha com queda de quase 2% diante de perspectivas sobre a oferta",
+  "fonte": "UOL Economia",
+  "ts": 1796678929.0
+ },
+ {
+  "titulo": "Petróleo recua com sinal de diálogo entre EUA e Irã",
+  "fonte": "SpaceMoney",
+  "ts": 1796678400.0
+ },
+ {
   "titulo": "Petróleo recua com sinais de negociação EUA-Irã após alívio de sanções",
   "fonte": "BPMoney",
   "ts": 1796676847.0
@@ -98,30 +123,5 @@
   "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1796651180.0
- },
- {
-  "titulo": "Petrobras e estatal chinesa CNOOC colaboram com tecnologia avançada para extração de petróleo do pré-sal",
-  "fonte": "Revista Fórum",
-  "ts": 1796651165.0
- },
- {
-  "titulo": "VW Jetta Comfortline 250 TSI 2019 antes da próxima viagem: quanto reservar para óleo, filtros e os serviços previstos no plano de manutenção",
-  "fonte": "Folha BV",
-  "ts": 1796649060.0
- },
- {
-  "titulo": "Petrobras terá novo navio capaz de operar a 3 mil metros de profundidade e carregar 2.650 toneladas de dutos em contrato de US$ 410 milhões",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796647920.0
- },
- {
-  "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
-  "fonte": "Revista RPA NEWS",
-  "ts": 1796645331.0
- },
- {
-  "titulo": "Bitcoin enfrenta teste do Fed após alta do petróleo",
-  "fonte": "Webitcoin",
-  "ts": 1796644887.0
  }
 ]

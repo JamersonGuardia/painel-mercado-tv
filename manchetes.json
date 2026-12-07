@@ -6,45 +6,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Israelenses expressam incertezas sobre governo proposto por Eisenkot",
-  "fonte": "CNN Brasil",
-  "ts": 1796669147.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Economista Felipe Salto integrará equipe de transição de Trabuco na Fazenda",
-  "fonte": "Estadão",
-  "ts": 1796651760.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Trump ameaça retirar apoio à Ucrânia caso governo dos EUA tenha paralisação",
   "fonte": "CNN Brasil",
   "ts": 1796673857.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
-  "fonte": "O GLOBO",
-  "ts": 1796654169.0,
+  "titulo": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
+  "fonte": "Estadão",
+  "ts": 1796658240.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após Eisenkot anunciar coalizão, Netanyahu acusa opositor de se unir a 'inimigos de Israel que apoiam o terrorismo'",
+  "fonte": "G1",
+  "ts": 1796637285.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cleitinho quer criar secretaria anticorrupção em MG e convida irmão",
+  "fonte": "Poder360",
+  "ts": 1796656583.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Alvo no coração, capuz preto: como foi a execução por fuzilamento nos EUA, testemunhada por repórter",
   "fonte": "G1",
   "ts": 1796655765.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho defende criação de secretaria 'anticorrupção' em Minas e convida irmão gêmeo para assumir a pasta",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1796647979.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
-  "fonte": "G1",
-  "ts": 1796643563.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +54,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin está sendo enganado sobre a situação no campo de batalha, diz diretor da CIA",
-  "fonte": "R7",
-  "ts": 1796662602.0,
+  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
+  "fonte": "G1",
+  "ts": 1796643563.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Defesas civis da Serra do Rio alertam para chuva, Sumidouro tem RJ-242 interditada e Inmet prevê temporais com ventos e granizo: veja a previsão",
-  "fonte": "G1",
-  "ts": 1796610243.0,
+  "titulo": "Fortaleza terá corredores verdes em quatro avenidas em 2027; veja quais",
+  "fonte": "O POVO",
+  "ts": 1796663220.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Marine Le Pen defende união de França, Itália e Espanha para reformar a União Europeia",
-  "fonte": "O GLOBO",
-  "ts": 1796580610.0,
+  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
+  "fonte": "G1",
+  "ts": 1796671820.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Gilmar Mendes diverge de Zanin e Moraes e vota para que STF discuta ação do PSD sobre 2º turno no RJ",
+  "fonte": "G1",
+  "ts": 1796670717.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE",
+  "fonte": "CNN Brasil",
+  "ts": 1796582979.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Chef chinês morre em Nova York após ser espancado por adolescentes no metrô",
-  "fonte": "CNN Brasil",
-  "ts": 1796643405.0,
+  "titulo": "Putin está sendo enganado sobre a situação no campo de batalha, diz diretor da CIA",
+  "fonte": "R7",
+  "ts": 1796662602.0,
   "secao": "Mundo"
  }
 ]
