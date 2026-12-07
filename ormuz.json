@@ -10,7 +10,7 @@
   "ts": 1796656591.0
  },
  {
-  "titulo": "Estreito de Ormuz: Irã propõe reabertura em dois dias",
+  "titulo": "Irã propõe reabrir o Estreito de Ormuz em dois dias",
   "fonte": "ES Brasil",
   "ts": 1796655378.0
  },
@@ -18,6 +18,11 @@
   "titulo": "Caça F-16 dos EUA foi derrubado por fogo amigo perto de Ormuz, dizem militares",
   "fonte": "Valor Econômico",
   "ts": 1796649141.0
+ },
+ {
+  "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
+  "fonte": "Rede Novo Tempo de Comunicação",
+  "ts": 1796647721.0
  },
  {
   "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se os EUA atenderem às exigências",
@@ -38,6 +43,11 @@
   "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796574899.0
+ },
+ {
+  "titulo": "Uma série de navios-tanque explodiram e pegaram fogo no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796565860.0
  },
  {
   "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Navio-petroleiro pega fogo após atingir mina no Estreito de Ormuz",
   "fonte": "avozdocampo.com",
   "ts": 1796552301.0
- },
- {
-  "titulo": "Petroleiros são atingidos perto de Ormuz, e EUA investigam a queda de um caça F-16 na região",
-  "fonte": "diariodenoticias.com.br",
-  "ts": 1796536610.0
- },
- {
-  "titulo": "O Irã alega que cinco petroleiros pegaram fogo no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796523037.0
  }
 ]
