@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Governo Lula deve anunciar nesta segunda-feira (7) novo pacote de ajuste fiscal",
+  "titulo": "Governo apresenta pacote de R$ 100 bilhões para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
   "fonte": "G1",
-  "ts": 1796664728.0,
+  "ts": 1796667845.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Saiba como devem ficar as penas do 8 de Janeiro após Lei da Dosimetria",
-  "fonte": "Poder360",
-  "ts": 1796634275.0,
+  "titulo": "Cleitinho quer criar secretaria anticorrupção e convida irmão Gleidson para comandar a pasta",
+  "fonte": "O Tempo",
+  "ts": 1796646705.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Breu total: cidade da Grande SP tem 100% dos imóveis sem luz após temporal",
+  "titulo": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
   "fonte": "Estadão",
-  "ts": 1796648065.0,
+  "ts": 1796658240.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
+  "fonte": "G1",
+  "ts": 1796643563.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mais de 30 criminosos armados invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás'; vídeo",
+  "fonte": "G1",
+  "ts": 1796644702.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Chef chinês morre em Nova York após ser espancado por adolescentes no metrô",
+  "fonte": "CNN Brasil",
+  "ts": 1796643405.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Daniela Lima: Projeto que blinda políticos de bloqueio de contas beneficia até traficante",
+  "fonte": "UOL Notícias",
+  "ts": 1796649470.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
-  "fonte": "O GLOBO",
-  "ts": 1796654169.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796641786.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho quer criar secretaria anticorrupção e convida irmão Gleidson para comandar a pasta",
-  "fonte": "O Tempo",
-  "ts": 1796646705.0,
+  "titulo": "Ministro do Centrão não terá \"vida própria\", diz Teresa Leitão",
+  "fonte": "Poder360",
+  "ts": 1796640927.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +72,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ministro do Centrão não terá \"vida própria\", diz Teresa Leitão",
-  "fonte": "Poder360",
-  "ts": 1796640927.0,
+  "titulo": "Breu total: cidade da Grande SP tem 100% dos imóveis sem luz após temporal",
+  "fonte": "Estadão",
+  "ts": 1796648065.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
-  "fonte": "CNN Brasil",
-  "ts": 1796580002.0,
+  "titulo": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
+  "fonte": "G1",
+  "ts": 1796641786.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Malásia retoma buscas por voo desaparecido MH370",
-  "fonte": "G1",
-  "ts": 1796634529.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Anvisa afasta Daniel Pereira do comando da fiscalização após denúncias de favorecimento a empresas",
-  "fonte": "G1",
-  "ts": 1796660467.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
-  "fonte": "G1",
-  "ts": 1796643563.0,
+  "titulo": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
+  "fonte": "CNN Brasil",
+  "ts": 1796580002.0,
   "secao": "Mundo"
  }
 ]
