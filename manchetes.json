@@ -1,32 +1,44 @@
 [
  {
-  "titulo": "PT vê ‘retrocesso’ em maioria no STF para validar Lei da Dosimetria",
-  "fonte": "CartaCapital",
-  "ts": 1796568000.0,
+  "titulo": "STF manda recado sobre ilegalidade de 'anistia' a Bolsonaro ao validar Lei da Dosimetria",
+  "fonte": "O GLOBO",
+  "ts": 1796625000.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "6 fatos sobre Gadi Eisenkot, ex-general que pode tirar Netanyahu do poder em Israel",
-  "fonte": "G1",
-  "ts": 1796600422.0,
+  "titulo": "Quem é Gadi Eisenkot, o general que tenta tirar Netanyahu do poder",
+  "fonte": "CNN Brasil",
+  "ts": 1796637352.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Três candidatos são flagrados com smartwatch, celular e óculos inteligentes no 1º dia da 2ª fase da Fuvest; abstenção foi de 6,5%",
-  "fonte": "G1",
-  "ts": 1796592815.0,
+  "titulo": "Governo deve enviar PEC do ajuste fiscal ao Congresso nesta segunda (7)",
+  "fonte": "CNN Brasil",
+  "ts": 1796627437.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA confirmam que caça F-16 foi atingido por engano por outra aeronave americana em Ormuz",
+  "titulo": "PF desvenda esquema de migração ilegal que levou 623 brasileiros para os Estados Unidos",
   "fonte": "G1",
-  "ts": 1796591662.0,
+  "ts": 1796605192.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
+  "titulo": "Alcolumbre pauta projeto para punir discriminação de bancos contra políticos",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796593680.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Piloto que sobrevoou Cuba lançando panfletos está desaparecido após sumiço de avião",
+  "fonte": "O GLOBO",
+  "ts": 1796616206.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ventania derruba árvores, atinge veículos e provoca transtornos em SP; Defesa Civil emite alerta severo",
   "fonte": "G1",
-  "ts": 1796579252.0,
+  "ts": 1796635411.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +48,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mãe sobrevivente após ataque que matou o filho relembra: \"Era meu melhor amigo\"",
-  "fonte": "O POVO",
-  "ts": 1796589329.0,
+  "titulo": "Fuvest 2027 aplica provas do segundo dia da segunda fase nesta segunda-feira",
+  "fonte": "G1",
+  "ts": 1796612400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
-  "fonte": "Público",
-  "ts": 1796584365.0,
+  "titulo": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE",
+  "fonte": "CNN Brasil",
+  "ts": 1796582979.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quatro mortos em acidente de ônibus na BR-040 tinham entre 53 e 87 anos e eram de cidades da Zona da Mata e Vertentes",
+  "titulo": "Governador de Alagoas renuncia a um mês do fim do mandato",
+  "fonte": "Poder360",
+  "ts": 1796609352.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Malásia retoma buscas por voo desaparecido MH370",
   "fonte": "G1",
-  "ts": 1796568342.0,
+  "ts": 1796634529.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vai e vem da Esplanada: Lula 4 tem dois ministérios anunciados, oito definidos e 22 em negociação; veja todos os cotados",
+  "fonte": "O GLOBO",
+  "ts": 1796612400.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Eleições suplementares: veja os prefeitos eleitos em sete cidades hoje",
-  "fonte": "UOL Notícias",
-  "ts": 1796607447.0,
+  "titulo": "Temporal chega antes do previsto e atinge Capital com chuva forte e ventania",
+  "fonte": "Campo Grande News",
+  "ts": 1796603700.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Trump reage à execução de Nidal Hasan por fuzilamento nos EUA",
   "fonte": "Gazeta do Povo",
   "ts": 1796561760.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
-  "fonte": "Agência Brasil",
-  "ts": 1796514840.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Papa: nenhuma razão justifica violência ou agressão contra a população civil",
-  "fonte": "Vatican News",
-  "ts": 1796558883.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Semana terá chuva frequente e por vezes intensa com transtornos",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1796596329.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "VÍDEO: drone russo atinge pessoas perto de árvore de Natal gigante na Ucrânia; ataque 'vil e brutal' deixou crianças feridas, diz Zelensky",
-  "fonte": "G1",
-  "ts": 1796553135.0,
   "secao": "Mundo"
  }
 ]
