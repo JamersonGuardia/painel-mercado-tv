@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Irã condiciona reabertura do Estreito de Ormuz a novas exigências dos EUA",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796644140.0
+  "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se EUA atenderem exigências",
+  "fonte": "O Liberal",
+  "ts": 1796645337.0
  },
  {
   "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
@@ -15,19 +15,9 @@
   "ts": 1796629075.0
  },
  {
-  "titulo": "Guarda Revolucionária do Irã relata fogo em cinco petroleiros em Ormuz",
-  "fonte": "O Cafezinho",
-  "ts": 1796592000.0
- },
- {
   "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796574899.0
- },
- {
-  "titulo": "Fim do bloqueio americano não basta para reabrir Ormuz, diz Teerã",
-  "fonte": "O Cafezinho",
-  "ts": 1796568000.0
  },
  {
   "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
@@ -50,9 +40,9 @@
   "ts": 1796552301.0
  },
  {
-  "titulo": "Cinco petroleiros pegam fogo no estreito de Ormuz",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796537460.0
+  "titulo": "Navio-petroleiro pega fogo após atingir mina no Estreito de Ormuz",
+  "fonte": "avozdocampo.com",
+  "ts": 1796552301.0
  },
  {
   "titulo": "Petroleiros são atingidos perto de Ormuz, e EUA investigam a queda de um caça F-16 na região",
@@ -65,6 +55,11 @@
   "ts": 1796523037.0
  },
  {
+  "titulo": "O Irã afirma que os EUA abateram por engano um caça F-16 perto do Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796522655.0
+ },
+ {
   "titulo": "Incêndios e explosões em 5 petroleiros no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796522415.0
@@ -73,5 +68,10 @@
   "titulo": "Estreito de Ormuz: caça dos EUA cai e Irã alega fogo amigo",
   "fonte": "40graus.com.br",
   "ts": 1796509324.0
+ },
+ {
+  "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
+  "fonte": "VEJA",
+  "ts": 1796508081.0
  }
 ]

@@ -50,11 +50,6 @@
   "ts": 1796617200.0
  },
  {
-  "titulo": "Os preços do petróleo bruto apresentaram pouca variação, uma vez que os riscos de conflito compensaram a recuperação da oferta.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796608127.0
- },
- {
   "titulo": "Além do diesel, caminhoneiros enfrentam aumento no preço do óleo do motor",
   "fonte": "Brasil do Trecho",
   "ts": 1796555940.0
@@ -123,5 +118,10 @@
   "titulo": "Hedge funds ampliam apostas altistas no petróleo Brent no ritmo mais rápido desde agosto",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1796420700.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pagará R$ 15,6 bilhões em dividendos: prazo para garantir proventos termina dia 7",
+  "fonte": "O Petróleo",
+  "ts": 1796416588.0
  }
 ]
