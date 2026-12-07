@@ -1,10 +1,5 @@
 [
  {
-  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
-  "fonte": "RTP",
-  "ts": 1796652260.0
- },
- {
   "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
   "fonte": "Brasil 247",
   "ts": 1796652214.0
@@ -67,7 +62,7 @@
  {
   "titulo": "Garantia de fábrica é mantida mesmo com troca de óleo fora da concessionária",
   "fonte": "Fato Paulista",
-  "ts": 1796635123.0
+  "ts": 1796635169.0
  },
  {
   "titulo": "Trocar óleo fora da concessionária cancela a garantia? Veja o que diz a lei",
@@ -93,6 +88,11 @@
   "titulo": "Além do diesel, caminhoneiros enfrentam aumento no preço do óleo do motor",
   "fonte": "Brasil do Trecho",
   "ts": 1796555940.0
+ },
+ {
+  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
+  "fonte": "RTP",
+  "ts": 1796543902.0
  },
  {
   "titulo": "Preços dos combustíveis hoje, 6 de dezembro: Os preços mundiais do petróleo caem, a gasolina E5 agora custa 17.840 VND/litro.",

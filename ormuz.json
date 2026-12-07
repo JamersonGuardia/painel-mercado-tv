@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Estreito de Ormuz: Irã propõe reabertura em dois dias",
+  "fonte": "ES Brasil",
+  "ts": 1796655378.0
+ },
+ {
   "titulo": "Caça F-16 dos EUA foi derrubado por fogo amigo perto de Ormuz, dizem militares",
   "fonte": "Valor Econômico",
   "ts": 1796649141.0
@@ -12,7 +17,7 @@
  {
   "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
   "fonte": "Tribuna do Sertão",
-  "ts": 1796633821.0
+  "ts": 1796633820.0
  },
  {
   "titulo": "Irã captura décimo drone dos EUA no Estreito de Ormuz",
@@ -68,10 +73,5 @@
   "titulo": "O Irã afirma que os EUA abateram por engano um caça F-16 perto do Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796522655.0
- },
- {
-  "titulo": "Incêndios e explosões em 5 petroleiros no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796522415.0
  }
 ]
