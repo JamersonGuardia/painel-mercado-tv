@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Governo anuncia nesta segunda nova etapa do pacote fiscal para equilibrar contas públicas",
-  "fonte": "G1",
-  "ts": 1796643553.0,
+  "titulo": "Lula se reúne com Trabuco e equipe econômica para discutir nova etapa do pacote fiscal",
+  "fonte": "O GLOBO",
+  "ts": 1796647548.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Defesa Civil de SP emite alerta para rajadas de vento na Grande SP",
-  "fonte": "CNN Brasil",
-  "ts": 1796645194.0,
+  "titulo": "Breu total: cidade da Grande SP tem 100% dos imóveis sem luz após temporal",
+  "fonte": "Estadão",
+  "ts": 1796648065.0,
   "secao": "Brasil"
  },
  {
@@ -48,6 +48,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Nikolas Ferreira ameaça expor atritos com Eduardo Bolsonaro",
+  "fonte": "Brasil 247",
+  "ts": 1796635397.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Governo dos EUA usou secretamente US$ 300 milhões de acordo judicial com o TikTok em projetos de Trump",
+  "fonte": "O GLOBO",
+  "ts": 1796605741.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Alcolumbre pauta projeto para punir discriminação de bancos contra políticos",
   "fonte": "Folha de S.Paulo",
   "ts": 1796593680.0,
@@ -66,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "China apresentará caças furtivos e soldados robôs em seu maior show aéreo",
-  "fonte": "CNN Brasil",
-  "ts": 1796547629.0,
+  "titulo": "Houthis assumem autoria do ataque que atingiu a Torre Faisaliah, em Riade",
+  "fonte": "Jovem Pan",
+  "ts": 1796580420.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin recebeu relatórios enganosos sobre a guerra, diz diretor da CIA",
+  "titulo": "China apresentará caças furtivos e soldados robôs em seu maior show aéreo",
   "fonte": "CNN Brasil",
-  "ts": 1796580002.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Governador de Alagoas renuncia a um mês do fim do mandato; sucessor chama decisão de 'absurdo'",
-  "fonte": "Valor Econômico",
-  "ts": 1796644739.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump reage à execução de Nidal Hasan por fuzilamento nos EUA",
-  "fonte": "Gazeta do Povo",
-  "ts": 1796561760.0,
+  "ts": 1796547629.0,
   "secao": "Mundo"
  }
 ]
