@@ -18,21 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump ameaça retirar apoio à Ucrânia caso governo dos EUA tenha paralisação",
+  "titulo": "Republicanos mudam postura e avaliam impor limites a Trump",
   "fonte": "CNN Brasil",
-  "ts": 1796673857.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
-  "fonte": "CNN Brasil",
-  "ts": 1796645151.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Mais de 100 estados assinam declaração para defender regras de guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1796673137.0,
+  "ts": 1796598439.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Alvo no coração, capuz preto: como foi a execução por fuzilamento nos EUA, testemunhada por repórter",
-  "fonte": "G1",
-  "ts": 1796655765.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Felipe Salto integrará equipe de Trabuco, diz fonte",
-  "fonte": "Valor Econômico",
-  "ts": 1796652790.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
-  "fonte": "G1",
-  "ts": 1796671820.0,
+  "titulo": "Multimilionário francês Vincent Bolloré leva tapa ao entrar em tribunal onde seria julgado por corrupção, vídeo",
+  "fonte": "O GLOBO",
+  "ts": 1796665316.0,
   "secao": "Mundo"
  },
  {
@@ -72,27 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fortaleza terá corredores verdes em quatro avenidas em 2027; veja quais",
-  "fonte": "O POVO",
-  "ts": 1796663220.0,
+  "titulo": "Grupo armado ataca ocupação feminista no Centro de SP; 9 ficaram feridas",
+  "fonte": "CNN Brasil",
+  "ts": 1796645151.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Multimilionário francês Vincent Bolloré leva tapa ao entrar em tribunal onde seria julgado por corrupção, vídeo",
-  "fonte": "O GLOBO",
-  "ts": 1796665316.0,
+  "titulo": "Extrema direita pode chegar ao poder em estado da Alemanha nesta terça (8)",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796676720.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ministro do Centrão não terá \"vida própria\", diz Teresa Leitão",
-  "fonte": "Poder360",
-  "ts": 1796640927.0,
+  "titulo": "Mulher no STF: 'Não acho que tenha de ser feito', diz Gilmar Mendes sobre indicação de Lula",
+  "fonte": "O GLOBO",
+  "ts": 1796668688.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Alvo no coração, capuz preto: como foi a execução por fuzilamento nos EUA, testemunhada por repórter",
+  "fonte": "G1",
+  "ts": 1796655765.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabuco diz que pacote fiscal fortalece arcabouço, mas não é ‘bala de prata’",
+  "fonte": "CartaCapital",
+  "ts": 1796678880.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE",
   "fonte": "CNN Brasil",
   "ts": 1796582979.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Defesas civis da Serra do Rio alertam para chuva, Sumidouro tem RJ-242 interditada e Inmet prevê temporais com ventos e granizo: veja a previsão",
+  "fonte": "G1",
+  "ts": 1796610243.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
+  "fonte": "G1",
+  "ts": 1796671820.0,
   "secao": "Mundo"
  }
 ]
