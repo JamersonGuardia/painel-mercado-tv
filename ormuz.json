@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "UKMTO relata incidente com navio-tanque no Estreito de OrmuZ",
+  "fonte": "O Liberal",
+  "ts": 1796663884.0
+ },
+ {
   "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
   "fonte": "VEJA",
   "ts": 1796662922.0
@@ -68,10 +73,5 @@
   "titulo": "Petroleiros são atingidos perto de Ormuz, e EUA investigam a queda de um caça F-16 na região",
   "fonte": "diariodenoticias.com.br",
   "ts": 1796536610.0
- },
- {
-  "titulo": "O Irã alega que cinco petroleiros pegaram fogo no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796523037.0
  }
 ]
