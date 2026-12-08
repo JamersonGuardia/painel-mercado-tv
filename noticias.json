@@ -55,11 +55,6 @@
   "ts": 1796716801.0
  },
  {
-  "titulo": "Petrobras coloca plataforma P-80 em Búzios para aumentar produção de petróleo",
-  "fonte": "boca.com.br",
-  "ts": 1796710871.0
- },
- {
   "titulo": "Petrobras informa que plataforma P-80 já está no campo de Búzios",
   "fonte": "CNN Brasil",
   "ts": 1796708390.0
@@ -123,5 +118,10 @@
   "titulo": "Petróleo recua com sinais de negociação EUA-Irã após alívio de sanções",
   "fonte": "BPMoney",
   "ts": 1796676847.0
+ },
+ {
+  "titulo": "Petróleo cai quase 2% com sinais de negociações entre EUA-Irã",
+  "fonte": "Money Times",
+  "ts": 1796675880.0
  }
 ]
