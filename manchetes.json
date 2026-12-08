@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "AfD elege premiê em estado alemão, e extrema direita volta ao poder no país pela 1ª vez desde o nazismo",
+  "titulo": "O que é o 'cordão sanitário' que a extrema direita na Alemanha conseguiu romper",
   "fonte": "G1",
-  "ts": 1796729876.0,
+  "ts": 1796737030.0,
   "secao": "Mundo"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Região de Campinas soma desalojados, casas alagadas e pontes danificadas após temporais",
+  "titulo": "PM fecha vias em frente ao Itamaraty, em Brasília, após suposta ameaça",
   "fonte": "G1",
-  "ts": 1796727518.0,
+  "ts": 1796739362.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PM fecha vias em frente ao Itamaraty, em Brasília, após suposta ameaça",
+  "titulo": "Polícia faz operação contra esquema de desbloqueio e revenda de celulares roubados no RJ; mais de 500 aparelhos foram apreendidos",
   "fonte": "G1",
-  "ts": 1796739362.0,
+  "ts": 1796722368.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido: menores de 16 não poderão acessar rede social a partir de maio",
-  "fonte": "UOL",
-  "ts": 1796691422.0,
+  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1796696308.0,
   "secao": "Mundo"
  },
  {
@@ -60,15 +60,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia faz operação contra esquema de desbloqueio e revenda de celulares roubados no RJ; mais de 500 aparelhos foram apreendidos",
-  "fonte": "G1",
-  "ts": 1796722368.0,
+  "titulo": "Rio Capivari sobe 4,48 metros, alaga bairros e deixa 500 desalojados",
+  "fonte": "CNN Brasil",
+  "ts": 1796679671.0,
   "secao": "Brasil"
  },
  {
   "titulo": "A assassina que fugiu da prisão na Bélgica após trocar de roupa com a filha adolescente",
   "fonte": "BBC",
   "ts": 1796725334.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rossano Maranhão deve ser o novo presidente do Banco do Brasil, diz fonte",
+  "fonte": "Valor Econômico",
+  "ts": 1796734738.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Delcy diz que captura de Nicolás Maduro foi \"importante\" para a Venezuela",
+  "fonte": "Metrópoles",
+  "ts": 1796673540.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "Trump exige punição severa para adolescente de 12 anos acusado de matar chef chinês em NY",
   "fonte": "G1",
   "ts": 1796730161.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Empresas correm contra o tempo para tentar baixar alíquota de novo imposto da reforma tributária",
-  "fonte": "Estadão",
-  "ts": 1796731800.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Bilionário leva tapa na cara na entrada de tribunal na França e ouve: 'Você é ladrão'",
-  "fonte": "G1",
-  "ts": 1796667963.0,
   "secao": "Mundo"
  }
 ]

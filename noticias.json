@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Caminhão com motorização Euro 6 pede óleo adequado para não te deixar na mão",
+  "fonte": "Estradas",
+  "ts": 1796744183.0
+ },
+ {
   "titulo": "Caminhões mais limpos exigem escolha cuidadosa do óleo do motor",
   "fonte": "bra1.com.br",
   "ts": 1796734260.0
@@ -18,6 +23,11 @@
   "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
   "fonte": "CNN Brasil",
   "ts": 1796731259.0
+ },
+ {
+  "titulo": "Emissão de Licença Ambiental – ME Comércio de Combustíveis e Lubrificantes LTDA",
+  "fonte": "Prefeitura de Serra Talhada -",
+  "ts": 1796729582.0
  },
  {
   "titulo": "Mercados nesta terça, minério, petróleo, notícia do BB, Direcional, Mills, Vibra, Aura e JCP da Isa Energia",
@@ -105,23 +115,13 @@
   "ts": 1796681657.0
  },
  {
+  "titulo": "Brent para entrega em fevereiro baixa e fecha abaixo dos 90 USD",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796680080.0
+ },
+ {
   "titulo": "Petróleo cai quase 2% com oferta global e revisão de sanções",
   "fonte": "SpaceMoney",
   "ts": 1796679780.0
- },
- {
-  "titulo": "Petróleo fecha com queda de quase 2% diante de perspectivas sobre a oferta",
-  "fonte": "UOL Economia",
-  "ts": 1796678929.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris de petróleo do campo de Búzios em leilão da PPSA",
-  "fonte": "TAGD Advogados",
-  "ts": 1796678499.0
- },
- {
-  "titulo": "Petrobras (PETR4) está preparada para uma nova escalada no Oriente Médio?",
-  "fonte": "Acionista.com.br",
-  "ts": 1796678478.0
  }
 ]
