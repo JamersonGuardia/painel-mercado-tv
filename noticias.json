@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Caminhões mais limpos exigem escolha cuidadosa do óleo do motor",
+  "fonte": "bra1.com.br",
+  "ts": 1796734260.0
+ },
+ {
   "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
   "fonte": "CNN Brasil",
   "ts": 1796731259.0
+ },
+ {
+  "titulo": "Mercados nesta terça, minério, petróleo, notícia do BB, Direcional, Mills, Vibra, Aura e JCP da Isa Energia",
+  "fonte": "Finance News",
+  "ts": 1796727219.0
  },
  {
   "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
@@ -15,14 +25,14 @@
   "ts": 1796722699.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796721626.0
+ },
+ {
   "titulo": "O preço do petróleo Brent permanece abaixo da resistência de $91,22, apesar do suporte dos compradores",
   "fonte": "Traders Union",
   "ts": 1796721581.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796720498.0
  },
  {
   "titulo": "Brasil coletou 627 milhões de litros de óleo em 2025",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo cai quase 2% com sinais de negociações entre EUA-Irã",
   "fonte": "Money Times",
   "ts": 1796675880.0
- },
- {
-  "titulo": "Petróleo cai com sinais de negociações EUA-Irã após alívio de algumas sanções",
-  "fonte": "InfoMoney",
-  "ts": 1796675584.0
- },
- {
-  "titulo": "Petrobras recebe plataforma P-80 com capacidade para 225 mil barris por dia",
-  "fonte": "ISTOÉ Independente",
-  "ts": 1796674017.0
  }
 ]
