@@ -24,21 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem ameaça explodir carro em frente ao Itamaraty, em Brasília",
-  "fonte": "CartaCapital",
-  "ts": 1796741220.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1796696308.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
-  "fonte": "G1",
-  "ts": 1796746974.0,
+  "titulo": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada",
+  "fonte": "Agência Brasil",
+  "ts": 1796741820.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após enchentes, Piracicaba mantém 35 famílias em abrigo; Nova Odessa tem 200 casas atingidas",
+  "titulo": "Bolívia expulsa ‘Pablo Escobar de Goiás’ após invasão armada a hospital para tentar resgatá-lo; vídeo",
   "fonte": "G1",
-  "ts": 1796731865.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA abandonam expressão “fogo amigo” após caça abatido por aliado no Irã",
-  "fonte": "CNN Brasil",
-  "ts": 1796721424.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "'Eles já chegaram atirando, sem nenhum diálogo', diz líder de movimento feminista atacado em SP",
-  "fonte": "O GLOBO",
-  "ts": 1796711401.0,
+  "ts": 1796742131.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +48,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-  "fonte": "Agência Brasil",
-  "ts": 1796679180.0,
+  "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
+  "fonte": "G1",
+  "ts": 1796746974.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "A assassina que fugiu da prisão na Bélgica após trocar de roupa com a filha adolescente",
+  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
   "fonte": "BBC",
-  "ts": 1796725334.0,
+  "ts": 1796696308.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Bicheiro Vinicius Drumond é executado no Rio de Janeiro",
+  "fonte": "CNN Brasil",
+  "ts": 1796744735.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA abandonam expressão “fogo amigo” após caça abatido por aliado no Irã",
+  "fonte": "CNN Brasil",
+  "ts": 1796721424.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "72% das mulheres brasileiras apoiam decisão do Governo Lula de proibir bets, mostra pesquisa",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1796669460.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
+  "fonte": "O GLOBO",
+  "ts": 1796703930.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
-  "fonte": "O GLOBO",
-  "ts": 1796703930.0,
+  "titulo": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza",
+  "fonte": "Vatican News",
+  "ts": 1796727942.0,
   "secao": "Mundo"
  }
 ]

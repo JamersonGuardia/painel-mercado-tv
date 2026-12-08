@@ -1,13 +1,13 @@
 [
  {
+  "titulo": "Choque do petróleo perde força, e banco mira Brent abaixo de US$ 90 em 2027",
+  "fonte": "www.tradenews.com.br",
+  "ts": 1796751862.0
+ },
+ {
   "titulo": "Caminhão com motorização Euro 6 pede óleo adequado para não te deixar na mão",
   "fonte": "Estradas",
   "ts": 1796744183.0
- },
- {
-  "titulo": "Petrobras tem aval da ANP para retomar produção da P-77 em Búzios",
-  "fonte": "Portal do Holanda",
-  "ts": 1796734860.0
  },
  {
   "titulo": "Caminhões mais limpos exigem escolha cuidadosa do óleo do motor",
@@ -25,9 +25,19 @@
   "ts": 1796732827.0
  },
  {
+  "titulo": "Petrobras tem aval da ANP para retomar produção da P-77 em Búzios",
+  "fonte": "Portal do Holanda",
+  "ts": 1796731260.0
+ },
+ {
   "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
   "fonte": "CNN Brasil",
   "ts": 1796731259.0
+ },
+ {
+  "titulo": "Emissão de Licença Ambiental – ME Comércio de Combustíveis e Lubrificantes LTDA",
+  "fonte": "Prefeitura de Serra Talhada -",
+  "ts": 1796729582.0
  },
  {
   "titulo": "Mercados nesta terça, minério, petróleo, notícia do BB, Direcional, Mills, Vibra, Aura e JCP da Isa Energia",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras e Prio garantem novos lotes de petróleo em leilão da PPSA",
   "fonte": "Plantão Brasil",
   "ts": 1796681657.0
- },
- {
-  "titulo": "Brent para entrega em fevereiro baixa e fecha abaixo dos 90 USD",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1796680080.0
- },
- {
-  "titulo": "Petróleo cai quase 2% com oferta global e revisão de sanções",
-  "fonte": "SpaceMoney",
-  "ts": 1796679780.0
  }
 ]

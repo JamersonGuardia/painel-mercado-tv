@@ -10,11 +10,6 @@
   "ts": 1796728244.0
  },
  {
-  "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
-  "fonte": "VEJA",
-  "ts": 1796695322.0
- },
- {
   "titulo": "Irã diz que quatro petroleiros bateram em minas e pegaram fogo no Estreito de Ormuz",
   "fonte": "Metrovale Notícias",
   "ts": 1796684754.0
@@ -73,5 +68,10 @@
   "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
   "fonte": "Rede Novo Tempo de Comunicação",
   "ts": 1796647721.0
+ },
+ {
+  "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se EUA atenderem exigências",
+  "fonte": "O Liberal",
+  "ts": 1796645337.0
  }
 ]
