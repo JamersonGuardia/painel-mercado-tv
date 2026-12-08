@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Trabuco diz que pacote fiscal fortalece arcabouço, mas não é ‘bala de prata’",
+  "fonte": "CartaCapital",
+  "ts": 1796678880.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Extrema direita pode chegar ao poder em estado da Alemanha nesta terça (8)",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796676720.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Cleitinho quer criar secretaria anticorrupção em MG e convida irmão",
   "fonte": "Poder360",
   "ts": 1796656583.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'A Rússia odeia vocês': Zelensky alerta governo do Reino Unido sobre possíveis ataques russos",
-  "fonte": "G1",
-  "ts": 1796643563.0,
+  "titulo": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE",
+  "fonte": "CNN Brasil",
+  "ts": 1796582979.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Extrema direita pode chegar ao poder em estado da Alemanha nesta terça (8)",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796676720.0,
+  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
+  "fonte": "G1",
+  "ts": 1796671820.0,
   "secao": "Mundo"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabuco diz que pacote fiscal fortalece arcabouço, mas não é ‘bala de prata’",
-  "fonte": "CartaCapital",
-  "ts": 1796678880.0,
+  "titulo": "STF forma maioria pela Dosimetria que beneficia Bolsonaro",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796567280.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Le Pen defende aliança entre França, Itália e Espanha para reforma na UE",
-  "fonte": "CNN Brasil",
-  "ts": 1796582979.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Defesas civis da Serra do Rio alertam para chuva, Sumidouro tem RJ-242 interditada e Inmet prevê temporais com ventos e granizo: veja a previsão",
-  "fonte": "G1",
-  "ts": 1796610243.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
-  "fonte": "G1",
-  "ts": 1796671820.0,
+  "titulo": "Papa: nenhuma razão justifica violência ou agressão contra a população civil",
+  "fonte": "Vatican News",
+  "ts": 1796558883.0,
   "secao": "Mundo"
  }
 ]
