@@ -1,13 +1,13 @@
 [
  {
+  "titulo": "Cotação do Brent para entrega em fevereiro baixa 0,38% e fecha abaixo dos 90 USD",
+  "fonte": "Now Canal",
+  "ts": 1796684880.0
+ },
+ {
   "titulo": "Petrobras e Prio garantem novos lotes de petróleo em leilão da PPSA",
   "fonte": "Plantão Brasil",
   "ts": 1796680769.0
- },
- {
-  "titulo": "Brent para entrega em fevereiro baixa e fecha abaixo dos 90 USD",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1796680080.0
  },
  {
   "titulo": "Petróleo cai quase 2% com oferta global e revisão de sanções",
@@ -75,6 +75,11 @@
   "ts": 1796668200.0
  },
  {
+  "titulo": "Plataforma gigante da Petrobras chega ao pré-sal e poderá produzir 225 mil barris por dia",
+  "fonte": "ClicRDC",
+  "ts": 1796667273.0
+ },
+ {
   "titulo": "XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal",
   "fonte": "Estadão",
   "ts": 1796666936.0
@@ -87,7 +92,7 @@
  {
   "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris em leilão spot da PPSA",
   "fonte": "Agência iNFRA",
-  "ts": 1796666400.0
+  "ts": 1796666484.0
  },
  {
   "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão, diz PPSA",
@@ -118,10 +123,5 @@
   "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
   "fonte": "RTP",
   "ts": 1796652260.0
- },
- {
-  "titulo": "Petrobras recebe plataforma P-80 para ampliar produção de petróleo no pré-sal",
-  "fonte": "Brasil 247",
-  "ts": 1796652214.0
  }
 ]
