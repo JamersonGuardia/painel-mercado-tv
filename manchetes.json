@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Ajuste fiscal defendido pela Faria Lima prevê revisão de aumento dos benefícios e mudanças de pisos",
-  "fonte": "BBC",
-  "ts": 1796720534.0,
+  "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
+  "fonte": "G1",
+  "ts": 1796706000.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PM fecha vias em frente ao Itamaraty, em Brasília, após suposta ameaça",
-  "fonte": "G1",
-  "ts": 1796739362.0,
+  "titulo": "“Pablo Escobar de Goiás”: vídeo mostra tentativa de resgate em hospital",
+  "fonte": "CNN Brasil",
+  "ts": 1796741414.0,
   "secao": "Brasil"
  },
  {
@@ -36,33 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia faz operação contra esquema de desbloqueio e revenda de celulares roubados no RJ; mais de 500 aparelhos foram apreendidos",
-  "fonte": "G1",
-  "ts": 1796722368.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1796696308.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Homens atacam ocupação de mulheres e deixam pelo menos 10 feridas em SP",
   "fonte": "Estadão",
   "ts": 1796672827.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA abandonam expressão “fogo amigo” após caça abatido por aliado no Irã",
-  "fonte": "CNN Brasil",
-  "ts": 1796721424.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rio Capivari sobe 4,48 metros, alaga bairros e deixa 500 desalojados",
-  "fonte": "CNN Brasil",
-  "ts": 1796679671.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rossano Maranhão deve ser o novo presidente do Banco do Brasil, diz fonte",
-  "fonte": "Valor Econômico",
-  "ts": 1796734738.0,
+  "titulo": "Homem ameaça explodir carro na frente do Itamaraty, na Esplanada",
+  "fonte": "Metrópoles",
+  "ts": 1796739000.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Delcy diz que captura de Nicolás Maduro foi \"importante\" para a Venezuela",
-  "fonte": "Metrópoles",
-  "ts": 1796673540.0,
+  "titulo": "EUA abandonam expressão “fogo amigo” após caça abatido por aliado no Irã",
+  "fonte": "CNN Brasil",
+  "ts": 1796721424.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ex-PM é preso em operação contra manipulação de resultados de jogos de futebol no RJ; atletas também são alvo de buscas",
+  "titulo": "Vinicius Drumond, herdeiro do bicheiro Luizinho Drumond, é assassinado no Rio",
   "fonte": "G1",
-  "ts": 1796728892.0,
+  "ts": 1796744343.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+  "fonte": "G1",
+  "ts": 1796698801.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Polícia Civil apreende 500 celulares em operação contra receptação no RJ",
+  "fonte": "UOL Notícias",
+  "ts": 1796727257.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Trump exige punição severa para adolescente de 12 anos acusado de matar chef chinês em NY",
   "fonte": "G1",
   "ts": 1796730161.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Estado de SP envia ajuda humanitária para cidades das regiões de Campinas e Piracicaba após enchentes",
+  "fonte": "G1",
+  "ts": 1796678799.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Multimilionário francês Vincent Bolloré leva tapa ao entrar em tribunal onde seria julgado por corrupção, vídeo",
+  "fonte": "O GLOBO",
+  "ts": 1796665316.0,
   "secao": "Mundo"
  }
 ]
