@@ -10,11 +10,6 @@
   "ts": 1796728244.0
  },
  {
-  "titulo": "Trump descarta negociação com Irã e amplia tensão em torno do Estreito de Ormuz",
-  "fonte": "Brasil 247",
-  "ts": 1796717076.0
- },
- {
   "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
   "fonte": "VEJA",
   "ts": 1796695322.0
@@ -60,11 +55,6 @@
   "ts": 1796668560.0
  },
  {
-  "titulo": "Incidente com navio-tanque no Estreito de Ormuz é reportado pela UKMTO",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796663040.0
- },
- {
   "titulo": "Crise em Ormuz atrasa expansão da produção de gás do Catar",
   "fonte": "UOL Notícias",
   "ts": 1796656591.0
@@ -73,5 +63,15 @@
   "titulo": "Irã propõe reabrir o Estreito de Ormuz em dois dias",
   "fonte": "ES Brasil",
   "ts": 1796655378.0
+ },
+ {
+  "titulo": "Caça F-16 dos EUA foi derrubado por fogo amigo perto de Ormuz, dizem militares",
+  "fonte": "Valor Econômico",
+  "ts": 1796649141.0
+ },
+ {
+  "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
+  "fonte": "Rede Novo Tempo de Comunicação",
+  "ts": 1796647721.0
  }
 ]

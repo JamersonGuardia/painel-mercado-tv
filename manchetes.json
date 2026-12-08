@@ -1,12 +1,12 @@
 [
  {
-  "titulo": "Ajuste fiscal defendido pela Faria Lima prevê revisão de aumento dos benefícios e mudanças de pisos",
-  "fonte": "BBC",
-  "ts": 1796720534.0,
+  "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+  "fonte": "G1",
+  "ts": 1796698800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Candidato da AfD é eleito premiê de estado alemão, e extrema direita volta ao poder pela 1ª vez desde o nazismo",
+  "titulo": "AfD elege premiê em estado alemão, e extrema direita volta ao poder no país pela 1ª vez desde o nazismo",
   "fonte": "G1",
   "ts": 1796729876.0,
   "secao": "Mundo"
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "O que é o Movimento Olga Benário, grupo feminista alvo de ataques em ocupação de antiga biblioteca no Centro de SP",
-  "fonte": "G1",
-  "ts": 1796679316.0,
+  "titulo": "Rio Capivari sobe 4,48 metros, alaga bairros e deixa 500 desalojados",
+  "fonte": "CNN Brasil",
+  "ts": 1796679671.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio Capivari sobe 4,48 metros, alaga bairros e deixa 500 desalojados",
-  "fonte": "CNN Brasil",
-  "ts": 1796679671.0,
+  "titulo": "O que é o Movimento Olga Benário, grupo feminista alvo de ataques em ocupação de antiga biblioteca no Centro de SP",
+  "fonte": "G1",
+  "ts": 1796679316.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Bélgica busca mulher que fugiu da prisão após trocar de roupa com a filha adolescente",
-  "fonte": "G1",
-  "ts": 1796671304.0,
+  "titulo": "A assassina que fugiu da prisão na Bélgica após trocar de roupa com a filha adolescente",
+  "fonte": "BBC",
+  "ts": 1796724871.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Esquema de manipulação de resultados de jogos de futebol envolvendo milicianos é alvo de operação",
-  "fonte": "O GLOBO",
-  "ts": 1796724125.0,
+  "titulo": "Só no Brasil o Judiciário condena e o Congresso 'corrige' as penas, diz Lenio Streck sobre a Lei da Dosimetria",
+  "fonte": "CartaCapital",
+  "ts": 1796683200.0,
   "secao": "Brasil"
  },
  {
@@ -66,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Bilionário leva tapa na cara na entrada de tribunal na França e ouve: 'Você é ladrão'",
-  "fonte": "G1",
-  "ts": 1796667963.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Só no Brasil o Judiciário condena e o Congresso 'corrige' as penas, diz Lenio Streck sobre a Lei da Dosimetria",
-  "fonte": "CartaCapital",
-  "ts": 1796683200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Buraco na camada de ozônio fecha abruptamente na Antártida após atingir terceira maior área já registrada por rede europeia de monitoramento",
-  "fonte": "CNN Brasil",
-  "ts": 1796732456.0,
+  "titulo": "Adolescente de 13 anos é acusado de assassinato de chinês no metrô de Nova York",
+  "fonte": "O GLOBO",
+  "ts": 1796697248.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Adolescente de 13 anos é acusado de assassinato de chinês no metrô de Nova York",
-  "fonte": "O GLOBO",
-  "ts": 1796697248.0,
+  "titulo": "Bilionário leva tapa na cara na entrada de tribunal na França e ouve: 'Você é ladrão'",
+  "fonte": "G1",
+  "ts": 1796667963.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Gilmar diverge e vota para analisar pedido de 2º turno no RJ",
+  "fonte": "Poder360",
+  "ts": 1796680688.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Buraco na camada de ozônio fecha abruptamente na Antártida após atingir terceira maior área já registrada por rede europeia de monitoramento",
+  "fonte": "CNN Brasil",
+  "ts": 1796732456.0,
   "secao": "Mundo"
  }
 ]
