@@ -1,13 +1,18 @@
 [
  {
-  "titulo": "Gás europeu dispara após minas no Estreito de Ormuz e ataque a navio GNL",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1796731140.0
+  "titulo": "Irã diz que quatro petroleiros pegaram fogo ao atingir minas em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1796746800.0
  },
  {
   "titulo": "Preço do petróleo sobe após quatro quedas com tensão em Ormuz e demanda da China",
   "fonte": "ADVFN",
   "ts": 1796728244.0
+ },
+ {
+  "titulo": "Trump descarta negociação com Irã e amplia tensão em torno do Estreito de Ormuz",
+  "fonte": "Brasil 247",
+  "ts": 1796717076.0
  },
  {
   "titulo": "Irã diz que quatro petroleiros bateram em minas e pegaram fogo no Estreito de Ormuz",
@@ -50,6 +55,11 @@
   "ts": 1796668560.0
  },
  {
+  "titulo": "Incidente com navio-tanque no Estreito de Ormuz é reportado pela UKMTO",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1796663040.0
+ },
+ {
   "titulo": "Crise em Ormuz atrasa expansão da produção de gás do Catar",
   "fonte": "UOL Notícias",
   "ts": 1796656591.0
@@ -63,15 +73,5 @@
   "titulo": "Caça F-16 dos EUA foi derrubado por fogo amigo perto de Ormuz, dizem militares",
   "fonte": "Valor Econômico",
   "ts": 1796649141.0
- },
- {
-  "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
-  "fonte": "Rede Novo Tempo de Comunicação",
-  "ts": 1796647721.0
- },
- {
-  "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se EUA atenderem exigências",
-  "fonte": "O Liberal",
-  "ts": 1796645337.0
  }
 ]
