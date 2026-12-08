@@ -110,6 +110,11 @@
   "ts": 1796681657.0
  },
  {
+  "titulo": "Brent para entrega em fevereiro baixa e fecha abaixo dos 90 USD",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796680080.0
+ },
+ {
   "titulo": "Petróleo cai quase 2% com oferta global e revisão de sanções",
   "fonte": "SpaceMoney",
   "ts": 1796679780.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha com queda de quase 2% diante de perspectivas sobre a oferta",
   "fonte": "UOL Economia",
   "ts": 1796678929.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris de petróleo do campo de Búzios em leilão da PPSA",
-  "fonte": "TAGD Advogados",
-  "ts": 1796678499.0
  }
 ]
