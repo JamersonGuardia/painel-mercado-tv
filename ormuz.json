@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Preço do petróleo sobe após quatro quedas com tensão em Ormuz e demanda da China",
+  "fonte": "ADVFN",
+  "ts": 1796728244.0
+ },
+ {
   "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
   "fonte": "VEJA",
-  "ts": 1796689922.0
+  "ts": 1796695322.0
  },
  {
   "titulo": "Irã anuncia que mais três petroleiros foram atingidos por minas no Estreito de Ormuz",
@@ -26,7 +31,12 @@
  },
  {
   "titulo": "Irã diz que 4 petroleiros atingiram minas e pegaram fogo no Estreito de Ormuz",
-  "fonte": "UOL Notícias",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1796668597.0
+ },
+ {
+  "titulo": "Irã diz que quatro petroleiros pegaram fogo após atingirem minas em Hormuz",
+  "fonte": "BOL",
   "ts": 1796668597.0
  },
  {
@@ -63,15 +73,5 @@
   "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
   "fonte": "Tribuna do Sertão",
   "ts": 1796633820.0
- },
- {
-  "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
-  "fonte": "Jornal Correio do Brasil",
-  "ts": 1796574899.0
- },
- {
-  "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
-  "fonte": "Patria Latina",
-  "ts": 1796563185.0
  }
 ]

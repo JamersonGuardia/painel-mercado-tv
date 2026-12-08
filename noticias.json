@@ -1,8 +1,58 @@
 [
  {
+  "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
+  "fonte": "Brasil 247",
+  "ts": 1796726940.0
+ },
+ {
+  "titulo": "Os preços do petróleo caíram pela quarta sessão consecutiva.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796722699.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796720498.0
+ },
+ {
+  "titulo": "Brasil coletou 627 milhões de litros de óleo em 2025",
+  "fonte": "iG Economia",
+  "ts": 1796720400.0
+ },
+ {
+  "titulo": "Produção de petróleo da Arábia Saudita cai e oferta da OPEP diminui em novembro",
+  "fonte": "IDNFinancials",
+  "ts": 1796720400.0
+ },
+ {
+  "titulo": "Petróleo: Brent cai para 89,52 dólares, mas mantém folga face ao OGE",
+  "fonte": "Novo Jornal",
+  "ts": 1796718976.0
+ },
+ {
+  "titulo": "Petrobras informa que plataforma P-80 já está no campo de Búzios",
+  "fonte": "CNN Brasil",
+  "ts": 1796708390.0
+ },
+ {
+  "titulo": "Preço do petróleo estabiliza após queda de 6%, exportações do Golfo mantêm-se fortes",
+  "fonte": "IDNFinancials",
+  "ts": 1796700600.0
+ },
+ {
+  "titulo": "Os preços do petróleo caíram quase 2% em meio a sinais contraditórios sobre a oferta.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796695998.0
+ },
+ {
   "titulo": "Os preços do petróleo caíram quase 2%, apesar das perspectivas mistas de oferta.",
   "fonte": "Vietnam.vn",
   "ts": 1796693714.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
+  "fonte": "Acionista.com.br",
+  "ts": 1796692457.0
  },
  {
   "titulo": "Petrobras muda venda de gás natural e oferece contratos de até 12 anos para novas fábricas no Brasil",
@@ -17,7 +67,7 @@
  {
   "titulo": "Petrobras e Prio garantem novos lotes de petróleo em leilão da PPSA",
   "fonte": "Plantão Brasil",
-  "ts": 1796680769.0
+  "ts": 1796681657.0
  },
  {
   "titulo": "Petróleo cai quase 2% com oferta global e revisão de sanções",
@@ -38,11 +88,6 @@
   "titulo": "Petrobras (PETR4) está preparada para uma nova escalada no Oriente Médio?",
   "fonte": "Acionista.com.br",
   "ts": 1796678478.0
- },
- {
-  "titulo": "Petróleo recua com sinal de diálogo entre EUA e Irã",
-  "fonte": "SpaceMoney",
-  "ts": 1796678400.0
  },
  {
   "titulo": "Petróleo recua com sinais de negociação EUA-Irã após alívio de sanções",
@@ -75,53 +120,8 @@
   "ts": 1796671298.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796670404.0
- },
- {
   "titulo": "Nova plataforma da petrobras chega ao pré-sal e deve ampliar produção de petróleo em búzios",
   "fonte": "Portal NN1",
   "ts": 1796668200.0
- },
- {
-  "titulo": "Plataforma gigante da Petrobras chega ao pré-sal e poderá produzir 225 mil barris por dia",
-  "fonte": "ClicRDC",
-  "ts": 1796667273.0
- },
- {
-  "titulo": "XP corta preço-alvo da Petrobras, mas vê três razões para continuar apostando na estatal",
-  "fonte": "Estadão",
-  "ts": 1796666936.0
- },
- {
-  "titulo": "Petrobras instala plataforma P-80 no maior campo de petróleo do Brasil",
-  "fonte": "Tribuna do Paraná",
-  "ts": 1796666820.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris em leilão spot da PPSA",
-  "fonte": "Agência iNFRA",
-  "ts": 1796666484.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão, diz PPSA",
-  "fonte": "InfoMoney",
-  "ts": 1796665858.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA",
-  "fonte": "UOL Economia",
-  "ts": 1796664197.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA Por Reuters",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1796664180.0
- },
- {
-  "titulo": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
-  "fonte": "Agência Brasil",
-  "ts": 1796663880.0
  }
 ]
