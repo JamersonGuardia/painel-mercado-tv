@@ -1,26 +1,26 @@
 [
  {
-  "titulo": "Governo apresenta pacote de R$ 100 bilhões para limitar gastos, cortar emendas e aumentar impostos em 2027; entenda",
+  "titulo": "Pacote de ajuste fiscal de Lula: produtores rurais ricos, bancos e Big Techs vão pagar mais impostos; entenda as medidas",
+  "fonte": "BBC",
+  "ts": 1796691313.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal",
   "fonte": "G1",
-  "ts": 1796667845.0,
+  "ts": 1796688366.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "'Textão enigmático', 'unfollow' e cobranças nas redes: entenda a briga entre Nikolas Ferreira e os filhos de Bolsonaro",
+  "fonte": "O GLOBO",
+  "ts": 1796654169.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Israelenses expressam incertezas sobre governo proposto por Eisenkot",
   "fonte": "CNN Brasil",
   "ts": 1796669147.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Nikolas Ferreira e irmãos Bolsonaro travam nova briga na direita; entenda",
-  "fonte": "Estadão",
-  "ts": 1796658240.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Republicanos mudam postura e avaliam impor limites a Trump",
-  "fonte": "CNN Brasil",
-  "ts": 1796598439.0,
   "secao": "Mundo"
  },
  {
@@ -42,45 +42,21 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+  "fonte": "G1",
+  "ts": 1796674696.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Daniela Lima: Projeto que blinda políticos de bloqueio de contas beneficia até traficante",
+  "fonte": "UOL Notícias",
+  "ts": 1796649470.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Multimilionário francês Vincent Bolloré leva tapa ao entrar em tribunal onde seria julgado por corrupção, vídeo",
   "fonte": "O GLOBO",
   "ts": 1796665316.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabuco diz que pacote fiscal fortalece arcabouço, mas não é ‘bala de prata’",
-  "fonte": "CartaCapital",
-  "ts": 1796678880.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "VÍDEO: Homem é preso após dar soco em menina de 1 ano em shopping de Nova York",
-  "fonte": "G1",
-  "ts": 1796685837.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado vota projeto que pune bancos por discriminação contra políticos",
-  "fonte": "InfoMoney",
-  "ts": 1796666177.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
-  "fonte": "Público",
-  "ts": 1796584365.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho quer criar secretaria anticorrupção em MG e convida irmão",
-  "fonte": "Poder360",
-  "ts": 1796656583.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
-  "fonte": "G1",
-  "ts": 1796671820.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Governo dos EUA usou secretamente US$ 300 milhões de acordo judicial com o TikTok em projetos de Trump",
-  "fonte": "O GLOBO",
-  "ts": 1796605741.0,
+  "titulo": "Adolescente de 17 anos é acusado de homicídio em caso de espancamento de chef chinês e pode pegar prisão perpétua",
+  "fonte": "G1",
+  "ts": 1796671820.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabuco diz que pacote fiscal fortalece arcabouço, mas não é ‘bala de prata’",
+  "fonte": "CartaCapital",
+  "ts": 1796678880.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
+  "fonte": "Público",
+  "ts": 1796584365.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Saiba como devem ficar as penas do 8 de Janeiro após Lei da Dosimetria",
+  "fonte": "Poder360",
+  "ts": 1796634275.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: Homem é preso após dar soco em menina de 1 ano em shopping de Nova York",
+  "fonte": "G1",
+  "ts": 1796685837.0,
   "secao": "Mundo"
  }
 ]

@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Os preços do petróleo caíram quase 2%, apesar das perspectivas mistas de oferta.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796693714.0
+ },
+ {
+  "titulo": "Petrobras muda venda de gás natural e oferece contratos de até 12 anos para novas fábricas no Brasil",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796691600.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 0,38% e fecha abaixo dos 90 USD",
   "fonte": "Now Canal",
   "ts": 1796684880.0
@@ -71,7 +81,7 @@
  },
  {
   "titulo": "Nova plataforma da petrobras chega ao pré-sal e deve ampliar produção de petróleo em búzios",
-  "fonte": "nn1.com.br",
+  "fonte": "Portal NN1",
   "ts": 1796668200.0
  },
  {
@@ -113,15 +123,5 @@
   "titulo": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção",
   "fonte": "Agência Brasil",
   "ts": 1796663880.0
- },
- {
-  "titulo": "Preço do petróleo Brent cai quase 4% com pressão vendedora persistente e indicadores técnicos fracos",
-  "fonte": "Traders Union",
-  "ts": 1796662011.0
- },
- {
-  "titulo": "Produção total da Petrobras aumentou 3,6 por cento em 2006",
-  "fonte": "RTP",
-  "ts": 1796652260.0
  }
 ]

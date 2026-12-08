@@ -2,7 +2,7 @@
  {
   "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
   "fonte": "VEJA",
-  "ts": 1796684522.0
+  "ts": 1796689922.0
  },
  {
   "titulo": "Irã anuncia que mais três petroleiros foram atingidos por minas no Estreito de Ormuz",
@@ -35,11 +35,6 @@
   "ts": 1796668560.0
  },
  {
-  "titulo": "Incidente com navio-tanque no Estreito de Ormuz é reportado pela UKMTO",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796663040.0
- },
- {
   "titulo": "Crise em Ormuz atrasa expansão da produção de gás do Catar",
   "fonte": "UOL Notícias",
   "ts": 1796656591.0
@@ -55,14 +50,14 @@
   "ts": 1796649141.0
  },
  {
+  "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
+  "fonte": "Rede Novo Tempo de Comunicação",
+  "ts": 1796647721.0
+ },
+ {
   "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se EUA atenderem exigências",
   "fonte": "O Liberal",
   "ts": 1796645337.0
- },
- {
-  "titulo": "Irã condiciona reabertura do Estreito de Ormuz a novas exigências dos EUA",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796644140.0
  },
  {
   "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
@@ -70,8 +65,13 @@
   "ts": 1796633820.0
  },
  {
-  "titulo": "Irã captura décimo drone dos EUA no Estreito de Ormuz",
-  "fonte": "Brasil 247",
-  "ts": 1796629075.0
+  "titulo": "Mina explode no Estreito de Ormuz e petroleiro atingido pega fogo",
+  "fonte": "Jornal Correio do Brasil",
+  "ts": 1796574899.0
+ },
+ {
+  "titulo": "Cinco petroleiros pegam fogo durante passagem não autorizada pelo estreito de Ormuz",
+  "fonte": "Patria Latina",
+  "ts": 1796563185.0
  }
 ]
