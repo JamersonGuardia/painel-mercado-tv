@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras planeja perfurar novo poço na Foz do Amazonas no primeiro trimestre de 2027",
+  "fonte": "AM POST",
+  "ts": 1796757337.0
+ },
+ {
   "titulo": "Petrobras (PETR4) prepara novo poço na Foz do Amazonas e pode ampliar descoberta de petróleo em 2027",
   "fonte": "Guia do Investidor",
   "ts": 1796753165.0
@@ -43,6 +48,11 @@
   "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
   "fonte": "CNN Brasil",
   "ts": 1796731259.0
+ },
+ {
+  "titulo": "Emissão de Licença Ambiental – ME Comércio de Combustíveis e Lubrificantes LTDA",
+  "fonte": "Prefeitura de Serra Talhada -",
+  "ts": 1796729582.0
  },
  {
   "titulo": "Mercados nesta terça, minério, petróleo, notícia do BB, Direcional, Mills, Vibra, Aura e JCP da Isa Energia",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
   "fonte": "Acionista.com.br",
   "ts": 1796692457.0
- },
- {
-  "titulo": "Petrobras muda venda de gás natural e oferece contratos de até 12 anos para novas fábricas no Brasil",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796691600.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em fevereiro baixa 0,38% e fecha abaixo dos 90 USD",
-  "fonte": "Now Canal",
-  "ts": 1796684880.0
  }
 ]

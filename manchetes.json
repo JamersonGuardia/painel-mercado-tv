@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Câmara questiona corte de emendas e cobra Judiciário no pacote fiscal",
-  "fonte": "Poder360",
-  "ts": 1796743844.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Nossa democracia é forte e não acabou', diz premiê alemão após vitória da extrema direita em estado da Alemanha",
-  "fonte": "G1",
-  "ts": 1796735395.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Entenda a briga na direita que envolve Eduardo Bolsonaro, Nikolas e Valdemar",
   "fonte": "G1",
   "ts": 1796752240.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O que é o 'cordão sanitário' que a extrema direita na Alemanha conseguiu romper",
+  "fonte": "G1",
+  "ts": 1796737030.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Hugo escolhe Mauro Benevides e Cláudio Cajado para relatar ajuste na Câmara",
+  "fonte": "CNN Brasil",
+  "ts": 1796755194.0,
   "secao": "Brasil"
  },
  {
@@ -36,33 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem é preso após ameaçar explodir carro em frente ao Itamaraty",
-  "fonte": "Poder360",
-  "ts": 1796751037.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1796696308.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
   "fonte": "G1",
   "ts": 1796746974.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
-  "fonte": "O GLOBO",
-  "ts": 1796703930.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após enchentes, Piracicaba mantém 35 famílias em abrigo; Nova Odessa tem 200 casas atingidas",
-  "fonte": "G1",
-  "ts": 1796731865.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +48,51 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Homem é preso após ameaçar explodir carro em frente ao Itamaraty",
+  "fonte": "Poder360",
+  "ts": 1796750855.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1796696308.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quanto tempo leva para se fazer Justiça no Brasil?",
+  "fonte": "Migalhas",
+  "ts": 1796722208.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
+  "fonte": "O GLOBO",
+  "ts": 1796703930.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
   "fonte": "Agência Brasil",
   "ts": 1796679180.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Aeronave do governo dos EUA viaja à Rússia pela segunda vez em três dias",
-  "fonte": "CNN Brasil",
-  "ts": 1796734036.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Elmano diz que conversou com \"praticamente todos\" os partidos e deve ter deputados no secretariado",
-  "fonte": "O POVO",
-  "ts": 1796742280.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
   "fonte": "G1",
   "ts": 1796674696.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Elmano deve anunciar novo secretariado até 20 de dezembro e prevê convocação de deputados",
+  "fonte": "Diário do Nordeste",
+  "ts": 1796743200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Delcy diz que captura de Nicolás Maduro foi \"importante\" para a Venezuela",
+  "fonte": "Metrópoles",
+  "ts": 1796673540.0,
   "secao": "Mundo"
  }
 ]
