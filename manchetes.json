@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Ajuste fiscal defendido pela Faria Lima prevê revisão de aumento dos benefícios e mudanças de pisos",
-  "fonte": "BBC",
-  "ts": 1796720534.0,
+  "titulo": "Câmara questiona corte de emendas e cobra Judiciário no pacote fiscal",
+  "fonte": "Poder360",
+  "ts": 1796743844.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "“Pablo Escobar de Goiás”: vídeo mostra tentativa de resgate em hospital",
-  "fonte": "CNN Brasil",
-  "ts": 1796741414.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após derrota pontual, Netanyahu acusa Eisenkot de se aliar a ‘inimigos de Israel’",
-  "fonte": "Jovem Pan",
-  "ts": 1796637855.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PM fecha vias em frente ao Itamaraty, em Brasília, após suposta ameaça",
-  "fonte": "G1",
-  "ts": 1796739362.0,
+  "titulo": "Homem ameaça explodir carro em frente ao Itamaraty, em Brasília",
+  "fonte": "CartaCapital",
+  "ts": 1796741220.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Pacote fiscal chega ao Congresso na hora da xepa",
-  "fonte": "Valor Econômico",
-  "ts": 1796716801.0,
+  "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
+  "fonte": "G1",
+  "ts": 1796746974.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Isenção militar de ultraortodoxos vira moeda de troca na disputa pelo governo de Israel",
+  "fonte": "O GLOBO",
+  "ts": 1796698800.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Após enchentes, Piracicaba mantém 35 famílias em abrigo; Nova Odessa tem 200 casas atingidas",
+  "fonte": "G1",
+  "ts": 1796731865.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vinicius Drumond, herdeiro do bicheiro Luizinho Drumond, é assassinado no Rio",
-  "fonte": "G1",
-  "ts": 1796744343.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Como condenada por matar o ex-marido usou a visita da filha para fugir de prisão na Bélgica",
-  "fonte": "R7",
-  "ts": 1796730293.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "O que é o Movimento Olga Benário, grupo feminista alvo de ataques em ocupação de antiga biblioteca no Centro de SP",
-  "fonte": "G1",
-  "ts": 1796679316.0,
+  "titulo": "'Eles já chegaram atirando, sem nenhum diálogo', diz líder de movimento feminista atacado em SP",
+  "fonte": "O GLOBO",
+  "ts": 1796711401.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Tarciana Medeiros vai deixar a presidência do Banco do Brasil",
-  "fonte": "Metrópoles",
-  "ts": 1796736120.0,
+  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+  "fonte": "Agência Brasil",
+  "ts": 1796679180.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Delcy diz que captura de Nicolás Maduro foi \"importante\" para a Venezuela",
-  "fonte": "Metrópoles",
-  "ts": 1796673540.0,
+  "titulo": "A assassina que fugiu da prisão na Bélgica após trocar de roupa com a filha adolescente",
+  "fonte": "BBC",
+  "ts": 1796725334.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Elmano deve anunciar novo secretariado até 20 de dezembro e prevê convocação de deputados",
+  "fonte": "Diário do Nordeste",
+  "ts": 1796743200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
+  "fonte": "O GLOBO",
+  "ts": 1796703930.0,
   "secao": "Mundo"
  }
 ]
