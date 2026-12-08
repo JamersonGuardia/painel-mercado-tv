@@ -6,33 +6,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O que é o 'cordão sanitário' que a extrema direita na Alemanha conseguiu romper",
+  "titulo": "'Nossa democracia é forte e não acabou', diz premiê alemão após vitória da extrema direita em estado da Alemanha",
   "fonte": "G1",
-  "ts": 1796737030.0,
+  "ts": 1796735395.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Valdemar sai em defesa de Nikolas após críticas de filhos de Bolsonaro",
-  "fonte": "Poder360",
-  "ts": 1796724949.0,
+  "titulo": "Entenda a briga na direita que envolve Eduardo Bolsonaro, Nikolas e Valdemar",
+  "fonte": "G1",
+  "ts": 1796752240.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Shutdown: Por que o governo dos EUA pode enfrentar uma paralisação?",
+  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
   "fonte": "CNN Brasil",
-  "ts": 1796716830.0,
+  "ts": 1796750129.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "DF: homem ameaça explodir veículo, e polícia fecha vias na Esplanada",
-  "fonte": "Agência Brasil",
-  "ts": 1796741820.0,
+  "titulo": "Vinicius Drumond, herdeiro do bicheiro Luizinho, é assassinado dentro de shopping no Rio",
+  "fonte": "Estadão",
+  "ts": 1796746362.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump exige punição severa para adolescente de 12 anos acusado de matar chef chinês em NY",
+  "titulo": "Trump exige punição severa para adolescente de 13 anos acusado de matar chef chinês em NY",
   "fonte": "G1",
   "ts": 1796730161.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é preso após ameaçar explodir carro em frente ao Itamaraty",
+  "fonte": "Poder360",
+  "ts": 1796751037.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1796696308.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1796696308.0,
+  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
+  "fonte": "O GLOBO",
+  "ts": 1796703930.0,
   "secao": "Mundo"
  },
  {
@@ -60,39 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Bicheiro Vinicius Drumond é executado no Rio de Janeiro",
+  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+  "fonte": "Agência Brasil",
+  "ts": 1796679180.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Aeronave do governo dos EUA viaja à Rússia pela segunda vez em três dias",
   "fonte": "CNN Brasil",
-  "ts": 1796744735.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
-  "fonte": "O GLOBO",
-  "ts": 1796703930.0,
+  "ts": 1796734036.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "72% das mulheres brasileiras apoiam decisão do Governo Lula de proibir bets, mostra pesquisa",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1796669460.0,
+  "titulo": "Elmano diz que conversou com \"praticamente todos\" os partidos e deve ter deputados no secretariado",
+  "fonte": "O POVO",
+  "ts": 1796742280.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Dois anos após queda de Assad, sírios tentam reconstruir suas vidas entre escombros e promessas",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796716800.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Elmano deve anunciar novo secretariado até 20 de dezembro e prevê convocação de deputados",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796743200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza",
-  "fonte": "Vatican News",
-  "ts": 1796727942.0,
+  "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+  "fonte": "G1",
+  "ts": 1796674696.0,
   "secao": "Mundo"
  }
 ]
