@@ -12,15 +12,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Hugo escolhe Mauro Benevides e Cláudio Cajado para relatar ajuste na Câmara",
+  "titulo": "“Pablo Escobar de Goiás”: vídeo mostra tentativa de resgate em hospital",
   "fonte": "CNN Brasil",
-  "ts": 1796755194.0,
+  "ts": 1796741414.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
   "fonte": "CNN Brasil",
   "ts": 1796750129.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara questiona corte de emendas e cobra Judiciário no pacote fiscal",
+  "fonte": "Poder360",
+  "ts": 1796743844.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Aeronave do governo dos EUA viaja à Rússia pela segunda vez em três dias",
+  "fonte": "CNN Brasil",
+  "ts": 1796734036.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1796696308.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quanto tempo leva para se fazer Justiça no Brasil?",
-  "fonte": "Migalhas",
-  "ts": 1796722208.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
-  "fonte": "O GLOBO",
-  "ts": 1796703930.0,
+  "titulo": "Milei sugere, sem provas, que Lula financia campanha contra peso argentino",
+  "fonte": "Estado de Minas",
+  "ts": 1796734380.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
-  "fonte": "G1",
-  "ts": 1796674696.0,
+  "titulo": "Reino Unido começará a proibir redes sociais para menores de 16 anos em maio",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796736660.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano deve anunciar novo secretariado até 20 de dezembro e prevê convocação de deputados",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796743200.0,
+  "titulo": "Após enchentes, Piracicaba mantém 35 famílias em abrigo; Nova Odessa tem 200 casas atingidas",
+  "fonte": "G1",
+  "ts": 1796731865.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Delcy diz que captura de Nicolás Maduro foi \"importante\" para a Venezuela",
-  "fonte": "Metrópoles",
-  "ts": 1796673540.0,
+  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
+  "fonte": "O GLOBO",
+  "ts": 1796703930.0,
   "secao": "Mundo"
  }
 ]

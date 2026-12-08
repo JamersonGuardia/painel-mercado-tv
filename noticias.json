@@ -50,11 +50,6 @@
   "ts": 1796731259.0
  },
  {
-  "titulo": "Emissão de Licença Ambiental – ME Comércio de Combustíveis e Lubrificantes LTDA",
-  "fonte": "Prefeitura de Serra Talhada -",
-  "ts": 1796729582.0
- },
- {
   "titulo": "Mercados nesta terça, minério, petróleo, notícia do BB, Direcional, Mills, Vibra, Aura e JCP da Isa Energia",
   "fonte": "Finance News",
   "ts": 1796727219.0
@@ -123,5 +118,10 @@
   "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
   "fonte": "Acionista.com.br",
   "ts": 1796692457.0
+ },
+ {
+  "titulo": "Petrobras muda venda de gás natural e oferece contratos de até 12 anos para novas fábricas no Brasil",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796691600.0
  }
 ]
