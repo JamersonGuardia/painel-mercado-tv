@@ -30,33 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ascensão da ultradireita na Alemanha provoca 'revisão' do passado nazista",
-  "fonte": "G1",
-  "ts": 1796706000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Eduardo cobra saída de Nikolas do PL após críticas de Carlos",
-  "fonte": "Poder360",
-  "ts": 1796715837.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Adolescente de 13 anos é acusado de assassinato de chinês no metrô de Nova York",
   "fonte": "O GLOBO",
   "ts": 1796697248.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PM morto em confronto na Taquara tinha dois filhos e compartilhava rotina da profissão nas redes sociais",
-  "fonte": "Extra online",
-  "ts": 1796715001.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que o maior buraco na camada de ozônio se fechou abruptamente semanas depois de chegar a um dos seus maiores tamanhos em 50 anos",
-  "fonte": "O GLOBO",
-  "ts": 1796724657.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +42,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil e outros 132 países assinam declaração para defender regras de guerra",
+  "titulo": "Ascensão da ultradireita na Alemanha provoca 'revisão' do passado nazista",
   "fonte": "G1",
-  "ts": 1796680354.0,
+  "ts": 1796706000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Gilmar diverge e vota para analisar pedido de 2º turno no RJ",
-  "fonte": "Poder360",
-  "ts": 1796680688.0,
+  "titulo": "PM morto em confronto na Taquara tinha dois filhos e compartilhava rotina da profissão nas redes sociais",
+  "fonte": "Extra online",
+  "ts": 1796715001.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Dois anos após queda de Assad, sírios tentam reconstruir suas vidas entre escombros e promessas",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796716800.0,
+  "titulo": "Por que a Noruega terá cotas para homens nas universidades?",
+  "fonte": "iG Último Segundo",
+  "ts": 1796720400.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Milei diz que Lula “abraçou” os que puseram duas bombas na Argentina",
+  "titulo": "Em roubo cinematográfico, ladrões podem ter levado quase R$ 1 bilhão de banco na Alemanha",
+  "fonte": "G1",
+  "ts": 1796716801.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Comentário de Ana Campagnolo sobre \"direita não bolsonarista\" vira gatilho para rixa de Carlos Bolsonaro e Nikolas",
+  "fonte": "NSC Total",
+  "ts": 1796667613.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Bélgica busca mulher que fugiu da prisão após trocar de roupa com a filha adolescente",
+  "fonte": "G1",
+  "ts": 1796671304.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Gilmar diverge e vota para analisar pedido de 2º turno no RJ",
   "fonte": "Poder360",
-  "ts": 1796594223.0,
+  "ts": 1796680688.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Por que o maior buraco na camada de ozônio se fechou abruptamente semanas depois de chegar a um dos seus maiores tamanhos em 50 anos",
+  "fonte": "O GLOBO",
+  "ts": 1796724657.0,
   "secao": "Mundo"
  }
 ]

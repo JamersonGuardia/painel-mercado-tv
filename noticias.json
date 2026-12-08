@@ -10,6 +10,11 @@
   "ts": 1796722699.0
  },
  {
+  "titulo": "O preço do petróleo Brent permanece abaixo da resistência de $91,22, apesar do suporte dos compradores",
+  "fonte": "Traders Union",
+  "ts": 1796721581.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796720498.0
@@ -28,6 +33,11 @@
   "titulo": "Petróleo: Brent cai para 89,52 dólares, mas mantém folga face ao OGE",
   "fonte": "Novo Jornal",
   "ts": 1796718976.0
+ },
+ {
+  "titulo": "Petrobras volta à África por novas reservas",
+  "fonte": "Valor Econômico",
+  "ts": 1796716801.0
  },
  {
   "titulo": "Petrobras informa que plataforma P-80 já está no campo de Búzios",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras recebe plataforma P-80 no pré-sal e prevê início da produção em 2027",
   "fonte": "Rede 98",
   "ts": 1796673660.0
- },
- {
-  "titulo": "Petróleo Brent reduz ganhos enquanto traders acompanham as exportações do Oriente Médio e os estoques dos EUA",
-  "fonte": "Traders Union",
-  "ts": 1796671298.0
- },
- {
-  "titulo": "Nova plataforma da petrobras chega ao pré-sal e deve ampliar produção de petróleo em búzios",
-  "fonte": "Portal NN1",
-  "ts": 1796668200.0
  }
 ]
