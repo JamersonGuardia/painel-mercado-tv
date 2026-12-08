@@ -5,6 +5,16 @@
   "ts": 1796734260.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796733568.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) avalia ao menos mais um poço novo na Foz do Amazonas",
+  "fonte": "Investidor10",
+  "ts": 1796732827.0
+ },
+ {
   "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
   "fonte": "CNN Brasil",
   "ts": 1796731259.0
@@ -25,11 +35,6 @@
   "ts": 1796722699.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796721626.0
- },
- {
   "titulo": "O preço do petróleo Brent permanece abaixo da resistência de $91,22, apesar do suporte dos compradores",
   "fonte": "Traders Union",
   "ts": 1796721581.0
@@ -48,6 +53,11 @@
   "titulo": "Petróleo: Brent cai para 89,52 dólares, mas mantém folga face ao OGE",
   "fonte": "Novo Jornal",
   "ts": 1796718976.0
+ },
+ {
+  "titulo": "Brent: Riscos de escalada enfraquecem perspectiva de excesso de oferta em 2027 - Rabobank",
+  "fonte": "www.tmgm.com",
+  "ts": 1796717333.0
  },
  {
   "titulo": "Petrobras volta à África por novas reservas",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras (PETR4) está preparada para uma nova escalada no Oriente Médio?",
   "fonte": "Acionista.com.br",
   "ts": 1796678478.0
- },
- {
-  "titulo": "Petróleo recua com sinais de negociação EUA-Irã após alívio de sanções",
-  "fonte": "BPMoney",
-  "ts": 1796676847.0
- },
- {
-  "titulo": "Petróleo cai quase 2% com sinais de negociações entre EUA-Irã",
-  "fonte": "Money Times",
-  "ts": 1796675880.0
  }
 ]
