@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Gás europeu dispara após minas no Estreito de Ormuz e ataque a navio GNL",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1796731140.0
+ },
+ {
   "titulo": "Preço do petróleo sobe após quatro quedas com tensão em Ormuz e demanda da China",
   "fonte": "ADVFN",
   "ts": 1796728244.0
@@ -8,6 +13,11 @@
   "titulo": "Irã anuncia explosões em cinco petroleiros em meio à tensão em Ormuz",
   "fonte": "VEJA",
   "ts": 1796695322.0
+ },
+ {
+  "titulo": "Irã diz que quatro petroleiros bateram em minas e pegaram fogo no Estreito de Ormuz",
+  "fonte": "Metrovale Notícias",
+  "ts": 1796684754.0
  },
  {
   "titulo": "Irã anuncia que mais três petroleiros foram atingidos por minas no Estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Caça F-16 dos EUA é atingido por engano por outra aeronave americana no Estreito de Ormuz",
   "fonte": "Rede Novo Tempo de Comunicação",
   "ts": 1796647721.0
- },
- {
-  "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se EUA atenderem exigências",
-  "fonte": "O Liberal",
-  "ts": 1796645337.0
- },
- {
-  "titulo": "Irã intercepta drone americano no estreito de Ormuz, afirma IRGC",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1796633820.0
  }
 ]

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
+  "fonte": "CNN Brasil",
+  "ts": 1796731259.0
+ },
+ {
   "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
   "fonte": "Brasil 247",
   "ts": 1796726940.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras recebe plataforma P-80 com capacidade para 225 mil barris por dia",
   "fonte": "ISTOÉ Independente",
   "ts": 1796674017.0
- },
- {
-  "titulo": "Petrobras recebe plataforma P-80 no pré-sal e prevê início da produção em 2027",
-  "fonte": "Rede 98",
-  "ts": 1796673660.0
  }
 ]
