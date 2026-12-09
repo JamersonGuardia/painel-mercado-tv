@@ -14,43 +14,7 @@
  {
   "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
   "fonte": "Poder360",
-  "ts": 1796827725.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Supremo Tribunal da Espanha confirma absolvição de Daniel Alves em caso de estupro",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796821380.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Nikolas x irmãos Bolsonaro: por que a direita está dividida",
-  "fonte": "Gazeta do Povo",
-  "ts": 1796824080.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
-  "fonte": "CNN Brasil",
-  "ts": 1796817065.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
-  "fonte": "Agência Brasil",
-  "ts": 1796821380.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump não quer que a Ucrânia ganhe a guerra, diz Zelensky: \"Se nós ganharmos, a Rússia perderá\"",
-  "fonte": "CNN Portugal",
-  "ts": 1796815053.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Policial militar é executado após perseguição com mais de 50 tiros no Rio",
-  "fonte": "CNN Brasil",
-  "ts": 1796815621.0,
+  "ts": 1796828024.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +24,45 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Deputada Natalia Boulos diz que corrente ‘Revolução Solidária’ vai deixar o PSOL e se filiar ao PT em grupo",
+  "titulo": "Nikolas x irmãos Bolsonaro: por que a direita está dividida",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796824080.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking",
+  "fonte": "Agência Brasil",
+  "ts": 1796821620.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Fuga de tigre de zoológico mobiliza megaoperação no sul da Índia",
+  "fonte": "CNN Brasil",
+  "ts": 1796819305.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Boulos, Erika Hilton e aliados anunciam saída do Psol rumo ao PT",
+  "fonte": "Valor Econômico",
+  "ts": 1796834615.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Daniel Alves é absolvido da acusação de estupro pelo Supremo Tribunal da Espanha",
   "fonte": "G1",
-  "ts": 1796818228.0,
+  "ts": 1796816404.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Policial militar é executado após perseguição com mais de 50 tiros no Rio",
+  "fonte": "CNN Brasil",
+  "ts": 1796815621.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marcos Abrahão, prefeito de Rio Bonito, é assassinado no bairro Bela Vista",
-  "fonte": "O GLOBO",
-  "ts": 1796821371.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
-  "fonte": "G1",
-  "ts": 1796803219.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
   "fonte": "O Tempo",
   "ts": 1796813863.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
+  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
+  "fonte": "CNN Brasil",
+  "ts": 1796750129.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vídeo mostra homem saindo de carro e executando prefeito de Rio Bonito, Marcos Abrahão, na ciclovia",
+  "fonte": "G1",
+  "ts": 1796824707.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rússia diz se preparar para invadir Zaporizhzhia, e Putin promete tomar regiões ucranianas",
+  "fonte": "G1",
+  "ts": 1796816979.0,
   "secao": "Mundo"
  }
 ]
