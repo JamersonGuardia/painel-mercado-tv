@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump não quer que a Ucrânia ganhe a guerra, diz Zelensky: \"Se nós ganharmos, a Rússia perderá\"",
-  "fonte": "CNN Portugal",
-  "ts": 1796815053.0,
+  "titulo": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
+  "fonte": "CNN Brasil",
+  "ts": 1796817065.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Fuga de tigre de zoológico mobiliza megaoperação no sul da Índia",
-  "fonte": "CNN Brasil",
-  "ts": 1796819305.0,
+  "titulo": "Trump não quer que a Ucrânia ganhe a guerra, diz Zelensky: \"Se nós ganharmos, a Rússia perderá\"",
+  "fonte": "CNN Portugal",
+  "ts": 1796815053.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Caçador de submarinos: conheça o Z-20F, helicóptero chinês capaz de proteger porta-aviões",
-  "fonte": "R7",
-  "ts": 1796792401.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PF faz operação contra esquema que desviava fuzis para facções e milícias do RJ",
-  "fonte": "G1",
-  "ts": 1796813197.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
+  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
+  "fonte": "Poder360",
+  "ts": 1796762296.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Em menos de 2 anos, governo Trump deporta quase 30 mil imigrantes para países que não são os de origem",
-  "fonte": "G1",
-  "ts": 1796796010.0,
+  "titulo": "Caçador de submarinos: conheça o Z-20F, helicóptero chinês capaz de proteger porta-aviões",
+  "fonte": "R7",
+  "ts": 1796792401.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
-  "fonte": "CNN Brasil",
-  "ts": 1796750129.0,
+  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
+  "fonte": "G1",
+  "ts": 1796803219.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
+  "fonte": "O Tempo",
+  "ts": 1796813863.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
   "secao": "Mundo"
  }
 ]

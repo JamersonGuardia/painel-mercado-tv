@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
+  "fonte": "CNN Brasil",
+  "ts": 1796834184.0
+ },
+ {
   "titulo": "Petróleo recua com alta nos estoques dos EUA e tensão no Estreito de Ormuz",
   "fonte": "ADVFN",
   "ts": 1796813524.0
@@ -68,10 +73,5 @@
   "titulo": "Irã diz que quatro petroleiros pegaram fogo após atingirem minas em Hormuz",
   "fonte": "BOL",
   "ts": 1796668597.0
- },
- {
-  "titulo": "Crise em Ormuz atrasa expansão da produção de gás do Catar",
-  "fonte": "UOL Notícias",
-  "ts": 1796656591.0
  }
 ]
