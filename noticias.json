@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo fecha em queda, monitorando sinais de oferta no Oriente Médio e estoques nos EUA - TNOnline",
+  "fonte": "TNOnline",
+  "ts": 1796846340.0
+ },
+ {
   "titulo": "Laboratório de óleos recebe investimento de R$ 5 milhões em Cuiabá",
   "fonte": "PHD News",
   "ts": 1796837305.0
@@ -118,10 +123,5 @@
   "titulo": "O petróleo Brent continua fraco em meio a preocupações econômicas e aos riscos persistentes no Oriente Médio",
   "fonte": "Traders Union",
   "ts": 1796750856.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode pagar 14% em dividendos em 2027, projeta Bank of America",
-  "fonte": "Investidor10",
-  "ts": 1796749902.0
  }
 ]

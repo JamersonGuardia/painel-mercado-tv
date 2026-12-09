@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio é a única capital do Brasil com mais mortes do que nascimentos, mostra IBGE",
-  "fonte": "G1",
-  "ts": 1796829976.0,
+  "titulo": "Dezembro é o mês preferido do brasileiro para se casar; veja o ranking",
+  "fonte": "Agência Brasil",
+  "ts": 1796821620.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "\"Cleitinho é um exemplo\", diz Boulos sobre renegociação da dívida entre governador eleito e Lula",
-  "fonte": "O Tempo",
-  "ts": 1796820415.0,
+  "titulo": "Por que há quase o dobro de casamentos lésbicos do que gays no Brasil?",
+  "fonte": "BBC",
+  "ts": 1796823495.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+  "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027 — Senado Notícias",
+  "fonte": "Senado Federal",
+  "ts": 1796838324.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "A pouco menos de um mês da posse, governo Lula já enviou 99% dos convites; Argentina fica de fora",
   "fonte": "G1",
-  "ts": 1796829587.0,
+  "ts": 1796844779.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "\"Cleitinho é um exemplo\", diz Boulos sobre renegociação da dívida entre governador eleito e Lula",
+  "fonte": "O Tempo",
+  "ts": 1796820415.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
-  "fonte": "Agência Brasil",
-  "ts": 1796821380.0,
+  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
+  "fonte": "Estadão",
+  "ts": 1796779140.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "VÍDEO: Queda de torre de energia deixa 6 mortos em Engenheiro Navarro, MG",
+  "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
   "fonte": "G1",
-  "ts": 1796837182.0,
+  "ts": 1796829587.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
-  "fonte": "Poder360",
-  "ts": 1796828024.0,
+  "titulo": "Revolução Solidária: grupo do PSOL ligado a Boulos decide deixar a legenda e se filiar ao PT",
+  "fonte": "O GLOBO",
+  "ts": 1796812980.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Parlamento de Israel revoga parte da reforma judicial de Netanyahu",
   "fonte": "CNN Brasil",
   "ts": 1796810973.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Filho de Marcus Abrahão, prefeito assassinado de Rio Bonito, é detido após pegar o celular do pai",
-  "fonte": "G1",
-  "ts": 1796833380.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
-  "fonte": "G1",
-  "ts": 1796777049.0,
   "secao": "Mundo"
  }
 ]
