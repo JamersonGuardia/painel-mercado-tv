@@ -1,5 +1,50 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796806970.0
+ },
+ {
+  "titulo": "Combustíveis apoiam lei que libera dados fiscais para a ANP",
+  "fonte": "Band",
+  "ts": 1796803200.0
+ },
+ {
+  "titulo": "Petróleo sobe em meio à alta dos estoques nos EUA e aos riscos no transporte marítimo",
+  "fonte": "Money Times",
+  "ts": 1796802540.0
+ },
+ {
+  "titulo": "A OPEP+ celebra 10 anos de cooperação na coordenação do mercado global de petróleo.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796801202.0
+ },
+ {
+  "titulo": "Morgan Stanley reduz a projeção do preço do Brent para o primeiro trimestre de 2027",
+  "fonte": "IDNFinancials",
+  "ts": 1796796600.0
+ },
+ {
+  "titulo": "Brent Sobe Para US$ 90,84 com Riscos no Estreito de Ormuz e Aumento das Reservas nos EUA",
+  "fonte": "O.Económico",
+  "ts": 1796794705.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje (9 de dezembro de 2026): Os preços mundiais do petróleo disparam, e quanto aos preços da gasolina no mercado interno?",
+  "fonte": "Vietnam.vn",
+  "ts": 1796777751.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) volta aos R$ 40 e prevê até US$ 60 bilhões em dividendos: onde está o risco?",
+  "fonte": "O Petróleo",
+  "ts": 1796777297.0
+ },
+ {
+  "titulo": "Petroleira brasileira prepara US$ 550 milhões para 2027 e quer colocar em produção jazida descoberta pela Petrobras há 12 anos",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796776020.0
+ },
+ {
   "titulo": "Petrobras encontra petróleo em três trechos de um único poço no Amapá e quer perfurar novamente em 2027 para medir potencial da descoberta",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796774040.0
@@ -15,14 +60,19 @@
   "ts": 1796762660.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796756607.0
+  "titulo": "Petrobras planeja perfurar novo poço na Foz do Amazonas no primeiro trimestre de 2027",
+  "fonte": "AM POST",
+  "ts": 1796757337.0
  },
  {
   "titulo": "Petrobras (PETR4) prepara novo poço na Foz do Amazonas e pode ampliar descoberta de petróleo em 2027",
   "fonte": "Guia do Investidor",
   "ts": 1796753165.0
+ },
+ {
+  "titulo": "Petróleo: AIE prevê queda na demanda de 1,6 milhão de barris/dia por conflito no Oriente Médio; Brent cai a US$ 88",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1796751895.0
  },
  {
   "titulo": "Choque do petróleo perde força, e banco mira Brent abaixo de US$ 90 em 2027",
@@ -47,7 +97,7 @@
  {
   "titulo": "Caminhões mais limpos exigem escolha cuidadosa do óleo do motor",
   "fonte": "bra1.com.br",
-  "ts": 1796734260.0
+  "ts": 1796734285.0
  },
  {
   "titulo": "Petrobras (PETR4) avalia ao menos mais um poço novo na Foz do Amazonas",
@@ -73,55 +123,5 @@
   "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
   "fonte": "Brasil 247",
   "ts": 1796726940.0
- },
- {
-  "titulo": "Os preços do petróleo caíram pela quarta sessão consecutiva.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796722699.0
- },
- {
-  "titulo": "O preço do petróleo Brent permanece abaixo da resistência de $91,22, apesar do suporte dos compradores",
-  "fonte": "Traders Union",
-  "ts": 1796721581.0
- },
- {
-  "titulo": "Brasil coletou 627 milhões de litros de óleo em 2025",
-  "fonte": "iG Economia",
-  "ts": 1796720400.0
- },
- {
-  "titulo": "Produção de petróleo da Arábia Saudita cai e oferta da OPEP diminui em novembro",
-  "fonte": "IDNFinancials",
-  "ts": 1796720400.0
- },
- {
-  "titulo": "Petróleo: Brent cai para 89,52 dólares, mas mantém folga face ao OGE",
-  "fonte": "Novo Jornal",
-  "ts": 1796718976.0
- },
- {
-  "titulo": "Brent: Riscos de escalada enfraquecem perspectiva de excesso de oferta em 2027 - Rabobank",
-  "fonte": "www.tmgm.com",
-  "ts": 1796717333.0
- },
- {
-  "titulo": "Petrobras volta à África por novas reservas",
-  "fonte": "Valor Econômico",
-  "ts": 1796716801.0
- },
- {
-  "titulo": "Petrobras informa que plataforma P-80 já está no campo de Búzios",
-  "fonte": "CNN Brasil",
-  "ts": 1796708390.0
- },
- {
-  "titulo": "Preço do petróleo estabiliza após queda de 6%, exportações do Golfo mantêm-se fortes",
-  "fonte": "IDNFinancials",
-  "ts": 1796700600.0
- },
- {
-  "titulo": "Os preços do petróleo caíram quase 2% em meio a sinais contraditórios sobre a oferta.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796695998.0
  }
 ]
