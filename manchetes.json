@@ -1,56 +1,8 @@
 [
  {
-  "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-  "fonte": "Agência Brasil",
-  "ts": 1796778540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
-  "fonte": "G1",
-  "ts": 1796803219.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Sob críticas, Senado deve retomar hoje projeto que pune 'discriminação' contra políticos; veja principais pontos",
-  "fonte": "O GLOBO",
-  "ts": 1796787160.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Daniel Alves é absolvido da acusação de estupro pelo Supremo Tribunal da Espanha",
-  "fonte": "G1",
-  "ts": 1796816404.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Prefeito de Rio Bonito é morto a tiros em meio a processo de impeachment",
-  "fonte": "CNN Brasil",
-  "ts": 1796812009.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
+  "titulo": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
   "fonte": "Poder360",
-  "ts": 1796762296.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-  "fonte": "Agência Brasil",
-  "ts": 1796679180.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quem era Vinicius Drumond, bicheiro morto em shopping no Rio",
-  "fonte": "Poder360",
-  "ts": 1796787256.0,
+  "ts": 1796785906.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +12,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos",
-  "fonte": "CartaCapital",
-  "ts": 1796762880.0,
+  "titulo": "Sob críticas, Senado deve retomar hoje projeto que pune 'discriminação' contra políticos; veja principais pontos",
+  "fonte": "O GLOBO",
+  "ts": 1796787160.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Isenção militar de ultraortodoxos vira moeda de troca na disputa pelo governo de Israel",
-  "fonte": "O GLOBO",
-  "ts": 1796698800.0,
+  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
+  "fonte": "Poder360",
+  "ts": 1796762296.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Grupo suspeito de esquema de compra ilegal de fuzis no RJ é alvo da PF",
+  "fonte": "UOL Notícias",
+  "ts": 1796810432.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Em menos de 2 anos, governo Trump deporta quase 30 mil imigrantes para países que não são os de origem",
+  "fonte": "G1",
+  "ts": 1796796010.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
+  "fonte": "O Tempo",
+  "ts": 1796813863.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Caçador de submarinos: conheça o Z-20F, helicóptero chinês capaz de proteger porta-aviões",
+  "fonte": "R7",
+  "ts": 1796792401.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +54,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796641786.0,
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ciclone vai detonar onda de tempestades e trazer chuva forte com vendavais",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1796740185.0,
+  "titulo": "Após confirmar esposa no governo, Moro anuncia mais dois secretários",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1796814300.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Otan diz manter ‘total confiança’ em Trump após ameaça de retirada de tropas",
-  "fonte": "Valor Econômico",
-  "ts": 1796760456.0,
+  "titulo": "Senado dos EUA barra tentativa de impedir acordo nuclear com Arábia Saudita",
+  "fonte": "CNN Brasil",
+  "ts": 1796774905.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Prefeito de Rio Bonito é morto a tiros em meio a processo de impeachment",
+  "fonte": "CNN Brasil",
+  "ts": 1796812009.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Daniel Alves é absolvido da acusação de estupro pelo Supremo Tribunal da Espanha",
+  "fonte": "G1",
+  "ts": 1796816404.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vídeo mostra execução de Vinicius Drumond",
+  "fonte": "G1",
+  "ts": 1796769985.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Isenção militar de ultraortodoxos vira moeda de troca na disputa pelo governo de Israel",
+  "fonte": "O GLOBO",
+  "ts": 1796698800.0,
   "secao": "Mundo"
  }
 ]
