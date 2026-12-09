@@ -50,11 +50,6 @@
   "ts": 1796794705.0
  },
  {
-  "titulo": "Preços dos combustíveis hoje (9 de dezembro de 2026): Os preços mundiais do petróleo disparam, e quanto aos preços da gasolina no mercado interno?",
-  "fonte": "Vietnam.vn",
-  "ts": 1796777751.0
- },
- {
   "titulo": "Petrobras (PETR4) volta aos R$ 40 e prevê até US$ 60 bilhões em dividendos: onde está o risco?",
   "fonte": "O Petróleo",
   "ts": 1796777297.0
@@ -68,6 +63,11 @@
   "titulo": "Petrobras encontra petróleo em três trechos de um único poço no Amapá e quer perfurar novamente em 2027 para medir potencial da descoberta",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796774040.0
+ },
+ {
+  "titulo": "Contratos futuros de petróleo fecham em alta impulsionados por tensões no Oriente Médio",
+  "fonte": "boca.com.br",
+  "ts": 1796768008.0
  },
  {
   "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e importações da China em recuperação",
