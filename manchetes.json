@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Congresso articula diminuir corte de emendas; mudança reduz economia proposta pelo governo",
-  "fonte": "G1",
-  "ts": 1796839040.0,
+  "titulo": "Projeto que taxa big techs como parte do ajuste fiscal prevê destinação de recursos para financiar jornalismo",
+  "fonte": "O GLOBO",
+  "ts": 1796821689.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "\"Cleitinho é um exemplo\", diz Boulos sobre renegociação da dívida entre governador eleito e Lula",
-  "fonte": "O Tempo",
-  "ts": 1796820415.0,
+  "titulo": "Casamento adiado, mães mais velhas e menos filhos: veja novo raio X feito pelo IBGE",
+  "fonte": "Estadão",
+  "ts": 1796837520.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +24,33 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "\"Cleitinho é um exemplo\", diz Boulos sobre renegociação da dívida entre governador eleito e Lula",
+  "fonte": "O Tempo",
+  "ts": 1796820415.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+  "fonte": "Agência Brasil",
+  "ts": 1796825940.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Homens que morreram após queda de torre em MG trabalhavam acima de 30 metros de altura",
   "fonte": "G1",
   "ts": 1796847700.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Supremo da Espanha confirma absolvição de Daniel Alves por estupro",
-  "fonte": "Migalhas",
-  "ts": 1796823960.0,
+  "titulo": "A pouco menos de um mês da posse, governo Lula já enviou 99% dos convites; Argentina fica de fora",
+  "fonte": "G1",
+  "ts": 1796844779.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Heloísa Bolsonaro critica Nikolas e propõe encontro nos EUA",
-  "fonte": "Poder360",
-  "ts": 1796841292.0,
+  "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+  "fonte": "G1",
+  "ts": 1796829587.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Filho de Marcus Abrahão, prefeito assassinado de Rio Bonito, é detido após pegar o celular do pai",
-  "fonte": "G1",
-  "ts": 1796833380.0,
+  "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
+  "fonte": "Agência Brasil",
+  "ts": 1796821380.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Veja a rota do ciclone e quais áreas têm maior risco de chuva e temporais",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1796830879.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Novo presidente do TCU agradece Bolsonaro ao tomar posse",
+  "titulo": "Heloísa Bolsonaro critica Nikolas e propõe encontro nos EUA",
   "fonte": "Poder360",
-  "ts": 1796834665.0,
+  "ts": 1796841292.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Tailandesa vai ao hospital com passarinho espetado no peito após ser atingida no trânsito",
-  "fonte": "R7",
-  "ts": 1796835387.0,
+  "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
+  "fonte": "Terra",
+  "ts": 1796806680.0,
   "secao": "Mundo"
  }
 ]

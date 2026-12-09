@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras (PETR4) ou Vale (VALE3): qual ação tem maior potencial para 2027?",
+  "fonte": "O Petróleo",
+  "ts": 1796851955.0
+ },
+ {
   "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
   "fonte": "InfoMoney",
   "ts": 1796849491.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
   "fonte": "InfoMoney",
   "ts": 1796762660.0
- },
- {
-  "titulo": "Petrobras planeja perfurar novo poço na Foz do Amazonas no primeiro trimestre de 2027",
-  "fonte": "AM POST",
-  "ts": 1796757337.0
  }
 ]
