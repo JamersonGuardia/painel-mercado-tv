@@ -1,14 +1,26 @@
 [
  {
-  "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
-  "fonte": "Agência Brasil",
-  "ts": 1796778540.0,
+  "titulo": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
+  "fonte": "Poder360",
+  "ts": 1796785906.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Daniel Alves é absolvido da acusação de estupro pelo Supremo Tribunal da Espanha",
   "fonte": "G1",
   "ts": 1796820387.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Brasil tem alta de registros de nascimentos e casamentos e queda de divórcios, mostra IBGE",
+  "fonte": "G1",
+  "ts": 1796821201.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
+  "fonte": "G1",
+  "ts": 1796777049.0,
   "secao": "Mundo"
  },
  {
@@ -24,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Casamentos entre pessoas do mesmo sexo batem recorde no Brasil",
-  "fonte": "G1",
-  "ts": 1796821213.0,
+  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
+  "fonte": "Estadão",
+  "ts": 1796779140.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
-  "fonte": "Estadão",
-  "ts": 1796779140.0,
+  "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
+  "fonte": "O Tempo",
+  "ts": 1796813863.0,
   "secao": "Brasil"
  },
  {
@@ -60,33 +72,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
-  "fonte": "O Tempo",
-  "ts": 1796813863.0,
+  "titulo": "Marcos Abrahão, prefeito de Rio Bonito, é assassinado no bairro Bela Vista",
+  "fonte": "O GLOBO",
+  "ts": 1796821371.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
+  "titulo": "Primeira mulher a comandar Câmara dos EUA, Nancy Pelosi se despede do Congresso",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796779980.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem era Vinicius Drumond, bicheiro morto em shopping no Rio",
   "fonte": "Poder360",
-  "ts": 1796762296.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Prefeito de Rio Bonito é morto a tiros enquanto caminhava por ciclovia",
-  "fonte": "G1",
-  "ts": 1796809935.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
-  "fonte": "G1",
-  "ts": 1796777049.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "MG: temporal alaga ruas de cidades da Zona da Mata e Vale do Rio Doce",
-  "fonte": "Estado de Minas",
-  "ts": 1796807700.0,
+  "ts": 1796787256.0,
   "secao": "Brasil"
  },
  {
