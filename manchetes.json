@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "Projeto que taxa big techs como parte do ajuste fiscal prevê destinação de recursos para financiar jornalismo",
-  "fonte": "O GLOBO",
-  "ts": 1796821689.0,
+  "titulo": "Congresso articula diminuir corte de emendas; mudança reduz economia proposta pelo governo",
+  "fonte": "G1",
+  "ts": 1796839040.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Eisenkot conquista apoio de partido ultraortodoxo e obtém votos decisivos para formar governo",
+  "fonte": "Estadão",
+  "ts": 1796826066.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara do Rio aprova em 1ª discussão projeto que cria taxa de até R$ 20 por dia para turistas",
+  "fonte": "G1",
+  "ts": 1796843342.0,
   "secao": "Brasil"
  },
  {
@@ -18,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Eisenkot conquista apoio de partido ultraortodoxo e obtém votos decisivos para formar governo",
-  "fonte": "Estadão",
-  "ts": 1796826066.0,
+  "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+  "fonte": "Agência Brasil",
+  "ts": 1796825940.0,
   "secao": "Mundo"
  },
  {
@@ -30,45 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
-  "fonte": "Agência Brasil",
-  "ts": 1796825940.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Homens que morreram após queda de torre em MG trabalhavam acima de 30 metros de altura",
-  "fonte": "G1",
-  "ts": 1796847700.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "A pouco menos de um mês da posse, governo Lula já enviou 99% dos convites; Argentina fica de fora",
   "fonte": "G1",
   "ts": 1796844779.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
-  "fonte": "G1",
-  "ts": 1796829587.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado; uma pessoa morreu",
-  "fonte": "G1",
-  "ts": 1796849701.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
-  "fonte": "Agência Brasil",
-  "ts": 1796821380.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua",
-  "fonte": "G1",
-  "ts": 1796834672.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +54,45 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua",
+  "fonte": "G1",
+  "ts": 1796834672.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "VÍDEO: Queda de torre de energia deixa 6 mortos em Bocaiuva, MG",
+  "fonte": "G1",
+  "ts": 1796837182.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Brasileiros são presos em Portugal por plano de transportar 3 toneladas de cocaína em ambulâncias",
   "fonte": "G1",
   "ts": 1796834853.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Heloísa Bolsonaro critica Nikolas e propõe encontro nos EUA",
-  "fonte": "Poder360",
-  "ts": 1796841292.0,
+  "titulo": "Onda de calor: Inmet emite aviso vermelho de grande perigo para 5 estados",
+  "fonte": "G1",
+  "ts": 1796846794.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
-  "fonte": "Terra",
-  "ts": 1796806680.0,
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Filho de Marcus Abrahão, prefeito assassinado de Rio Bonito, é detido após pegar o celular do pai",
+  "fonte": "G1",
+  "ts": 1796833380.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado; uma pessoa morreu",
+  "fonte": "G1",
+  "ts": 1796849701.0,
   "secao": "Mundo"
  }
 ]

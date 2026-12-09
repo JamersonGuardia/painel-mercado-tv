@@ -1,18 +1,28 @@
 [
  {
+  "titulo": "Petróleo fecha em baixa com Brent a US$ 89,70",
+  "fonte": "BM&C",
+  "ts": 1796853994.0
+ },
+ {
+  "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,18% pra 89,68 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796853540.0
+ },
+ {
   "titulo": "Petrobras (PETR4) ou Vale (VALE3): qual ação tem maior potencial para 2027?",
   "fonte": "O Petróleo",
   "ts": 1796851955.0
  },
  {
-  "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
-  "fonte": "InfoMoney",
-  "ts": 1796849491.0
- },
- {
   "titulo": "Petróleo fecha com queda de US$1 após forte aumento nos estoques dos EUA",
   "fonte": "Terra",
   "ts": 1796849340.0
+ },
+ {
+  "titulo": "Petróleo cai com atenção à oferta no Oriente Médio e estoques dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1796848948.0
  },
  {
   "titulo": "Petróleo cai após aumento nos estoques americanos",
@@ -113,15 +123,5 @@
   "titulo": "Contratos futuros de petróleo fecham em alta impulsionados por tensões no Oriente Médio",
   "fonte": "boca.com.br",
   "ts": 1796768008.0
- },
- {
-  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e importações da China em recuperação",
-  "fonte": "BPMoney",
-  "ts": 1796766000.0
- },
- {
-  "titulo": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
-  "fonte": "InfoMoney",
-  "ts": 1796762660.0
  }
 ]
