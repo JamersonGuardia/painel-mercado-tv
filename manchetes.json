@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
-  "fonte": "G1",
-  "ts": 1796829587.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos",
-  "fonte": "Agência Brasil",
-  "ts": 1796821260.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Fuga de tigre de zoológico mobiliza megaoperação no sul da Índia",
+  "titulo": "IBGE: número de nascimentos cresce 3% no Brasil após seis anos de queda",
   "fonte": "CNN Brasil",
-  "ts": 1796819305.0,
+  "ts": 1796815389.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump não quer que a Ucrânia ganhe a guerra, diz Zelensky: \"Se nós ganharmos, a Rússia perderá\"",
+  "fonte": "CNN Portugal",
+  "ts": 1796810327.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Tailandesa vai ao hospital com passarinho espetado no peito após ser atingida no trânsito",
-  "fonte": "R7",
-  "ts": 1796835387.0,
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Policial militar é executado após perseguição com mais de 50 tiros no Rio",
-  "fonte": "CNN Brasil",
-  "ts": 1796815621.0,
+  "titulo": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+  "fonte": "G1",
+  "ts": 1796829587.0,
   "secao": "Brasil"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
-  "fonte": "G1",
-  "ts": 1796777049.0,
+  "titulo": "Tailandesa vai ao hospital com passarinho espetado no peito após ser atingida no trânsito",
+  "fonte": "R7",
+  "ts": 1796835387.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Boulos, Erika Hilton e aliados anunciam saída do Psol rumo ao PT",
-  "fonte": "Valor Econômico",
-  "ts": 1796834615.0,
+  "titulo": "Revolução Solidária: grupo do PSOL ligado a Boulos decide deixar a legenda e se filiar ao PT",
+  "fonte": "O GLOBO",
+  "ts": 1796812980.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
+  "titulo": "Fuga de tigre de zoológico mobiliza megaoperação no sul da Índia",
   "fonte": "CNN Brasil",
-  "ts": 1796750129.0,
+  "ts": 1796819305.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Queda de torre de energia deixa 6 mortos em Engenheiro Navarro, MG",
+  "fonte": "G1",
+  "ts": 1796837182.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
+  "fonte": "G1",
+  "ts": 1796777049.0,
   "secao": "Mundo"
  }
 ]

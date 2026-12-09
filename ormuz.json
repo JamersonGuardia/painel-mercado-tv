@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã afirma que manterá controle do Estreito de Ormuz para sempre",
+  "fonte": "Vero Notícias",
+  "ts": 1796840824.0
+ },
+ {
   "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
   "fonte": "CNN Brasil",
   "ts": 1796834184.0
@@ -67,11 +72,6 @@
  {
   "titulo": "Irã diz que 4 petroleiros atingiram minas e pegaram fogo no Estreito de Ormuz",
   "fonte": "Notícias Agrícolas",
-  "ts": 1796668597.0
- },
- {
-  "titulo": "Irã diz que quatro petroleiros pegaram fogo após atingirem minas em Hormuz",
-  "fonte": "BOL",
   "ts": 1796668597.0
  }
 ]
