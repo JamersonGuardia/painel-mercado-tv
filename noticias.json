@@ -1,8 +1,23 @@
 [
  {
-  "titulo": "Petróleo fecha em queda, monitorando sinais de oferta no Oriente Médio e estoques nos EUA - TNOnline",
-  "fonte": "TNOnline",
-  "ts": 1796846340.0
+  "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
+  "fonte": "InfoMoney",
+  "ts": 1796849491.0
+ },
+ {
+  "titulo": "Petróleo fecha com queda de US$1 após forte aumento nos estoques dos EUA",
+  "fonte": "Terra",
+  "ts": 1796849340.0
+ },
+ {
+  "titulo": "Petróleo cai após aumento nos estoques americanos",
+  "fonte": "Valor Econômico",
+  "ts": 1796847570.0
+ },
+ {
+  "titulo": "Brent Crude a US$ 91: Ataque com Drone vs 2,4M Barris nos EUA",
+  "fonte": "FinanceFeeds",
+  "ts": 1796841014.0
  },
  {
   "titulo": "Laboratório de óleos recebe investimento de R$ 5 milhões em Cuiabá",
@@ -37,7 +52,7 @@
  {
   "titulo": "PVC descartado vira matéria-prima para lubrificantes",
   "fonte": "CicloVivo",
-  "ts": 1796810739.0
+  "ts": 1796815676.0
  },
  {
   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes",
@@ -108,20 +123,5 @@
   "titulo": "Petrobras planeja perfurar novo poço na Foz do Amazonas no primeiro trimestre de 2027",
   "fonte": "AM POST",
   "ts": 1796757337.0
- },
- {
-  "titulo": "Petrobras (PETR4) prepara novo poço na Foz do Amazonas e pode ampliar descoberta de petróleo em 2027",
-  "fonte": "Guia do Investidor",
-  "ts": 1796753165.0
- },
- {
-  "titulo": "Choque do petróleo perde força, e banco mira Brent abaixo de US$ 90 em 2027",
-  "fonte": "TradeNews",
-  "ts": 1796751862.0
- },
- {
-  "titulo": "O petróleo Brent continua fraco em meio a preocupações econômicas e aos riscos persistentes no Oriente Médio",
-  "fonte": "Traders Union",
-  "ts": 1796750856.0
  }
 ]
