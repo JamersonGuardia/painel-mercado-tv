@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
+  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
+  "fonte": "G1",
+  "ts": 1796803219.0,
   "secao": "Mundo"
  },
  {
@@ -18,45 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
-  "fonte": "G1",
-  "ts": 1796803219.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Crise no PL: Michelle decide manter silêncio e não se envolver no racha entre Valdemar e filhos de Bolsonaro, dizem aliados",
-  "fonte": "O GLOBO",
-  "ts": 1796797982.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
-  "fonte": "Poder360",
-  "ts": 1796762296.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Comissão aprova redução da maioridade penal para 16 anos",
-  "fonte": "Agência Brasil",
-  "ts": 1796764440.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Isenção militar de ultraortodoxos vira moeda de troca na disputa pelo governo de Israel",
-  "fonte": "O GLOBO",
-  "ts": 1796698800.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "72% das mulheres brasileiras apoiam decisão do Governo Lula de proibir bets, mostra pesquisa",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1796669460.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Arranha-céu emblemático de Riad é atingido em suposto ataque dos houthis",
-  "fonte": "CNN Brasil",
-  "ts": 1796777037.0,
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +30,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
-  "fonte": "G1",
-  "ts": 1796641786.0,
+  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
+  "fonte": "Poder360",
+  "ts": 1796762296.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
+  "fonte": "Agência Brasil",
+  "ts": 1796679180.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Isenção militar de ultraortodoxos vira moeda de troca na disputa pelo governo de Israel",
+  "fonte": "O GLOBO",
+  "ts": 1796698800.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos",
+  "fonte": "CartaCapital",
+  "ts": 1796762880.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Arranha-céu emblemático de Riad é atingido em suposto ataque dos houthis",
+  "fonte": "CNN Brasil",
+  "ts": 1796777037.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Polícia descarta ameaça de bomba em resort de Trump na Flórida",
+  "titulo": "Com EUA de olho, China exibe jatos de guerra furtivos em feira militar e diz ter inaugurado 'nova era' de armamentos; VÍDEO",
   "fonte": "G1",
-  "ts": 1796785622.0,
+  "ts": 1796641786.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
-  "fonte": "CNN Brasil",
-  "ts": 1796750129.0,
+  "titulo": "Otan diz manter ‘total confiança’ em Trump após ameaça de retirada de tropas",
+  "fonte": "Valor Econômico",
+  "ts": 1796760456.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Nem o PT aguenta mais Marina Silva e até já tem alternativa para assumir o Meio Ambiente",
+  "fonte": "Diário do Poder",
+  "ts": 1796785200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Polícia descarta ameaça de bomba em resort de Trump na Flórida",
+  "fonte": "G1",
+  "ts": 1796785622.0,
   "secao": "Mundo"
  }
 ]
