@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes",
+  "fonte": "Traders Union",
+  "ts": 1796807919.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796806970.0
@@ -13,6 +18,11 @@
   "titulo": "Petróleo sobe em meio à alta dos estoques nos EUA e aos riscos no transporte marítimo",
   "fonte": "Money Times",
   "ts": 1796802540.0
+ },
+ {
+  "titulo": "Morgan Stanley prevê Brent a US$ 75 no fim de 2027 com excesso de oferta de petróleo",
+  "fonte": "Traders Union",
+  "ts": 1796802498.0
  },
  {
   "titulo": "A OPEP+ celebra 10 anos de cooperação na coordenação do mercado global de petróleo.",
@@ -70,6 +80,11 @@
   "ts": 1796753165.0
  },
  {
+  "titulo": "Petróleo: AIE prevê queda na demanda de 1,6 milhão de barris/dia por conflito no Oriente Médio; Brent cai a US$ 88",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1796751895.0
+ },
+ {
   "titulo": "Choque do petróleo perde força, e banco mira Brent abaixo de US$ 90 em 2027",
   "fonte": "TradeNews",
   "ts": 1796751862.0
@@ -108,20 +123,5 @@
   "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
   "fonte": "CNN Brasil",
   "ts": 1796731259.0
- },
- {
-  "titulo": "Emissão de Licença Ambiental – ME Comércio de Combustíveis e Lubrificantes LTDA",
-  "fonte": "Prefeitura de Serra Talhada -",
-  "ts": 1796729582.0
- },
- {
-  "titulo": "Mercados nesta terça, minério, petróleo, notícia do BB, Direcional, Mills, Vibra, Aura e JCP da Isa Energia",
-  "fonte": "Finance News",
-  "ts": 1796727219.0
- },
- {
-  "titulo": "Petrobras amplia presença na África em busca de novas reservas de petróleo",
-  "fonte": "Brasil 247",
-  "ts": 1796726940.0
  }
 ]

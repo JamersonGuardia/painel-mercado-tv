@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Câmara e Senado devem votar pacote de ajuste fiscal nesta quarta",
-  "fonte": "G1",
-  "ts": 1796785320.0,
+  "titulo": "Pacote fiscal: Câmara aprova urgência para PL que taxa big techs",
+  "fonte": "Agência Brasil",
+  "ts": 1796778540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
-  "fonte": "G1",
-  "ts": 1796803219.0,
+  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
+  "fonte": "Poder360",
+  "ts": 1796762296.0,
   "secao": "Mundo"
  },
  {
@@ -24,21 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem era Vinicius Drumond, bicheiro morto em shopping no Rio",
-  "fonte": "Poder360",
-  "ts": 1796787256.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
-  "fonte": "Poder360",
-  "ts": 1796762296.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-  "fonte": "Agência Brasil",
-  "ts": 1796679180.0,
+  "titulo": "72% das mulheres brasileiras apoiam decisão do Governo Lula de proibir bets, mostra pesquisa",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1796669460.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos",
-  "fonte": "CartaCapital",
-  "ts": 1796762880.0,
+  "titulo": "Comissão especial aprova redução da maioridade penal para 16 anos para todos os crimes",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1796765400.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Racha no PL: Eduardo isolado, Nikolas com os votos e Flávio com a cabeça no lugar",
-  "fonte": "Gazeta do Povo",
-  "ts": 1796751300.0,
+  "titulo": "Quem era Vinicius Drumond, bicheiro morto em shopping no Rio",
+  "fonte": "Poder360",
+  "ts": 1796787256.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Senado dos EUA barra tentativa de impedir acordo nuclear com Arábia Saudita",
+  "fonte": "CNN Brasil",
+  "ts": 1796774905.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Crise no PL: Michelle decide manter silêncio e não se envolver no racha entre Valdemar e filhos de Bolsonaro, dizem aliados",
+  "fonte": "O GLOBO",
+  "ts": 1796797982.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cerca de 30 homens invadem hospital na Bolívia para tentar resgatar chefe de facção criminosa de Goiás ligada ao PCC",
-  "fonte": "G1",
-  "ts": 1796692234.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Otan diz manter ‘total confiança’ em Trump após ameaça de retirada de tropas",
-  "fonte": "Valor Econômico",
-  "ts": 1796760456.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Nem o PT aguenta mais Marina Silva e até já tem alternativa para assumir o Meio Ambiente",
-  "fonte": "Diário do Poder",
-  "ts": 1796785200.0,
+  "titulo": "Racha no PL: Eduardo isolado, Nikolas com os votos e Flávio com a cabeça no lugar",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796751300.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Polícia descarta ameaça de bomba em resort de Trump na Flórida",
   "fonte": "G1",
   "ts": 1796785622.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cerca de 30 homens invadem hospital na Bolívia para tentar resgatar chefe de facção criminosa de Goiás ligada ao PCC",
+  "fonte": "G1",
+  "ts": 1796692234.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
+  "fonte": "CNN Brasil",
+  "ts": 1796750129.0,
   "secao": "Mundo"
  }
 ]
