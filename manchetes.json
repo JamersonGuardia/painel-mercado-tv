@@ -6,39 +6,39 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Daniel Alves é absolvido da acusação de estupro pelo Supremo Tribunal da Espanha",
+  "titulo": "Partido ultraconservador anuncia coalizão com Eisenkot, rival de Netanyahu",
   "fonte": "G1",
-  "ts": 1796820387.0,
+  "ts": 1796820500.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil tem alta de registros de nascimentos e casamentos e queda de divórcios, mostra IBGE",
+  "titulo": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
   "fonte": "G1",
-  "ts": 1796821201.0,
+  "ts": 1796820688.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
-  "fonte": "G1",
-  "ts": 1796777049.0,
+  "titulo": "Supremo Tribunal da Espanha confirma absolvição de Daniel Alves em caso de estupro",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796821380.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Sob críticas, Senado deve retomar hoje projeto que pune 'discriminação' contra políticos; veja principais pontos",
-  "fonte": "O GLOBO",
-  "ts": 1796787160.0,
+  "titulo": "Nascimentos voltam a subir após seis anos de queda, mostra IBGE",
+  "fonte": "G1",
+  "ts": 1796821206.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "A troca de poder em Israel e a Era Netanyahu próxima ao fim - O Assunto #1861",
-  "fonte": "G1",
-  "ts": 1796700600.0,
+  "titulo": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
+  "fonte": "CNN Brasil",
+  "ts": 1796817065.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
-  "fonte": "Estadão",
-  "ts": 1796779140.0,
+  "titulo": "PF faz operação contra esquema que desviava fuzis para facções e milícias do RJ",
+  "fonte": "G1",
+  "ts": 1796813197.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Grupo suspeito de esquema de compra ilegal de fuzis no RJ é alvo da PF",
-  "fonte": "UOL Notícias",
-  "ts": 1796810432.0,
+  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
+  "fonte": "Estadão",
+  "ts": 1796779140.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796763900.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Prefeito de Rio Bonito é morto a tiros enquanto caminhava por ciclovia",
+  "fonte": "G1",
+  "ts": 1796809935.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marcos Abrahão, prefeito de Rio Bonito, é assassinado no bairro Bela Vista",
-  "fonte": "O GLOBO",
-  "ts": 1796821371.0,
+  "titulo": "Após confirmar esposa no governo, Moro anuncia mais dois secretários",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1796814300.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Primeira mulher a comandar Câmara dos EUA, Nancy Pelosi se despede do Congresso",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796779980.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quem era Vinicius Drumond, bicheiro morto em shopping no Rio",
-  "fonte": "Poder360",
-  "ts": 1796787256.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Parlamento de Israel revoga parte da reforma judicial de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1796810973.0,
+  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
+  "fonte": "G1",
+  "ts": 1796777049.0,
   "secao": "Mundo"
  }
 ]
