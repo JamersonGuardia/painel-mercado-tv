@@ -20,11 +20,6 @@
   "ts": 1796794544.0
  },
  {
-  "titulo": "AIE: impasse em Ormuz reduz demanda global de petróleo acima do esperado",
-  "fonte": "CNN Brasil",
-  "ts": 1796790925.0
- },
- {
   "titulo": "Preço do Petróleo Oscila em Torno de US$90 com Incêndios de Petroleiros no Hormuz Testando Oferta",
   "fonte": "FinanceFeeds",
   "ts": 1796751082.0
@@ -73,5 +68,10 @@
   "titulo": "Irã diz que quatro petroleiros pegaram fogo após atingirem minas em Hormuz",
   "fonte": "BOL",
   "ts": 1796668597.0
+ },
+ {
+  "titulo": "Crise em Ormuz atrasa expansão da produção de gás do Catar",
+  "fonte": "UOL Notícias",
+  "ts": 1796656591.0
  }
 ]

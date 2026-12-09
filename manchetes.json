@@ -6,15 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Partido ultraconservador anuncia coalizão com Eisenkot, rival de Netanyahu",
+  "titulo": "Eisenkot anuncia acordo com ultraortodoxos e fica mais perto de tirar Netanyahu do poder em Israel",
   "fonte": "G1",
   "ts": 1796820500.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
-  "fonte": "Poder360",
-  "ts": 1796827725.0,
+  "titulo": "Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%",
+  "fonte": "Estadão",
+  "ts": 1796825160.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "IBGE: número de nascimentos cresce 3% no Brasil após seis anos de queda",
-  "fonte": "CNN Brasil",
-  "ts": 1796815389.0,
+  "titulo": "Casamentos entre pessoas do mesmo sexo crescem 8,8% e atingem recorde",
+  "fonte": "Agência Brasil",
+  "ts": 1796821380.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Casamentos entre pessoas do mesmo sexo batem recorde no Brasil",
+  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
+  "fonte": "Jovem Pan",
+  "ts": 1796813988.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Tigre que já matou 2 pessoas foge de zoológico na Índia; buscas usam drones e animais vivos como isca",
   "fonte": "G1",
-  "ts": 1796821213.0,
+  "ts": 1796803219.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Policial militar é executado após perseguição com mais de 50 tiros no Rio",
+  "fonte": "CNN Brasil",
+  "ts": 1796815621.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PF faz operação contra esquema que desviava fuzis para facções e milícias do RJ",
+  "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
   "fonte": "G1",
-  "ts": 1796813197.0,
+  "ts": 1796746974.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia apreende drone e investiga se cabo executado na Barra operava equipamento perto de comunidade antes do crime",
+  "titulo": "PF faz operação contra esquema que desviava fuzis para facções e milícias do RJ",
   "fonte": "G1",
-  "ts": 1796823736.0,
+  "ts": 1796813197.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
-  "fonte": "Estadão",
-  "ts": 1796779140.0,
+  "titulo": "Deputada Natalia Boulos diz que corrente ‘Revolução Solidária’ vai deixar o PSOL e se filiar ao PT em grupo",
+  "fonte": "G1",
+  "ts": 1796818228.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Parlamento de Israel revoga parte da reforma judicial de Netanyahu",
   "fonte": "CNN Brasil",
   "ts": 1796810973.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
-  "fonte": "O Tempo",
-  "ts": 1796813863.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
-  "fonte": "CNN Brasil",
-  "ts": 1796817065.0,
   "secao": "Mundo"
  }
 ]
