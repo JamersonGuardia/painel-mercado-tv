@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
+  "fonte": "BiodieselBR",
+  "ts": 1796816026.0
+ },
+ {
+  "titulo": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
+  "fonte": "InfoMoney",
+  "ts": 1796815736.0
+ },
+ {
   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes",
   "fonte": "Traders Union",
   "ts": 1796807919.0
@@ -7,7 +17,7 @@
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1796806970.0
+  "ts": 1796807217.0
  },
  {
   "titulo": "Combustíveis apoiam lei que libera dados fiscais para a ANP",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras (PETR4) avalia ao menos mais um poço novo na Foz do Amazonas",
   "fonte": "Investidor10",
   "ts": 1796732827.0
- },
- {
-  "titulo": "Petrobras tem aval da ANP para retomar produção da P-77 em Búzios",
-  "fonte": "Portal do Holanda",
-  "ts": 1796731260.0
- },
- {
-  "titulo": "IBP projeta crescimento de 30% na produção de gás natural até 2030",
-  "fonte": "CNN Brasil",
-  "ts": 1796731259.0
  }
 ]
