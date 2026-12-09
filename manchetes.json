@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Congresso e governo fecham acordo por corte de R$ 10,8 bi em emendas",
-  "fonte": "Poder360",
-  "ts": 1796785906.0,
+  "titulo": "Câmara e Senado devem votar pacote de ajuste fiscal nesta quarta-feira",
+  "fonte": "Valor Econômico",
+  "ts": 1796812856.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
-  "fonte": "G1",
-  "ts": 1796820688.0,
+  "titulo": "Alíquota da CBS vai ser 10,5% e não mais de 11,3%",
+  "fonte": "Poder360",
+  "ts": 1796827725.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nascimentos voltam a subir após seis anos de queda, mostra IBGE",
-  "fonte": "G1",
-  "ts": 1796821206.0,
+  "titulo": "IBGE: número de nascimentos cresce 3% no Brasil após seis anos de queda",
+  "fonte": "CNN Brasil",
+  "ts": 1796815389.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
-  "fonte": "CNN Brasil",
-  "ts": 1796817065.0,
+  "titulo": "Trump não quer que a Ucrânia ganhe a guerra, diz Zelensky: \"Se nós ganharmos, a Rússia perderá\"",
+  "fonte": "CNN Portugal",
+  "ts": 1796815053.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "PF faz operação contra esquema que desviava fuzis para facções e milícias do RJ",
+  "titulo": "Casamentos entre pessoas do mesmo sexo batem recorde no Brasil",
   "fonte": "G1",
-  "ts": 1796813197.0,
+  "ts": 1796821213.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
-  "fonte": "Estadão",
-  "ts": 1796779140.0,
+  "titulo": "PF faz operação contra esquema que desviava fuzis para facções e milícias do RJ",
+  "fonte": "G1",
+  "ts": 1796813197.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Prefeito de Rio Bonito é morto a tiros enquanto caminhava por ciclovia",
+  "titulo": "Polícia apreende drone e investiga se cabo executado na Barra operava equipamento perto de comunidade antes do crime",
   "fonte": "G1",
-  "ts": 1796809935.0,
+  "ts": 1796823736.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Aliados de Nikolas Ferreira defendem deputado diante de críticas de filhos de Bolsonaro",
+  "fonte": "Estadão",
+  "ts": 1796779140.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Parlamento de Israel revoga parte da reforma judicial de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1796810973.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "BR-040 é interditada nos dois sentidos após tombamento de duas carretas em MG; veja",
   "fonte": "O Tempo",
   "ts": 1796813863.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
+  "titulo": "Putin diz que Rússia tomará regiões de Zaporizhzhia e Donetsk, na Ucrânia",
   "fonte": "CNN Brasil",
-  "ts": 1796750129.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após confirmar esposa no governo, Moro anuncia mais dois secretários",
-  "fonte": "Tribuna do Paraná",
-  "ts": 1796814300.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Míssil atinge torre icônica na capital da Arábia Saudita e deixa feridos",
-  "fonte": "G1",
-  "ts": 1796777049.0,
+  "ts": 1796817065.0,
   "secao": "Mundo"
  }
 ]

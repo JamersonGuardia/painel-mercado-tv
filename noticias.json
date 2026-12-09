@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796819717.0
+ },
+ {
   "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
   "fonte": "BiodieselBR",
   "ts": 1796816026.0
@@ -18,11 +23,6 @@
   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes",
   "fonte": "Traders Union",
   "ts": 1796807919.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796807217.0
  },
  {
   "titulo": "Combustíveis apoiam lei que libera dados fiscais para a ANP",
