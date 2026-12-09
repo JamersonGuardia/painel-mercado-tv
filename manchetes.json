@@ -1,62 +1,14 @@
 [
  {
-  "titulo": "Entenda a briga na direita que envolve Eduardo Bolsonaro, Nikolas e Valdemar",
+  "titulo": "Líder do governo sinaliza acordo para reduzir o tamanho do corte das emendas parlamentares",
   "fonte": "G1",
-  "ts": 1796752240.0,
+  "ts": 1796770582.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'Nossa democracia é forte e não acabou', diz premiê alemão após vitória da extrema direita em estado da Alemanha",
-  "fonte": "G1",
-  "ts": 1796735395.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Hugo escolhe Mauro Benevides e Cláudio Cajado para relatar ajuste na Câmara",
-  "fonte": "CNN Brasil",
-  "ts": 1796755194.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Análise: Ameaça de Trump sobre a ajuda à Ucrânia envia sinal para a Rússia",
-  "fonte": "CNN Brasil",
-  "ts": 1796750129.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Homem é preso após ameaçar explodir carro em frente ao Itamaraty",
+  "titulo": "Protestos se espalham pela Alemanha após vitória da AfD",
   "fonte": "Poder360",
-  "ts": 1796751037.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sem explicação, avião do governo dos EUA pousa duas vezes na Rússia em três dias",
-  "fonte": "G1",
-  "ts": 1796758919.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "'Pablo Escobar de Goiás' chega ao Brasil após ser expulso da Bolívia",
-  "fonte": "G1",
-  "ts": 1796754124.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump exige punição severa para adolescente de 13 anos acusado de matar chef chinês em NY",
-  "fonte": "G1",
-  "ts": 1796730161.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
-  "fonte": "G1",
-  "ts": 1796746974.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Milei sugere, sem provas, que Lula financia campanha contra peso argentino",
-  "fonte": "Estado de Minas",
-  "ts": 1796734380.0,
+  "ts": 1796762296.0,
   "secao": "Mundo"
  },
  {
@@ -66,15 +18,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido começará a proibir redes sociais para menores de 16 anos em maio",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796736660.0,
+  "titulo": "Otan diz manter ‘total confiança’ em Trump após ameaça de retirada de tropas",
+  "fonte": "Valor Econômico",
+  "ts": 1796760456.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fim das bets tem apoio de 67% dos brasileiros, aponta pesquisa",
-  "fonte": "Agência Brasil",
-  "ts": 1796679180.0,
+  "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos",
+  "fonte": "CartaCapital",
+  "ts": 1796762880.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz que “precisa haver retribuição” após morte de chef chinês em NY",
+  "fonte": "CNN Brasil",
+  "ts": 1796693701.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "O que é a 'lista cinza' e por que projeto sobre contas bancárias de políticos pode colocar Brasil nela?",
+  "fonte": "G1",
+  "ts": 1796746974.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano deve anunciar novo secretariado até 20 de dezembro e prevê convocação de deputados",
-  "fonte": "Diário do Nordeste",
-  "ts": 1796743200.0,
+  "titulo": "Após cinco dias, supermercado de BH que pegou fogo tem novo foco de incêndio",
+  "fonte": "G1",
+  "ts": 1796753965.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Zelensky pede que EUA pressionem a Rússia, enquanto Trump ameaça cortar ajuda",
-  "fonte": "O GLOBO",
-  "ts": 1796703930.0,
+  "titulo": "Diretor de comunicação da Casa Branca anuncia saída do cargo",
+  "fonte": "G1",
+  "ts": 1796759644.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Valdemar sai em defesa de Nikolas após críticas de filhos de Bolsonaro",
+  "fonte": "Poder360",
+  "ts": 1796724949.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Sem explicação, avião do governo dos EUA pousa duas vezes na Rússia em três dias",
+  "fonte": "G1",
+  "ts": 1796758919.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Avenida Paulista completa 135 anos: de endereço dos barões do café a palco de manifestações e festas de Réveillon",
+  "fonte": "G1",
+  "ts": 1796748936.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Reino Unido começará a proibir redes sociais para menores de 16 anos em maio",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796736660.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é preso após ameaçar explodir carro em frente ao Itamaraty",
+  "fonte": "Poder360",
+  "ts": 1796751037.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa: com Maria, aprender a nos libertar daquilo que nos desumaniza",
+  "fonte": "Vatican News",
+  "ts": 1796727942.0,
   "secao": "Mundo"
  }
 ]

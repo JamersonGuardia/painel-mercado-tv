@@ -1,8 +1,23 @@
 [
  {
-  "titulo": "Petrobras planeja perfurar novo poço na Foz do Amazonas no primeiro trimestre de 2027",
-  "fonte": "AM POST",
-  "ts": 1796757337.0
+  "titulo": "Petrobras encontra petróleo em três trechos de um único poço no Amapá e quer perfurar novamente em 2027 para medir potencial da descoberta",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796774040.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e importações da China em recuperação",
+  "fonte": "BPMoney",
+  "ts": 1796766000.0
+ },
+ {
+  "titulo": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas",
+  "fonte": "InfoMoney",
+  "ts": 1796762660.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796756607.0
  },
  {
   "titulo": "Petrobras (PETR4) prepara novo poço na Foz do Amazonas e pode ampliar descoberta de petróleo em 2027",
@@ -11,8 +26,13 @@
  },
  {
   "titulo": "Choque do petróleo perde força, e banco mira Brent abaixo de US$ 90 em 2027",
-  "fonte": "www.tradenews.com.br",
+  "fonte": "TradeNews",
   "ts": 1796751862.0
+ },
+ {
+  "titulo": "O petróleo Brent continua fraco em meio a preocupações econômicas e aos riscos persistentes no Oriente Médio",
+  "fonte": "Traders Union",
+  "ts": 1796750856.0
  },
  {
   "titulo": "Petrobras (PETR4) pode pagar 14% em dividendos em 2027, projeta Bank of America",
@@ -28,11 +48,6 @@
   "titulo": "Caminhões mais limpos exigem escolha cuidadosa do óleo do motor",
   "fonte": "bra1.com.br",
   "ts": 1796734260.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796733568.0
  },
  {
   "titulo": "Petrobras (PETR4) avalia ao menos mais um poço novo na Foz do Amazonas",
@@ -108,20 +123,5 @@
   "titulo": "Os preços do petróleo caíram quase 2% em meio a sinais contraditórios sobre a oferta.",
   "fonte": "Vietnam.vn",
   "ts": 1796695998.0
- },
- {
-  "titulo": "Os preços do petróleo caíram quase 2%, apesar das perspectivas mistas de oferta.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796693714.0
- },
- {
-  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
-  "fonte": "Acionista.com.br",
-  "ts": 1796692457.0
- },
- {
-  "titulo": "Petrobras muda venda de gás natural e oferece contratos de até 12 anos para novas fábricas no Brasil",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796691600.0
  }
 ]
