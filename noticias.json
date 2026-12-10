@@ -1,5 +1,35 @@
 [
  {
+  "titulo": "Mercados nesta quinta, minério, petróleo, notícia da Klabin, Unipar, JCP da Hypera e outros destaques",
+  "fonte": "financenews.com.br",
+  "ts": 1796900169.0
+ },
+ {
+  "titulo": "Previsão do preço do petróleo Brent: expectativa de negociação lateral, com viés de baixa",
+  "fonte": "Traders Union",
+  "ts": 1796894317.0
+ },
+ {
+  "titulo": "Petrobras compra fatias da ExxonMobil e QatarEnergy e recebe aval do Cade para assumir 100% do bloco C-M-789, com petróleo e gás na Bacia de Campos",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796893920.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796893256.0
+ },
+ {
+  "titulo": "Preços do petróleo travados, perspetiva de excedente de oferta ofusca ataques a petroleiros",
+  "fonte": "IDNFinancials",
+  "ts": 1796888400.0
+ },
+ {
+  "titulo": "Previsão do preço do petróleo: Brent pode cair para a casa dos $70 apesar do conflito com o Irã?",
+  "fonte": "TradingView",
+  "ts": 1796884020.0
+ },
+ {
   "titulo": "Goldman Sachs: Navios de exportação de petróleo do Golfo conseguem adaptar-se aos ataques",
   "fonte": "IDNFinancials",
   "ts": 1796871600.0
@@ -33,6 +63,11 @@
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,18% pra 89,68 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1796853540.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) ou Vale (VALE3): qual ação tem maior potencial para 2027?",
+  "fonte": "O Petróleo",
+  "ts": 1796851955.0
  },
  {
   "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
@@ -70,11 +105,6 @@
   "ts": 1796829208.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796819717.0
- },
- {
   "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
   "fonte": "BiodieselBR",
   "ts": 1796816026.0
@@ -93,35 +123,5 @@
   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes",
   "fonte": "Traders Union",
   "ts": 1796807919.0
- },
- {
-  "titulo": "Combustíveis apoiam lei que libera dados fiscais para a ANP",
-  "fonte": "Band",
-  "ts": 1796803200.0
- },
- {
-  "titulo": "Petróleo sobe em meio à alta dos estoques nos EUA e aos riscos no transporte marítimo",
-  "fonte": "Money Times",
-  "ts": 1796802540.0
- },
- {
-  "titulo": "Morgan Stanley prevê Brent a US$ 75 no fim de 2027 com excesso de oferta de petróleo",
-  "fonte": "Traders Union",
-  "ts": 1796802498.0
- },
- {
-  "titulo": "A OPEP+ celebra 10 anos de cooperação na coordenação do mercado global de petróleo.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796801202.0
- },
- {
-  "titulo": "Morgan Stanley reduz a projeção do preço do Brent para o primeiro trimestre de 2027",
-  "fonte": "IDNFinancials",
-  "ts": 1796796600.0
- },
- {
-  "titulo": "Brent Sobe Para US$ 90,84 com Riscos no Estreito de Ormuz e Aumento das Reservas nos EUA",
-  "fonte": "O.Económico",
-  "ts": 1796794705.0
  }
 ]

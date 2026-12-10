@@ -1,68 +1,20 @@
 [
  {
-  "titulo": "Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas",
+  "titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
   "fonte": "G1",
-  "ts": 1796862106.0,
+  "ts": 1796865652.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Eisenkot conquista apoio de partido ultraortodoxo e obtém votos decisivos para formar governo",
-  "fonte": "Estadão",
-  "ts": 1796826066.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Queda de torre de energia deixa seis mortos em Minas Gerais",
-  "fonte": "CNN Brasil",
-  "ts": 1796843863.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua",
+  "titulo": "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e pode tirar Netanyahu do poder em Israel",
   "fonte": "G1",
-  "ts": 1796834672.0,
+  "ts": 1796871600.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Mães com mais de 30 anos já são 44,5% em SP; casamento homoafetivo bate recorde histórico, e divórcios caem, diz IBGE",
-  "fonte": "G1",
-  "ts": 1796824089.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Apoiadores do Hezbollah bloqueiam acesso ao aeroporto de Beirute, e Exército é acionado",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796821920.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
-  "fonte": "Senado Federal",
-  "ts": 1796857594.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Presidente da Colômbia diz que foi alvo de ataque de drone que matou mulher",
-  "fonte": "CNN Brasil",
-  "ts": 1796851387.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Heloísa Bolsonaro critica Nikolas e propõe encontro nos EUA",
-  "fonte": "Poder360",
-  "ts": 1796841292.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "‘Shutdown’: por que governo dos EUA pode entrar em paralisação",
-  "fonte": "R7",
-  "ts": 1796819220.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Corrente de Boulos e Hilton anuncia troca do PSOL pelo PT; saiba quem são",
+  "titulo": "Lula convida Marcelo Freixo para comandar Direitos Humanos",
   "fonte": "UOL Notícias",
-  "ts": 1796845190.0,
+  "ts": 1796879945.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +24,75 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova PL de regulação das plataformas de streaming no país",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796858400.0,
+  "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
+  "fonte": "Senado Federal",
+  "ts": 1796857594.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
-  "fonte": "Terra",
-  "ts": 1796806680.0,
+  "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
+  "fonte": "BBC",
+  "ts": 1796858612.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Congresso articula aumento para servidores enquanto discute ajuste fiscal",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796864280.0,
+  "titulo": "Senado adia PEC fiscal, que reduz corte em emendas e flexibiliza 5 X 2",
+  "fonte": "Poder360",
+  "ts": 1796876315.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
+  "fonte": "G1",
+  "ts": 1796891741.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Número de nascimentos cresce 3% em 2025; primeira alta após seis anos",
+  "fonte": "Agência Brasil",
+  "ts": 1796821260.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "E se há um colapso da Rússia, o que acontece às armas nucleares? A Ucrânia acha que os EUA não querem a sua vitória e pode mesmo ter razão",
+  "fonte": "CNN Portugal",
+  "ts": 1796737140.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Senado aprova projeto que regula as plataformas de streaming",
+  "fonte": "CartaCapital",
+  "ts": 1796867820.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "2027 deverá ser o ano mais quente já registrado no mundo",
+  "fonte": "G1",
+  "ts": 1796894439.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Nikolas nega que deixará o PL, apesar da pressão de Eduardo",
+  "fonte": "Poder360",
+  "ts": 1796861373.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
   "fonte": "Agência Brasil",
   "ts": 1796825940.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara aprova PL de ajuste fiscal com taxação a LCI e LCA",
+  "fonte": "Poder360",
+  "ts": 1796877336.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Presidente da Colômbia diz que foi alvo de ataque de drone que matou mulher",
+  "fonte": "CNN Brasil",
+  "ts": 1796851387.0,
   "secao": "Mundo"
  }
 ]
