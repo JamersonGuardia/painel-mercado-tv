@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796905350.0
+ },
+ {
   "titulo": "Petróleo Brent volta a US$ 90 com tensões geopolíticas e foco na oferta",
   "fonte": "ADVFN",
   "ts": 1796900438.0
@@ -18,11 +23,6 @@
   "titulo": "Petrobras compra fatias da ExxonMobil e QatarEnergy e recebe aval do Cade para assumir 100% do bloco C-M-789, com petróleo e gás na Bacia de Campos",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796893920.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796893256.0
  },
  {
   "titulo": "Preços do petróleo travados, perspetiva de excedente de oferta ofusca ataques a petroleiros",
@@ -80,6 +80,11 @@
   "ts": 1796849491.0
  },
  {
+  "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
+  "fonte": "DatamarNews",
+  "ts": 1796849308.0
+ },
+ {
   "titulo": "Petróleo cai após aumento nos estoques americanos",
   "fonte": "Valor Econômico",
   "ts": 1796847570.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
   "fonte": "InfoMoney",
   "ts": 1796815736.0
- },
- {
-  "titulo": "PVC descartado vira matéria-prima para lubrificantes",
-  "fonte": "CicloVivo",
-  "ts": 1796815676.0
  }
 ]
