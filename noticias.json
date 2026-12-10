@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "É importante desenvolver mercados e trazer liquidez para óleo brasileiro, diz gerente da Petrobras",
+  "fonte": "Valor Econômico",
+  "ts": 1796919665.0
+ },
+ {
   "titulo": "ANP quer acabar com a aprovação posterior de gás queimado acima do limite nas plataformas de petróleo",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796919120.0
+ },
+ {
+  "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
+  "fonte": "Bloomberg Línea Brasil",
+  "ts": 1796915176.0
  },
  {
   "titulo": "Produção de petróleo na partilha deve se manter em platô até 2041 e render R$ 1,86 trilhão aos cofres públicos, aponta PPSA",
@@ -113,15 +123,5 @@
   "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
   "fonte": "DatamarNews",
   "ts": 1796849308.0
- },
- {
-  "titulo": "Petróleo cai após aumento nos estoques americanos",
-  "fonte": "Valor Econômico",
-  "ts": 1796847570.0
- },
- {
-  "titulo": "Brent Crude a US$ 91: Ataque com Drone vs 2,4M Barris nos EUA",
-  "fonte": "FinanceFeeds",
-  "ts": 1796841014.0
  }
 ]
