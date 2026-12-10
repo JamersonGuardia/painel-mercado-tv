@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
+  "fonte": "UOL Notícias",
+  "ts": 1796937748.0
+ },
+ {
+  "titulo": "Goldman Sachs prevê alta de 10% na produção de petróleo do Brasil em 2027",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1796937698.0
+ },
+ {
+  "titulo": "Petróleo oscila em dia morno com Irã e oferta no radar",
+  "fonte": "SpaceMoney",
+  "ts": 1796937600.0
+ },
+ {
+  "titulo": "Cotação do Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 USD",
+  "fonte": "Correio da Manhã Canadá",
+  "ts": 1796937069.0
+ },
+ {
+  "titulo": "Petróleo fecha sem direção entre tensões geopolíticas e perspectivas de oferta",
+  "fonte": "InfoMoney",
+  "ts": 1796936851.0
+ },
+ {
   "titulo": "Mercado de petróleo fecha misto com WTI em queda e Brent em alta",
   "fonte": "boca.com.br",
   "ts": 1796935097.0
@@ -33,6 +58,11 @@
   "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
   "fonte": "InfoMoney",
   "ts": 1796931000.0
+ },
+ {
+  "titulo": "DOF assina contratos de quatro anos com a Petrobras para manter três navios de instalação de dutos em operação até 2032",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796920020.0
  },
  {
   "titulo": "É importante desenvolver mercados e trazer liquidez para óleo brasileiro, diz gerente da Petrobras",
@@ -90,38 +120,8 @@
   "ts": 1796906925.0
  },
  {
-  "titulo": "Petróleo Brent volta a US$ 90 com tensões geopolíticas e foco na oferta",
-  "fonte": "ADVFN",
-  "ts": 1796900438.0
- },
- {
-  "titulo": "Mercados nesta quinta, minério, petróleo, notícia da Klabin, Unipar, JCP da Hypera e outros destaques",
-  "fonte": "Finance News",
-  "ts": 1796900154.0
- },
- {
-  "titulo": "Previsão do preço do petróleo Brent: expectativa de negociação lateral, com viés de baixa",
-  "fonte": "Traders Union",
-  "ts": 1796894317.0
- },
- {
-  "titulo": "Petrobras compra fatias da ExxonMobil e QatarEnergy e recebe aval do Cade para assumir 100% do bloco C-M-789, com petróleo e gás na Bacia de Campos",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796893920.0
- },
- {
-  "titulo": "Preços do petróleo travados, perspetiva de excedente de oferta ofusca ataques a petroleiros",
-  "fonte": "IDNFinancials",
-  "ts": 1796888400.0
- },
- {
-  "titulo": "Previsão do preço do petróleo: Brent pode cair para a casa dos $70 apesar do conflito com o Irã?",
-  "fonte": "TradingView",
-  "ts": 1796884020.0
- },
- {
-  "titulo": "Goldman Sachs: Navios de exportação de petróleo do Golfo conseguem adaptar-se aos ataques",
-  "fonte": "IDNFinancials",
-  "ts": 1796871600.0
+  "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
+  "fonte": "NovaCana",
+  "ts": 1796902904.0
  }
 ]

@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Ajuste fiscal: Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+  "titulo": "Ajuste fiscal: Senado aprova texto-base de projeto que taxa big techs e aumenta imposto sobre bancos",
   "fonte": "G1",
   "ts": 1796934337.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Fim da 'Era Netanyahu': primeiro-ministro de Israel deixa o poder após quase 20 anos",
+  "titulo": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
   "fonte": "G1",
-  "ts": 1796933945.0,
+  "ts": 1796933849.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Maranhense está entre os seis trabalhadores mortos em queda de torre de energia em MG",
-  "fonte": "G1",
-  "ts": 1796905606.0,
+  "titulo": "Ruas se posiciona contra taxa de turismo aprovada em primeira discussão pela Câmara do Rio: 'Sou contra qualquer nova taxa'",
+  "fonte": "O GLOBO",
+  "ts": 1796918036.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ruas se posiciona contra taxa de turismo aprovada em primeira discussão pela Câmara do Rio: 'Sou contra qualquer nova taxa'",
-  "fonte": "O GLOBO",
-  "ts": 1796918036.0,
+  "titulo": "Maranhense está entre os seis trabalhadores mortos em queda de torre de energia em MG",
+  "fonte": "G1",
+  "ts": 1796905606.0,
   "secao": "Brasil"
  },
  {
@@ -42,15 +42,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "E se há um colapso da Rússia, o que acontece às armas nucleares? A Ucrânia acha que os EUA não querem a sua vitória e pode mesmo ter razão",
-  "fonte": "CNN Portugal",
-  "ts": 1796737140.0,
+  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+  "fonte": "BBC",
+  "ts": 1796901036.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Homem quebra espelhos de delegacia no Rio e come vidro para tentar ficar preso na mesma cela que namorado",
   "fonte": "G1",
   "ts": 1796896168.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "E se há um colapso da Rússia, o que acontece às armas nucleares? A Ucrânia acha que os EUA não querem a sua vitória e pode mesmo ter razão",
+  "fonte": "CNN Portugal",
+  "ts": 1796737140.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1796926575.0,
   "secao": "Brasil"
  },
  {
@@ -63,18 +75,6 @@
   "titulo": "Padre desaparecido é encontrado morto em Guarapari (ES); veja o que se sabe sobre o caso",
   "fonte": "O GLOBO",
   "ts": 1796910432.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "fonte": "BBC",
-  "ts": 1796901036.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado aprova regulação do streaming; entenda",
-  "fonte": "Poder360",
-  "ts": 1796898371.0,
   "secao": "Brasil"
  },
  {
