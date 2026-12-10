@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Jovem empresário consolida a Comando como referência no mercado de lubrificantes e baterias do Cariri",
+  "fonte": "News Cariri",
+  "ts": 1796908890.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796905350.0
@@ -55,11 +60,6 @@
   "ts": 1796858280.0
  },
  {
-  "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
-  "fonte": "Brasil de Fato",
-  "ts": 1796856540.0
- },
- {
   "titulo": "Petróleo fecha em baixa com Brent a US$ 89,70",
   "fonte": "BM&C",
   "ts": 1796853994.0
@@ -78,6 +78,11 @@
   "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
   "fonte": "InfoMoney",
   "ts": 1796849491.0
+ },
+ {
+  "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
+  "fonte": "DatamarNews",
+  "ts": 1796849308.0
  },
  {
   "titulo": "Petróleo cai após aumento nos estoques americanos",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
   "fonte": "InfoMoney",
   "ts": 1796815736.0
- },
- {
-  "titulo": "PVC descartado vira matéria-prima para lubrificantes",
-  "fonte": "CicloVivo",
-  "ts": 1796815676.0
  }
 ]
