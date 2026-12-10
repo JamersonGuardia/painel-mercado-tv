@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo Brent e WTI fecham em direções opostas",
+  "fonte": "Valor Econômico",
+  "ts": 1796937958.0
+ },
+ {
   "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
   "fonte": "UOL Notícias",
   "ts": 1796937748.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796906925.0
- },
- {
-  "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
-  "fonte": "NovaCana",
-  "ts": 1796902904.0
  }
 ]
