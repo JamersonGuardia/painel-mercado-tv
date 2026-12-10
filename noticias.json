@@ -1,8 +1,28 @@
 [
  {
+  "titulo": "Mercado de petróleo fecha misto com WTI em queda e Brent em alta",
+  "fonte": "boca.com.br",
+  "ts": 1796935097.0
+ },
+ {
+  "titulo": "Petróleo Brent sobe e WTI cai com tensões geopolíticas e perspectivas de oferta",
+  "fonte": "Money Times",
+  "ts": 1796934900.0
+ },
+ {
+  "titulo": "Goldman Sachs vê produção de petróleo do Brasil podendo ter pico já em 2028",
+  "fonte": "BPMoney",
+  "ts": 1796934600.0
+ },
+ {
   "titulo": "Petrobras e Prio arrematam cargas de petróleo do Campo de Búzios no 11º Leilão Spot da União",
   "fonte": "ABC Repórter",
   "ts": 1796932891.0
+ },
+ {
+  "titulo": "Brent em US$ 90: por que Ormuz não faz o petróleo disparar",
+  "fonte": "EBC Financial Group",
+  "ts": 1796931720.0
  },
  {
   "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028 segundo Goldman Sachs",
@@ -103,25 +123,5 @@
   "titulo": "Goldman Sachs: Navios de exportação de petróleo do Golfo conseguem adaptar-se aos ataques",
   "fonte": "IDNFinancials",
   "ts": 1796871600.0
- },
- {
-  "titulo": "Os preços do petróleo caíram após a notícia de um forte aumento nos estoques dos EUA.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796871015.0
- },
- {
-  "titulo": "Petrobras (PETR4) ou Prio (PRIO3)? Este preço-alvo vai a sua lógica de escolha",
-  "fonte": "Acionista.com.br",
-  "ts": 1796870764.0
- },
- {
-  "titulo": "Petróleo Brent supera US$ 114 por barril e atinge maior cotação desde abril",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796858280.0
- },
- {
-  "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
-  "fonte": "Brasil de Fato",
-  "ts": 1796856540.0
  }
 ]
