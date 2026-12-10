@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Senado aprova PEC do ajuste fiscal após mudanças no texto; entenda como ficou a proposta",
+  "titulo": "Ajuste fiscal: Senado aprova texto-base de projeto que taxa big techs e aumenta imposto sobre bancos",
   "fonte": "G1",
-  "ts": 1796917277.0,
+  "ts": 1796928949.0,
   "secao": "Brasil"
  },
  {
@@ -24,6 +24,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Lula Tetra: confira a lista de alojamentos das caravanas e a programação da posse",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1796920680.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+  "fonte": "BBC",
+  "ts": 1796901036.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Maranhense está entre os seis trabalhadores mortos em queda de torre de energia em MG",
   "fonte": "G1",
   "ts": 1796905606.0,
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Itália enfrenta surto de Covid-19 e médico compara cenário com início da pandemia de 2020",
-  "fonte": "R7",
-  "ts": 1796926670.0,
+  "titulo": "E se há um colapso da Rússia, o que acontece às armas nucleares? A Ucrânia acha que os EUA não querem a sua vitória e pode mesmo ter razão",
+  "fonte": "CNN Portugal",
+  "ts": 1796737140.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "E se há um colapso da Rússia, o que acontece às armas nucleares? A Ucrânia acha que os EUA não querem a sua vitória e pode mesmo ter razão",
-  "fonte": "CNN Portugal",
-  "ts": 1796737140.0,
+  "titulo": "Barcelona rejeita pedido de Daniel Alves para falar no Camp Nou",
+  "fonte": "ESPN Brasil",
+  "ts": 1796913660.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "fonte": "BBC",
-  "ts": 1796901036.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula vê em Rafael Fonteles nome para dar novo impulso à Educação e ampliar escolas em tempo integral",
+  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
   "fonte": "O GLOBO",
-  "ts": 1796856595.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Paraguai declara estado de emergência de 30 dias após tempestade mortal",
-  "fonte": "CNN Brasil",
-  "ts": 1796835810.0,
+  "ts": 1796919262.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
-  "fonte": "O GLOBO",
-  "ts": 1796919262.0,
+  "titulo": "Suspeito usa líquido inflamável e isqueiro para atear fogo em policial durante operação; veja",
+  "fonte": "R7",
+  "ts": 1796919402.0,
   "secao": "Mundo"
  }
 ]

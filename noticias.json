@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras e Prio arrematam cargas de petróleo do Campo de Búzios no 11º Leilão Spot da União",
+  "fonte": "ABC Repórter",
+  "ts": 1796932891.0
+ },
+ {
   "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028 segundo Goldman Sachs",
   "fonte": "Imprensa 24h",
   "ts": 1796931435.0
@@ -18,6 +23,11 @@
   "titulo": "ANP quer acabar com a aprovação posterior de gás queimado acima do limite nas plataformas de petróleo",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796919120.0
+ },
+ {
+  "titulo": "Petróleo sobe apesar das crescentes preocupações com o excesso global de oferta",
+  "fonte": "Traders Union",
+  "ts": 1796916887.0
  },
  {
   "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
@@ -48,6 +58,11 @@
   "titulo": "Mercado global de revestimentos lubrificantes: Tamanho, Tendências e Previsão até 2035",
   "fonte": "IndexBox",
   "ts": 1796907681.0
+ },
+ {
+  "titulo": "Brent: riscos de queda aumentam com excesso de oferta – ING",
+  "fonte": "www.tmgm.com",
+  "ts": 1796907345.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -95,6 +110,11 @@
   "ts": 1796871015.0
  },
  {
+  "titulo": "Petrobras (PETR4) ou Prio (PRIO3)? Este preço-alvo vai a sua lógica de escolha",
+  "fonte": "Acionista.com.br",
+  "ts": 1796870764.0
+ },
+ {
   "titulo": "Petróleo Brent supera US$ 114 por barril e atinge maior cotação desde abril",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796858280.0
@@ -103,25 +123,5 @@
   "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
   "fonte": "Brasil de Fato",
   "ts": 1796856540.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,18% pra 89,68 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1796853540.0
- },
- {
-  "titulo": "Petrobras (PETR4) ou Vale (VALE3): qual ação tem maior potencial para 2027?",
-  "fonte": "O Petróleo",
-  "ts": 1796851955.0
- },
- {
-  "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
-  "fonte": "InfoMoney",
-  "ts": 1796849491.0
- },
- {
-  "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
-  "fonte": "DatamarNews",
-  "ts": 1796849308.0
  }
 ]
