@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028 segundo Goldman Sachs",
+  "fonte": "Imprensa 24h",
+  "ts": 1796931435.0
+ },
+ {
+  "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
+  "fonte": "InfoMoney",
+  "ts": 1796931000.0
+ },
+ {
   "titulo": "É importante desenvolver mercados e trazer liquidez para óleo brasileiro, diz gerente da Petrobras",
   "fonte": "Valor Econômico",
   "ts": 1796919665.0
@@ -8,11 +18,6 @@
   "titulo": "ANP quer acabar com a aprovação posterior de gás queimado acima do limite nas plataformas de petróleo",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796919120.0
- },
- {
-  "titulo": "Petróleo sobe apesar das crescentes preocupações com o excesso global de oferta",
-  "fonte": "Traders Union",
-  "ts": 1796916887.0
  },
  {
   "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
@@ -88,11 +93,6 @@
   "titulo": "Os preços do petróleo caíram após a notícia de um forte aumento nos estoques dos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1796871015.0
- },
- {
-  "titulo": "Petrobras (PETR4) ou Prio (PRIO3)? Este preço-alvo vai a sua lógica de escolha",
-  "fonte": "Acionista.com.br",
-  "ts": 1796870764.0
  },
  {
   "titulo": "Petróleo Brent supera US$ 114 por barril e atinge maior cotação desde abril",
