@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Petróleo Brent volta a US$ 90 com tensões geopolíticas e foco na oferta",
+  "fonte": "ADVFN",
+  "ts": 1796900438.0
+ },
+ {
   "titulo": "Mercados nesta quinta, minério, petróleo, notícia da Klabin, Unipar, JCP da Hypera e outros destaques",
-  "fonte": "financenews.com.br",
-  "ts": 1796900169.0
+  "fonte": "Finance News",
+  "ts": 1796900154.0
  },
  {
   "titulo": "Previsão do preço do petróleo Brent: expectativa de negociação lateral, com viés de baixa",
@@ -75,6 +80,11 @@
   "ts": 1796849491.0
  },
  {
+  "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
+  "fonte": "DatamarNews",
+  "ts": 1796849308.0
+ },
+ {
   "titulo": "Petróleo cai após aumento nos estoques americanos",
   "fonte": "Valor Econômico",
   "ts": 1796847570.0
@@ -113,15 +123,5 @@
   "titulo": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
   "fonte": "InfoMoney",
   "ts": 1796815736.0
- },
- {
-  "titulo": "PVC descartado vira matéria-prima para lubrificantes",
-  "fonte": "CicloVivo",
-  "ts": 1796815676.0
- },
- {
-  "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes",
-  "fonte": "Traders Union",
-  "ts": 1796807919.0
  }
 ]
