@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
-  "fonte": "O GLOBO",
-  "ts": 1796882997.0,
+  "titulo": "Senado adia PEC fiscal, que reduz corte em emendas e flexibiliza 5 X 2",
+  "fonte": "Poder360",
+  "ts": 1796876315.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Os desafios que aguardam Eisenkot caso ele derrube Netanyahu em Israel",
-  "fonte": "CNN Brasil",
-  "ts": 1796886020.0,
+  "titulo": "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e pode tirar Netanyahu do poder em Israel",
+  "fonte": "G1",
+  "ts": 1796871600.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos",
-  "fonte": "CartaCapital",
-  "ts": 1796866440.0,
+  "titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
+  "fonte": "G1",
+  "ts": 1796865652.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem pega 30 anos de prisão e terá de indenizar vítima em R$ 500 mil",
-  "fonte": "UOL Notícias",
-  "ts": 1796866736.0,
+  "titulo": "Senado aprova projeto que regula as plataformas de streaming",
+  "fonte": "CartaCapital",
+  "ts": 1796867820.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo governador de ultradireita da Alemanha escolhe homens com passado neonazista para gabinete",
-  "fonte": "DW.com",
-  "ts": 1796815490.0,
+  "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+  "fonte": "Agência Brasil",
+  "ts": 1796825940.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
+  "fonte": "O GLOBO",
+  "ts": 1796882997.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após vitória da extrema direita, chanceler da Alemanha ameaça expulsar integrantes de seu partido que cooperarem com AfD",
+  "fonte": "O GLOBO",
+  "ts": 1796843026.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
-  "fonte": "BBC",
-  "ts": 1796858612.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado aprova regulação do streaming; entenda",
-  "fonte": "Poder360",
-  "ts": 1796898371.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Homem que se passou por piloto por mais de 4 anos e fez 245 voos grátis pega 6 meses de prisão",
-  "fonte": "UOL Notícias",
-  "ts": 1796817913.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PF faz operação sobre esquema de venda de sentenças; servidor do STF é alvo",
-  "fonte": "CNN Brasil",
-  "ts": 1796905672.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan",
+  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
   "fonte": "G1",
   "ts": 1796896044.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
-  "fonte": "Senado Federal",
-  "ts": 1796857594.0,
+  "titulo": "Corpo de padre de Vila Velha que estava desaparecido é encontrado em Guarapari",
+  "fonte": "G1",
+  "ts": 1796907748.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se os EUA atenderem às exigências",
-  "fonte": "Jovem Pan",
-  "ts": 1796646050.0,
+  "titulo": "Caçador de submarinos: conheça o Z-20F, helicóptero chinês capaz de proteger porta-aviões",
+  "fonte": "R7",
+  "ts": 1796792401.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PF faz operação sobre esquema de venda de sentenças; servidor do STF é alvo",
+  "fonte": "CNN Brasil",
+  "ts": 1796912407.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
+  "fonte": "BBC",
+  "ts": 1796858612.0,
   "secao": "Mundo"
  }
 ]
