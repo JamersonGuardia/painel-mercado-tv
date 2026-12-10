@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "Goldman Sachs: Navios de exportação de petróleo do Golfo conseguem adaptar-se aos ataques",
+  "fonte": "IDNFinancials",
+  "ts": 1796871600.0
+ },
+ {
+  "titulo": "Os preços do petróleo caíram após a notícia de um forte aumento nos estoques dos EUA.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796871015.0
+ },
+ {
+  "titulo": "Brent cai 1,18% para 89,68 dólares no dia em que a Fed sobe os juros",
+  "fonte": "pressnet.pt",
+  "ts": 1796858718.0
+ },
+ {
+  "titulo": "Petróleo Brent supera US$ 114 por barril e atinge maior cotação desde abril",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796858280.0
+ },
+ {
+  "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
+  "fonte": "Brasil de Fato",
+  "ts": 1796856540.0
+ },
+ {
   "titulo": "Petróleo fecha em baixa com Brent a US$ 89,70",
   "fonte": "BM&C",
   "ts": 1796853994.0
@@ -10,19 +35,9 @@
   "ts": 1796853540.0
  },
  {
-  "titulo": "Petrobras (PETR4) ou Vale (VALE3): qual ação tem maior potencial para 2027?",
-  "fonte": "O Petróleo",
-  "ts": 1796851955.0
- },
- {
-  "titulo": "Petróleo fecha com queda de US$1 após forte aumento nos estoques dos EUA",
-  "fonte": "Terra",
-  "ts": 1796849340.0
- },
- {
-  "titulo": "Petróleo cai com atenção à oferta no Oriente Médio e estoques dos EUA",
-  "fonte": "CNN Brasil",
-  "ts": 1796848948.0
+  "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
+  "fonte": "InfoMoney",
+  "ts": 1796849491.0
  },
  {
   "titulo": "Petróleo cai após aumento nos estoques americanos",
@@ -43,6 +58,11 @@
   "titulo": "Sanções e ataques com drones podem ampliar os riscos de exportação do petróleo Brent",
   "fonte": "Traders Union",
   "ts": 1796837256.0
+ },
+ {
+  "titulo": "Petróleo fecha com queda de US$1 após forte aumento nos estoques dos EUA",
+  "fonte": "Portal do Holanda",
+  "ts": 1796834820.0
  },
  {
   "titulo": "Cade aprova aquisição de bloco da Bacia de Campos pela Petrobras",
@@ -103,25 +123,5 @@
   "titulo": "Brent Sobe Para US$ 90,84 com Riscos no Estreito de Ormuz e Aumento das Reservas nos EUA",
   "fonte": "O.Económico",
   "ts": 1796794705.0
- },
- {
-  "titulo": "Petrobras (PETR4) volta aos R$ 40 e prevê até US$ 60 bilhões em dividendos: onde está o risco?",
-  "fonte": "O Petróleo",
-  "ts": 1796777297.0
- },
- {
-  "titulo": "Petroleira brasileira prepara US$ 550 milhões para 2027 e quer colocar em produção jazida descoberta pela Petrobras há 12 anos",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796776020.0
- },
- {
-  "titulo": "Petrobras encontra petróleo em três trechos de um único poço no Amapá e quer perfurar novamente em 2027 para medir potencial da descoberta",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796774040.0
- },
- {
-  "titulo": "Contratos futuros de petróleo fecham em alta impulsionados por tensões no Oriente Médio",
-  "fonte": "boca.com.br",
-  "ts": 1796768008.0
  }
 ]

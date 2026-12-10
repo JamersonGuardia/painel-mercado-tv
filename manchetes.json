@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Congresso articula diminuir corte de emendas; mudança reduz economia proposta pelo governo",
+  "titulo": "Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas",
   "fonte": "G1",
-  "ts": 1796839040.0,
+  "ts": 1796862106.0,
   "secao": "Brasil"
  },
  {
@@ -12,45 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara do Rio aprova em 1ª discussão projeto que cria taxa de até R$ 20 por dia para turistas",
-  "fonte": "G1",
-  "ts": 1796843342.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ulrich Siegmund escolhe homens com passado neonazista para governo estadual na Alemanha",
-  "fonte": "G1",
-  "ts": 1796832605.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Casamento adiado, mães mais velhas e menos filhos: veja novo raio X feito pelo IBGE",
-  "fonte": "Estadão",
-  "ts": 1796837520.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
-  "fonte": "Agência Brasil",
-  "ts": 1796825940.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "\"Cleitinho é um exemplo\", diz Boulos sobre renegociação da dívida entre governador eleito e Lula",
-  "fonte": "O Tempo",
-  "ts": 1796820415.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "A pouco menos de um mês da posse, governo Lula já enviou 99% dos convites; Argentina fica de fora",
-  "fonte": "G1",
-  "ts": 1796844779.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027 — Senado Notícias",
-  "fonte": "Senado Federal",
-  "ts": 1796838324.0,
+  "titulo": "Queda de torre de energia deixa seis mortos em Minas Gerais",
+  "fonte": "CNN Brasil",
+  "ts": 1796843863.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +24,75 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "VÍDEO: Queda de torre de energia deixa 6 mortos em Bocaiuva, MG",
+  "titulo": "Mães com mais de 30 anos já são 44,5% em SP; casamento homoafetivo bate recorde histórico, e divórcios caem, diz IBGE",
   "fonte": "G1",
-  "ts": 1796837182.0,
+  "ts": 1796824089.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasileiros são presos em Portugal por plano de transportar 3 toneladas de cocaína em ambulâncias",
-  "fonte": "G1",
-  "ts": 1796834853.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Onda de calor: Inmet emite aviso vermelho de grande perigo para 5 estados",
-  "fonte": "G1",
-  "ts": 1796846794.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após morte de chinês no metrô, NY convoca policiais e agentes da Guarda Nacional para reforçar segurança",
+  "titulo": "Apoiadores do Hezbollah bloqueiam acesso ao aeroporto de Beirute, e Exército é acionado",
   "fonte": "Folha de S.Paulo",
-  "ts": 1796763900.0,
+  "ts": 1796821920.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Filho de Marcus Abrahão, prefeito assassinado de Rio Bonito, é detido após pegar o celular do pai",
-  "fonte": "G1",
-  "ts": 1796833380.0,
+  "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
+  "fonte": "Senado Federal",
+  "ts": 1796857594.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente da Colômbia diz que seu helicóptero foi alvo de atentado; uma pessoa morreu",
-  "fonte": "G1",
-  "ts": 1796849701.0,
+  "titulo": "Presidente da Colômbia diz que foi alvo de ataque de drone que matou mulher",
+  "fonte": "CNN Brasil",
+  "ts": 1796851387.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Heloísa Bolsonaro critica Nikolas e propõe encontro nos EUA",
+  "fonte": "Poder360",
+  "ts": 1796841292.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "‘Shutdown’: por que governo dos EUA pode entrar em paralisação",
+  "fonte": "R7",
+  "ts": 1796819220.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Corrente de Boulos e Hilton anuncia troca do PSOL pelo PT; saiba quem são",
+  "fonte": "UOL Notícias",
+  "ts": 1796845190.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após vitória da extrema direita, chanceler da Alemanha ameaça expulsar integrantes de seu partido que cooperarem com AfD",
+  "fonte": "O GLOBO",
+  "ts": 1796843026.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Senado aprova PL de regulação das plataformas de streaming no país",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796858400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
+  "fonte": "Terra",
+  "ts": 1796806680.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Congresso articula aumento para servidores enquanto discute ajuste fiscal",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796864280.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Suprema Corte espanhola confirma absolvição do ex-jogador Daniel Alves",
+  "fonte": "Agência Brasil",
+  "ts": 1796825940.0,
   "secao": "Mundo"
  }
 ]
