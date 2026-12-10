@@ -6,75 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Eisenkot apresenta formação do governo antes de votação em Israel",
+  "titulo": "Aliado de longa data de Netanyahu, Trump diz que Eisenkot será um 'excelente' primeiro-ministro de Israel",
   "fonte": "G1",
-  "ts": 1796916986.0,
+  "ts": 1796916687.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Taxa de turismo é aprovada por vereadores e vai à votação final amanhã",
+  "titulo": "Ruas se posiciona contra taxa de turismo aprovada em primeira discussão pela Câmara do Rio: 'Sou contra qualquer nova taxa'",
   "fonte": "O GLOBO",
-  "ts": 1796852631.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin diz que Rússia vai ampliar corredor terrestre até a Crimeia ocupada",
-  "fonte": "CNN Brasil",
-  "ts": 1796899453.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado aprova regulação do streaming; entenda",
-  "fonte": "Poder360",
-  "ts": 1796898371.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Navi Pillay recebe Nobel da Paz em cerimônia marcada pela ausência de Israel e críticas de Trump: ‘Fui demonizada’",
-  "fonte": "O GLOBO",
-  "ts": 1796916253.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PEC corta só 10% de emendas, mantém teto do gasto em 1,8% e volta com doação privada a campanhas",
-  "fonte": "Estadão",
-  "ts": 1796858710.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "fonte": "BBC",
-  "ts": 1796901036.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula vê em Rafael Fonteles nome para dar novo impulso à Educação e ampliar escolas em tempo integral",
-  "fonte": "O GLOBO",
-  "ts": 1796856595.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Canadense é condenado por fingir ser piloto de avião para viajar de graça 245 vezes",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796868000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Corpo de padre de Vila Velha que estava desaparecido é encontrado em Guarapari",
-  "fonte": "G1",
-  "ts": 1796907748.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
-  "fonte": "G1",
-  "ts": 1796891741.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Gleisi vai assumir ministério do Bolsa Família, dizem aliados",
-  "fonte": "O GLOBO",
-  "ts": 1796860301.0,
+  "ts": 1796918036.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +24,75 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Lula pode levar Reginaldo, Fonteles, Benedita e Fátima para a Esplanada",
+  "fonte": "Metrópoles",
+  "ts": 1796905800.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Navi Pillay recebe Nobel da Paz em cerimônia marcada pela ausência de Israel e críticas de Trump: ‘Fui demonizada’",
+  "fonte": "O GLOBO",
+  "ts": 1796916253.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Senado aprova regulação do streaming; entenda",
+  "fonte": "Poder360",
+  "ts": 1796898371.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
+  "fonte": "G1",
+  "ts": 1796896044.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula vê em Rafael Fonteles nome para dar novo impulso à Educação e ampliar escolas em tempo integral",
+  "fonte": "O GLOBO",
+  "ts": 1796856595.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
+  "fonte": "G1",
+  "ts": 1796891741.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Corpo de padre de Vila Velha que estava desaparecido é encontrado em Guarapari",
+  "fonte": "G1",
+  "ts": 1796907748.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+  "fonte": "BBC",
+  "ts": 1796901036.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Sem esconder o rosto, homem que participou do assassinato de prefeito de Rio Bonito aparece em novas imagens; assista",
   "fonte": "O GLOBO",
   "ts": 1796912697.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Apoiadores do Hezbollah bloqueiam acesso ao aeroporto de Beirute, e Exército é acionado",
+  "titulo": "Canadense é condenado por fingir ser piloto de avião para viajar de graça 245 vezes",
   "fonte": "Folha de S.Paulo",
-  "ts": 1796821920.0,
+  "ts": 1796868000.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "São Paulo volta a entrar em alerta de perigo para chuva nesta quinta (10)",
+  "fonte": "CNN Brasil",
+  "ts": 1796884409.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula chama Trump, Putin, Zelensky e von der Leyen para a posse",
+  "fonte": "Poder360",
+  "ts": 1796845198.0,
   "secao": "Mundo"
  }
 ]

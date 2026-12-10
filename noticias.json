@@ -100,11 +100,6 @@
   "ts": 1796856540.0
  },
  {
-  "titulo": "Petróleo fecha em baixa com Brent a US$ 89,70",
-  "fonte": "BM&C",
-  "ts": 1796853994.0
- },
- {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,18% pra 89,68 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1796853540.0
@@ -123,5 +118,10 @@
   "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
   "fonte": "DatamarNews",
   "ts": 1796849308.0
+ },
+ {
+  "titulo": "Petróleo cai após aumento nos estoques americanos",
+  "fonte": "Valor Econômico",
+  "ts": 1796847570.0
  }
 ]
