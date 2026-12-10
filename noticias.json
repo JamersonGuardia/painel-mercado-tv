@@ -80,11 +80,6 @@
   "ts": 1796849491.0
  },
  {
-  "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
-  "fonte": "DatamarNews",
-  "ts": 1796849308.0
- },
- {
   "titulo": "Petróleo cai após aumento nos estoques americanos",
   "fonte": "Valor Econômico",
   "ts": 1796847570.0
@@ -123,5 +118,10 @@
   "titulo": "Petrobras se destaca entre gigantes de petróleo por reservas e ativos, aponta Goldman",
   "fonte": "InfoMoney",
   "ts": 1796815736.0
+ },
+ {
+  "titulo": "PVC descartado vira matéria-prima para lubrificantes",
+  "fonte": "CicloVivo",
+  "ts": 1796815676.0
  }
 ]
