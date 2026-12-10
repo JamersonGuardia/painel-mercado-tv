@@ -85,11 +85,6 @@
   "ts": 1796871015.0
  },
  {
-  "titulo": "Petrobras (PETR4) ou Prio (PRIO3)? Este preço-alvo vai a sua lógica de escolha",
-  "fonte": "Acionista.com.br",
-  "ts": 1796870764.0
- },
- {
   "titulo": "Brent cai 1,18% para 89,68 dólares no dia em que a Fed sobe os juros",
   "fonte": "pressnet.pt",
   "ts": 1796858718.0
@@ -105,11 +100,6 @@
   "ts": 1796856540.0
  },
  {
-  "titulo": "Petróleo fecha em baixa com Brent a US$ 89,70",
-  "fonte": "BM&C",
-  "ts": 1796853994.0
- },
- {
   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,18% pra 89,68 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1796853540.0
@@ -123,5 +113,15 @@
   "titulo": "Petróleo fecha em queda, com sinais de oferta no Oriente Médio e estoques nos EUA",
   "fonte": "InfoMoney",
   "ts": 1796849491.0
+ },
+ {
+  "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
+  "fonte": "DatamarNews",
+  "ts": 1796849308.0
+ },
+ {
+  "titulo": "Petróleo cai após aumento nos estoques americanos",
+  "fonte": "Valor Econômico",
+  "ts": 1796847570.0
  }
 ]
