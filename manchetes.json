@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras",
+  "titulo": "Após reeleição, Lula e Geraldo Alckmin são diplomados pelo TSE; presidente defende reforma política e faz críticas a fundo partidário",
   "fonte": "G1",
-  "ts": 1796937171.0,
+  "ts": 1796936376.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova projeto que regula as plataformas de streaming",
-  "fonte": "CartaCapital",
-  "ts": 1796867820.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
-  "fonte": "O GLOBO",
-  "ts": 1796902487.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
-  "fonte": "PlatôBR",
-  "ts": 1796922720.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1796926575.0,
   "secao": "Brasil"
  },
  {
@@ -93,6 +81,18 @@
   "titulo": "EUA planejam testar arma espacial em 2027, diz secretário da Força Aérea",
   "fonte": "G1",
   "ts": 1796837169.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
+  "fonte": "PlatôBR",
+  "ts": 1796922720.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
+  "fonte": "O GLOBO",
+  "ts": 1796902487.0,
   "secao": "Mundo"
  }
 ]
