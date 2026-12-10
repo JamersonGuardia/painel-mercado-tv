@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "ANP quer acabar com a aprovação posterior de gás queimado acima do limite nas plataformas de petróleo",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1796919120.0
+ },
+ {
+  "titulo": "Produção de petróleo na partilha deve se manter em platô até 2041 e render R$ 1,86 trilhão aos cofres públicos, aponta PPSA",
+  "fonte": "agência eixos",
+  "ts": 1796911200.0
+ },
+ {
   "titulo": "Terceirizados da Petrobras na Bahia suspendem greve até 15 de dezembro e TRT propõe repor o salário de quem recebeu menos",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796911020.0
@@ -75,6 +85,11 @@
   "ts": 1796858280.0
  },
  {
+  "titulo": "Planalto amplia ajuda humanitária a Cuba, mas evita envio direto de petróleo por risco de sanções à Petrobras",
+  "fonte": "Brasil de Fato",
+  "ts": 1796856540.0
+ },
+ {
   "titulo": "Petróleo fecha em baixa com Brent a US$ 89,70",
   "fonte": "BM&C",
   "ts": 1796853994.0
@@ -108,20 +123,5 @@
   "titulo": "Brent Crude a US$ 91: Ataque com Drone vs 2,4M Barris nos EUA",
   "fonte": "FinanceFeeds",
   "ts": 1796841014.0
- },
- {
-  "titulo": "Laboratório de óleos recebe investimento de R$ 5 milhões em Cuiabá",
-  "fonte": "PHD News",
-  "ts": 1796837305.0
- },
- {
-  "titulo": "Sanções e ataques com drones podem ampliar os riscos de exportação do petróleo Brent",
-  "fonte": "Traders Union",
-  "ts": 1796837256.0
- },
- {
-  "titulo": "Petróleo fecha com queda de US$1 após forte aumento nos estoques dos EUA",
-  "fonte": "Portal do Holanda",
-  "ts": 1796834820.0
  }
 ]

@@ -18,39 +18,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
-  "fonte": "G1",
-  "ts": 1796896044.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
-  "fonte": "O GLOBO",
-  "ts": 1796882997.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Navi Pillay recebe Nobel da Paz em cerimônia marcada pela ausência de Israel e críticas de Trump: ‘Fui demonizada’",
   "fonte": "O GLOBO",
   "ts": 1796916253.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova regulação do streaming; entenda",
+  "titulo": "Senado adia PEC fiscal, que reduz corte em emendas e flexibiliza 5 X 2",
   "fonte": "Poder360",
-  "ts": 1796898371.0,
+  "ts": 1796876315.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "fonte": "BBC",
-  "ts": 1796901036.0,
+  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
+  "fonte": "G1",
+  "ts": 1796896044.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Gleisi vai assumir ministério do Bolsa Família, dizem aliados",
-  "fonte": "O GLOBO",
-  "ts": 1796860301.0,
+  "titulo": "Senado aprova projeto que regula as plataformas de streaming",
+  "fonte": "CartaCapital",
+  "ts": 1796867820.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PEC do ajuste fiscal: relator propõe retomar doações eleitorais de empresas",
-  "fonte": "Metrópoles",
-  "ts": 1796860380.0,
+  "titulo": "Gleisi vai assumir ministério do Bolsa Família, dizem aliados",
+  "fonte": "O GLOBO",
+  "ts": 1796860301.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Canadense é condenado por fingir ser piloto de avião para viajar de graça 245 vezes",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796868000.0,
+  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
+  "fonte": "BBC",
+  "ts": 1796901036.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula chama Trump, Putin, Zelensky e von der Leyen para a posse",
-  "fonte": "Poder360",
-  "ts": 1796845198.0,
+  "titulo": "Canadense é condenado por fingir ser piloto de avião para viajar de graça 245 vezes",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796868000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Justiça condena a 30 anos de prisão homem que deu mais de 15 facadas no rosto de jovem por não aceitar pedido de namoro",
+  "titulo": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
   "fonte": "O GLOBO",
-  "ts": 1796858566.0,
+  "ts": 1796882997.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte recorre a 'vaquinha' para construir navios de guerra",
-  "fonte": "G1",
-  "ts": 1796906294.0,
+  "titulo": "Milei arranca letreiro do Banco Central argentino e sanciona reforma no órgão",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796860800.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "São Paulo volta a entrar em alerta de perigo para chuva nesta quinta (10)",
+  "fonte": "CNN Brasil",
+  "ts": 1796884409.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA prometem ajuda para localizar autores de ataque contra De la Espriella",
+  "fonte": "CNN Brasil",
+  "ts": 1796884670.0,
   "secao": "Mundo"
  }
 ]
