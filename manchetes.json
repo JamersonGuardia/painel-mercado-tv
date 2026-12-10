@@ -1,32 +1,20 @@
 [
  {
-  "titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
-  "fonte": "G1",
-  "ts": 1796865652.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e pode tirar Netanyahu do poder em Israel",
-  "fonte": "G1",
-  "ts": 1796871600.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PEC fiscal muda regras do fim da 6 X 1 e permite compensar folgas",
-  "fonte": "Poder360",
-  "ts": 1796865544.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após vitória da extrema direita, chanceler da Alemanha ameaça expulsar integrantes de seu partido que cooperarem com AfD",
+  "titulo": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
   "fonte": "O GLOBO",
-  "ts": 1796843026.0,
+  "ts": 1796882997.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Os desafios que aguardam Eisenkot caso ele derrube Netanyahu em Israel",
+  "fonte": "CNN Brasil",
+  "ts": 1796886020.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "PF faz operação sobre esquema de venda de sentenças; servidor do STF é alvo",
-  "fonte": "CNN Brasil",
-  "ts": 1796905672.0,
+  "titulo": "Câmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos",
+  "fonte": "CartaCapital",
+  "ts": 1796866440.0,
   "secao": "Brasil"
  },
  {
@@ -48,33 +36,45 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Homem pega 30 anos de prisão e terá de indenizar vítima em R$ 500 mil",
+  "fonte": "UOL Notícias",
+  "ts": 1796866736.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo governador de ultradireita da Alemanha escolhe homens com passado neonazista para gabinete",
+  "fonte": "DW.com",
+  "ts": 1796815490.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "São Paulo volta a entrar em alerta de perigo para chuva nesta quinta (10)",
   "fonte": "CNN Brasil",
   "ts": 1796884409.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte lança mísseis balísticos em direção ao mar do Sul",
-  "fonte": "CNN Brasil",
-  "ts": 1796815739.0,
+  "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
+  "fonte": "BBC",
+  "ts": 1796858612.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova projeto que regula as plataformas de streaming",
-  "fonte": "CartaCapital",
-  "ts": 1796867820.0,
+  "titulo": "Senado aprova regulação do streaming; entenda",
+  "fonte": "Poder360",
+  "ts": 1796898371.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte recorre à população para construir navios de guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1796820831.0,
+  "titulo": "Homem que se passou por piloto por mais de 4 anos e fez 245 voos grátis pega 6 meses de prisão",
+  "fonte": "UOL Notícias",
+  "ts": 1796817913.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
-  "fonte": "Senado Federal",
-  "ts": 1796857594.0,
+  "titulo": "PF faz operação sobre esquema de venda de sentenças; servidor do STF é alvo",
+  "fonte": "CNN Brasil",
+  "ts": 1796905672.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara aprova PL de ajuste fiscal com taxação a LCI e LCA",
-  "fonte": "Poder360",
-  "ts": 1796877336.0,
+  "titulo": "Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 — Senado Notícias",
+  "fonte": "Senado Federal",
+  "ts": 1796857594.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que Irã decretou paralisação nacional de serviços públicos",
-  "fonte": "BBC",
-  "ts": 1796858612.0,
+  "titulo": "Irã reduz para dois dias prazo para reabertura do Estreito de Ormuz se os EUA atenderem às exigências",
+  "fonte": "Jovem Pan",
+  "ts": 1796646050.0,
   "secao": "Mundo"
  }
 ]
