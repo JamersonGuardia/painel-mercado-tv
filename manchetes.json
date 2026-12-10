@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA prometem ajuda para localizar autores de ataque contra De la Espriella",
-  "fonte": "CNN Brasil",
-  "ts": 1796884670.0,
+  "titulo": "Navi Pillay recebe Nobel da Paz em cerimônia marcada pela ausência de Israel e críticas de Trump: ‘Fui demonizada’",
+  "fonte": "O GLOBO",
+  "ts": 1796904165.0,
   "secao": "Mundo"
  },
  {
@@ -30,27 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Navi Pillay recebe Nobel da Paz em cerimônia marcada pela ausência de Israel e críticas de Trump: ‘Fui demonizada’",
-  "fonte": "O GLOBO",
-  "ts": 1796904165.0,
+  "titulo": "EUA prometem ajuda para localizar autores de ataque contra De la Espriella",
+  "fonte": "CNN Brasil",
+  "ts": 1796884670.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Corpo de padre de Vila Velha que estava desaparecido é encontrado em Guarapari",
   "fonte": "G1",
   "ts": 1796907748.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Temporal que matou 11 pessoas no Paraguai também atinge fronteira com MS",
-  "fonte": "Campo Grande News",
-  "ts": 1796832420.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Senado aprova regulação do streaming; entenda",
-  "fonte": "Poder360",
-  "ts": 1796898371.0,
   "secao": "Brasil"
  },
  {
@@ -78,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
-  "fonte": "G1",
-  "ts": 1796896044.0,
+  "titulo": "Temporal que matou 11 pessoas no Paraguai também atinge fronteira com MS",
+  "fonte": "Campo Grande News",
+  "ts": 1796832420.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Senado aprova regulação do streaming; entenda",
+  "fonte": "Poder360",
+  "ts": 1796898371.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Canadense é condenado por fingir ser piloto de avião para viajar de graça 245 vezes",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796868000.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Canadense é condenado por fingir ser piloto de avião para viajar de graça 245 vezes",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796868000.0,
+  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
+  "fonte": "O GLOBO",
+  "ts": 1796919262.0,
   "secao": "Mundo"
  }
 ]

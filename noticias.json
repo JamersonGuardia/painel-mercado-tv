@@ -10,6 +10,11 @@
   "ts": 1796919120.0
  },
  {
+  "titulo": "Petróleo sobe apesar das crescentes preocupações com o excesso global de oferta",
+  "fonte": "Traders Union",
+  "ts": 1796916887.0
+ },
+ {
   "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
   "fonte": "Bloomberg Línea Brasil",
   "ts": 1796915176.0
@@ -85,9 +90,9 @@
   "ts": 1796871015.0
  },
  {
-  "titulo": "Brent cai 1,18% para 89,68 dólares no dia em que a Fed sobe os juros",
-  "fonte": "pressnet.pt",
-  "ts": 1796858718.0
+  "titulo": "Petrobras (PETR4) ou Prio (PRIO3)? Este preço-alvo vai a sua lógica de escolha",
+  "fonte": "Acionista.com.br",
+  "ts": 1796870764.0
  },
  {
   "titulo": "Petróleo Brent supera US$ 114 por barril e atinge maior cotação desde abril",
@@ -118,10 +123,5 @@
   "titulo": "Importações chinesas de petróleo disparam em novembro, mas podem perder força em janeiro",
   "fonte": "DatamarNews",
   "ts": 1796849308.0
- },
- {
-  "titulo": "Petróleo cai após aumento nos estoques americanos",
-  "fonte": "Valor Econômico",
-  "ts": 1796847570.0
  }
 ]
