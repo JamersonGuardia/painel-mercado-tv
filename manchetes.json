@@ -2,7 +2,7 @@
  {
   "titulo": "Ajuste fiscal: Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
   "fonte": "G1",
-  "ts": 1796934337.0,
+  "ts": 1796928949.0,
   "secao": "Brasil"
  },
  {
@@ -12,33 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Maranhense está entre os seis trabalhadores mortos em queda de torre de energia em MG",
-  "fonte": "G1",
-  "ts": 1796905606.0,
+  "titulo": "Vereadores aprovam taxa de turismo para visitantes da cidade",
+  "fonte": "O GLOBO",
+  "ts": 1796935724.0,
   "secao": "Brasil"
  },
  {
   "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "fonte": "BBC",
-  "ts": 1796901036.0,
+  "fonte": "G1",
+  "ts": 1796903124.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula Tetra: confira a lista de alojamentos das caravanas e a programação da posse",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1796920680.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Charleaux: Fora do poder, Netanyahu deve encarar comissão de investigação",
-  "fonte": "UOL Notícias",
-  "ts": 1796935870.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vereadores aprovam taxa de turismo para visitantes da cidade",
+  "titulo": "Projeto com aumento de impostos incluído no pacote do ajuste é aprovado com 19 votos do PL",
   "fonte": "O GLOBO",
-  "ts": 1796935724.0,
+  "ts": 1796878800.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem quebra espelhos de delegacia no Rio e come vidro para tentar ficar preso na mesma cela que namorado",
+  "titulo": "Rastreador escondido ajudou polícia a encontrar no RS 31 toneladas de trilhos furtados da Transnordestina no CE",
   "fonte": "G1",
-  "ts": 1796896168.0,
+  "ts": 1796900584.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
-  "fonte": "O GLOBO",
-  "ts": 1796902487.0,
+  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
+  "fonte": "G1",
+  "ts": 1796938751.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Notícias",
-  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
-  "ts": 1796926575.0,
+  "titulo": "Homem quebra espelhos de delegacia no Rio e come vidro para tentar ficar preso na mesma cela que namorado",
+  "fonte": "G1",
+  "ts": 1796896168.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +60,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Senado aprova regulação do streaming; entenda",
+  "fonte": "Poder360",
+  "ts": 1796898371.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
+  "fonte": "O GLOBO",
+  "ts": 1796919262.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Padre desaparecido é encontrado morto em Guarapari (ES); veja o que se sabe sobre o caso",
   "fonte": "O GLOBO",
   "ts": 1796910432.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "E se há um colapso da Rússia, o que acontece às armas nucleares? A Ucrânia acha que os EUA não querem a sua vitória e pode mesmo ter razão",
-  "fonte": "CNN Portugal",
-  "ts": 1796737140.0,
+  "titulo": "EUA planejam testar arma espacial em 2027, diz secretário da Força Aérea",
+  "fonte": "G1",
+  "ts": 1796837169.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA planejam testar arma espacial em 2027, diz secretário da Força Aérea",
-  "fonte": "G1",
-  "ts": 1796837169.0,
+  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
+  "fonte": "O GLOBO",
+  "ts": 1796902487.0,
   "secao": "Mundo"
  }
 ]
