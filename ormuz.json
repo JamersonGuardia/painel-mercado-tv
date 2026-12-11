@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irão proíbe por dois anos navegação no estreito de Ormuz de navios com escala em Israel",
+  "fonte": "Correio da Manhã Canadá",
+  "ts": 1796962511.0
+ },
+ {
   "titulo": "Irão: Teerão proíbe navegação no estreito de Ormuz de navios com escala em Israel",
   "fonte": "Executive Digest",
   "ts": 1796953740.0
@@ -68,10 +73,5 @@
   "titulo": "AIE: impasse em Ormuz reduz demanda global de petróleo acima do esperado",
   "fonte": "CNN Brasil",
   "ts": 1796790925.0
- },
- {
-  "titulo": "Preço do Petróleo Oscila em Torno de US$90 com Incêndios de Petroleiros no Hormuz Testando Oferta",
-  "fonte": "FinanceFeeds",
-  "ts": 1796751082.0
  }
 ]
