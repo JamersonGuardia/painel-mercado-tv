@@ -5,6 +5,11 @@
   "ts": 1797007516.0
  },
  {
+  "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+  "fonte": "InfoMoney",
+  "ts": 1797007192.0
+ },
+ {
   "titulo": "Dividendos da Petrobras, petróleo em queda e novos riscos para 2027",
   "fonte": "BM&C",
   "ts": 1797005399.0
@@ -18,6 +23,11 @@
   "titulo": "Petróleo cai mais de 3% com saída de Netanyahu e voto da Câmara dos EUA sobre o Irã",
   "fonte": "BPMoney",
   "ts": 1797004758.0
+ },
+ {
+  "titulo": "FPSO P-80 da Petrobras chega ao campo de Búzios, na Bacia de Santos - Notícias e Estatísticas",
+  "fonte": "IndexBox",
+  "ts": 1797004433.0
  },
  {
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
@@ -38,11 +48,6 @@
   "titulo": "Petróleo despenca 5% e renova mínima desde agosto",
   "fonte": "SpaceMoney",
   "ts": 1796998800.0
- },
- {
-  "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
-  "fonte": "InfoMoney",
-  "ts": 1796998041.0
  },
  {
   "titulo": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
@@ -118,10 +123,5 @@
   "titulo": "Expectativas de alívio no conflito do Médio Oriente levam a queda de quase 5% do petróleo",
   "fonte": "RTP",
   "ts": 1796986688.0
- },
- {
-  "titulo": "Expectativas de alívio no conflito no Médio Oriente levam a queda de quase 5% do petróleo",
-  "fonte": "Observador",
-  "ts": 1796985240.0
  }
 ]
