@@ -5,11 +5,6 @@
   "ts": 1797012686.0
  },
  {
-  "titulo": "Irã vai barrar em Ormuz navio estrangeiro que faça escala em Israel",
-  "fonte": "O Cafezinho",
-  "ts": 1797000240.0
- },
- {
   "titulo": "Irã barra navios com destino a Israel em Ormuz",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796996285.0
@@ -50,11 +45,6 @@
   "ts": 1796965560.0
  },
  {
-  "titulo": "Interrupções no estreito de Ormuz impactam países importadores de alimentos",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1796953680.0
- },
- {
   "titulo": "EUA pressionam por aumento do tráfego em Ormuz em reunião com setor marítimo",
   "fonte": "Valor Econômico",
   "ts": 1796926853.0
@@ -73,5 +63,15 @@
   "titulo": "Forças Armadas dos EUA dizem que ‘fogo amigo’ provavelmente derrubou caça perto do Estreito de Ormuz",
   "fonte": "R7",
   "ts": 1796878801.0
+ },
+ {
+  "titulo": "Irã afirma que manterá controle do Estreito de Ormuz para sempre",
+  "fonte": "Vero Notícias",
+  "ts": 1796840824.0
+ },
+ {
+  "titulo": "Estreito de Ormuz estará sob controle \"para sempre\", diz Irã",
+  "fonte": "n3news.com.br",
+  "ts": 1796836800.0
  }
 ]

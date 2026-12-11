@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petronas assume fornecimento de lubrificantes da Mercedes-Benz no Brasil",
+  "fonte": "Balcão Automotivo",
+  "ts": 1797015995.0
+ },
+ {
   "titulo": "Queda do petróleo leva Brent a US$ 85 e derruba PETR4 em 4%; veja o efeito na gasolina",
   "fonte": "melhorinvestimento.net",
   "ts": 1797015515.0
@@ -13,6 +18,11 @@
   "titulo": "Preço do petróleo cai para o menor nível desde agosto com esperanças de paz no Oriente Médio",
   "fonte": "bra1.com.br",
   "ts": 1797012033.0
+ },
+ {
+  "titulo": "IAG lidera as subidas do Ibex 35 em uma sessão de altas para as companhias aéreas pelo petróleo",
+  "fonte": "Demócrata",
+  "ts": 1797011906.0
  },
  {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
@@ -113,15 +123,5 @@
   "titulo": "Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras",
   "fonte": "UOL Economia",
   "ts": 1796991773.0
- },
- {
-  "titulo": "Preço do petróleo Brent cai cerca de 3,5% com momentum técnico ainda fraco",
-  "fonte": "Traders Union",
-  "ts": 1796991594.0
- },
- {
-  "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
-  "fonte": "Finance News",
-  "ts": 1796991370.0
  }
 ]

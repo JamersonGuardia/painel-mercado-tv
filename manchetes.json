@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova PEC do ajuste fiscal: como votaram os deputados no segundo turno",
-  "fonte": "G1",
-  "ts": 1797005707.0,
+  "titulo": "Cavaliere diz que vai sancionar taxa de turismo do Rio e afirma que cobrança terá recursos exclusivos para o setor",
+  "fonte": "O GLOBO",
+  "ts": 1796990140.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cavaliere diz que vai sancionar taxa de turismo do Rio e afirma que cobrança terá recursos exclusivos para o setor",
-  "fonte": "O GLOBO",
-  "ts": 1796990140.0,
+  "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; proposta será promulgada nesta sexta-feira",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1797007680.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Causa da morte de macaquinho Punch foi infecção intestinal, diz prefeito",
-  "fonte": "CNN Brasil",
-  "ts": 1797000050.0,
+  "titulo": "Carro-bomba mata general, e ataque russo contra ônibus deixa ao menos 20 mortos na Ucrânia",
+  "fonte": "R7",
+  "ts": 1797004690.0,
   "secao": "Mundo"
  },
  {
@@ -48,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
+  "titulo": "Servidor do STF é suspeito de receber R$ 256 mil de operador e atuou nos gabinetes de 3 ministros",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796995860.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Causa da morte de macaquinho Punch foi infecção intestinal, diz prefeito",
   "fonte": "CNN Brasil",
-  "ts": 1797008398.0,
+  "ts": 1797000050.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "RJ: homem é executado enquanto tomava café em padaria em Copacabana",
+  "fonte": "CNN Brasil",
+  "ts": 1796990381.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem é morto a tiros dentro de padaria em Copacabana; criminosos fugiram de moto",
-  "fonte": "G1",
-  "ts": 1796981062.0,
+  "titulo": "Lula anuncia ministros do PT na Live do Exercício neste sábado; veja alguns nomes",
+  "fonte": "Brasil 247",
+  "ts": 1796978576.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Carro-bomba mata general, e ataque russo contra ônibus deixa ao menos 20 mortos na Ucrânia",
-  "fonte": "R7",
-  "ts": 1797004690.0,
+  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+  "fonte": "G1",
+  "ts": 1796992648.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
-  "fonte": "Poder360",
-  "ts": 1796962539.0,
+  "titulo": "Marinha já localizou parte do barco que naufragou próximo de Tramandaí; buscas por 15 tripulantes seguem",
+  "fonte": "GZH",
+  "ts": 1797003215.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
   "fonte": "CNN Brasil",
   "ts": 1796834184.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
-  "fonte": "G1",
-  "ts": 1796999505.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
-  "fonte": "G1",
-  "ts": 1796891741.0,
   "secao": "Mundo"
  }
 ]
