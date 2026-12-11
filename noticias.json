@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
+  "fonte": "financenews.com.br",
+  "ts": 1796986381.0
+ },
+ {
   "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes",
   "fonte": "InfoMoney",
   "ts": 1796984725.0
@@ -25,6 +30,11 @@
   "ts": 1796979685.0
  },
  {
+  "titulo": "O Brent cai quase 5% e marca seu preço mais baixo desde agosto por Oriente Próximo",
+  "fonte": "Demócrata",
+  "ts": 1796979029.0
+ },
+ {
   "titulo": "Petróleo desaba mais de 3% após saída de Netanyahu e Câmara dos EUA limitar guerra contra o Irã",
   "fonte": "Money Times",
   "ts": 1796974260.0
@@ -33,6 +43,11 @@
   "titulo": "Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1796974200.0
+ },
+ {
+  "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares",
+  "fonte": "RTP",
+  "ts": 1796971976.0
  },
  {
   "titulo": "Os preços do petróleo subiram ligeiramente em meio a preocupações com o excesso de oferta e as tensões no Oriente Médio.",
@@ -108,20 +123,5 @@
   "titulo": "Petrobras e Prio arrematam cargas de petróleo do Campo de Búzios no 11º Leilão Spot da União",
   "fonte": "ABC Repórter",
   "ts": 1796932908.0
- },
- {
-  "titulo": "Brent em US$ 90: por que Ormuz não faz o petróleo disparar",
-  "fonte": "EBC Financial Group",
-  "ts": 1796931720.0
- },
- {
-  "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028 segundo Goldman Sachs",
-  "fonte": "Imprensa 24h",
-  "ts": 1796931435.0
- },
- {
-  "titulo": "Produção de petróleo no Brasil pode atingir pico em 2028, prevê Goldman Sachs",
-  "fonte": "InfoMoney",
-  "ts": 1796931000.0
  }
 ]
