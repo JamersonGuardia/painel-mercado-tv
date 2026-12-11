@@ -20,6 +20,11 @@
   "ts": 1797023220.0
  },
  {
+  "titulo": "Ibovespa fecha em queda com perdas de Petrobras, dados econômicos e ajuste fiscal",
+  "fonte": "Terra",
+  "ts": 1797023220.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro com forte queda de 6%",
   "fonte": "Notícias ao Minuto",
   "ts": 1797023100.0
@@ -38,6 +43,11 @@
   "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1797021780.0
+ },
+ {
+  "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
+  "fonte": "NCNews",
+  "ts": 1797021313.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -80,11 +90,6 @@
   "ts": 1797011906.0
  },
  {
-  "titulo": "Petróleo despenca após votação na Câmara dos EUA para conter guerra e destituição de Netanyahu",
-  "fonte": "Portal do Holanda",
-  "ts": 1797009240.0
- },
- {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
   "fonte": "O Petróleo",
   "ts": 1797007516.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
   "fonte": "BPMoney",
   "ts": 1797002039.0
- },
- {
-  "titulo": "Ações de companhias aéreas dos EUA disparam após petróleo Brent cair para perto da mínima de quatro meses",
-  "fonte": "TradingKey",
-  "ts": 1797001296.0
  }
 ]

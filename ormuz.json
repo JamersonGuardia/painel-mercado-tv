@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Especialista: Irã poderia reforçar posição em negociações ao vetar passagem de navios ligados a Israel por Ormuz",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1797028432.0
+ },
+ {
   "titulo": "Irã proíbe a travessia em Ormuz de navios que passem por portos de Israel",
   "fonte": "Metrópoles",
   "ts": 1797026640.0
@@ -8,6 +13,11 @@
   "titulo": "Irã proíbe passagem pelo Estreito de Ormuz de navios que fizerem escala em Israel",
   "fonte": "Impactto News",
   "ts": 1797012686.0
+ },
+ {
+  "titulo": "Irã vai barrar em Ormuz navio estrangeiro que faça escala em Israel",
+  "fonte": "O Cafezinho",
+  "ts": 1797000240.0
  },
  {
   "titulo": "Irã barra navios com destino a Israel em Ormuz",
@@ -55,23 +65,13 @@
   "ts": 1796953740.0
  },
  {
+  "titulo": "Interrupções no estreito de Ormuz impactam países importadores de alimentos",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1796953680.0
+ },
+ {
   "titulo": "EUA pressionam por aumento do tráfego em Ormuz em reunião com setor marítimo",
   "fonte": "Valor Econômico",
   "ts": 1796926853.0
- },
- {
-  "titulo": "Irã ainda analisa resposta dos EUA a proposta sobre Estreito de Ormuz",
-  "fonte": "CNN Brasil",
-  "ts": 1796912113.0
- },
- {
-  "titulo": "Irã afirma que vai controlar o Estreito de Ormuz para sempre e ameaça destruir forças inimigas",
-  "fonte": "www.radio96fmns.com.br",
-  "ts": 1796895606.0
- },
- {
-  "titulo": "Forças Armadas dos EUA dizem que ‘fogo amigo’ provavelmente derrubou caça perto do Estreito de Ormuz",
-  "fonte": "R7",
-  "ts": 1796878801.0
  }
 ]
