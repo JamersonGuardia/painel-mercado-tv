@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo despenca nos mercados globais após mudança de comando em Israel",
+  "fonte": "Plantão Brasil",
+  "ts": 1796989891.0
+ },
+ {
+  "titulo": "Raízen, Ambev, Petrobras, Embraer, Americanas, B3 e mais ações para acompanhar hoje",
+  "fonte": "InfoMoney",
+  "ts": 1796989745.0
+ },
+ {
+  "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+  "fonte": "InfoMoney",
+  "ts": 1796987000.0
+ },
+ {
   "titulo": "Expectativas de alívio no conflito do Médio Oriente levam a queda de quase 5% do petróleo",
   "fonte": "RTP",
   "ts": 1796986688.0
@@ -8,6 +23,11 @@
   "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
   "fonte": "Finance News",
   "ts": 1796986354.0
+ },
+ {
+  "titulo": "Expectativas de alívio no conflito no Médio Oriente levam a queda de quase 5% do petróleo",
+  "fonte": "Observador",
+  "ts": 1796985240.0
  },
  {
   "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes",
@@ -61,8 +81,8 @@
  },
  {
   "titulo": "Tensões no Oriente Médio e medo de excesso de oferta travam mercado de petróleo",
-  "fonte": "Plantão Brasil",
-  "ts": 1796944890.0
+  "fonte": "www.plantaobrasil.net",
+  "ts": 1796944903.0
  },
  {
   "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
@@ -103,25 +123,5 @@
   "titulo": "Goldman prevê estabilização da oferta de petróleo após 2027",
   "fonte": "SpaceMoney",
   "ts": 1796935380.0
- },
- {
-  "titulo": "Mercado de petróleo fecha misto com WTI em queda e Brent em alta",
-  "fonte": "boca.com.br",
-  "ts": 1796935097.0
- },
- {
-  "titulo": "Petróleo Brent sobe e WTI cai com tensões geopolíticas e perspectivas de oferta",
-  "fonte": "Money Times",
-  "ts": 1796934900.0
- },
- {
-  "titulo": "Goldman Sachs vê produção de petróleo do Brasil podendo ter pico já em 2028",
-  "fonte": "BPMoney",
-  "ts": 1796934600.0
- },
- {
-  "titulo": "Petrobras e Prio arrematam cargas de petróleo do Campo de Búzios no 11º Leilão Spot da União",
-  "fonte": "ABC Repórter",
-  "ts": 1796932908.0
  }
 ]
