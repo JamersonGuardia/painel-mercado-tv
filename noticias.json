@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo cai mais de 5% e barril Brent volta a ficar abaixo de US$ 85",
+  "fonte": "Vero Notícias",
+  "ts": 1796994000.0
+ },
+ {
   "titulo": "Petróleo hoje cai 5% com expectativa de paz no Irã",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1796992797.0
@@ -50,6 +55,11 @@
   "ts": 1796984725.0
  },
  {
+  "titulo": "Petróleo fecha em alta com falas de Trump e tensão no Oriente Médio",
+  "fonte": "CNN Brasil",
+  "ts": 1796983070.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796981168.0
@@ -90,6 +100,11 @@
   "ts": 1796960048.0
  },
  {
+  "titulo": "Os preços globais do petróleo oscilaram em direções opostas em meio a preocupações com os riscos de abastecimento.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796958704.0
+ },
+ {
   "titulo": "Petrobras (PETR4) corre risco de desvalorização com avanço dos carros elétricos?",
   "fonte": "O Petróleo",
   "ts": 1796956900.0
@@ -105,23 +120,8 @@
   "ts": 1796944207.0
  },
  {
-  "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes Por Reuters",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1796944200.0
- },
- {
-  "titulo": "Petróleo Brent e WTI fecham em direções opostas",
-  "fonte": "Valor Econômico",
-  "ts": 1796937958.0
- },
- {
-  "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
-  "fonte": "Notícias Agrícolas",
-  "ts": 1796937748.0
- },
- {
-  "titulo": "Goldman Sachs prevê alta de 10% na produção de petróleo do Brasil em 2027",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1796937698.0
+  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
+  "fonte": "Jornal Económico",
+  "ts": 1796941470.0
  }
 ]
