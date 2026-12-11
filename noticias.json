@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços do petróleo bruto caminham para queda semanal acentuada",
+  "fonte": "IndexBox",
+  "ts": 1796990017.0
+ },
+ {
   "titulo": "Petróleo despenca nos mercados globais após mudança de comando em Israel",
   "fonte": "Plantão Brasil",
   "ts": 1796989891.0
@@ -35,9 +40,9 @@
   "ts": 1796984725.0
  },
  {
-  "titulo": "Petróleo fecha em alta com falas de Trump e tensão no Oriente Médio",
-  "fonte": "CNN Brasil",
-  "ts": 1796983070.0
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796981168.0
  },
  {
   "titulo": "Preço do petróleo Brent cai em meio ao domínio dos vendedores e à baixa volatilidade",
@@ -45,9 +50,9 @@
   "ts": 1796980799.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796979685.0
+  "titulo": "Preço do petróleo em queda: Brent já negoceia abaixo dos 86 dólares",
+  "fonte": "Jornal Económico",
+  "ts": 1796980187.0
  },
  {
   "titulo": "O Brent cai quase 5% e marca seu preço mais baixo desde agosto por Oriente Próximo",
@@ -118,10 +123,5 @@
   "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1796937000.0
- },
- {
-  "titulo": "Goldman prevê estabilização da oferta de petróleo após 2027",
-  "fonte": "SpaceMoney",
-  "ts": 1796935380.0
  }
 ]
