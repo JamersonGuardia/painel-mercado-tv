@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vereadores aprovam taxa para turistas no Rio; cobrança pode chegar a R$ 20 por diária",
-  "fonte": "G1",
-  "ts": 1796928245.0,
+  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
+  "fonte": "Poder360",
+  "ts": 1796939240.0,
   "secao": "Brasil"
  },
  {
@@ -24,15 +24,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "CEO do iFood vê risco de perda de 100 mil postos com imposto de Lula",
-  "fonte": "Poder360",
-  "ts": 1796924078.0,
+  "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1796870820.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
+  "fonte": "G1",
+  "ts": 1796952253.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vereadores aprovam taxa de turismo para visitantes da cidade",
+  "fonte": "O GLOBO",
+  "ts": 1796935724.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez",
   "fonte": "CNN Brasil",
   "ts": 1796921186.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Camilo diz ter incluído mudança na escala 6 X 1 de “boa-fé”",
+  "fonte": "Poder360",
+  "ts": 1796924078.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
+  "fonte": "O GLOBO",
+  "ts": 1796919262.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
-  "fonte": "O GLOBO",
-  "ts": 1796919262.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após reeleição, Lula e Geraldo Alckmin são diplomados pelo TSE; presidente defende reforma política e faz críticas a fundo partidário",
-  "fonte": "G1",
-  "ts": 1796936376.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
   "fonte": "O GLOBO",
   "ts": 1796902487.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Camilo diz ter incluído mudança na escala 6 X 1 de “boa-fé”",
-  "fonte": "Poder360",
-  "ts": 1796924078.0,
+  "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
+  "fonte": "PlatôBR",
+  "ts": 1796922720.0,
   "secao": "Brasil"
  },
  {
   "titulo": "EUA prometem achar culpados por tentativa de atentado contra presidente colombiano",
   "fonte": "Jovem Pan",
   "ts": 1796911397.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796925240.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-  "fonte": "UOL Notícias",
-  "ts": 1796929154.0,
   "secao": "Mundo"
  }
 ]

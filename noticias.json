@@ -20,11 +20,6 @@
   "ts": 1796944200.0
  },
  {
-  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796941470.0
- },
- {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas",
   "fonte": "Valor Econômico",
   "ts": 1796937958.0
@@ -43,6 +38,11 @@
   "titulo": "Petróleo oscila em dia morno com Irã e oferta no radar",
   "fonte": "SpaceMoney",
   "ts": 1796937600.0
+ },
+ {
+  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796937000.0
  },
  {
   "titulo": "Petróleo fecha sem direção entre tensões geopolíticas e perspectivas de oferta",
@@ -67,7 +67,7 @@
  {
   "titulo": "Petrobras e Prio arrematam cargas de petróleo do Campo de Búzios no 11º Leilão Spot da União",
   "fonte": "ABC Repórter",
-  "ts": 1796932891.0
+  "ts": 1796932908.0
  },
  {
   "titulo": "Brent em US$ 90: por que Ormuz não faz o petróleo disparar",
