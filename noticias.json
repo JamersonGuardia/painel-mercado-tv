@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Petróleo despenca após mudança no comando de Israel e expectativa de alívio em tensões",
+  "fonte": "Plantão Brasil",
+  "ts": 1797025598.0
+ },
+ {
+  "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
+  "fonte": "Estadão",
+  "ts": 1797024207.0
+ },
+ {
+  "titulo": "Dólar fecha a R$ 5,75 após aprovação do ajuste fiscal; queda do petróleo derruba Petrobras e Ibovespa",
+  "fonte": "Plox",
+  "ts": 1797023640.0
+ },
+ {
+  "titulo": "Petróleo brent cai 6% e atinge menor valor desde agosto",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1797023220.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro com forte queda de 6%",
   "fonte": "Notícias ao Minuto",
   "ts": 1797023100.0
@@ -103,25 +123,5 @@
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
   "fonte": "BPMoney",
   "ts": 1797002039.0
- },
- {
-  "titulo": "Ações de companhias aéreas dos EUA disparam após petróleo Brent cair para perto da mínima de quatro meses",
-  "fonte": "TradingKey",
-  "ts": 1797001296.0
- },
- {
-  "titulo": "Rápidas: Petrobras, Vale, Prio, Axia, CSN, B3, Brisanet, Equatoria, Banrisul, Mitre, Suzano",
-  "fonte": "Finance News",
-  "ts": 1796998979.0
- },
- {
-  "titulo": "Petróleo despenca 5% e renova mínima desde agosto",
-  "fonte": "SpaceMoney",
-  "ts": 1796998800.0
- },
- {
-  "titulo": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
-  "fonte": "InfoMoney",
-  "ts": 1796998004.0
  }
 ]
