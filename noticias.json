@@ -110,6 +110,11 @@
   "ts": 1796984725.0
  },
  {
+  "titulo": "AIE (Agência Internacional de Energia) corta previsão de oferta global de petróleo em 2027. Riscos geopolíticos ameaçam recuperação da produção",
+  "fonte": "ADVFN",
+  "ts": 1796984526.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796981168.0
@@ -118,10 +123,5 @@
   "titulo": "Preço do petróleo Brent cai em meio ao domínio dos vendedores e à baixa volatilidade",
   "fonte": "Traders Union",
   "ts": 1796980799.0
- },
- {
-  "titulo": "Preço do petróleo em queda: Brent já negoceia abaixo dos 86 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796980187.0
  }
 ]

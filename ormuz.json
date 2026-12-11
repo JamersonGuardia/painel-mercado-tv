@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Irã proíbe navegação no Estreito de Ormuz de embarcações com escala em Israel",
+  "fonte": "Diario de Pernambuco",
+  "ts": 1797003300.0
+ },
+ {
+  "titulo": "Irã vai barrar em Ormuz navio estrangeiro que faça escala em Israel",
+  "fonte": "O Cafezinho",
+  "ts": 1797000240.0
+ },
+ {
   "titulo": "Irã barra navios com destino a Israel em Ormuz",
   "fonte": "Jornal Correio do Brasil",
   "ts": 1796996285.0
@@ -35,6 +45,11 @@
   "ts": 1796965560.0
  },
  {
+  "titulo": "Interrupções no estreito de Ormuz impactam países importadores de alimentos",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1796953680.0
+ },
+ {
   "titulo": "EUA pressionam por aumento do tráfego em Ormuz em reunião com setor marítimo",
   "fonte": "Valor Econômico",
   "ts": 1796926853.0
@@ -58,20 +73,5 @@
   "titulo": "Irã afirma que manterá controle do Estreito de Ormuz para sempre",
   "fonte": "Vero Notícias",
   "ts": 1796840824.0
- },
- {
-  "titulo": "Estreito de Ormuz estará sob controle \"para sempre\", diz Irã",
-  "fonte": "n3news.com.br",
-  "ts": 1796836800.0
- },
- {
-  "titulo": "Irã diz que manterá controle do Estreito de Ormuz “para sempre”",
-  "fonte": "Metrópoles",
-  "ts": 1796836440.0
- },
- {
-  "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
-  "fonte": "CNN Brasil",
-  "ts": 1796834184.0
  }
 ]

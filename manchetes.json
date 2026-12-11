@@ -18,15 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Morte do macaquinho Punch deixa redes sociais de luto: 'De coração partido'",
-  "fonte": "G1",
-  "ts": 1796987461.0,
+  "titulo": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
+  "fonte": "BBC",
+  "ts": 1796989963.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
+  "titulo": "Aprovada na Câmara, taxa para turista no Rio pode parar na Justiça após críticas de vereadores e entidades",
   "fonte": "G1",
-  "ts": 1796982370.0,
+  "ts": 1796961601.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio anuncia controle de acesso às praias e reforço na segurança durante o verão",
+  "titulo": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
+  "fonte": "G1",
+  "ts": 1796982370.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "General ucraniano morre em explosão de carro em Kiev",
+  "fonte": "CNN Brasil",
+  "ts": 1796995492.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rio anuncia controle de acesso às praias, revista e reforço na segurança durante o verão",
   "fonte": "G1",
   "ts": 1796986736.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
-  "fonte": "CNN Brasil",
-  "ts": 1796985000.0,
+  "titulo": "Reino Unido investiga possível vazamento de passaportes da família real na internet",
+  "fonte": "G1",
+  "ts": 1796981440.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
-  "fonte": "G1",
-  "ts": 1796992648.0,
+  "titulo": "Trump aumentou pressão sobre Cuba e fez oferta ao regime: fugir ou enfrentar invasão",
+  "fonte": "Estadão",
+  "ts": 1796994480.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Mulher engole e fica com tesoura alojada no intestino por cinco anos e surpreende médicos",
-  "fonte": "R7",
-  "ts": 1796965201.0,
+  "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
+  "fonte": "CNN Brasil",
+  "ts": 1796834184.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Defesa Civil paralisa demolição da Sucata Chico Alves após retirada de fachada",
-  "fonte": "O POVO",
-  "ts": 1796979600.0,
+  "titulo": "Vorcaro gastou mais de R$ 260 milhões de previdências em hotel de luxo que nunca ficou pronto em BH",
+  "fonte": "O Tempo",
+  "ts": 1796999771.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
+  "titulo": "China confirma ida de Xi Jinping a cúpula do G20 nos EUA",
   "fonte": "G1",
-  "ts": 1796938751.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
-  "fonte": "Poder360",
-  "ts": 1796950302.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
-  "fonte": "G1",
-  "ts": 1796896044.0,
+  "ts": 1796979561.0,
   "secao": "Mundo"
  }
 ]
