@@ -30,11 +30,6 @@
   "ts": 1796944200.0
  },
  {
-  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796941470.0
- },
- {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas",
   "fonte": "Valor Econômico",
   "ts": 1796937958.0
@@ -53,6 +48,11 @@
   "titulo": "Petróleo oscila em dia morno com Irã e oferta no radar",
   "fonte": "SpaceMoney",
   "ts": 1796937600.0
+ },
+ {
+  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796937000.0
  },
  {
   "titulo": "Goldman prevê estabilização da oferta de petróleo após 2027",
