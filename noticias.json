@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio",
+  "fonte": "Money Times",
+  "ts": 1797021780.0
+ },
+ {
+  "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
+  "fonte": "NCNews",
+  "ts": 1797021313.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
+  "fonte": "UOL Economia",
+  "ts": 1797020280.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pode entregar dividend yield de 14,2% em 2027: o que sustenta o otimismo do BofA?",
+  "fonte": "Acionista.com.br",
+  "ts": 1797016486.0
+ },
+ {
   "titulo": "Petronas assume fornecimento de lubrificantes da Mercedes-Benz no Brasil",
   "fonte": "Balcão Automotivo",
   "ts": 1797015995.0
@@ -18,6 +38,11 @@
   "titulo": "Preço do petróleo cai para o menor nível desde agosto com esperanças de paz no Oriente Médio",
   "fonte": "bra1.com.br",
   "ts": 1797012033.0
+ },
+ {
+  "titulo": "IAG lidera as subidas do Ibex 35 em uma sessão de altas para as companhias aéreas pelo petróleo",
+  "fonte": "Demócrata",
+  "ts": 1797011906.0
  },
  {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
@@ -43,6 +68,11 @@
   "titulo": "Petróleo cai mais de 3% com saída de Netanyahu e voto da Câmara dos EUA sobre o Irã",
   "fonte": "BPMoney",
   "ts": 1797004758.0
+ },
+ {
+  "titulo": "FPSO P-80 da Petrobras chega ao campo de Búzios, na Bacia de Santos - Notícias e Estatísticas",
+  "fonte": "IndexBox",
+  "ts": 1797004433.0
  },
  {
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
@@ -93,35 +123,5 @@
   "titulo": "Minaspetro assina termo aditivo à CCT do comércio varejista de lubrificantes",
   "fonte": "Minaspetro",
   "ts": 1796993384.0
- },
- {
-  "titulo": "AIE reduz previsão de superávit de petróleo em 2027 diante de riscos à oferta",
-  "fonte": "BiodieselBR",
-  "ts": 1796993358.0
- },
- {
-  "titulo": "Petróleo hoje cai 5% com expectativa de paz no Irã",
-  "fonte": "ISTOÉ DINHEIRO",
-  "ts": 1796992797.0
- },
- {
-  "titulo": "Petróleo Brent cai 5% com troca de premiê em Israel e tensão no Irã",
-  "fonte": "TV Sim Brasil",
-  "ts": 1796992282.0
- },
- {
-  "titulo": "Dólar cai a R$ 5,73 e Bolsa passa a recuar com queda da Petrobras",
-  "fonte": "UOL Economia",
-  "ts": 1796991773.0
- },
- {
-  "titulo": "Preço do petróleo Brent cai cerca de 3,5% com momentum técnico ainda fraco",
-  "fonte": "Traders Union",
-  "ts": 1796991594.0
- },
- {
-  "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
-  "fonte": "Finance News",
-  "ts": 1796991370.0
  }
 ]

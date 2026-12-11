@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova PEC do ajuste fiscal; texto segue para promulgação",
-  "fonte": "Migalhas",
-  "ts": 1797005740.0,
+  "titulo": "Câmara aprova PEC do ajuste fiscal e permite doações ilimitadas de empresas a campanhas eleitorais",
+  "fonte": "Valor Econômico",
+  "ts": 1797011254.0,
   "secao": "Brasil"
  },
  {
@@ -18,33 +18,21 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Trump diz que Putin aceitou dois períodos de cessar-fogo na Ucrânia para festas de fim de ano",
+  "fonte": "G1",
+  "ts": 1797009175.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
+  "fonte": "CNN Brasil",
+  "ts": 1797008398.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
   "fonte": "Valor Econômico",
   "ts": 1796976001.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
-  "fonte": "Agência Brasil",
-  "ts": 1796950260.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Causa da morte de macaquinho Punch foi infecção intestinal, diz prefeito",
-  "fonte": "CNN Brasil",
-  "ts": 1797000050.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "RJ: homem é executado enquanto tomava café em padaria em Copacabana",
-  "fonte": "CNN Brasil",
-  "ts": 1796990381.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump dá a líderes de Cuba o mesmo ultimato que deu a Maduro: exílio ou operação militar",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797003060.0,
   "secao": "Mundo"
  },
  {
@@ -54,33 +42,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
-  "fonte": "G1",
-  "ts": 1796981440.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
-  "fonte": "Poder360",
-  "ts": 1796950302.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+  "titulo": "Ataques na Ucrânia deixam 24 mortos, incluindo general em Kiev",
   "fonte": "G1",
   "ts": 1796992648.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia ministros do PT na Live do Exercício neste sábado; veja alguns nomes",
-  "fonte": "Brasil 247",
-  "ts": 1796978576.0,
+  "titulo": "NOAA passa a indicar possibilidade de retorno da La Niña no segundo semestre de 2027",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1796929261.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
+  "titulo": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
   "fonte": "CNN Brasil",
-  "ts": 1796834184.0,
+  "ts": 1796985000.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
+  "titulo": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
+  "fonte": "BBC",
+  "ts": 1796989963.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Previsão do tempo: tendência de chuva para dez dias no Brasil",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1797004042.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump dá a líderes de Cuba o mesmo ultimato que deu a Maduro: exílio ou operação militar",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797003060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula anuncia ministros do PT na Live do Exercício neste sábado; veja alguns nomes",
+  "fonte": "Brasil 247",
+  "ts": 1796978576.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
   "fonte": "G1",
-  "ts": 1796891741.0,
+  "ts": 1796425648.0,
   "secao": "Mundo"
  }
 ]
