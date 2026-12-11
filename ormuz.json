@@ -60,11 +60,6 @@
   "ts": 1796822758.0
  },
  {
-  "titulo": "O Irã declara que impedirá a entrada da Marinha dos EUA no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796815603.0
- },
- {
   "titulo": "Petróleo recua com alta nos estoques dos EUA e tensão no Estreito de Ormuz",
   "fonte": "ADVFN",
   "ts": 1796813524.0
@@ -73,5 +68,10 @@
   "titulo": "O Irã ameaça cortar os cabos submarinos no Estreito de Ormuz se os EUA não suspenderem o bloqueio.",
   "fonte": "Vietnam.vn",
   "ts": 1796794553.0
+ },
+ {
+  "titulo": "Conflito no Oriente Médio: Irã declara que bloqueará o acesso da Marinha dos EUA ao Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796794544.0
  }
 ]
