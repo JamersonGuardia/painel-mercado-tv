@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Os preços globais do petróleo oscilaram em direções opostas em meio a preocupações com os riscos de abastecimento.",
+  "fonte": "Vietnam.vn",
+  "ts": 1796958704.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) corre risco de desvalorização com avanço dos carros elétricos?",
+  "fonte": "O Petróleo",
+  "ts": 1796956900.0
+ },
+ {
   "titulo": "Tensões no Oriente Médio e medo de excesso de oferta travam mercado de petróleo",
   "fonte": "Plantão Brasil",
   "ts": 1796944890.0
@@ -113,15 +123,5 @@
   "titulo": "Produção de petróleo na partilha deve se manter em platô até 2041 e render R$ 1,86 trilhão aos cofres públicos, aponta PPSA",
   "fonte": "agência eixos",
   "ts": 1796911200.0
- },
- {
-  "titulo": "Terceirizados da Petrobras na Bahia suspendem greve até 15 de dezembro e TRT propõe repor o salário de quem recebeu menos",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796911020.0
- },
- {
-  "titulo": "Jovem empresário consolida a Comando como referência no mercado de lubrificantes e baterias do Cariri",
-  "fonte": "News Cariri",
-  "ts": 1796908890.0
  }
 ]
