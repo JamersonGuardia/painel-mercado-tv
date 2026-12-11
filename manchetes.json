@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
+  "titulo": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
   "fonte": "G1",
-  "ts": 1796956134.0,
+  "ts": 1796976000.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "CEO do iFood vê risco de perda de 100 mil postos com imposto de Lula",
-  "fonte": "Poder360",
-  "ts": 1796924078.0,
+  "titulo": "Saiba como votou cada senador na PEC do ajuste fiscal de Lula",
+  "fonte": "CartaCapital",
+  "ts": 1796918220.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vereadores do Rio aprovam projeto que cria taxa para turistas",
-  "fonte": "G1",
-  "ts": 1796928245.0,
+  "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
+  "fonte": "Poder360",
+  "ts": 1796950302.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula deve anunciar até dez ministros do PT em live no sábado; veja os cotados",
-  "fonte": "O GLOBO",
-  "ts": 1796884200.0,
+  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
+  "fonte": "Poder360",
+  "ts": 1796939240.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
-  "fonte": "Poder360",
-  "ts": 1796939240.0,
+  "titulo": "Natália Portinari: Hotel inacabado da família Vorcaro em BH gastou R$ 260 mi de previdências",
+  "fonte": "UOL Notícias",
+  "ts": 1796977800.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa Leão XIV convoca a Igreja a relançar a pastoral familiar; combate à violência doméstica",
+  "fonte": "Vatican News",
+  "ts": 1796981493.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula se reúne com cotados para ocupar ministérios e PT pode ter 16 das 40 pastas; veja nomes",
+  "fonte": "Estadão",
+  "ts": 1796863938.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Natália Portinari: Hotel inacabado da família Vorcaro em BH gastou R$ 260 mi de previdências",
-  "fonte": "UOL Notícias",
-  "ts": 1796977800.0,
+  "titulo": "Mônica Bergamo: Rafael Fonteles pediu MEC a Lula e deve abrir disputa presidencial com Camilo Santana",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796912640.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mônica Bergamo: Rafael Fonteles pediu MEC a Lula e deve abrir disputa presidencial com Camilo Santana",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796912640.0,
+  "titulo": "Camilo recua e retira jabuti da PEC do ajuste fiscal que alterou regra sobre remuneração da escala 5x2",
+  "fonte": "O GLOBO",
+  "ts": 1796882997.0,
   "secao": "Brasil"
  },
  {
   "titulo": "VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
   "fonte": "G1",
   "ts": 1796425648.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Camilo diz ter incluído mudança na escala 6 X 1 de “boa-fé”",
-  "fonte": "Poder360",
-  "ts": 1796924078.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
-  "fonte": "Terra",
-  "ts": 1796806680.0,
   "secao": "Mundo"
  }
 ]

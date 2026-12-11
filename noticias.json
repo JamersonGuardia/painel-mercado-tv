@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Expectativas de alívio no conflito do Médio Oriente levam a queda de quase 5% do petróleo",
+  "fonte": "RTP",
+  "ts": 1796982811.0
+ },
+ {
   "titulo": "Preço do petróleo em queda: Brent já negoceia abaixo dos 86 dólares",
   "fonte": "Jornal Económico",
   "ts": 1796980187.0
@@ -118,10 +123,5 @@
   "titulo": "PEDIDO LICENÇA PRÉVIA, INSTALAÇÃO E OPERAÇÃO - XAVIER COMERCIO DE LUBRIFICANTES LTDA - ME",
   "fonte": "tribuna top",
   "ts": 1796925586.0
- },
- {
-  "titulo": "DOF assina contratos de quatro anos com a Petrobras para manter três navios de instalação de dutos em operação até 2032",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796920020.0
  }
 ]
