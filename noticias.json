@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Preço do petróleo em queda: Brent já negoceia abaixo dos 86 dólares",
+  "fonte": "Jornal Económico",
+  "ts": 1796980187.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1796979685.0
+ },
+ {
   "titulo": "Petróleo desaba mais de 3% após saída de Netanyahu e Câmara dos EUA limitar guerra contra o Irã",
   "fonte": "Money Times",
   "ts": 1796974260.0
@@ -8,6 +18,11 @@
   "titulo": "Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1796974200.0
+ },
+ {
+  "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares",
+  "fonte": "RTP",
+  "ts": 1796971976.0
  },
  {
   "titulo": "Os preços do petróleo subiram ligeiramente em meio a preocupações com o excesso de oferta e as tensões no Oriente Médio.",
@@ -100,28 +115,13 @@
   "ts": 1796931000.0
  },
  {
+  "titulo": "PEDIDO LICENÇA PRÉVIA, INSTALAÇÃO E OPERAÇÃO - XAVIER COMERCIO DE LUBRIFICANTES LTDA - ME",
+  "fonte": "tribuna top",
+  "ts": 1796925586.0
+ },
+ {
   "titulo": "DOF assina contratos de quatro anos com a Petrobras para manter três navios de instalação de dutos em operação até 2032",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1796920020.0
- },
- {
-  "titulo": "É importante desenvolver mercados e trazer liquidez para óleo brasileiro, diz gerente da Petrobras",
-  "fonte": "Valor Econômico",
-  "ts": 1796919665.0
- },
- {
-  "titulo": "ANP quer acabar com a aprovação posterior de gás queimado acima do limite nas plataformas de petróleo",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1796919120.0
- },
- {
-  "titulo": "Petróleo sobe apesar das crescentes preocupações com o excesso global de oferta",
-  "fonte": "Traders Union",
-  "ts": 1796916887.0
- },
- {
-  "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
-  "fonte": "Bloomberg Línea Brasil",
-  "ts": 1796915176.0
  }
 ]

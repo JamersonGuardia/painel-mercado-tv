@@ -36,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Camilo diz ter incluído mudança na escala 6 X 1 de “boa-fé”",
-  "fonte": "Poder360",
-  "ts": 1796924078.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez",
-  "fonte": "CNN Brasil",
-  "ts": 1796921186.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
-  "fonte": "Poder360",
-  "ts": 1796939240.0,
+  "titulo": "Lula deve anunciar até dez ministros do PT em live no sábado; veja os cotados",
+  "fonte": "O GLOBO",
+  "ts": 1796884200.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
-  "fonte": "PlatôBR",
-  "ts": 1796922720.0,
+  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
+  "fonte": "Poder360",
+  "ts": 1796939240.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Administração, Psicologia, Direito e mais: consulte a nota de todos os cursos avaliados no Enade 2025",
-  "fonte": "G1",
-  "ts": 1796933171.0,
+  "titulo": "Natália Portinari: Hotel inacabado da família Vorcaro em BH gastou R$ 260 mi de previdências",
+  "fonte": "UOL Notícias",
+  "ts": 1796977800.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado aprova retomada de financiamento privado de campanha em PEC do ajuste fiscal",
+  "titulo": "Mônica Bergamo: Rafael Fonteles pediu MEC a Lula e deve abrir disputa presidencial com Camilo Santana",
   "fonte": "Folha de S.Paulo",
-  "ts": 1796919660.0,
+  "ts": 1796912640.0,
   "secao": "Brasil"
  },
  {
   "titulo": "VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
   "fonte": "G1",
   "ts": 1796425648.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Camilo diz ter incluído mudança na escala 6 X 1 de “boa-fé”",
+  "fonte": "Poder360",
+  "ts": 1796924078.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque dos houthis atinge célebre torre de 99 andares na Arábia Saudita e deixa 13 feridos",
+  "fonte": "Terra",
+  "ts": 1796806680.0,
   "secao": "Mundo"
  }
 ]
