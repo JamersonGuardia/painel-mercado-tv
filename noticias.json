@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Cotação do Brent para entrega em fevereiro com forte queda de 6%",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797023100.0
+ },
+ {
+  "titulo": "Brent despenca 6% e fecha a US$ 84,77, menor nível desde o fim de agosto",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797022800.0
+ },
+ {
+  "titulo": "Queda do petróleo de 5% leva Brent ao menor nível desde agosto",
+  "fonte": "Diário de São Paulo",
+  "ts": 1797022603.0
+ },
+ {
   "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1797021780.0
@@ -8,6 +23,11 @@
   "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
   "fonte": "NCNews",
   "ts": 1797021313.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797021168.0
  },
  {
   "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
@@ -43,6 +63,11 @@
   "titulo": "IAG lidera as subidas do Ibex 35 em uma sessão de altas para as companhias aéreas pelo petróleo",
   "fonte": "Demócrata",
   "ts": 1797011906.0
+ },
+ {
+  "titulo": "Petróleo despenca após votação na Câmara dos EUA para conter guerra e destituição de Netanyahu",
+  "fonte": "Portal do Holanda",
+  "ts": 1797009240.0
  },
  {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
@@ -98,30 +123,5 @@
   "titulo": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
   "fonte": "InfoMoney",
   "ts": 1796998004.0
- },
- {
-  "titulo": "Ibovespa avança com alívio no petróleo e nos juros futuros; Petrobras cai mais de 2%",
-  "fonte": "Valor Econômico",
-  "ts": 1796996571.0
- },
- {
-  "titulo": "Preços globais do petróleo despencam mais de 5%, arrastando ações de petroleiras",
-  "fonte": "TradingKey",
-  "ts": 1796995998.0
- },
- {
-  "titulo": "Raízen inicia venda de negócio de combustíveis e lubrificantes avaliado em até R$ 51 bilhões",
-  "fonte": "Brasil do Trecho",
-  "ts": 1796994692.0
- },
- {
-  "titulo": "Petróleo cai mais de 5% e barril Brent volta a ficar abaixo de US$ 85",
-  "fonte": "Vero Notícias",
-  "ts": 1796994000.0
- },
- {
-  "titulo": "Minaspetro assina termo aditivo à CCT do comércio varejista de lubrificantes",
-  "fonte": "Minaspetro",
-  "ts": 1796993384.0
  }
 ]

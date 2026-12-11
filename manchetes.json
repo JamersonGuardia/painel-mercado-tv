@@ -1,14 +1,26 @@
 [
  {
-  "titulo": "Câmara aprova PEC do ajuste fiscal e permite doações ilimitadas de empresas a campanhas eleitorais",
-  "fonte": "Valor Econômico",
-  "ts": 1797011254.0,
+  "titulo": "Câmara aprova PEC do ajuste fiscal: como votaram os deputados no segundo turno",
+  "fonte": "G1",
+  "ts": 1797005707.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Netanyahu convoca protesto contra novo governo de Israel",
-  "fonte": "Poder360",
-  "ts": 1797002648.0,
+  "titulo": "Eisenkot ordena medidas contra colonos violentos; Netanyahu muda status para 'próximo primeiro-ministro'",
+  "fonte": "G1",
+  "ts": 1797012615.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Suspeito de atirar e matar prefeito de Rio Bonito é preso na Avenida Brasil",
+  "fonte": "G1",
+  "ts": 1797010243.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
+  "fonte": "Valor Econômico",
+  "ts": 1796976001.0,
   "secao": "Mundo"
  },
  {
@@ -24,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
-  "fonte": "CNN Brasil",
-  "ts": 1797008398.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
-  "fonte": "Valor Econômico",
-  "ts": 1796976001.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Servidor do STF é suspeito de receber R$ 256 mil de operador e atuou nos gabinetes de 3 ministros",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796995860.0,
+  "titulo": "Saiba como votou cada deputado no 2º turno da PEC do ajuste fiscal",
+  "fonte": "CartaCapital",
+  "ts": 1797007560.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "NOAA passa a indicar possibilidade de retorno da La Niña no segundo semestre de 2027",
-  "fonte": "Notícias Agrícolas",
-  "ts": 1796929261.0,
+  "titulo": "Previsão do tempo: tendência de chuva para dez dias no Brasil",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1797004042.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Suspeito de atirar e matar prefeito de Rio Bonito é preso na Avenida Brasil",
-  "fonte": "G1",
-  "ts": 1797010243.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
-  "fonte": "BBC",
-  "ts": 1796989963.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Previsão do tempo: tendência de chuva para dez dias no Brasil",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1797004042.0,
+  "titulo": "Servidor do STF é suspeito de receber R$ 256 mil de operador e atuou nos gabinetes de 3 ministros",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796995860.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +72,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia ministros do PT na Live do Exercício neste sábado; veja alguns nomes",
-  "fonte": "Brasil 247",
-  "ts": 1796978576.0,
+  "titulo": "NOAA passa a indicar possibilidade de retorno do La Niña no segundo semestre de 2027",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1796929261.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
+  "fonte": "BBC",
+  "ts": 1796989963.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
+  "fonte": "CNN Brasil",
+  "ts": 1797008398.0,
   "secao": "Brasil"
  },
  {
