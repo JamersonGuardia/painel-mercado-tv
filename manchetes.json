@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova, em segundo turno, texto-base da PEC do ajuste fiscal",
+  "titulo": "Câmara aprova PEC do ajuste fiscal: como votaram os deputados no segundo turno",
   "fonte": "G1",
-  "ts": 1797004548.0,
+  "ts": 1797005707.0,
   "secao": "Brasil"
  },
  {
@@ -18,15 +18,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
-  "fonte": "BBC",
-  "ts": 1796989963.0,
+  "titulo": "Causa da morte de macaco Punch foi infecção intestinal, diz prefeito",
+  "fonte": "CNN Brasil",
+  "ts": 1797000050.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
   "fonte": "Poder360",
   "ts": 1796962539.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+  "fonte": "G1",
+  "ts": 1796992648.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é assassinado a tiros dentro de padaria em Copacabana",
+  "fonte": "O Dia",
+  "ts": 1796990520.0,
   "secao": "Brasil"
  },
  {
@@ -42,27 +54,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "General ucraniano morre em explosão de carro em Kiev",
-  "fonte": "CNN Brasil",
-  "ts": 1796995492.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PEC do ajuste: Câmara retira teto de doação de empresas para campanhas",
-  "fonte": "CNN Brasil",
-  "ts": 1796999839.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Reino Unido investiga possível vazamento de passaportes da família real na internet",
   "fonte": "G1",
   "ts": 1796981440.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ciro Gomes é alvo de novas ações movidas por Camilo Santana, prefeita e procurador-geral",
-  "fonte": "O POVO",
-  "ts": 1796983200.0,
+  "titulo": "Rio anuncia controle de acesso às praias, revista e reforço na segurança durante o verão",
+  "fonte": "G1",
+  "ts": 1796986736.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Motta anuncia acordo para tirar da PEC do ajuste fiscal trava a repasses para estados e municípios",
-  "fonte": "O GLOBO",
-  "ts": 1796949268.0,
+  "titulo": "PEC do ajuste: Câmara retira teto de doação de empresas para campanhas",
+  "fonte": "CNN Brasil",
+  "ts": 1796999839.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vorcaro gastou mais de R$ 260 milhões de previdências em hotel de luxo que nunca ficou pronto em BH",
-  "fonte": "O Tempo",
-  "ts": 1796999771.0,
+  "titulo": "Natália Portinari: Hotel inacabado da família Vorcaro em BH gastou R$ 260 mi de previdências",
+  "fonte": "UOL Notícias",
+  "ts": 1796995800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
+  "titulo": "China confirma ida de Xi Jinping a cúpula do G20 nos EUA",
   "fonte": "G1",
-  "ts": 1796938751.0,
+  "ts": 1796979561.0,
   "secao": "Mundo"
  }
 ]

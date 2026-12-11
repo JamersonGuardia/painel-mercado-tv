@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
+  "fonte": "O Petróleo",
+  "ts": 1797007516.0
+ },
+ {
   "titulo": "Dividendos da Petrobras, petróleo em queda e novos riscos para 2027",
   "fonte": "BM&C",
   "ts": 1797005399.0
@@ -118,10 +123,5 @@
   "titulo": "Expectativas de alívio no conflito no Médio Oriente levam a queda de quase 5% do petróleo",
   "fonte": "Observador",
   "ts": 1796985240.0
- },
- {
-  "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes",
-  "fonte": "InfoMoney",
-  "ts": 1796984725.0
  }
 ]
