@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Petróleo despenca após mudança no comando de Israel e expectativa de alívio em tensões",
-  "fonte": "Plantão Brasil",
-  "ts": 1797025598.0
+  "titulo": "Dólar fecha a R$ 5,75 com queda do petróleo pressionando a Bolsa",
+  "fonte": "Campo Grande News",
+  "ts": 1797026040.0
  },
  {
   "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
@@ -38,11 +38,6 @@
   "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1797021780.0
- },
- {
-  "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
-  "fonte": "NCNews",
-  "ts": 1797021313.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -123,5 +118,10 @@
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
   "fonte": "BPMoney",
   "ts": 1797002039.0
+ },
+ {
+  "titulo": "Ações de companhias aéreas dos EUA disparam após petróleo Brent cair para perto da mínima de quatro meses",
+  "fonte": "TradingKey",
+  "ts": 1797001296.0
  }
 ]

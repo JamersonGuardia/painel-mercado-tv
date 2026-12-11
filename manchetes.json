@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova PEC do ajuste fiscal e permite doações ilimitadas de empresas a campanhas eleitorais",
-  "fonte": "Valor Econômico",
-  "ts": 1797011254.0,
+  "titulo": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
+  "fonte": "G1",
+  "ts": 1797022726.0,
   "secao": "Brasil"
  },
  {
@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que Putin aceitou dois períodos de cessar-fogo na Ucrânia para festas de fim de ano",
+  "titulo": "Chanceler alemão bate boca com governador de extrema direita por causa da guerra na Ucrânia em 1ª reunião nacional",
   "fonte": "G1",
-  "ts": 1797009175.0,
+  "ts": 1797019603.0,
   "secao": "Mundo"
  },
  {
@@ -30,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
-  "fonte": "Valor Econômico",
-  "ts": 1796976001.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
-  "fonte": "CNN Brasil",
-  "ts": 1797008398.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Carro-bomba mata general, e ataque russo contra ônibus deixa ao menos 20 mortos na Ucrânia",
-  "fonte": "R7",
-  "ts": 1797004690.0,
+  "titulo": "Trump, Putin e Zelensky concordam com cessar-fogo na Ucrânia para as festas de fim de ano",
+  "fonte": "G1",
+  "ts": 1797009175.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
-  "fonte": "CNN Brasil",
-  "ts": 1796985000.0,
+  "titulo": "Ataques na Ucrânia deixam 24 mortos, incluindo general em Kiev",
+  "fonte": "G1",
+  "ts": 1796992648.0,
   "secao": "Mundo"
  },
  {
@@ -66,15 +54,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Atirador invade centro islâmico e deixa \"múltiplas vítimas\" nos EUA",
+  "titulo": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
   "fonte": "CNN Brasil",
-  "ts": 1797022116.0,
+  "ts": 1796985000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Saiba como votou cada deputado no 2º turno da PEC do ajuste fiscal",
-  "fonte": "CartaCapital",
-  "ts": 1797007560.0,
+  "titulo": "Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
+  "fonte": "Senado Federal",
+  "ts": 1797008986.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Previsão do tempo: tendência de chuva para dez dias no Brasil",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1797003783.0,
+  "titulo": "5x2: governo publica novas regras para pagamento por dia, hora ou tarefa",
+  "fonte": "Metrópoles",
+  "ts": 1797016620.0,
   "secao": "Brasil"
  },
  {
   "titulo": "VÍDEO: Milei quebra martelo do Mercosul ao encerrar encontro de presidentes",
   "fonte": "G1",
   "ts": 1796425648.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Previsão do tempo: tendência de chuva para dez dias no Brasil",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1797003783.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Atirador abre fogo em centro islâmico de Milwaukee, nos EUA; uma pessoa morreu",
+  "fonte": "G1",
+  "ts": 1797020695.0,
   "secao": "Mundo"
  }
 ]

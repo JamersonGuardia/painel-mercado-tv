@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã proíbe a travessia em Ormuz de navios que passem por portos de Israel",
+  "fonte": "Metrópoles",
+  "ts": 1797026640.0
+ },
+ {
   "titulo": "Irã proíbe passagem pelo Estreito de Ormuz de navios que fizerem escala em Israel",
   "fonte": "Impactto News",
   "ts": 1797012686.0
@@ -68,10 +73,5 @@
   "titulo": "Forças Armadas dos EUA dizem que ‘fogo amigo’ provavelmente derrubou caça perto do Estreito de Ormuz",
   "fonte": "R7",
   "ts": 1796878801.0
- },
- {
-  "titulo": "Irã afirma que manterá controle do Estreito de Ormuz para sempre",
-  "fonte": "Vero Notícias",
-  "ts": 1796840824.0
  }
 ]
