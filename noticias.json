@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo hoje cai 5% com expectativa de paz no Irã",
+  "fonte": "ISTOÉ DINHEIRO",
+  "ts": 1796992797.0
+ },
+ {
+  "titulo": "Petróleo Brent cai 5% com troca de premiê em Israel e tensão no Irã",
+  "fonte": "TV Sim Brasil",
+  "ts": 1796992282.0
+ },
+ {
   "titulo": "Preços do petróleo bruto caminham para queda semanal acentuada",
   "fonte": "IndexBox",
   "ts": 1796990017.0
@@ -113,15 +123,5 @@
   "titulo": "Goldman Sachs prevê alta de 10% na produção de petróleo do Brasil em 2027",
   "fonte": "melhorinvestimento.net",
   "ts": 1796937698.0
- },
- {
-  "titulo": "Petróleo oscila em dia morno com Irã e oferta no radar",
-  "fonte": "SpaceMoney",
-  "ts": 1796937600.0
- },
- {
-  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1796937000.0
  }
 ]
