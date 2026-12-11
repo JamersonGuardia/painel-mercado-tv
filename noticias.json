@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Queda do petróleo leva Brent a US$ 85 e derruba PETR4 em 4%; veja o efeito na gasolina",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1797015515.0
+ },
+ {
   "titulo": "Filipe Arges Cursage e a inteligência de mercado na indústria de lubrificantes",
   "fonte": "Valor Econômico",
   "ts": 1797012974.0
@@ -33,6 +38,11 @@
   "titulo": "Petróleo cai mais de 3% com saída de Netanyahu e voto da Câmara dos EUA sobre o Irã",
   "fonte": "BPMoney",
   "ts": 1797004758.0
+ },
+ {
+  "titulo": "FPSO P-80 da Petrobras chega ao campo de Búzios, na Bacia de Santos - Notícias e Estatísticas",
+  "fonte": "IndexBox",
+  "ts": 1797004433.0
  },
  {
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
@@ -85,6 +95,11 @@
   "ts": 1796993384.0
  },
  {
+  "titulo": "AIE reduz previsão de superávit de petróleo em 2027 diante de riscos à oferta",
+  "fonte": "BiodieselBR",
+  "ts": 1796993358.0
+ },
+ {
   "titulo": "Petróleo hoje cai 5% com expectativa de paz no Irã",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1796992797.0
@@ -108,20 +123,5 @@
   "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
   "fonte": "Finance News",
   "ts": 1796991370.0
- },
- {
-  "titulo": "Preços do petróleo bruto caminham para queda semanal acentuada",
-  "fonte": "IndexBox",
-  "ts": 1796990017.0
- },
- {
-  "titulo": "Petróleo despenca nos mercados globais após mudança de comando em Israel",
-  "fonte": "Plantão Brasil",
-  "ts": 1796989891.0
- },
- {
-  "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
-  "fonte": "NovaCana",
-  "ts": 1796988879.0
  }
 ]

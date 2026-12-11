@@ -1,86 +1,14 @@
 [
  {
-  "titulo": "Câmara aprova PEC do ajuste fiscal com corte de R$ 70 bilhões em despesas",
+  "titulo": "Câmara aprova PEC do ajuste fiscal: como votaram os deputados no segundo turno",
   "fonte": "G1",
-  "ts": 1797004548.0,
+  "ts": 1797005707.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Netanyahu convoca protesto contra governo Eisenkot após perder cargo de premiê de Israel",
-  "fonte": "G1",
-  "ts": 1796982692.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
-  "fonte": "G1",
-  "ts": 1796999505.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Causa da morte de macaquinho Punch foi infecção intestinal, diz prefeito",
-  "fonte": "CNN Brasil",
-  "ts": 1797000050.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
-  "fonte": "CNN Brasil",
-  "ts": 1797008398.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
-  "fonte": "Valor Econômico",
-  "ts": 1796976001.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Empresas acionam Justiça após paralisação de ônibus na Grande BH; rodoviários contestam acusações e mantêm movimento nesta sexta",
-  "fonte": "G1",
-  "ts": 1797001005.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
-  "fonte": "G1",
-  "ts": 1796992648.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
-  "fonte": "Agência Brasil",
-  "ts": 1796950260.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump aumentou pressão sobre Cuba e fez oferta ao regime: fugir ou enfrentar invasão",
-  "fonte": "Estadão",
-  "ts": 1796994480.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Homem é assassinado a tiros dentro de padaria em Copacabana",
-  "fonte": "O Dia",
-  "ts": 1796990520.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
-  "fonte": "G1",
-  "ts": 1796981440.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+  "titulo": "Netanyahu convoca protesto contra novo governo de Israel",
   "fonte": "Poder360",
-  "ts": 1796962539.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Busca por tigre que escapou de zoológico na Índia vira sensação na internet",
-  "fonte": "CNN Brasil",
-  "ts": 1797000767.0,
+  "ts": 1797002648.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +18,81 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Causa da morte de macaquinho Punch foi infecção intestinal, diz prefeito",
+  "fonte": "CNN Brasil",
+  "ts": 1797000050.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Empresas acionam Justiça após paralisação de ônibus na Grande BH; rodoviários contestam acusações e mantêm movimento nesta sexta",
+  "fonte": "G1",
+  "ts": 1797001005.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
+  "fonte": "Valor Econômico",
+  "ts": 1796976001.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
+  "fonte": "Agência Brasil",
+  "ts": 1796950260.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump dá a líderes de Cuba o mesmo ultimato que deu a Maduro: exílio ou operação militar",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797003060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
+  "fonte": "CNN Brasil",
+  "ts": 1797008398.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
+  "fonte": "G1",
+  "ts": 1796981440.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é morto a tiros dentro de padaria em Copacabana; criminosos fugiram de moto",
+  "fonte": "G1",
+  "ts": 1796981062.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Carro-bomba mata general, e ataque russo contra ônibus deixa ao menos 20 mortos na Ucrânia",
+  "fonte": "R7",
+  "ts": 1797004690.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+  "fonte": "Poder360",
+  "ts": 1796962539.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
   "fonte": "CNN Brasil",
   "ts": 1796834184.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
+  "fonte": "G1",
+  "ts": 1796999505.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
+  "fonte": "G1",
+  "ts": 1796891741.0,
   "secao": "Mundo"
  }
 ]
