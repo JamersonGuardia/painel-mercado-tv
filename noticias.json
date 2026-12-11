@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Ibovespa avança com alívio no petróleo e nos juros futuros; Petrobras cai mais de 2%",
+  "fonte": "Valor Econômico",
+  "ts": 1796996571.0
+ },
+ {
+  "titulo": "Preços globais do petróleo despencam mais de 5%, arrastando ações de petroleiras",
+  "fonte": "TradingKey",
+  "ts": 1796995998.0
+ },
+ {
+  "titulo": "Raízen inicia venda de negócio de combustíveis e lubrificantes avaliado em até R$ 51 bilhões",
+  "fonte": "Brasil do Trecho",
+  "ts": 1796994692.0
+ },
+ {
   "titulo": "Petróleo cai mais de 5% e barril Brent volta a ficar abaixo de US$ 85",
   "fonte": "Vero Notícias",
   "ts": 1796994000.0
@@ -55,11 +70,6 @@
   "ts": 1796984725.0
  },
  {
-  "titulo": "Petróleo fecha em alta com falas de Trump e tensão no Oriente Médio",
-  "fonte": "CNN Brasil",
-  "ts": 1796983070.0
- },
- {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1796981168.0
@@ -113,15 +123,5 @@
   "titulo": "Tensões no Oriente Médio e medo de excesso de oferta travam mercado de petróleo",
   "fonte": "www.plantaobrasil.net",
   "ts": 1796944903.0
- },
- {
-  "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
-  "fonte": "UOL Economia",
-  "ts": 1796944207.0
- },
- {
-  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796941470.0
  }
 ]
