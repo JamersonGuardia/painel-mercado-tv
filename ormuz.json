@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irão proíbe por dois anos navegação no estreito de Ormuz de navios com escala em Israel",
+  "fonte": "Observador",
+  "ts": 1796974320.0
+ },
+ {
   "titulo": "Irã proíbe por 24 meses trânsito em Ormuz de navios que passem por portos de Israel",
   "fonte": "Gazeta do Povo",
   "ts": 1796965560.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã ameaça cortar os cabos submarinos no Estreito de Ormuz se os EUA não suspenderem o bloqueio.",
   "fonte": "Vietnam.vn",
   "ts": 1796794553.0
- },
- {
-  "titulo": "Conflito no Oriente Médio: Irã declara que bloqueará o acesso da Marinha dos EUA ao Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796794544.0
  }
 ]
