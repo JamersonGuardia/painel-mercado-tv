@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã",
+  "fonte": "redeutv.com.br",
+  "ts": 1796974800.0
+ },
+ {
+  "titulo": "Petróleo desaba mais de 3% após saída de Netanyahu e Câmara dos EUA limitar guerra contra o Irã",
+  "fonte": "Money Times",
+  "ts": 1796974260.0
+ },
+ {
+  "titulo": "Kospi fecha em queda de 5,36%; brent cai a US$ 87",
+  "fonte": "Gazeta do Povo",
+  "ts": 1796974200.0
+ },
+ {
   "titulo": "Os preços do petróleo subiram ligeiramente em meio a preocupações com o excesso de oferta e as tensões no Oriente Médio.",
   "fonte": "Vietnam.vn",
   "ts": 1796960048.0
@@ -15,11 +30,6 @@
   "ts": 1796944890.0
  },
  {
-  "titulo": "Petróleo Brent sobe com temores sobre ataques a navios petroleiros",
-  "fonte": "Brasil 247",
-  "ts": 1796944777.0
- },
- {
   "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
   "fonte": "UOL Economia",
   "ts": 1796944207.0
@@ -30,14 +40,14 @@
   "ts": 1796944200.0
  },
  {
-  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1796941470.0
- },
- {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas",
   "fonte": "Valor Econômico",
   "ts": 1796937958.0
+ },
+ {
+  "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1796937748.0
  },
  {
   "titulo": "Goldman Sachs prevê alta de 10% na produção de petróleo do Brasil em 2027",
@@ -45,14 +55,14 @@
   "ts": 1796937698.0
  },
  {
-  "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
-  "fonte": "TradingView",
-  "ts": 1796937633.0
- },
- {
   "titulo": "Petróleo oscila em dia morno com Irã e oferta no radar",
   "fonte": "SpaceMoney",
   "ts": 1796937600.0
+ },
+ {
+  "titulo": "Brent para entrega em fevereiro sobe 0,56% e regressa acima de 90 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1796937000.0
  },
  {
   "titulo": "Goldman prevê estabilização da oferta de petróleo após 2027",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo sobe apesar das crescentes preocupações com o excesso global de oferta",
   "fonte": "Traders Union",
   "ts": 1796916887.0
- },
- {
-  "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
-  "fonte": "Bloomberg Línea Brasil",
-  "ts": 1796915176.0
- },
- {
-  "titulo": "Produção de petróleo na partilha deve se manter em platô até 2041 e render R$ 1,86 trilhão aos cofres públicos, aponta PPSA",
-  "fonte": "agência eixos",
-  "ts": 1796911200.0
  }
 ]
