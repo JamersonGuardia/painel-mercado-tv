@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Filipe Arges Cursage e a inteligência de mercado na indústria de lubrificantes",
+  "fonte": "Valor Econômico",
+  "ts": 1797012974.0
+ },
+ {
+  "titulo": "Preço do petróleo cai para o menor nível desde agosto com esperanças de paz no Oriente Médio",
+  "fonte": "bra1.com.br",
+  "ts": 1797012033.0
+ },
+ {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
   "fonte": "O Petróleo",
   "ts": 1797007516.0
@@ -23,11 +33,6 @@
   "titulo": "Petróleo cai mais de 3% com saída de Netanyahu e voto da Câmara dos EUA sobre o Irã",
   "fonte": "BPMoney",
   "ts": 1797004758.0
- },
- {
-  "titulo": "FPSO P-80 da Petrobras chega ao campo de Búzios, na Bacia de Santos - Notícias e Estatísticas",
-  "fonte": "IndexBox",
-  "ts": 1797004433.0
  },
  {
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
@@ -75,6 +80,11 @@
   "ts": 1796994000.0
  },
  {
+  "titulo": "Minaspetro assina termo aditivo à CCT do comércio varejista de lubrificantes",
+  "fonte": "Minaspetro",
+  "ts": 1796993384.0
+ },
+ {
   "titulo": "Petróleo hoje cai 5% com expectativa de paz no Irã",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1796992797.0
@@ -113,15 +123,5 @@
   "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
   "fonte": "NovaCana",
   "ts": 1796988879.0
- },
- {
-  "titulo": "Petróleo cai mais de 5% e atinge menor nível desde agosto; veja",
-  "fonte": "ADVFN",
-  "ts": 1796988178.0
- },
- {
-  "titulo": "Expectativas de alívio no conflito do Médio Oriente levam a queda de quase 5% do petróleo",
-  "fonte": "RTP",
-  "ts": 1796986688.0
  }
 ]

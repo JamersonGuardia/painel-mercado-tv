@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova PEC do ajuste fiscal: como votaram os deputados no segundo turno",
+  "titulo": "Câmara aprova PEC do ajuste fiscal com corte de R$ 70 bilhões em despesas",
   "fonte": "G1",
-  "ts": 1797005707.0,
+  "ts": 1797004548.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
-  "fonte": "Poder360",
-  "ts": 1796950302.0,
+  "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
+  "fonte": "G1",
+  "ts": 1796999505.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nova taxação impacta plataformas digitais e big techs; preços podem aumentar 9%",
-  "fonte": "Estadão",
-  "ts": 1796977800.0,
+  "titulo": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
+  "fonte": "CNN Brasil",
+  "ts": 1797008398.0,
   "secao": "Brasil"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump aumentou pressão sobre Cuba e fez oferta ao regime: fugir ou enfrentar invasão",
-  "fonte": "Estadão",
-  "ts": 1796994480.0,
+  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+  "fonte": "G1",
+  "ts": 1796992648.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +54,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Trump aumentou pressão sobre Cuba e fez oferta ao regime: fugir ou enfrentar invasão",
+  "fonte": "Estadão",
+  "ts": 1796994480.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é assassinado a tiros dentro de padaria em Copacabana",
+  "fonte": "O Dia",
+  "ts": 1796990520.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
   "fonte": "G1",
   "ts": 1796981440.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Flávio acusa Moraes de ordenar quebra de sigilo das filhas de 12 e 14 anos do senador: ‘Atrocidade’",
-  "fonte": "R7",
-  "ts": 1796988897.0,
+  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+  "fonte": "Poder360",
+  "ts": 1796962539.0,
   "secao": "Brasil"
  },
  {
@@ -72,21 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "RJ: homem é executado enquanto tomava café em padaria em Copacabana",
-  "fonte": "CNN Brasil",
-  "ts": 1796990381.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
-  "fonte": "G1",
-  "ts": 1796992648.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
-  "fonte": "G1",
-  "ts": 1796999505.0,
+  "titulo": "Cavaliere diz que vai sancionar taxa de turismo do Rio e afirma que cobrança terá recursos exclusivos para o setor",
+  "fonte": "O GLOBO",
+  "ts": 1796990140.0,
   "secao": "Brasil"
  },
  {
