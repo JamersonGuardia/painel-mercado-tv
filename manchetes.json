@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1796870820.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
-  "fonte": "G1",
-  "ts": 1796938751.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Vereadores aprovam taxa para turistas no Rio; cobrança pode chegar a R$ 20 por diária",
   "fonte": "G1",
   "ts": 1796928245.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin diz que Rússia vai ampliar corredor terrestre até a Crimeia ocupada",
-  "fonte": "CNN Brasil",
-  "ts": 1796899453.0,
+  "titulo": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
+  "fonte": "G1",
+  "ts": 1796952253.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
-  "fonte": "O GLOBO",
-  "ts": 1796902487.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "31 toneladas de trilhos furtados da Ferrovia Transnordestina no CE e levados ao RS seriam derretidas, diz delegado geral da Polícia Civil",
+  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
   "fonte": "G1",
-  "ts": 1796934635.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-  "fonte": "UOL Notícias",
-  "ts": 1796929154.0,
+  "ts": 1796938751.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +54,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA prometem achar culpados por tentativa de atentado contra presidente colombiano",
-  "fonte": "Jovem Pan",
-  "ts": 1796911397.0,
+  "titulo": "Putin diz que tropas da Ucrânia estão recuando no front da guerra",
+  "fonte": "CNN Brasil",
+  "ts": 1796907925.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "PEC do ajuste fiscal prevê que INSS pode deixar de pagar atrasados mesmo após determinação da Justiça; entenda",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796925240.0,
+  "titulo": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1796870820.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Hezbollah bloqueia aeroporto de Beirute; veja fotos de hoje - 09/12/2026 - Imagens do Dia",
-  "fonte": "UOL",
-  "ts": 1796804640.0,
+  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
+  "fonte": "O GLOBO",
+  "ts": 1796902487.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Eduardo Bolsonaro fará dois pedidos a Valdemar em conversa no EUA",
+  "fonte": "Metrópoles",
+  "ts": 1796925720.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
+  "fonte": "UOL Notícias",
+  "ts": 1796929154.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rastreador escondido ajudou polícia a encontrar no RS 31 toneladas de trilhos furtados da Transnordestina no CE",
+  "fonte": "G1",
+  "ts": 1796900584.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA prometem achar culpados por tentativa de atentado contra presidente colombiano",
+  "fonte": "Jovem Pan",
+  "ts": 1796911397.0,
   "secao": "Mundo"
  }
 ]
