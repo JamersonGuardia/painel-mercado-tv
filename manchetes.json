@@ -1,26 +1,14 @@
 [
  {
-  "titulo": "Cavaliere diz que vai sancionar taxa de turismo do Rio e afirma que cobrança terá recursos exclusivos para o setor",
-  "fonte": "O GLOBO",
-  "ts": 1796990140.0,
+  "titulo": "Câmara aprova PEC do ajuste fiscal; texto segue para promulgação",
+  "fonte": "Migalhas",
+  "ts": 1797005740.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Netanyahu convoca protesto contra novo governo de Israel",
   "fonte": "Poder360",
   "ts": 1797002648.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara aprova PEC do ajuste fiscal em dois turnos; proposta será promulgada nesta sexta-feira",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1797007680.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Carro-bomba mata general, e ataque russo contra ônibus deixa ao menos 20 mortos na Ucrânia",
-  "fonte": "R7",
-  "ts": 1797004690.0,
   "secao": "Mundo"
  },
  {
@@ -42,18 +30,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump dá a líderes de Cuba o mesmo ultimato que deu a Maduro: exílio ou operação militar",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797003060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Servidor do STF é suspeito de receber R$ 256 mil de operador e atuou nos gabinetes de 3 ministros",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796995860.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Causa da morte de macaquinho Punch foi infecção intestinal, diz prefeito",
   "fonte": "CNN Brasil",
   "ts": 1797000050.0,
@@ -66,15 +42,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Trump dá a líderes de Cuba o mesmo ultimato que deu a Maduro: exílio ou operação militar",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797003060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Servidor do STF é suspeito de receber R$ 256 mil de operador e atuou nos gabinetes de 3 ministros",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1796995860.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "'Hacker do bem' diz ter vazado passaportes do príncipe Harry, Meghan, Bill Gates e Angelina Jolie; Reino Unido investiga",
   "fonte": "G1",
   "ts": 1796981440.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia ministros do PT na Live do Exercício neste sábado; veja alguns nomes",
-  "fonte": "Brasil 247",
-  "ts": 1796978576.0,
+  "titulo": "Câmara do Rio aprova taxa de R$ 20 por dia para turistas",
+  "fonte": "Poder360",
+  "ts": 1796950302.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marinha já localizou parte do barco que naufragou próximo de Tramandaí; buscas por 15 tripulantes seguem",
-  "fonte": "GZH",
-  "ts": 1797003215.0,
+  "titulo": "Lula anuncia ministros do PT na Live do Exercício neste sábado; veja alguns nomes",
+  "fonte": "Brasil 247",
+  "ts": 1796978576.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Irã diz que vai controlar Estreito de Ormuz para sempre",
   "fonte": "CNN Brasil",
   "ts": 1796834184.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Suspeito de atirar e matar prefeito de Rio Bonito é preso na Avenida Brasil",
+  "fonte": "G1",
+  "ts": 1797010243.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
+  "fonte": "G1",
+  "ts": 1796891741.0,
   "secao": "Mundo"
  }
 ]

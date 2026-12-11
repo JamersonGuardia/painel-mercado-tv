@@ -20,11 +20,6 @@
   "ts": 1797012033.0
  },
  {
-  "titulo": "IAG lidera as subidas do Ibex 35 em uma sessão de altas para as companhias aéreas pelo petróleo",
-  "fonte": "Demócrata",
-  "ts": 1797011906.0
- },
- {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
   "fonte": "O Petróleo",
   "ts": 1797007516.0
@@ -48,11 +43,6 @@
   "titulo": "Petróleo cai mais de 3% com saída de Netanyahu e voto da Câmara dos EUA sobre o Irã",
   "fonte": "BPMoney",
   "ts": 1797004758.0
- },
- {
-  "titulo": "FPSO P-80 da Petrobras chega ao campo de Búzios, na Bacia de Santos - Notícias e Estatísticas",
-  "fonte": "IndexBox",
-  "ts": 1797004433.0
  },
  {
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
@@ -120,8 +110,18 @@
   "ts": 1796992282.0
  },
  {
-  "titulo": "Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras",
+  "titulo": "Dólar cai a R$ 5,73 e Bolsa passa a recuar com queda da Petrobras",
   "fonte": "UOL Economia",
   "ts": 1796991773.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent cai cerca de 3,5% com momentum técnico ainda fraco",
+  "fonte": "Traders Union",
+  "ts": 1796991594.0
+ },
+ {
+  "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
+  "fonte": "Finance News",
+  "ts": 1796991370.0
  }
 ]
