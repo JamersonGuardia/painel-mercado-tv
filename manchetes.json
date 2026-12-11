@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1796956440.0,
+  "titulo": "'Fora da Bolha': Governo Lula mostrou força ou fraqueza com o ajuste fiscal? Como vai acabar a guerra entre os Bolsonaro e Nikolas?",
+  "fonte": "O GLOBO",
+  "ts": 1796979852.0,
   "secao": "Brasil"
  },
  {
@@ -18,15 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Macaco Punch, que viralizou abraçado a brinquedo, morre no Japão",
-  "fonte": "UOL Notícias",
-  "ts": 1796982368.0,
+  "titulo": "Morte do macaquinho Punch deixa redes sociais de luto: 'De coração partido'",
+  "fonte": "G1",
+  "ts": 1796987461.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
+  "titulo": "Rio anuncia controle de acesso às praias, revista e reforço na segurança durante o verão",
   "fonte": "G1",
-  "ts": 1796982370.0,
+  "ts": 1796986736.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio anuncia controle de acesso às praias e reforço na segurança durante o verão",
+  "titulo": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
   "fonte": "G1",
-  "ts": 1796986736.0,
+  "ts": 1796982370.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "General ucraniano morre em explosão de carro em Kiev",
+  "fonte": "CNN Brasil",
+  "ts": 1796995492.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Operação contra lavagem de dinheiro do Comando Vermelho em 8 estados mira esquema articulado por Abelha",
+  "fonte": "G1",
+  "ts": 1796983036.0,
   "secao": "Brasil"
  },
  {
@@ -54,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
   "fonte": "G1",
-  "ts": 1796992648.0,
+  "ts": 1796896044.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rafael Fonteles deve assumir o Ministério da Educação no quarto mandato de Lula",
+  "fonte": "Brasil 247",
+  "ts": 1796973021.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo a shopping mata mulher e deixa 33 pessoas feridos na Ucrânia",
+  "fonte": "UOL Notícias",
+  "ts": 1796896975.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Condenado por mais de 30 crimes graves, Trump é nomeado como 'agente especial honorário' pelo FBI",
-  "fonte": "CBN",
-  "ts": 1796980428.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
-  "fonte": "Poder360",
-  "ts": 1796939240.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin exige retirada de tropas ucranianas e rejeita cessar-fogo temporário",
-  "fonte": "G1",
-  "ts": 1796947398.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
-  "fonte": "PlatôBR",
-  "ts": 1796922720.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo a shopping mata mulher e deixa 33 pessoas feridos na Ucrânia",
-  "fonte": "UOL Notícias",
-  "ts": 1796896975.0,
+  "titulo": "Modelo de transformação ou erro de cálculo: Javier Milei está tornando a Argentina grande novamente?",
+  "fonte": "O GLOBO",
+  "ts": 1796958000.0,
   "secao": "Mundo"
  }
 ]

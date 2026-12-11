@@ -1,8 +1,8 @@
 [
  {
   "titulo": "Rápidas: Petrobras, Vale, Prio, Axia, CSN, B3, Brisanet, Equatoria, Banrisul, Mitre, Suzano",
-  "fonte": "financenews.com.br",
-  "ts": 1796999016.0
+  "fonte": "Finance News",
+  "ts": 1796998979.0
  },
  {
   "titulo": "Petróleo despenca 5% e renova mínima desde agosto",
@@ -55,6 +55,11 @@
   "ts": 1796991773.0
  },
  {
+  "titulo": "Preço do petróleo Brent cai cerca de 3,5% com momentum técnico ainda fraco",
+  "fonte": "Traders Union",
+  "ts": 1796991594.0
+ },
+ {
   "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
   "fonte": "Finance News",
   "ts": 1796991370.0
@@ -73,6 +78,11 @@
   "titulo": "Raízen, Ambev, Petrobras, Embraer, Americanas, B3 e mais ações para acompanhar hoje",
   "fonte": "InfoMoney",
   "ts": 1796989745.0
+ },
+ {
+  "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
+  "fonte": "NovaCana",
+  "ts": 1796988879.0
  },
  {
   "titulo": "Expectativas de alívio no conflito do Médio Oriente levam a queda de quase 5% do petróleo",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo desaba mais de 3% após saída de Netanyahu e Câmara dos EUA limitar guerra contra o Irã",
   "fonte": "Money Times",
   "ts": 1796974260.0
- },
- {
-  "titulo": "Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã",
-  "fonte": "Gazeta do Povo",
-  "ts": 1796974200.0
- },
- {
-  "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares",
-  "fonte": "RTP",
-  "ts": 1796971976.0
  }
 ]
