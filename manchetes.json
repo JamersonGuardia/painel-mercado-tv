@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
-  "fonte": "Poder360",
-  "ts": 1796962539.0,
+  "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1796956440.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lindbergh anuncia voto contrário à PEC de ajuste fiscal do governo e diz que é retrocesso",
-  "fonte": "O GLOBO",
-  "ts": 1796949022.0,
+  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+  "fonte": "Poder360",
+  "ts": 1796962539.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Macaco Punch: morre filhote que viralizou com pelúcia após ser rejeitado pela mãe",
-  "fonte": "G1",
-  "ts": 1796980949.0,
+  "titulo": "Macaco Punch, que viralizou abraçado a brinquedo, morre no Japão",
+  "fonte": "UOL Notícias",
+  "ts": 1796982368.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O que a direita radical pode fazer com seu novo poder na Alemanha — e até onde pode chegar?",
-  "fonte": "BBC",
-  "ts": 1796901036.0,
+  "titulo": "Extrema direita testa limites de agenda radical em volta ao poder na Alemanha",
+  "fonte": "Valor Econômico",
+  "ts": 1796976001.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
-  "fonte": "G1",
-  "ts": 1796992648.0,
+  "titulo": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
+  "fonte": "CNN Brasil",
+  "ts": 1796985000.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Condenado por mais de 30 crimes graves, Trump é nomeado como 'agente especial honorário' pelo FBI",
-  "fonte": "CBN",
-  "ts": 1796980428.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Operação contra lavagem de dinheiro do Comando Vermelho em 8 estados mira esquema articulado por Abelha",
+  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
   "fonte": "G1",
-  "ts": 1796983036.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin diz que tropas da Ucrânia estão recuando no front da guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1796907925.0,
+  "ts": 1796992648.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque russo a shopping mata mulher e deixa 33 pessoas feridos na Ucrânia",
-  "fonte": "UOL Notícias",
-  "ts": 1796896975.0,
+  "titulo": "Condenado por mais de 30 crimes graves, Trump é nomeado como 'agente especial honorário' pelo FBI",
+  "fonte": "CBN",
+  "ts": 1796980428.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
-  "fonte": "O GLOBO",
-  "ts": 1796902487.0,
+  "titulo": "Putin exige retirada de tropas ucranianas e rejeita cessar-fogo temporário",
+  "fonte": "G1",
+  "ts": 1796947398.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
+  "fonte": "PlatôBR",
+  "ts": 1796922720.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo a shopping mata mulher e deixa 33 pessoas feridos na Ucrânia",
+  "fonte": "UOL Notícias",
+  "ts": 1796896975.0,
   "secao": "Mundo"
  }
 ]

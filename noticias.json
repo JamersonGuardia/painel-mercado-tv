@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Rápidas: Petrobras, Vale, Prio, Axia, CSN, B3, Brisanet, Equatoria, Banrisul, Mitre, Suzano",
+  "fonte": "financenews.com.br",
+  "ts": 1796999016.0
+ },
+ {
+  "titulo": "Petróleo despenca 5% e renova mínima desde agosto",
+  "fonte": "SpaceMoney",
+  "ts": 1796998800.0
+ },
+ {
+  "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
+  "fonte": "InfoMoney",
+  "ts": 1796998041.0
+ },
+ {
+  "titulo": "Petroleiras caem na Bolsa após tombo do petróleo; Petrobras e PRIO recuam mais de 2%",
+  "fonte": "InfoMoney",
+  "ts": 1796998004.0
+ },
+ {
   "titulo": "Ibovespa avança com alívio no petróleo e nos juros futuros; Petrobras cai mais de 2%",
   "fonte": "Valor Econômico",
   "ts": 1796996571.0
@@ -30,6 +50,16 @@
   "ts": 1796992282.0
  },
  {
+  "titulo": "Dóla cai a R$ 5,75 com petróleo e Bolsa tem alta limitada por Petrobras",
+  "fonte": "UOL Economia",
+  "ts": 1796991773.0
+ },
+ {
+  "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
+  "fonte": "Finance News",
+  "ts": 1796991370.0
+ },
+ {
   "titulo": "Preços do petróleo bruto caminham para queda semanal acentuada",
   "fonte": "IndexBox",
   "ts": 1796990017.0
@@ -45,19 +75,9 @@
   "ts": 1796989745.0
  },
  {
-  "titulo": "Petróleo cai forte com mudanças em EUA e Israel elevando esperanças de fim da guerra",
-  "fonte": "InfoMoney",
-  "ts": 1796987000.0
- },
- {
   "titulo": "Expectativas de alívio no conflito do Médio Oriente levam a queda de quase 5% do petróleo",
   "fonte": "RTP",
   "ts": 1796986688.0
- },
- {
-  "titulo": "Mercados nesta sexta, minério, petróleo, provento da Cemig, Embraer, Comgás, Ambev e outras notícias",
-  "fonte": "Finance News",
-  "ts": 1796986354.0
  },
  {
   "titulo": "Expectativas de alívio no conflito no Médio Oriente levam a queda de quase 5% do petróleo",
@@ -103,25 +123,5 @@
   "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares",
   "fonte": "RTP",
   "ts": 1796971976.0
- },
- {
-  "titulo": "Os preços do petróleo subiram ligeiramente em meio a preocupações com o excesso de oferta e as tensões no Oriente Médio.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796960048.0
- },
- {
-  "titulo": "Os preços globais do petróleo oscilaram em direções opostas em meio a preocupações com os riscos de abastecimento.",
-  "fonte": "Vietnam.vn",
-  "ts": 1796958704.0
- },
- {
-  "titulo": "Petrobras (PETR4) corre risco de desvalorização com avanço dos carros elétricos?",
-  "fonte": "O Petróleo",
-  "ts": 1796956900.0
- },
- {
-  "titulo": "Tensões no Oriente Médio e medo de excesso de oferta travam mercado de petróleo",
-  "fonte": "www.plantaobrasil.net",
-  "ts": 1796944903.0
  }
 ]
