@@ -15,11 +15,6 @@
   "ts": 1796895606.0
  },
  {
-  "titulo": "Forças Armadas dos EUA dizem que ‘fogo amigo’ provavelmente derrubou caça perto do Estreito de Ormuz",
-  "fonte": "R7",
-  "ts": 1796878801.0
- },
- {
   "titulo": "Irã afirma que manterá controle do Estreito de Ormuz para sempre",
   "fonte": "Vero Notícias",
   "ts": 1796840824.0
@@ -45,11 +40,6 @@
   "ts": 1796813524.0
  },
  {
-  "titulo": "Irã afirma que três petroleiros atingiram minas no Estreito de Ormuz",
-  "fonte": "diariodenoticias.com.br",
-  "ts": 1796806580.0
- },
- {
   "titulo": "O Irã ameaça cortar os cabos submarinos no Estreito de Ormuz se os EUA não suspenderem o bloqueio.",
   "fonte": "Vietnam.vn",
   "ts": 1796794553.0
@@ -70,8 +60,18 @@
   "ts": 1796751082.0
  },
  {
+  "titulo": "Irã diz que quatro petroleiros pegaram fogo ao atingir minas em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1796746800.0
+ },
+ {
   "titulo": "Gás europeu dispara após minas no Estreito de Ormuz e ataque a navio GNL",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1796731140.0
+ },
+ {
+  "titulo": "Preço do petróleo sobe após quatro quedas com tensão em Ormuz e demanda da China",
+  "fonte": "ADVFN",
+  "ts": 1796728244.0
  }
 ]
