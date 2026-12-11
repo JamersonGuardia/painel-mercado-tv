@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Dividendos da Petrobras, petróleo em queda e novos riscos para 2027",
+  "fonte": "BM&C",
+  "ts": 1797005399.0
+ },
+ {
+  "titulo": "PRIO (PRIO3) lidera perdas entre petroleiras após petróleo despencar mais de 6%",
+  "fonte": "Guia do Investidor",
+  "ts": 1797005018.0
+ },
+ {
+  "titulo": "Petróleo cai mais de 3% com saída de Netanyahu e voto da Câmara dos EUA sobre o Irã",
+  "fonte": "BPMoney",
+  "ts": 1797004758.0
+ },
+ {
   "titulo": "Petrobras e PRIO lideram perdas na Bolsa com queda de mais de 6% do petróleo",
   "fonte": "BPMoney",
   "ts": 1797002039.0
@@ -108,20 +123,5 @@
   "titulo": "Raízen inicia venda de negócio de distribuição de combustível e lubrificantes",
   "fonte": "InfoMoney",
   "ts": 1796984725.0
- },
- {
-  "titulo": "AIE (Agência Internacional de Energia) corta previsão de oferta global de petróleo em 2027. Riscos geopolíticos ameaçam recuperação da produção",
-  "fonte": "ADVFN",
-  "ts": 1796984526.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1796981168.0
- },
- {
-  "titulo": "Preço do petróleo Brent cai em meio ao domínio dos vendedores e à baixa volatilidade",
-  "fonte": "Traders Union",
-  "ts": 1796980799.0
  }
 ]
