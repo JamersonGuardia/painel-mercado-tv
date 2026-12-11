@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Ajuste fiscal: Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+  "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
   "fonte": "G1",
-  "ts": 1796928949.0,
+  "ts": 1796956134.0,
   "secao": "Brasil"
  },
  {
@@ -36,27 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vereadores aprovam taxa de turismo para visitantes da cidade",
-  "fonte": "O GLOBO",
-  "ts": 1796935724.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez",
-  "fonte": "CNN Brasil",
-  "ts": 1796921186.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Camilo diz ter incluído mudança na escala 6 X 1 de “boa-fé”",
   "fonte": "Poder360",
   "ts": 1796924078.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Com menção a arsenal nuclear 'maior que o da Otan', Putin alerta sobre apoio da Europa à Ucrânia e sinaliza reforço militar em Kaliningrado",
-  "fonte": "O GLOBO",
-  "ts": 1796919262.0,
+  "titulo": "Putin diz que Rússia vai ampliar corredor terrestre até a Crimeia ocupada",
+  "fonte": "CNN Brasil",
+  "ts": 1796899453.0,
   "secao": "Mundo"
  },
  {
@@ -78,15 +66,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
-  "fonte": "O GLOBO",
-  "ts": 1796902487.0,
+  "titulo": "Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez",
+  "fonte": "CNN Brasil",
+  "ts": 1796921186.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Ana Paula Vescovi está a um passo de ser confirmada na equipe de Trabuco",
   "fonte": "PlatôBR",
   "ts": 1796922720.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
+  "fonte": "O GLOBO",
+  "ts": 1796902487.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "R$ 20 para estrangeiro e R$ 10 para turista brasileiro: taxa para visitantes no Rio ainda precisa passar por uma segunda votação na Câmara",
+  "fonte": "G1",
+  "ts": 1796882400.0,
   "secao": "Brasil"
  },
  {
