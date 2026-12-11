@@ -1,16 +1,11 @@
 [
  {
-  "titulo": "Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã",
-  "fonte": "redeutv.com.br",
-  "ts": 1796974800.0
- },
- {
   "titulo": "Petróleo desaba mais de 3% após saída de Netanyahu e Câmara dos EUA limitar guerra contra o Irã",
   "fonte": "Money Times",
   "ts": 1796974260.0
  },
  {
-  "titulo": "Kospi fecha em queda de 5,36%; brent cai a US$ 87",
+  "titulo": "Kospi fecha em queda de 5,36% em Seul, e petróleo brent recua 3% com expectativa de fim da guerra no Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1796974200.0
  },
@@ -123,5 +118,10 @@
   "titulo": "Petróleo sobe apesar das crescentes preocupações com o excesso global de oferta",
   "fonte": "Traders Union",
   "ts": 1796916887.0
+ },
+ {
+  "titulo": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
+  "fonte": "Bloomberg Línea Brasil",
+  "ts": 1796915176.0
  }
 ]
