@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "'Fora da Bolha': Governo Lula mostrou força ou fraqueza com o ajuste fiscal? Como vai acabar a guerra entre os Bolsonaro e Nikolas?",
-  "fonte": "O GLOBO",
-  "ts": 1796979852.0,
+  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
+  "fonte": "Poder360",
+  "ts": 1796962539.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara aprova PL do ajuste fiscal e mantém tributação de Fiagro",
-  "fonte": "Poder360",
-  "ts": 1796962539.0,
+  "titulo": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
+  "fonte": "G1",
+  "ts": 1796999505.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio anuncia controle de acesso às praias, revista e reforço na segurança durante o verão",
+  "titulo": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
   "fonte": "G1",
-  "ts": 1796986736.0,
+  "ts": 1796982370.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
+  "titulo": "Rio anuncia controle de acesso às praias e reforço na segurança durante o verão",
   "fonte": "G1",
-  "ts": 1796982370.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "General ucraniano morre em explosão de carro em Kiev",
-  "fonte": "CNN Brasil",
-  "ts": 1796995492.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Operação contra lavagem de dinheiro do Comando Vermelho em 8 estados mira esquema articulado por Abelha",
-  "fonte": "G1",
-  "ts": 1796983036.0,
+  "ts": 1796986736.0,
   "secao": "Brasil"
  },
  {
@@ -60,27 +48,39 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1796956440.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque russo contra van e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+  "fonte": "G1",
+  "ts": 1796992648.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ciro Gomes é alvo de novas ações movidas por Camilo Santana, prefeita e procurador-geral",
+  "fonte": "O POVO",
+  "ts": 1796983200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mulher engole e fica com tesoura alojada no intestino por cinco anos e surpreende médicos",
+  "fonte": "R7",
+  "ts": 1796965201.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Defesa Civil paralisa demolição da Sucata Chico Alves após retirada de fachada",
   "fonte": "O POVO",
   "ts": 1796979600.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
+  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
   "fonte": "G1",
-  "ts": 1796896044.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rafael Fonteles deve assumir o Ministério da Educação no quarto mandato de Lula",
-  "fonte": "Brasil 247",
-  "ts": 1796973021.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque russo a shopping mata mulher e deixa 33 pessoas feridos na Ucrânia",
-  "fonte": "UOL Notícias",
-  "ts": 1796896975.0,
+  "ts": 1796938751.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Modelo de transformação ou erro de cálculo: Javier Milei está tornando a Argentina grande novamente?",
-  "fonte": "O GLOBO",
-  "ts": 1796958000.0,
+  "titulo": "Putin anuncia reforço militar em território vizinho a países da Otan e exalta arsenal nuclear",
+  "fonte": "G1",
+  "ts": 1796896044.0,
   "secao": "Mundo"
  }
 ]
