@@ -30,6 +30,30 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Putin diz que tropas da Ucrânia estão recuando no front da guerra",
+  "fonte": "CNN Brasil",
+  "ts": 1796907925.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
+  "fonte": "CNN Brasil",
+  "ts": 1796938146.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez",
+  "fonte": "CNN Brasil",
+  "ts": 1796921186.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
+  "fonte": "Poder360",
+  "ts": 1796939240.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
   "fonte": "G1",
   "ts": 1796952253.0,
@@ -42,39 +66,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
-  "fonte": "G1",
-  "ts": 1796938751.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
-  "fonte": "CNN Brasil",
-  "ts": 1796938146.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin diz que tropas da Ucrânia estão recuando no front da guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1796907925.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Janja cumprimenta Dino com reverência na diplomação de Lula",
-  "fonte": "Poder360",
-  "ts": 1796939240.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Navi Pillay diz que críticas de Trump são 'irresponsáveis' antes de receber Nobel da Paz: 'Ao contrário dele, não pedi este prêmio'",
   "fonte": "O GLOBO",
   "ts": 1796902487.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Eduardo Bolsonaro fará dois pedidos a Valdemar em conversa no EUA",
-  "fonte": "Metrópoles",
-  "ts": 1796925720.0,
+  "titulo": "Mata Maravilha: Câmara do Rio aprova em segunda discussão projeto que prevê torres de 80 andares na Zona Portuária",
+  "fonte": "G1",
+  "ts": 1796942684.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Administração, Psicologia, Direito e mais: consulte a nota de todos os cursos avaliados no Enade 2025",
-  "fonte": "G1",
-  "ts": 1796933171.0,
+  "titulo": "Eduardo Bolsonaro fará dois pedidos a Valdemar em conversa no EUA",
+  "fonte": "Metrópoles",
+  "ts": 1796925720.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
-  "fonte": "UOL Notícias",
-  "ts": 1796929154.0,
+  "titulo": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
+  "fonte": "G1",
+  "ts": 1796938751.0,
   "secao": "Mundo"
  }
 ]

@@ -5,11 +5,6 @@
   "ts": 1796965560.0
  },
  {
-  "titulo": "Irão proíbe por dois anos navegação no estreito de Ormuz de navios com escala em Israel",
-  "fonte": "Correio da Manhã Canadá",
-  "ts": 1796962511.0
- },
- {
   "titulo": "Irão: Teerão proíbe navegação no estreito de Ormuz de navios com escala em Israel",
   "fonte": "Executive Digest",
   "ts": 1796953740.0
@@ -73,5 +68,10 @@
   "titulo": "Conflito no Oriente Médio: Irã declara que bloqueará o acesso da Marinha dos EUA ao Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1796794544.0
+ },
+ {
+  "titulo": "AIE: impasse em Ormuz reduz demanda global de petróleo acima do esperado",
+  "fonte": "CNN Brasil",
+  "ts": 1796790925.0
  }
 ]
