@@ -7,12 +7,22 @@
  {
   "titulo": "Petróleo despenca após mudança no comando de Israel e expectativa de alívio em tensões",
   "fonte": "Plantão Brasil",
-  "ts": 1797025598.0
+  "ts": 1797025891.0
+ },
+ {
+  "titulo": "PRIO, Petrobras e Brava caem até 6,5% com derrocada do petróleo na sessão",
+  "fonte": "InfoMoney",
+  "ts": 1797024732.0
  },
  {
   "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
   "fonte": "Estadão",
   "ts": 1797024207.0
+ },
+ {
+  "titulo": "Petróleo despenca após votação na Câmara dos EUA para conter guerra e destituição de Netanyahu",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1797023649.0
  },
  {
   "titulo": "Dólar fecha a R$ 5,75 após aprovação do ajuste fiscal; queda do petróleo derruba Petrobras e Ibovespa",
@@ -105,11 +115,6 @@
   "ts": 1797011906.0
  },
  {
-  "titulo": "Petróleo despenca após votação na Câmara dos EUA para conter guerra e destituição de Netanyahu",
-  "fonte": "Portal do Holanda",
-  "ts": 1797009240.0
- },
- {
   "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
   "fonte": "O Petróleo",
   "ts": 1797007516.0
@@ -118,10 +123,5 @@
   "titulo": "Dividendos da Petrobras, petróleo em queda e novos riscos para 2027",
   "fonte": "BM&C",
   "ts": 1797005399.0
- },
- {
-  "titulo": "PRIO (PRIO3) lidera perdas entre petroleiras após petróleo despencar mais de 6%",
-  "fonte": "Guia do Investidor",
-  "ts": 1797005018.0
  }
 ]
