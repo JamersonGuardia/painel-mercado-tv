@@ -1,5 +1,35 @@
 [
  {
+  "titulo": "Preços dos combustíveis hoje, 12 de dezembro: Os preços mundiais do petróleo despencam, será que os preços da gasolina cairão na próxima semana?",
+  "fonte": "Vietnam.vn",
+  "ts": 1797046204.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje (12 de dezembro): Os preços mundiais do petróleo caem drasticamente.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797044111.0
+ },
+ {
+  "titulo": "Petrobras abre licitação para adaptar sondas de águas profundas a operações entre 90 e 1.300 metros com tecnologia premiada de segurança",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797039540.0
+ },
+ {
+  "titulo": "Petrobras e gigante chinesa CNOOC renovam acordo até 2029 para usar inteligência artificial na perfuração e processar petróleo no fundo do mar",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797037380.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
+  "fonte": "agência eixos",
+  "ts": 1797031432.0
+ },
+ {
+  "titulo": "Petróleo cai após votação nos EUA para conter guerra e queda de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797026361.0
+ },
+ {
   "titulo": "Dólar fecha a R$ 5,75 com queda do petróleo pressionando a Bolsa",
   "fonte": "Campo Grande News",
   "ts": 1797026040.0
@@ -18,11 +48,6 @@
   "titulo": "Dow Jones hoje: Tombo do petróleo divide Wall Street e derruba ações de gigantes do setor",
   "fonte": "Estadão",
   "ts": 1797024207.0
- },
- {
-  "titulo": "Petróleo despenca após votação na Câmara dos EUA para conter guerra e destituição de Netanyahu",
-  "fonte": "Notícias Agrícolas",
-  "ts": 1797023649.0
  },
  {
   "titulo": "Dólar fecha a R$ 5,75 após aprovação do ajuste fiscal; queda do petróleo derruba Petrobras e Ibovespa",
@@ -75,24 +100,14 @@
   "ts": 1797021019.0
  },
  {
-  "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
-  "fonte": "UOL Economia",
-  "ts": 1797020280.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode entregar dividend yield de 14,2% em 2027: o que sustenta o otimismo do BofA?",
-  "fonte": "Acionista.com.br",
-  "ts": 1797016486.0
- },
- {
   "titulo": "Petronas assume fornecimento de lubrificantes da Mercedes-Benz no Brasil",
   "fonte": "Balcão Automotivo",
-  "ts": 1797015995.0
+  "ts": 1797020464.0
  },
  {
   "titulo": "Queda do petróleo leva Brent a US$ 85 e derruba PETR4 em 4%; veja o efeito na gasolina",
   "fonte": "melhorinvestimento.net",
-  "ts": 1797015515.0
+  "ts": 1797015434.0
  },
  {
   "titulo": "Filipe Arges Cursage e a inteligência de mercado na indústria de lubrificantes",
@@ -108,20 +123,5 @@
   "titulo": "Preço do petróleo cai para o menor nível desde agosto com esperanças de paz no Oriente Médio",
   "fonte": "bra1.com.br",
   "ts": 1797012033.0
- },
- {
-  "titulo": "IAG lidera as subidas do Ibex 35 em uma sessão de altas para as companhias aéreas pelo petróleo",
-  "fonte": "Demócrata",
-  "ts": 1797011906.0
- },
- {
-  "titulo": "Petrobras despenca na Bolsa: PETR4 pode voltar aos R$ 36 com queda do petróleo?",
-  "fonte": "O Petróleo",
-  "ts": 1797007516.0
- },
- {
-  "titulo": "Dividendos da Petrobras, petróleo em queda e novos riscos para 2027",
-  "fonte": "BM&C",
-  "ts": 1797005399.0
  }
 ]

@@ -1,50 +1,14 @@
 [
  {
-  "titulo": "PEC do ajuste fiscal: veja como votou cada deputado e partido no 2º turno",
-  "fonte": "O GLOBO",
-  "ts": 1797004523.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Eisenkot ordena medidas contra colonos violentos; Netanyahu muda status para 'próximo primeiro-ministro'",
-  "fonte": "G1",
-  "ts": 1797012615.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara aprova liberação irrestrita de doações empresariais a campanhas eleitorais; texto foi inserido na PEC do ajuste fiscal",
-  "fonte": "O GLOBO",
-  "ts": 1796999407.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Chanceler alemão bate boca com governador de extrema direita por causa da guerra na Ucrânia em 1ª reunião nacional",
-  "fonte": "G1",
-  "ts": 1797019603.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Suspeito de atirar e matar prefeito de Rio Bonito é preso na Avenida Brasil",
-  "fonte": "G1",
-  "ts": 1797010243.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump, Putin e Zelensky concordam com cessar-fogo na Ucrânia para as festas de fim de ano",
-  "fonte": "G1",
-  "ts": 1797009175.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Empresas acionam Justiça após paralisação de ônibus na Grande BH; rodoviários contestam acusações e mantêm movimento nesta sexta",
   "fonte": "G1",
   "ts": 1797001005.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão de carro-bomba em Kiev mata general; ataques a ônibus e van deixam 25 mortos na Ucrânia",
+  "titulo": "Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
   "fonte": "G1",
-  "ts": 1796992648.0,
+  "ts": 1797035276.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +18,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA pressionam Cuba, sugerem exílio a líderes e risco de invasão aumenta",
-  "fonte": "CNN Brasil",
-  "ts": 1797031305.0,
+  "titulo": "Sombra de Hitler paralisa a política alemã e expõe fraturas que ameaçam a Europa",
+  "fonte": "Estadão",
+  "ts": 1797022800.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PEC do ajuste fiscal prevê retorno de doações empresariais a campanhas eleitorais",
+  "fonte": "Migalhas",
+  "ts": 1796926260.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Netanyahu convoca protesto contra novo governo de Israel",
+  "fonte": "Poder360",
+  "ts": 1797002648.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
-  "fonte": "CNN Brasil",
-  "ts": 1796985000.0,
+  "titulo": "Carro-bomba mata general, e ataque russo contra ônibus deixa ao menos 20 mortos na Ucrânia",
+  "fonte": "R7",
+  "ts": 1797004690.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +54,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Milei diz que Lula 'abraçou aqueles que colocaram duas bombas na Argentina'",
-  "fonte": "Revista Oeste",
-  "ts": 1796669937.0,
+  "titulo": "Trump, Putin e Zelensky concordam com cessar-fogo na Ucrânia para as festas de fim de ano",
+  "fonte": "G1",
+  "ts": 1797009175.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Servidor do STF é suspeito de receber R$ 256 mil de operador e atuou nos gabinetes de 3 ministros",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1796995860.0,
+  "titulo": "Praias do Rio terão controle de acesso, com revistas e gradis, durante o verão",
+  "fonte": "Diário do Rio",
+  "ts": 1796990713.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Senado dos EUA rejeita pacote que evitaria paralisação do governo",
+  "titulo": "Britânica que substituiu brasileira como pessoa mais velha do mundo morre aos 117 anos",
   "fonte": "G1",
-  "ts": 1796862208.0,
+  "ts": 1797029134.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Em votação recorde, plano de ajuste para conter despesas é aprovado com folga",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1797014640.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa: \"Quem denuncia abuso não trai, mas procura o bem do próprio instituto\"",
+  "fonte": "Vatican News",
+  "ts": 1796993913.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cleitinho anuncia Daiana Castilho para Cultura e Daniel Nepomuceno para Turismo de Minas",
+  "fonte": "G1",
+  "ts": 1797031574.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
+  "fonte": "G1",
+  "ts": 1797021476.0,
   "secao": "Mundo"
  }
 ]
