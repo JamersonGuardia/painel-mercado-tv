@@ -1,5 +1,45 @@
 [
  {
+  "titulo": "Dólar cai a R$ 5,75 com enfraquecimento no exterior e queda do petróleo",
+  "fonte": "politiza brasil",
+  "ts": 1797114371.0
+ },
+ {
+  "titulo": "Análise: Mudanças em Israel e nos EUA ajudam a derrubar o Brent",
+  "fonte": "CNN Brasil",
+  "ts": 1797092427.0
+ },
+ {
+  "titulo": "Petrobras injeta R$ 500 milhões e abre 8.170 novas vagas em cursos com bolsa-auxílio",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797081660.0
+ },
+ {
+  "titulo": "Petrobras recebe plataforma P-80 no pré-sal de Búzios e prevê produção de 225 mil barris de petróleo por dia a partir de 2027",
+  "fonte": "Jornal Grande Bahia",
+  "ts": 1797076823.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797068593.0
+ },
+ {
+  "titulo": "A expectativa de um fim para o conflito com o Irã fez com que os preços do petróleo caíssem drasticamente.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797057837.0
+ },
+ {
+  "titulo": "Os preços mundiais do petróleo caíram pela segunda semana consecutiva.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797054925.0
+ },
+ {
+  "titulo": "Petróleo mundial cai para o nível mais baixo desde agosto; eis o motivo",
+  "fonte": "IDNFinancials",
+  "ts": 1797049800.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje, 12 de dezembro: Os preços mundiais do petróleo despencam, será que os preços da gasolina cairão na próxima semana?",
   "fonte": "Vietnam.vn",
   "ts": 1797046204.0
@@ -8,11 +48,6 @@
   "titulo": "Preços dos combustíveis hoje (12 de dezembro): Os preços mundiais do petróleo caem drasticamente.",
   "fonte": "Vietnam.vn",
   "ts": 1797044111.0
- },
- {
-  "titulo": "Petrobras abre licitação para adaptar sondas de águas profundas a operações entre 90 e 1.300 metros com tecnologia premiada de segurança",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797039540.0
  },
  {
   "titulo": "Petrobras e gigante chinesa CNOOC renovam acordo até 2029 para usar inteligência artificial na perfuração e processar petróleo no fundo do mar",
@@ -25,19 +60,14 @@
   "ts": 1797031432.0
  },
  {
-  "titulo": "Petróleo cai após votação nos EUA para conter guerra e queda de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1797026361.0
+  "titulo": "Juros futuros recuam com queda do petróleo após formação de novo governo em Israel",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797027840.0
  },
  {
   "titulo": "Dólar fecha a R$ 5,75 com queda do petróleo pressionando a Bolsa",
   "fonte": "Campo Grande News",
   "ts": 1797026040.0
- },
- {
-  "titulo": "Petróleo despenca após mudança no comando de Israel e expectativa de alívio em tensões",
-  "fonte": "Plantão Brasil",
-  "ts": 1797025891.0
  },
  {
   "titulo": "PRIO, Petrobras e Brava caem até 6,5% com derrocada do petróleo na sessão",
@@ -50,9 +80,9 @@
   "ts": 1797024207.0
  },
  {
-  "titulo": "Dólar fecha a R$ 5,75 após aprovação do ajuste fiscal; queda do petróleo derruba Petrobras e Ibovespa",
-  "fonte": "Plox",
-  "ts": 1797023640.0
+  "titulo": "Petróleo despenca após votação na Câmara dos EUA para conter guerra e destituição de Netanyahu",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1797023649.0
  },
  {
   "titulo": "Petróleo brent cai 6% e atinge menor valor desde agosto",
@@ -85,43 +115,13 @@
   "ts": 1797021780.0
  },
  {
-  "titulo": "Dólar e Ibovespa recuam com queda do petróleo nesta sexta",
+  "titulo": "Dólar fecha a R$ 5,75 e Ibovespa recua com queda do petróleo e inflação acima da meta",
   "fonte": "NCNews",
   "ts": 1797021313.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797021168.0
  },
  {
   "titulo": "Petróleo cai 6% com mudanças em EUA e Israel elevando esperanças de fim da guerra",
   "fonte": "InfoMoney",
   "ts": 1797021019.0
- },
- {
-  "titulo": "Petronas assume fornecimento de lubrificantes da Mercedes-Benz no Brasil",
-  "fonte": "Balcão Automotivo",
-  "ts": 1797020464.0
- },
- {
-  "titulo": "Queda do petróleo leva Brent a US$ 85 e derruba PETR4 em 4%; veja o efeito na gasolina",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1797015434.0
- },
- {
-  "titulo": "Filipe Arges Cursage e a inteligência de mercado na indústria de lubrificantes",
-  "fonte": "Valor Econômico",
-  "ts": 1797012974.0
- },
- {
-  "titulo": "Os contratos futuros do petróleo Brent recuam após votação na Câmara dos EUA e mudança na liderança israelense reduzirem o risco geopolítico",
-  "fonte": "Traders Union",
-  "ts": 1797012099.0
- },
- {
-  "titulo": "Preço do petróleo cai para o menor nível desde agosto com esperanças de paz no Oriente Médio",
-  "fonte": "bra1.com.br",
-  "ts": 1797012033.0
  }
 ]
