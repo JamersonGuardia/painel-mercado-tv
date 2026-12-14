@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
+  "fonte": "Folha de Pernambuco",
+  "ts": 1797256209.0
+ },
+ {
+  "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027 e reduz estimativas do PIB",
+  "fonte": "UOL Economia",
+  "ts": 1797255840.0
+ },
+ {
+  "titulo": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
+  "fonte": "UOL Economia",
+  "ts": 1797255480.0
+ },
+ {
+  "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
+  "fonte": "UOL Economia",
+  "ts": 1797255360.0
+ },
+ {
   "titulo": "Ações hoje: Ibovespa tenta reagir após queda de 3% na semana, com Petrobras ajudada pelo petróleo e Vale pressionada pelo minério – Portal Canaã | Notícias de Canaã dos Carajás e todo o Pará",
   "fonte": "Portal Canaã",
   "ts": 1797250080.0
@@ -103,25 +123,5 @@
   "titulo": "Os preços mundiais do petróleo caíram pela segunda semana consecutiva.",
   "fonte": "Vietnam.vn",
   "ts": 1797054925.0
- },
- {
-  "titulo": "Petróleo mundial cai para o nível mais baixo desde agosto; eis o motivo",
-  "fonte": "IDNFinancials",
-  "ts": 1797049800.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje, 12 de dezembro: Os preços mundiais do petróleo despencam, será que os preços da gasolina cairão na próxima semana?",
-  "fonte": "Vietnam.vn",
-  "ts": 1797046204.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (12 de dezembro): Os preços mundiais do petróleo caem drasticamente.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797044111.0
- },
- {
-  "titulo": "Petrobras e gigante chinesa CNOOC renovam acordo até 2029 para usar inteligência artificial na perfuração e processar petróleo no fundo do mar",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797037380.0
  }
 ]
