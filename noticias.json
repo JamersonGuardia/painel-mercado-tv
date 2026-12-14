@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo fecha em leve alta em meio a novas tensões no Oriente Médio",
+  "fonte": "Money Times",
+  "ts": 1797280860.0
+ },
+ {
+  "titulo": "Petróleo sobe com risco geopolítico e ajuste na demanda",
+  "fonte": "SpaceMoney",
+  "ts": 1797279960.0
+ },
+ {
   "titulo": "Petróleo sobe com tensão no Oriente Médio, mas Opep reduz previsão de demanda",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797279720.0
@@ -23,11 +33,6 @@
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
   "fonte": "Monitor Mercantil",
   "ts": 1797277254.0
- },
- {
-  "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
-  "fonte": "Clique Diário",
-  "ts": 1797272581.0
  },
  {
   "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
@@ -117,11 +122,6 @@
  {
   "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva projeções para os EUA",
   "fonte": "Tribuna do Agreste",
-  "ts": 1797255540.0
- },
- {
-  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA - TNOnline",
-  "fonte": "TNOnline",
   "ts": 1797255540.0
  }
 ]
