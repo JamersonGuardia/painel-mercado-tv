@@ -1,8 +1,33 @@
 [
  {
-  "titulo": "Dólar cai a R$ 5,75 com enfraquecimento no exterior e queda do petróleo",
-  "fonte": "politiza brasil",
-  "ts": 1797114371.0
+  "titulo": "Petrobras (PETR4): petróleo despenca mais de 6% e acende alerta sobre dividendos em 2027",
+  "fonte": "O Petróleo",
+  "ts": 1797207849.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
+  "fonte": "TAGD Advogados",
+  "ts": 1797204168.0
+ },
+ {
+  "titulo": "Analistas cortam preços-alvo da Petrobras após aumento dos investimentos previstos pela estatal",
+  "fonte": "Valor Econômico",
+  "ts": 1797161587.0
+ },
+ {
+  "titulo": "EIA prevê aumento dos estoques mundiais de petróleo e projeta barril a US$ 85 em 2027",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797159600.0
+ },
+ {
+  "titulo": "Patrick Cruz: Petróleo já movimenta negócios no Amapá, mas futuro ainda gera dúvidas",
+  "fonte": "UOL Economia",
+  "ts": 1797150600.0
+ },
+ {
+  "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares",
+  "fonte": "RTP",
+  "ts": 1797120184.0
  },
  {
   "titulo": "Análise: Mudanças em Israel e nos EUA ajudam a derrubar o Brent",
@@ -55,11 +80,6 @@
   "ts": 1797037380.0
  },
  {
-  "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
-  "fonte": "agência eixos",
-  "ts": 1797031432.0
- },
- {
   "titulo": "Juros futuros recuam com queda do petróleo após formação de novo governo em Israel",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797027840.0
@@ -103,25 +123,5 @@
   "titulo": "Brent despenca 6% e fecha a US$ 84,77, menor nível desde o fim de agosto",
   "fonte": "Gazeta do Povo",
   "ts": 1797022800.0
- },
- {
-  "titulo": "Queda do petróleo de 5% leva Brent ao menor nível desde agosto",
-  "fonte": "Diário de São Paulo",
-  "ts": 1797022603.0
- },
- {
-  "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio",
-  "fonte": "Money Times",
-  "ts": 1797021780.0
- },
- {
-  "titulo": "Dólar fecha a R$ 5,75 e Ibovespa recua com queda do petróleo e inflação acima da meta",
-  "fonte": "NCNews",
-  "ts": 1797021313.0
- },
- {
-  "titulo": "Petróleo cai 6% com mudanças em EUA e Israel elevando esperanças de fim da guerra",
-  "fonte": "InfoMoney",
-  "ts": 1797021019.0
  }
 ]
