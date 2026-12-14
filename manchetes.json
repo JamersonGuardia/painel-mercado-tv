@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Incêndio de grandes proporções atinge imóveis na região da 25 de Março, em SP; prédio de sete andares corre risco de desabar",
-  "fonte": "G1",
-  "ts": 1797264702.0,
+  "titulo": "Delator diz ter dado empréstimo a filha de Wagner a pedido de Lima, segundo jornal",
+  "fonte": "UOL Notícias",
+  "ts": 1797261320.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Acidente entre carro e caminhão deixa uma pessoa morta na BR-381, em MG",
+  "titulo": "Incêndio de grandes proporções atinge imóveis na região da 25 de Março, em SP; prédio de sete andares corre risco de desabar",
   "fonte": "G1",
-  "ts": 1797252947.0,
+  "ts": 1797264702.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve dos motoristas de ônibus em BH e região metropolitana é suspensa; entenda",
-  "fonte": "Hoje em Dia",
-  "ts": 1797187320.0,
+  "titulo": "Acidente entre carro e caminhão deixa uma pessoa morta na BR-381, em MG",
+  "fonte": "G1",
+  "ts": 1797252947.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Em discurso por vídeo no G20, Putin nega ter invadido a Ucrânia e critica sanções contra a Rússia",
+  "fonte": "G1",
+  "ts": 1797266918.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cacique Raoni, uma das maiores lideranças indígenas do país, morre em Mato Grosso",
+  "fonte": "G1",
+  "ts": 1797271521.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Naufrágio no RS: bote, colete salva-vidas e outros fragmentos do barco são encontrados no mar; buscas chegam ao 4º dia",
-  "fonte": "G1",
-  "ts": 1797251394.0,
+  "titulo": "Destroços do navio naufragado em Tramandaí são encontrados; aviões já percorreram 15 mil km² nas buscas",
+  "fonte": "GZH",
+  "ts": 1797222893.0,
   "secao": "Brasil"
  },
  {
@@ -48,27 +60,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Chegada de frente fria deve influenciar o tempo no Rio",
-  "fonte": "O Dia",
-  "ts": 1797258120.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump eleva a voz com Zelensky e pede negociação em Moscou, diz jornal",
-  "fonte": "Poder360",
-  "ts": 1797177937.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vídeo mostra momento em que socorrista desaparece no mar em Copacabana (RJ)",
-  "fonte": "CNN Brasil",
-  "ts": 1797233397.0,
+  "titulo": "Durigan diz que supersalários \"incomodam\" governo e confirma envio de PL",
+  "fonte": "Metrópoles",
+  "ts": 1797258360.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
   "fonte": "Estadão",
   "ts": 1797237000.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Encceja 2026: resultados individuais saem na próxima segunda-feira, 21 de dezembro",
+  "fonte": "Governo Federal",
+  "ts": 1797260460.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump eleva a voz com Zelensky e pede negociação em Moscou, diz jornal",
+  "fonte": "Poder360",
+  "ts": 1797177937.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
   "fonte": "BBC",
   "ts": 1797246637.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Encceja 2026: resultados individuais saem na próxima segunda-feira, 21 de dezembro",
-  "fonte": "Governo Federal",
-  "ts": 1797260460.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Saiba quem é o imigrante chinês espancado até a morte no metrô de NY",
-  "fonte": "Poder360",
-  "ts": 1797154727.0,
   "secao": "Mundo"
  }
 ]
