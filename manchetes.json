@@ -1,38 +1,14 @@
 [
  {
-  "titulo": "Vorcaro marcou com Moraes encontro com 'Rodrigo e Davi' 1 mês antes da prisão",
-  "fonte": "Revista Oeste",
-  "ts": 1797243501.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+  "titulo": "Incêndio na Rua 25 de Março: veja momento em que parte de prédio atingido pelas chamas desaba no Centro de SP",
   "fonte": "G1",
-  "ts": 1797242221.0,
-  "secao": "Mundo"
+  "ts": 1797244974.0,
+  "secao": "Brasil"
  },
  {
-  "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
+  "titulo": "AO VIVO: Lula e líderes mundiais chegam para cúpula do G20",
   "fonte": "G1",
-  "ts": 1797217200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel sinaliza retomar diálogo com Brasil após saída de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1797255505.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
-  "fonte": "Agência Brasil",
-  "ts": 1797241740.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
-  "fonte": "CNN Brasil",
-  "ts": 1797236066.0,
+  "ts": 1797259555.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-  "fonte": "G1",
-  "ts": 1797208590.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "El Niño eleva custos e obriga empresas a rever operações",
-  "fonte": "Valor Econômico",
-  "ts": 1797235200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que Trump excluiu a África do Sul da cúpula do G20",
-  "fonte": "DW.com",
-  "ts": 1797115563.0,
+  "titulo": "Israel sinaliza retomar diálogo com Brasil após saída de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797255505.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
+  "fonte": "CNN Brasil",
+  "ts": 1797236066.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +42,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 6 anos descobre câncer avançado após ser atingido por bola de futebol",
-  "fonte": "R7",
-  "ts": 1797224401.0,
+  "titulo": "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
+  "fonte": "G1",
+  "ts": 1797217200.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vorcaro marcou com Moraes encontro com 'Rodrigo e Davi' 1 mês antes da prisão",
+  "fonte": "Revista Oeste",
+  "ts": 1797243501.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
+  "fonte": "BBC",
+  "ts": 1797246637.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Queimaduras de caravelas, machucados e choro; saiba como estão os sobreviventes de naufrágio em Tramandaí",
+  "fonte": "GZH",
+  "ts": 1797204994.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba prioriza preparo militar contra eventual ataque dos EUA",
+  "fonte": "Poder360",
+  "ts": 1797210408.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
-  "fonte": "BBC",
-  "ts": 1797246637.0,
+  "titulo": "Saiba quem é o imigrante chinês espancado até a morte no metrô de NY",
+  "fonte": "Poder360",
+  "ts": 1797154727.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rio tem semana de calor e temperatura pode chegar aos 40°C, diz Climatempo",
+  "fonte": "G1",
+  "ts": 1797243303.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  }
 ]

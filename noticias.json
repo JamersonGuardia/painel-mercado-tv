@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras retoma produção em Albacora e prevê acréscimo de pelo menos 30 mil barris por dia",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797263880.0
+ },
+ {
   "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
   "fonte": "boca.com.br",
   "ts": 1797262468.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
   "fonte": "TAGD Advogados",
   "ts": 1797204168.0
- },
- {
-  "titulo": "Como a Pemex, parceira da Petrobras, acumula prejuízos mesmo com a escalada do petróleo",
-  "fonte": "Bloomberg Línea Brasil",
-  "ts": 1797179105.0
  }
 ]
