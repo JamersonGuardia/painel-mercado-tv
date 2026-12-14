@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
+  "fonte": "Monitor Mercantil",
+  "ts": 1797275420.0
+ },
+ {
   "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
   "fonte": "Portal IN - Pompeu Vasconcelos",
   "ts": 1797270600.0
@@ -65,14 +70,19 @@
   "ts": 1797260603.0
  },
  {
+  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1797260229.0
+ },
+ {
+  "titulo": "Produção da OPEP+ sobe 0,11 milhão de barris por dia em novembro",
+  "fonte": "BM&C",
+  "ts": 1797260120.0
+ },
+ {
   "titulo": "Barril de referência da OPEP cai mais de 23 dólares em novembro com subida da produção",
   "fonte": "Diário de Notícias",
   "ts": 1797259082.0
- },
- {
-  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797258540.0
  },
  {
   "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
@@ -113,15 +123,5 @@
   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $85,1 enquanto a pressão vendedora persiste",
   "fonte": "Traders Union",
   "ts": 1797240041.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797239026.0
- },
- {
-  "titulo": "O petróleo Brent pode encontrar um piso de US$ 80 apesar da queda?",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1797236880.0
  }
 ]
