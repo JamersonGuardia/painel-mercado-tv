@@ -1,8 +1,8 @@
 [
  {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1797285144.0
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797285840.0
  },
  {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
@@ -43,6 +43,11 @@
   "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
   "fonte": "Canal Rural",
   "ts": 1797279159.0
+ },
+ {
+  "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027 e reduz estimativas do PIB",
+  "fonte": "agência eixos",
+  "ts": 1797277639.0
  },
  {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
@@ -118,10 +123,5 @@
   "titulo": "A extração de petróleo da OPEP aumenta em novembro, mas preços caem",
   "fonte": "MMO Notícias",
   "ts": 1797260603.0
- },
- {
-  "titulo": "Produção da OPEP+ sobe 0,11 milhão de barris por dia em novembro",
-  "fonte": "BM&C",
-  "ts": 1797260120.0
  }
 ]
