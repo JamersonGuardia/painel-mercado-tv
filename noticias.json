@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Produção de petróleo da Venezuela atinge maior nível desde 2019 e reforça temor de excesso de oferta",
+  "fonte": "InvestNews",
+  "ts": 1797288414.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797285840.0
+  "fonte": "Jornal Económico",
+  "ts": 1797285144.0
  },
  {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
@@ -118,10 +123,5 @@
   "titulo": "Opep reduz previsão da demanda global de petróleo em 2026 e mantém em 2027",
   "fonte": "CNN Brasil",
   "ts": 1797260607.0
- },
- {
-  "titulo": "A extração de petróleo da OPEP aumenta em novembro, mas preços caem",
-  "fonte": "MMO Notícias",
-  "ts": 1797260603.0
  }
 ]
