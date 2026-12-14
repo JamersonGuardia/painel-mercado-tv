@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
+  "fonte": "NovaCana",
+  "ts": 1797250330.0
+ },
+ {
+  "titulo": "Ações hoje: Ibovespa tenta reagir após queda de 3% na semana, com Petrobras ajudada pelo petróleo e Vale pressionada pelo minério – Portal Canaã | Notícias de Canaã dos Carajás e todo o Pará",
+  "fonte": "Portal Canaã",
+  "ts": 1797250080.0
+ },
+ {
   "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797246225.0
@@ -113,15 +123,5 @@
   "titulo": "Preços dos combustíveis hoje (12 de dezembro): Os preços mundiais do petróleo caem drasticamente.",
   "fonte": "Vietnam.vn",
   "ts": 1797044111.0
- },
- {
-  "titulo": "Petrobras e gigante chinesa CNOOC renovam acordo até 2029 para usar inteligência artificial na perfuração e processar petróleo no fundo do mar",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797037380.0
- },
- {
-  "titulo": "Juros futuros recuam com queda do petróleo após formação de novo governo em Israel",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797027840.0
  }
 ]
