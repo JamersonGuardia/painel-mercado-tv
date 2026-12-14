@@ -1,8 +1,13 @@
 [
  {
-  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
-  "fonte": "Folha de Pernambuco",
-  "ts": 1797256209.0
+  "titulo": "Produção de petróleo da OPEP aumenta 1,6% em novembro face a outubro",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797258000.0
+ },
+ {
+  "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
+  "fonte": "Jornal de Brasília",
+  "ts": 1797257313.0
  },
  {
   "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027 e reduz estimativas do PIB",
@@ -10,24 +15,29 @@
   "ts": 1797255840.0
  },
  {
+  "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
+  "fonte": "Finance News",
+  "ts": 1797255702.0
+ },
+ {
+  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva projeções para os EUA",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1797255540.0
+ },
+ {
+  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA - TNOnline",
+  "fonte": "TNOnline",
+  "ts": 1797255540.0
+ },
+ {
   "titulo": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
   "fonte": "UOL Economia",
   "ts": 1797255480.0
  },
  {
-  "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
-  "fonte": "UOL Economia",
-  "ts": 1797255360.0
- },
- {
   "titulo": "Ações hoje: Ibovespa tenta reagir após queda de 3% na semana, com Petrobras ajudada pelo petróleo e Vale pressionada pelo minério – Portal Canaã | Notícias de Canaã dos Carajás e todo o Pará",
   "fonte": "Portal Canaã",
   "ts": 1797250080.0
- },
- {
-  "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
-  "fonte": "Finance News",
-  "ts": 1797246225.0
  },
  {
   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $85,1 enquanto a pressão vendedora persiste",
@@ -48,11 +58,6 @@
   "titulo": "O Brent volta a superar os 83 dólares após registrar sua mínima desde 6 de agosto",
   "fonte": "Demócrata",
   "ts": 1797235707.0
- },
- {
-  "titulo": "Ibovespa acompanha hoje encontro do G20, Focus e relatório da Opep",
-  "fonte": "Exame",
-  "ts": 1797235309.0
  },
  {
   "titulo": "Petróleo se recupera das mínimas de quatro meses em meio ao temor de novos ataques dos Houthis",
@@ -118,10 +123,5 @@
   "titulo": "Preço do Petróleo Hoje: Brent a US$ 85,71 após EUA negarem alegações de minas no Irã",
   "fonte": "FinanceFeeds",
   "ts": 1797062441.0
- },
- {
-  "titulo": "Os preços mundiais do petróleo caíram pela segunda semana consecutiva.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797054925.0
  }
 ]

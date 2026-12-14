@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Incêndio na Rua 25 de Março: veja momento em que parte de prédio atingido pelas chamas desaba no Centro de SP",
+  "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
   "fonte": "G1",
-  "ts": 1797244974.0,
+  "ts": 1797217200.0,
   "secao": "Brasil"
  },
  {
@@ -12,27 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio inicia operação Tolerância Zero com abordagens a ônibus e controle de acesso a praias",
-  "fonte": "R7",
-  "ts": 1797189776.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo premier de Israel reafirma promessa de campanha e diz que Hamas será 'destruído ou desarmado' em até 18 meses: 'É nosso dever'",
-  "fonte": "O GLOBO",
-  "ts": 1797236143.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Vorcaro marcou encontro com Moraes, Alcolumbre e Pacheco menos de um mês antes da prisão",
   "fonte": "ND Mais",
   "ts": 1797248144.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
+  "titulo": "Israel sinaliza retomar diálogo com Brasil após saída de Netanyahu",
   "fonte": "CNN Brasil",
-  "ts": 1797236066.0,
+  "ts": 1797255505.0,
   "secao": "Mundo"
  },
  {
@@ -42,33 +30,45 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Terremoto deixa 62 mortos na China e frio dificulta operação de resgate",
+  "fonte": "CNN Brasil",
+  "ts": 1797236066.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
+  "fonte": "Agência Brasil",
+  "ts": 1797241740.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética; Kremlin nega",
   "fonte": "G1",
   "ts": 1797240720.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
-  "fonte": "CNN Brasil",
-  "ts": 1797243823.0,
+  "titulo": "Vinte monges e uma freira são feitos reféns durante assalto a mosteiro na Gávea; religioso reage e chuta ladrão",
+  "fonte": "O GLOBO",
+  "ts": 1797242043.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Sérvios doam sangue após incêndio em fábrica; veja fotos de hoje - 13/12/2026 - Imagens do Dia",
-  "fonte": "UOL",
-  "ts": 1797151260.0,
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "El Niño pode intensificar efeitos do calor sobre o coração; veja os cuidados para quem tem arritmia ou usa marca-passo",
-  "fonte": "Jornal Correio",
-  "ts": 1797236400.0,
+  "titulo": "El Niño eleva custos e obriga empresas a rever operações",
+  "fonte": "Valor Econômico",
+  "ts": 1797235200.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20",
-  "fonte": "BBC",
-  "ts": 1797241103.0,
+  "titulo": "Menino de 6 anos descobre câncer avançado após ser atingido por bola de futebol",
+  "fonte": "R7",
+  "ts": 1797224401.0,
   "secao": "Mundo"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
-  "fonte": "R7",
-  "ts": 1797184561.0,
+  "titulo": "Rio tem semana de calor e temperatura pode chegar aos 40°C, diz Climatempo",
+  "fonte": "G1",
+  "ts": 1797243303.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20",
+  "fonte": "BBC",
+  "ts": 1797241103.0,
   "secao": "Mundo"
  }
 ]
