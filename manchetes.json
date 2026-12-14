@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
+  "titulo": "Incêndio de grandes proporções atinge quatro imóveis na região da 25 de Março, em SP; prédio de sete andares corre risco de desabar",
   "fonte": "G1",
-  "ts": 1797217200.0,
+  "ts": 1797245447.0,
   "secao": "Brasil"
  },
  {
@@ -12,57 +12,45 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
+  "fonte": "G1",
+  "ts": 1797217200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo premier de Israel reafirma promessa de campanha e diz que Hamas será 'destruído ou desarmado' em até 18 meses: 'É nosso dever'",
+  "fonte": "O GLOBO",
+  "ts": 1797236143.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve de ônibus em BH suspensa: veja como está a movimentação nesta segunda-feira",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797238135.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Terremoto deixa 62 mortos na China e frio dificulta operação de resgate",
+  "fonte": "CNN Brasil",
+  "ts": 1797236066.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Vorcaro marcou com Moraes encontro com 'Rodrigo e Davi' 1 mês antes da prisão",
   "fonte": "Revista Oeste",
   "ts": 1797243501.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
-  "fonte": "CNN Brasil",
-  "ts": 1797236066.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Incêndio atinge prédio e galerias na região da 25 de Março, em SP",
-  "fonte": "CNN Brasil",
-  "ts": 1797215693.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Premiê de Israel promete destruir Hamas em 1 ano e meio e aprova investigação sobre 7 de outubro",
-  "fonte": "G1",
-  "ts": 1797240547.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "El Niño pode intensificar efeitos do calor sobre o coração; veja os cuidados para quem tem arritmia ou usa marca-passo",
-  "fonte": "Jornal Correio",
-  "ts": 1797236400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "‘Ainda não estamos pensando nisso’, diz Trump sobre ação militar contra Cuba",
+  "titulo": "O que está em jogo na viagem de Lula aos EUA para o G20",
   "fonte": "CartaCapital",
-  "ts": 1797162720.0,
+  "ts": 1797170100.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve dos motoristas de ônibus em BH e região metropolitana é suspensa; entenda",
-  "fonte": "Hoje em Dia",
-  "ts": 1797187320.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
-  "fonte": "G1",
-  "ts": 1797198908.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Escolha de Trabuco comprou tempo para Lula fazer ajuste fiscal, diz cientista",
-  "fonte": "InfoMoney",
-  "ts": 1797242400.0,
+  "titulo": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
+  "fonte": "CNN Brasil",
+  "ts": 1797243823.0,
   "secao": "Brasil"
  },
  {
@@ -72,21 +60,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
-  "fonte": "R7",
-  "ts": 1797184561.0,
+  "titulo": "El Niño pode intensificar efeitos do calor sobre o coração; veja os cuidados para quem tem arritmia ou usa marca-passo",
+  "fonte": "Jornal Correio",
+  "ts": 1797236400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética; Kremlin nega",
+  "titulo": "Antes do G20, UE anuncia novas sanções contra a Rússia e condena 'atividades híbridas' na Europa",
   "fonte": "G1",
-  "ts": 1797240720.0,
+  "ts": 1797253025.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva intensa de até 100 mm em 24h deve atingir o RS nesta semana",
-  "fonte": "G1",
-  "ts": 1797217200.0,
+  "titulo": "Escolha de Trabuco comprou tempo para Lula fazer ajuste fiscal, diz cientista",
+  "fonte": "InfoMoney",
+  "ts": 1797242400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz que “algo acontecerá” com Cuba em breve",
+  "fonte": "Poder360",
+  "ts": 1797168933.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
+  "fonte": "R7",
+  "ts": 1797184561.0,
   "secao": "Brasil"
  },
  {
