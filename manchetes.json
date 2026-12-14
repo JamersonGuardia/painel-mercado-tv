@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "AO VIVO: Líderes começam a chegar para cúpula do G20",
+  "titulo": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
   "fonte": "G1",
-  "ts": 1797259555.0,
+  "ts": 1797242221.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética; Kremlin nega",
+  "titulo": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
   "fonte": "G1",
-  "ts": 1797240720.0,
+  "ts": 1797208590.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Sérvios doam sangue após incêndio em fábrica; veja fotos de hoje - 13/12/2026 - Imagens do Dia",
-  "fonte": "UOL",
-  "ts": 1797151260.0,
+  "titulo": "Por que Trump excluiu a África do Sul da cúpula do G20",
+  "fonte": "DW.com",
+  "ts": 1797115563.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que Trump excluiu a África do Sul da cúpula do G20",
-  "fonte": "DW.com",
-  "ts": 1797115563.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Destroços do navio naufragado em Tramandaí são encontrados; aviões já percorreram 15 mil km² nas buscas",
-  "fonte": "GZH",
-  "ts": 1797222893.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
   "fonte": "Estadão",
   "ts": 1797237000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva provoca alagamentos, quedas de árvores e bloqueios em Porto Alegre",
-  "fonte": "Correio do Povo",
-  "ts": 1797252215.0,
+  "titulo": "Lula envia ao Congresso projeto para acabar com supersalários no funcionalismo público",
+  "fonte": "NSC Total",
+  "ts": 1797250028.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Menino de 6 anos descobre câncer avançado após ser atingido por bola de futebol",
   "fonte": "R7",
   "ts": 1797224401.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Encceja 2026: resultados individuais saem na próxima segunda-feira, 21 de dezembro",
+  "fonte": "Governo Federal",
+  "ts": 1797260460.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
+  "fonte": "BBC",
+  "ts": 1797246637.0,
   "secao": "Mundo"
  }
 ]

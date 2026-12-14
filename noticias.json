@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
+  "fonte": "boca.com.br",
+  "ts": 1797262468.0
+ },
+ {
+  "titulo": "Produção de petróleo da OPEP aumenta 1,6% em novembro face a outubro",
+  "fonte": "Jornal de Negócios",
+  "ts": 1797262091.0
+ },
+ {
   "titulo": "Com a diminuição gradual dos riscos geopolíticos, eles estão pressionando os preços mundiais do petróleo.",
   "fonte": "Vietnam.vn",
   "ts": 1797261985.0
@@ -35,11 +45,6 @@
   "ts": 1797258540.0
  },
  {
-  "titulo": "Produção de petróleo da OPEP aumenta 1,6% em novembro face a outubro",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797258000.0
- },
- {
   "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
   "fonte": "Jornal de Brasília",
   "ts": 1797257313.0
@@ -58,6 +63,11 @@
   "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA - TNOnline",
   "fonte": "TNOnline",
   "ts": 1797255540.0
+ },
+ {
+  "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027 - TNOnline",
+  "fonte": "TNOnline",
+  "ts": 1797255360.0
  },
  {
   "titulo": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
@@ -113,15 +123,5 @@
   "titulo": "Como a Pemex, parceira da Petrobras, acumula prejuízos mesmo com a escalada do petróleo",
   "fonte": "Bloomberg Línea Brasil",
   "ts": 1797179105.0
- },
- {
-  "titulo": "Analistas cortam preços-alvo da Petrobras após aumento dos investimentos previstos pela estatal",
-  "fonte": "Valor Econômico",
-  "ts": 1797161587.0
- },
- {
-  "titulo": "EIA prevê aumento dos estoques mundiais de petróleo e projeta barril a US$ 85 em 2027",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797159600.0
  }
 ]
