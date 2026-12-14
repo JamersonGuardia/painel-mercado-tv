@@ -1,8 +1,28 @@
 [
  {
-  "titulo": "Produção da OPEP+ sobe 0,11 milhão de barris por dia em novembro",
-  "fonte": "BM&C",
-  "ts": 1797260120.0
+  "titulo": "Com a diminuição gradual dos riscos geopolíticos, eles estão pressionando os preços mundiais do petróleo.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797261985.0
+ },
+ {
+  "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
+  "fonte": "InfoMoney",
+  "ts": 1797260715.0
+ },
+ {
+  "titulo": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
+  "fonte": "InfoMoney",
+  "ts": 1797260651.0
+ },
+ {
+  "titulo": "Opep reduz previsão da demanda global de petróleo em 2026 e mantém em 2027",
+  "fonte": "CNN Brasil",
+  "ts": 1797260607.0
+ },
+ {
+  "titulo": "A extração de petróleo da OPEP aumenta em novembro, mas preços caem",
+  "fonte": "MMO Notícias",
+  "ts": 1797260603.0
  },
  {
   "titulo": "Barril de referência da OPEP cai mais de 23 dólares em novembro com subida da produção",
@@ -25,11 +45,6 @@
   "ts": 1797257313.0
  },
  {
-  "titulo": "Opep prevê maior produção de combustíveis líquidos no Brasil em 2027",
-  "fonte": "UOL Economia",
-  "ts": 1797255840.0
- },
- {
   "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797255702.0
@@ -45,9 +60,9 @@
   "ts": 1797255540.0
  },
  {
-  "titulo": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
-  "fonte": "UOL Economia",
-  "ts": 1797255480.0
+  "titulo": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
+  "fonte": "NovaCana",
+  "ts": 1797250330.0
  },
  {
   "titulo": "Ações hoje: Ibovespa tenta reagir após queda de 3% na semana, com Petrobras ajudada pelo petróleo e Vale pressionada pelo minério – Portal Canaã | Notícias de Canaã dos Carajás e todo o Pará",
@@ -108,20 +123,5 @@
   "titulo": "EIA prevê aumento dos estoques mundiais de petróleo e projeta barril a US$ 85 em 2027",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797159600.0
- },
- {
-  "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares",
-  "fonte": "RTP",
-  "ts": 1797120184.0
- },
- {
-  "titulo": "Análise: Mudanças em Israel e nos EUA ajudam a derrubar o Brent",
-  "fonte": "CNN Brasil",
-  "ts": 1797092427.0
- },
- {
-  "titulo": "Petrobras injeta R$ 500 milhões e abre 8.170 novas vagas em cursos com bolsa-auxílio",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797081660.0
  }
 ]
