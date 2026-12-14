@@ -1,8 +1,33 @@
 [
  {
+  "titulo": "Petróleo sobe com tensão no Oriente Médio, mas Opep reduz previsão de demanda",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797279720.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio. Brent e WTI recuperam parte das perdas",
+  "fonte": "ADVFN",
+  "ts": 1797279600.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
+  "fonte": "Canal Rural",
+  "ts": 1797279159.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta, buscando recuperação em meio a novas tensões no Oriente Médio",
+  "fonte": "UOL Economia",
+  "ts": 1797278520.0
+ },
+ {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
   "fonte": "Monitor Mercantil",
   "ts": 1797277254.0
+ },
+ {
+  "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
+  "fonte": "Clique Diário",
+  "ts": 1797272581.0
  },
  {
   "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
@@ -85,11 +110,6 @@
   "ts": 1797259082.0
  },
  {
-  "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
-  "fonte": "Jornal de Brasília",
-  "ts": 1797257313.0
- },
- {
   "titulo": "Mercados nesta segunda, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797255702.0
@@ -103,25 +123,5 @@
   "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA - TNOnline",
   "fonte": "TNOnline",
   "ts": 1797255540.0
- },
- {
-  "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027 - TNOnline",
-  "fonte": "TNOnline",
-  "ts": 1797255360.0
- },
- {
-  "titulo": "Petróleo deve seguir tendência de queda em 2027, mas riscos persistem",
-  "fonte": "NovaCana",
-  "ts": 1797250330.0
- },
- {
-  "titulo": "Ações hoje: Ibovespa tenta reagir após queda de 3% na semana, com Petrobras ajudada pelo petróleo e Vale pressionada pelo minério",
-  "fonte": "Portal Canaã",
-  "ts": 1797250080.0
- },
- {
-  "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $85,1 enquanto a pressão vendedora persiste",
-  "fonte": "Traders Union",
-  "ts": 1797240041.0
  }
 ]
