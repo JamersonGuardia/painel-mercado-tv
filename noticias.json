@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
+  "fonte": "Jornal Económico",
+  "ts": 1797285144.0
+ },
+ {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
   "fonte": "SpaceMoney",
   "ts": 1797283200.0
@@ -118,10 +123,5 @@
   "titulo": "Produção da OPEP+ sobe 0,11 milhão de barris por dia em novembro",
   "fonte": "BM&C",
   "ts": 1797260120.0
- },
- {
-  "titulo": "Barril de referência da OPEP cai mais de 23 dólares em novembro com subida da produção",
-  "fonte": "Diário de Notícias",
-  "ts": 1797259082.0
  }
 ]
