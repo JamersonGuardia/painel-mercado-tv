@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
-  "fonte": "G1",
-  "ts": 1797217200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
-  "fonte": "G1",
-  "ts": 1797217200.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Vorcaro marcou encontro com Moraes, Alcolumbre e Pacheco menos de um mês antes da prisão",
   "fonte": "ND Mais",
   "ts": 1797248144.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "AO VIVO: Líderes começam a chegar para cúpula do G20",
+  "fonte": "G1",
+  "ts": 1797258995.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve de ônibus na Grande BH: veja o que se sabe sobre o movimento até agora",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797251483.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve dos motoristas de ônibus em BH e região metropolitana é suspensa; entenda",
-  "fonte": "Hoje em Dia",
-  "ts": 1797187320.0,
+  "titulo": "Região da 25 de Março atingida por incêndio já entrou na mira de Trump; relembre",
+  "fonte": "G1",
+  "ts": 1797249635.0,
   "secao": "Brasil"
  },
  {
@@ -36,27 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
-  "fonte": "Agência Brasil",
-  "ts": 1797241740.0,
+  "titulo": "Apesar de adiar anúncio, Lula já definiu \"cozinha\" do Planalto e deu sinalização sobre Camilo",
+  "fonte": "O POVO",
+  "ts": 1797238800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética; Kremlin nega",
-  "fonte": "G1",
-  "ts": 1797240720.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vinte monges e uma freira são feitos reféns durante assalto a mosteiro na Gávea; religioso reage e chuta ladrão",
-  "fonte": "O GLOBO",
-  "ts": 1797242043.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Sérvios doam sangue após incêndio em fábrica; veja fotos de hoje - 13/12/2026 - Imagens do Dia",
+  "fonte": "UOL",
+  "ts": 1797151260.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 6 anos descobre câncer avançado após ser atingido por bola de futebol",
-  "fonte": "R7",
-  "ts": 1797224401.0,
+  "titulo": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20",
+  "fonte": "BBC",
+  "ts": 1797241103.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
+  "fonte": "CNN Brasil",
+  "ts": 1797243823.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética; Kremlin nega",
+  "fonte": "G1",
+  "ts": 1797240720.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "‘Ainda não estamos pensando nisso’, diz Trump sobre ação militar contra Cuba",
-  "fonte": "CartaCapital",
-  "ts": 1797162720.0,
+  "titulo": "Antes do G20, UE anuncia novas sanções contra a Rússia e condena 'atividades híbridas' na Europa",
+  "fonte": "G1",
+  "ts": 1797253025.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio tem semana de calor e temperatura pode chegar aos 40°C, diz Climatempo",
-  "fonte": "G1",
-  "ts": 1797243303.0,
+  "titulo": "Queimaduras de caravelas, machucados e choro; saiba como estão os sobreviventes de naufrágio em Tramandaí",
+  "fonte": "GZH",
+  "ts": 1797204994.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20",
-  "fonte": "BBC",
-  "ts": 1797241103.0,
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  }
 ]

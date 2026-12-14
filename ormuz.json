@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Minas navais atingiram quatro petroleiros em Ormuz, afirma Irã",
+  "fonte": "BOL",
+  "ts": 1797260132.0
+ },
+ {
   "titulo": "Irão diz que cinco petroleiros arderam no Estreito de Ormuz. Estados Unidos negam",
   "fonte": "Observador",
   "ts": 1797252900.0
@@ -25,14 +30,14 @@
   "ts": 1797230310.0
  },
  {
-  "titulo": "Ampliação | Irã comunica incêndios em cinco petroleiros por minas em Ormuz e os EUA negam os incidentes",
-  "fonte": "Demócrata",
-  "ts": 1797209185.0
- },
- {
   "titulo": "CENTCOM afirma que nenhuma embarcação atingiu minas marítimas durante o trânsito internacional pelo Estreito de Ormuz",
   "fonte": "www.tmgm.com",
   "ts": 1797207411.0
+ },
+ {
+  "titulo": "Sul Global paga a conta da guerra no Oriente Médio e do bloqueio no Estreito de Ormuz, alerta economista egípcia",
+  "fonte": "Brasil 247",
+  "ts": 1797204164.0
  },
  {
   "titulo": "Temas da Unesp 2027: 2ª fase aborda circuito elétrico de air fryer, malária e Estreito de Ormuz",
@@ -50,6 +55,11 @@
   "ts": 1797189388.0
  },
  {
+  "titulo": "Guarda Revolucionária do Irã confirma explosão de petroleiros no Estreito de Ormuz",
+  "fonte": "Brasil 247",
+  "ts": 1797188344.0
+ },
+ {
   "titulo": "Três petroleiros pegaram fogo após colidirem com minas no Estreito de Ormuz",
   "fonte": "LeiaJá",
   "ts": 1797181860.0
@@ -61,17 +71,7 @@
  },
  {
   "titulo": "Irã afirma que cinco petroleiros atingiram minas navais no Estreito de Ormuz",
-  "fonte": "Terra",
-  "ts": 1797179580.0
- },
- {
-  "titulo": "Irã relata que cinco petroleiros atingiram minas navais no Estreito de Ormuz",
-  "fonte": "Valor Econômico",
-  "ts": 1797176763.0
- },
- {
-  "titulo": "Irã afirma que 3 petroleiros atingiram minas em Ormuz",
-  "fonte": "comunhao.com.br",
-  "ts": 1797173981.0
+  "fonte": "UOL Notícias",
+  "ts": 1797179432.0
  }
 ]
