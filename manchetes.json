@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Incêndio na Rua 25 de Março: veja momento em que parte de prédio atingido pelas chamas desaba no Centro de SP",
-  "fonte": "G1",
-  "ts": 1797244974.0,
+  "titulo": "Vorcaro marcou com Moraes encontro com 'Rodrigo e Davi' 1 mês antes da prisão",
+  "fonte": "Revista Oeste",
+  "ts": 1797243501.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "AO VIVO: Lula e líderes mundiais chegam para cúpula do G20",
-  "fonte": "G1",
-  "ts": 1797259555.0,
+  "titulo": "Trump abre G20 em meio a desconforto europeu com participação de Putin; chanceler russo fica fora de foto de família",
+  "fonte": "O GLOBO",
+  "ts": 1797265230.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Apesar de adiar anúncio, Lula já definiu \"cozinha\" do Planalto e deu sinalização sobre Camilo",
-  "fonte": "O POVO",
-  "ts": 1797238800.0,
+  "titulo": "Atenção redobrada em 10 áreas do Rio: saiba como foi o primeiro dia do Tolerância Zero contra o Crime, programa da prefeitura",
+  "fonte": "O GLOBO",
+  "ts": 1797238801.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve dos motoristas de ônibus em BH e região metropolitana é suspensa; entenda",
-  "fonte": "Hoje em Dia",
-  "ts": 1797187320.0,
+  "titulo": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
+  "fonte": "Agência Brasil",
+  "ts": 1797241740.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
+  "fonte": "G1",
+  "ts": 1797217200.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Apesar de adiar anúncio, Lula já definiu \"cozinha\" do Planalto e deu sinalização sobre Camilo",
+  "fonte": "O POVO",
+  "ts": 1797238800.0,
   "secao": "Brasil"
  },
  {
@@ -42,33 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
+  "titulo": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
   "fonte": "G1",
-  "ts": 1797217200.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vorcaro marcou com Moraes encontro com 'Rodrigo e Davi' 1 mês antes da prisão",
-  "fonte": "Revista Oeste",
-  "ts": 1797243501.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
-  "fonte": "BBC",
-  "ts": 1797246637.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Queimaduras de caravelas, machucados e choro; saiba como estão os sobreviventes de naufrágio em Tramandaí",
-  "fonte": "GZH",
-  "ts": 1797204994.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba prioriza preparo militar contra eventual ataque dos EUA",
-  "fonte": "Poder360",
-  "ts": 1797210408.0,
+  "ts": 1797219841.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Saiba quem é o imigrante chinês espancado até a morte no metrô de NY",
-  "fonte": "Poder360",
-  "ts": 1797154727.0,
+  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
+  "fonte": "BBC",
+  "ts": 1797246637.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio tem semana de calor e temperatura pode chegar aos 40°C, diz Climatempo",
-  "fonte": "G1",
-  "ts": 1797243303.0,
+  "titulo": "Ciclone extratropical avança e provoca alerta para temporais severos em SC com raios, ventos de 100 km/h e granizo",
+  "fonte": "NSC Total",
+  "ts": 1797244476.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Trump eleva a voz com Zelensky e pede negociação em Moscou, diz jornal",
+  "fonte": "Poder360",
+  "ts": 1797177937.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fundador da Reag diz à PF que fez empréstimo para filha de Jaques Wagner a pedido de Augusto Lima",
+  "fonte": "Valor Econômico",
+  "ts": 1797100003.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba prioriza preparo militar contra eventual ataque dos EUA",
+  "fonte": "Poder360",
+  "ts": 1797210408.0,
   "secao": "Mundo"
  }
 ]

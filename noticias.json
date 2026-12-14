@@ -1,8 +1,23 @@
 [
  {
+  "titulo": "Arábia Saudita reduziu produção de petróleo em mais de 10% em novembro, aponta Opep",
+  "fonte": "UOL Economia",
+  "ts": 1797266271.0
+ },
+ {
+  "titulo": "A OPEP reduziu sua previsão de crescimento da demanda de petróleo para 2026",
+  "fonte": "ADVFN",
+  "ts": 1797265467.0
+ },
+ {
   "titulo": "Petrobras retoma produção em Albacora e prevê acréscimo de pelo menos 30 mil barris por dia",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797263880.0
+ },
+ {
+  "titulo": "A Arábia Saudita reduziu drasticamente a produção de petróleo em novembro.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797263529.0
  },
  {
   "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
@@ -40,14 +55,14 @@
   "ts": 1797260603.0
  },
  {
+  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1797260229.0
+ },
+ {
   "titulo": "Barril de referência da OPEP cai mais de 23 dólares em novembro com subida da produção",
   "fonte": "Diário de Notícias",
   "ts": 1797259082.0
- },
- {
-  "titulo": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797258540.0
  },
  {
   "titulo": "Opep corta previsão de avanço da demanda global por petróleo em 2026 e mantém para 2027",
@@ -108,20 +123,5 @@
   "titulo": "Petróleo se recupera das mínimas de quatro meses em meio ao temor de novos ataques dos Houthis",
   "fonte": "Money Times",
   "ts": 1797234900.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje, 14 de dezembro: Os preços mundiais do petróleo flutuam, os preços domésticos aguardam ajuste.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797216064.0
- },
- {
-  "titulo": "Petrobras (PETR4): petróleo despenca mais de 6% e acende alerta sobre dividendos em 2027",
-  "fonte": "O Petróleo",
-  "ts": 1797207849.0
- },
- {
-  "titulo": "Petróleo fecha em queda de 6% com novo governo em Israel e desdobramentos dos EUA contra guerra",
-  "fonte": "TAGD Advogados",
-  "ts": 1797204168.0
  }
 ]
