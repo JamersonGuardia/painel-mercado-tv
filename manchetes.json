@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Boletim UOL em 8: mensagens de Vorcaro a Moraes e impasse no G20",
-  "fonte": "UOL Notícias",
-  "ts": 1797245413.0,
+  "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
+  "fonte": "G1",
+  "ts": 1797217200.0,
   "secao": "Brasil"
  },
  {
@@ -12,13 +12,13 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vinte monges e uma freira são feitos reféns por criminosos durante assalto a mosteiro na Gávea",
-  "fonte": "O GLOBO",
-  "ts": 1797242043.0,
+  "titulo": "Vorcaro marcou com Moraes encontro com 'Rodrigo e Davi' 1 mês antes da prisão",
+  "fonte": "Revista Oeste",
+  "ts": 1797243501.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Terremoto deixa 62 mortos na China e frio dificulta operação de resgate",
+  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
   "fonte": "CNN Brasil",
   "ts": 1797236066.0,
   "secao": "Mundo"
@@ -36,27 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve dos motoristas de ônibus em BH e região metropolitana é suspensa; entenda",
-  "fonte": "Hoje em Dia",
-  "ts": 1797187320.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sérvios doam sangue após incêndio em fábrica; veja fotos de hoje - 13/12/2026 - Imagens do Dia",
-  "fonte": "UOL",
-  "ts": 1797151260.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "El Niño pode intensificar efeitos do calor sobre o coração; veja os cuidados para quem tem arritmia ou usa marca-passo",
   "fonte": "Jornal Correio",
   "ts": 1797236400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "O que está em jogo na viagem de Lula aos EUA para o G20",
+  "titulo": "‘Ainda não estamos pensando nisso’, diz Trump sobre ação militar contra Cuba",
   "fonte": "CartaCapital",
-  "ts": 1797170100.0,
+  "ts": 1797162720.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve dos motoristas de ônibus em BH e região metropolitana é suspensa; entenda",
+  "fonte": "Hoje em Dia",
+  "ts": 1797187320.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
+  "fonte": "G1",
+  "ts": 1797198908.0,
   "secao": "Mundo"
  },
  {
@@ -72,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Temporal com rajadas de vento de 91 km/h atinge Porto Alegre na madrugada",
-  "fonte": "Correio do Povo",
-  "ts": 1797245077.0,
+  "titulo": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
+  "fonte": "R7",
+  "ts": 1797184561.0,
   "secao": "Brasil"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente de Cuba reconhece ineficiência interna e alerta para ano difícil",
-  "fonte": "CNN Brasil",
-  "ts": 1797189554.0,
+  "titulo": "Sérvios doam sangue após incêndio em fábrica; veja fotos de hoje - 13/12/2026 - Imagens do Dia",
+  "fonte": "UOL",
+  "ts": 1797151260.0,
   "secao": "Mundo"
  }
 ]
