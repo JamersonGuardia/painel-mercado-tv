@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Delator diz ter dado empréstimo a filha de Wagner a pedido de Lima, segundo jornal",
-  "fonte": "UOL Notícias",
-  "ts": 1797261320.0,
+  "titulo": "Cacique Raoni, uma das maiores lideranças indígenas do país, morre em Mato Grosso",
+  "fonte": "G1",
+  "ts": 1797271521.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio de grandes proporções atinge imóveis na região da 25 de Março, em SP; prédio de sete andares corre risco de desabar",
-  "fonte": "G1",
-  "ts": 1797264702.0,
+  "titulo": "Horas após reunião sobre greve em BH, motoristas param ônibus em avenida da capital; veja vídeo",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797271061.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Israel sinaliza retomar diálogo com Brasil após saída de Netanyahu",
   "fonte": "CNN Brasil",
   "ts": 1797255505.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Delator diz ter dado empréstimo a filha de Wagner a pedido de Lima, segundo jornal",
+  "fonte": "UOL Notícias",
+  "ts": 1797261320.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
+  "fonte": "CNN Brasil",
+  "ts": 1797236066.0,
   "secao": "Mundo"
  },
  {
@@ -36,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cacique Raoni, uma das maiores lideranças indígenas do país, morre em Mato Grosso",
-  "fonte": "G1",
-  "ts": 1797271521.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
-  "fonte": "CNN Brasil",
-  "ts": 1797236066.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Destroços do navio naufragado em Tramandaí são encontrados; aviões já percorreram 15 mil km² nas buscas",
-  "fonte": "GZH",
-  "ts": 1797222893.0,
+  "titulo": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+  "fonte": "Agência Brasil",
+  "ts": 1797249480.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Durigan diz que supersalários \"incomodam\" governo e confirma envio de PL",
-  "fonte": "Metrópoles",
-  "ts": 1797258360.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Encceja 2026: resultados individuais saem na próxima segunda-feira, 21 de dezembro",
-  "fonte": "Governo Federal",
-  "ts": 1797260460.0,
+  "titulo": "Chegada de frente fria deve influenciar o tempo no Rio",
+  "fonte": "O Dia",
+  "ts": 1797258120.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +72,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Escolha de Trabuco compra tempo para Lula fazer ajuste fiscal, diz cientista político",
-  "fonte": "InfoMoney",
-  "ts": 1797242400.0,
+  "titulo": "Encceja 2026: resultados individuais saem na próxima segunda-feira, 21 de dezembro",
+  "fonte": "Governo Federal",
+  "ts": 1797260460.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Saiba quem é o imigrante chinês espancado até a morte no metrô de NY",
+  "fonte": "Poder360",
+  "ts": 1797154727.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Durigan diz que supersalários \"incomodam\" governo e confirma envio de PL",
+  "fonte": "Metrópoles",
+  "ts": 1797258360.0,
   "secao": "Brasil"
  },
  {
