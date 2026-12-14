@@ -1,13 +1,38 @@
 [
  {
+  "titulo": "Três navios-tanque atingiram minas no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797241137.0
+ },
+ {
+  "titulo": "O Irã alega que cinco petroleiros atingiram minas no Estreito de Ormuz; os EUA negam essa acusação.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797230310.0
+ },
+ {
+  "titulo": "CENTCOM afirma que nenhuma embarcação atingiu minas marítimas durante o trânsito internacional pelo Estreito de Ormuz",
+  "fonte": "www.tmgm.com",
+  "ts": 1797207411.0
+ },
+ {
+  "titulo": "Sul Global paga a conta da guerra no Oriente Médio e do bloqueio no Estreito de Ormuz, alerta economista egípcia",
+  "fonte": "Brasil 247",
+  "ts": 1797204164.0
+ },
+ {
   "titulo": "Temas da Unesp 2027: 2ª fase aborda circuito elétrico de air fryer, malária e Estreito de Ormuz",
   "fonte": "G1",
   "ts": 1797201521.0
  },
  {
-  "titulo": "Irão diz que cinco petroleiros detonaram minas no estreito de Ormuz",
+  "titulo": "Irão diz que cinco petroleiros detonaram minas no estreito de Ormuz | Médio Oriente",
   "fonte": "Público",
   "ts": 1797198356.0
+ },
+ {
+  "titulo": "Guarda Revolucionária do Irã confirma explosão de petroleiros no Estreito de Ormuz",
+  "fonte": "Brasil 247",
+  "ts": 1797188344.0
  },
  {
   "titulo": "Três petroleiros pegaram fogo após colidirem com minas no Estreito de Ormuz",
@@ -15,9 +40,14 @@
   "ts": 1797181860.0
  },
  {
-  "titulo": "Irã afirma que cinco petroleiros atingiram minas navais no Estreito de Ormuz Por Reuters",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1797179400.0
+  "titulo": "Irão diz que cinco petroleiros detonaram minas no estreito de Ormuz",
+  "fonte": "Público",
+  "ts": 1797181772.0
+ },
+ {
+  "titulo": "Irã afirma que cinco petroleiros atingiram minas navais no Estreito de Ormuz",
+  "fonte": "Terra",
+  "ts": 1797179580.0
  },
  {
   "titulo": "Irã relata que cinco petroleiros atingiram minas navais no Estreito de Ormuz",
@@ -25,7 +55,7 @@
   "ts": 1797176763.0
  },
  {
-  "titulo": "Estreito de Ormuz: Irã diz que 3 petroleiros atingiram minas",
+  "titulo": "Irã afirma que 3 petroleiros atingiram minas em Ormuz",
   "fonte": "comunhao.com.br",
   "ts": 1797173981.0
  },
@@ -43,35 +73,5 @@
   "titulo": "O Irã abate o 59º drone MQ-9 dos EUA, e três petroleiros explodem em Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797167874.0
- },
- {
-  "titulo": "Irão diz que três petroleiros sofreram danos ao chocar com minas no Estreito de Ormuz",
-  "fonte": "Expresso",
-  "ts": 1797156931.0
- },
- {
-  "titulo": "A passagem pelo Estreito de Ormuz será proibida por 24 meses a navios que escalarem em portos israelenses a partir de janeiro de 2027, anunciou o Irã.",
-  "fonte": "www.portalviu.com.br",
-  "ts": 1797147698.0
- },
- {
-  "titulo": "Três países do Oriente Médio estão expandindo oleodutos para contornar o Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797120854.0
- },
- {
-  "titulo": "Irã reporta explosão de superpetroleiro suspeito ao sul de Ormuz",
-  "fonte": "Patria Latina",
-  "ts": 1797114610.0
- },
- {
-  "titulo": "Passagem pelo Estreito de Ormuz será vetada por 24 meses a navios que escalarem em Israel",
-  "fonte": "Portal Viu",
-  "ts": 1797111360.0
- },
- {
-  "titulo": "Irã diz que navio com 2 milhões de barris foi abandonado após explosão no Estreito de Ormuz",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797094920.0
  }
 ]
