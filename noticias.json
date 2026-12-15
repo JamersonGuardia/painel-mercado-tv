@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
+  "fonte": "Monitor Mercantil",
+  "ts": 1797316979.0
+ },
+ {
   "titulo": "Preços do petróleo aproximam-se do nível mais baixo em quatro meses, oferta sob escrutínio",
   "fonte": "IDNFinancials",
   "ts": 1797306600.0
@@ -8,11 +13,6 @@
   "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
   "fonte": "Vietnam.vn",
   "ts": 1797297885.0
- },
- {
-  "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
-  "fonte": "Monitor Mercantil",
-  "ts": 1797295379.0
  },
  {
   "titulo": "Preços dos combustíveis hoje (15 de dezembro): Os preços mundiais do petróleo sobem ligeiramente.",
@@ -26,8 +26,8 @@
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1797285144.0
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797285840.0
  },
  {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
