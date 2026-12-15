@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Duas mulheres morrem na capital paulista após fortes chuvas",
-  "fonte": "CNN Brasil",
-  "ts": 1797327905.0,
+  "titulo": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
+  "fonte": "G1",
+  "ts": 1797329540.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
+  "titulo": "Duas mulheres morrem na capital paulista após fortes chuvas",
+  "fonte": "CNN Brasil",
+  "ts": 1797327905.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
   "fonte": "G1",
-  "ts": 1797329540.0,
+  "ts": 1797295376.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
+  "fonte": "BBC",
+  "ts": 1797324310.0,
   "secao": "Brasil"
  },
  {
@@ -48,39 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lei da Dosimetria pode reduzir em mais da metade as penas de dois em cada três condenados no STF",
-  "fonte": "Estadão",
-  "ts": 1797323400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
-  "fonte": "BBC",
-  "ts": 1797336392.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Veja imagens do incêndio e do desabamento em SP",
-  "fonte": "Poder360",
-  "ts": 1797260762.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Vídeos mostram momentos antes da morte de chef chinês no metrô de NY",
-  "fonte": "CNN Brasil",
-  "ts": 1797337379.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "'Estou chorando de exaustão': passageira desabafa após dificuldade de usar Linha 9-Esmeralda durante falha que provocou caos em SP",
+  "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda de trens em SP",
   "fonte": "G1",
-  "ts": 1797338094.0,
+  "ts": 1797349108.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+  "titulo": "Cidade dos EUA fica sem policiais após agente atacar idosa de 70 anos com spray de pimenta e arma de choque; VÍDEO",
   "fonte": "G1",
-  "ts": 1797303747.0,
+  "ts": 1797321600.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
+  "fonte": "BBC",
+  "ts": 1797336392.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "IPVA 2027: Governo de Minas divulga valores e datas de vencimento do imposto",
+  "fonte": "Agência Minas",
+  "ts": 1797326447.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Vídeos mostram momentos antes da morte de chef chinês no metrô de NY",
   "fonte": "CNN Brasil",
-  "ts": 1797243191.0,
+  "ts": 1797337379.0,
   "secao": "Mundo"
  }
 ]
