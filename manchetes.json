@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Sting lamenta morte do cacique Raoni e presta homenagem: 'Jamais será esquecido'",
-  "fonte": "G1",
-  "ts": 1797299028.0,
+  "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797276848.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797276848.0,
+  "titulo": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+  "fonte": "G1",
+  "ts": 1797300898.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
-  "fonte": "O GLOBO",
-  "ts": 1797293428.0,
+  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
+  "fonte": "CNN Brasil",
+  "ts": 1797291045.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "São Paulo sai do estado de atenção para alagamentos após chuva forte",
-  "fonte": "UOL Notícias",
-  "ts": 1797299263.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
-  "fonte": "G1",
-  "ts": 1797303600.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
-  "fonte": "CNN Brasil",
-  "ts": 1797291045.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797306374.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +60,39 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
+  "fonte": "O GLOBO",
+  "ts": 1797283571.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Defesa Civil do RS alerta para mais temporais e risco de inundação em diferentes regiões do Estado",
   "fonte": "Portal do Estado do Rio Grande do Sul",
   "ts": 1797273480.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
-  "fonte": "R7",
-  "ts": 1797260297.0,
+  "titulo": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+  "fonte": "G1",
+  "ts": 1797303600.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio entra no nível 3 de alerta de calor, com previsão de até 40°C na cidade",
-  "fonte": "O GLOBO",
-  "ts": 1797267331.0,
+  "titulo": "Opinião - Cecilia Machado: Ajuste fiscal não admite exceções",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797269400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
-  "fonte": "BBC",
-  "ts": 1797246637.0,
+  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797243191.0,
   "secao": "Mundo"
  }
 ]
