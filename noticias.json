@@ -15,6 +15,11 @@
   "ts": 1797336300.0
  },
  {
+  "titulo": "Petróleo deve gerar mais de 1,4 mil vagas no Rio até 2027",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797335280.0
+ },
+ {
   "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
   "fonte": "NovaCana",
   "ts": 1797334269.0
@@ -53,6 +58,11 @@
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
   "fonte": "Monitor Mercantil",
   "ts": 1797316979.0
+ },
+ {
+  "titulo": "Preços do petróleo aproximam-se do nível mais baixo em quatro meses, oferta sob escrutínio",
+  "fonte": "IDNFinancials",
+  "ts": 1797306600.0
  },
  {
   "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
   "fonte": "Canal Rural",
   "ts": 1797279159.0
- },
- {
-  "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027 e reduz estimativas do PIB",
-  "fonte": "agência eixos",
-  "ts": 1797277639.0
- },
- {
-  "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
-  "fonte": "Clique Diário",
-  "ts": 1797272581.0
  }
 ]

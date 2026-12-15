@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797332812.0,
+  "titulo": "O encontro do G20 sob a agenda de Trump – e os interesses do Brasil - O Assunto #1866",
+  "fonte": "G1",
+  "ts": 1797305400.0,
   "secao": "Mundo"
  },
  {
@@ -18,9 +18,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
-  "fonte": "Poder360",
-  "ts": 1797279963.0,
+  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
+  "fonte": "CNN Brasil",
+  "ts": 1797332812.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Duas mulheres morrem na capital paulista após fortes chuvas",
+  "fonte": "CNN Brasil",
+  "ts": 1797327905.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
+  "fonte": "BBC",
+  "ts": 1797336392.0,
   "secao": "Mundo"
  },
  {
@@ -36,30 +48,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Duas mulheres morrem na capital paulista após fortes chuvas",
-  "fonte": "CNN Brasil",
-  "ts": 1797327905.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
-  "fonte": "G1",
-  "ts": 1797303747.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Corpo de instrutor que desapareceu em Copacabana é encontrado",
-  "fonte": "O GLOBO",
-  "ts": 1797330258.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
-  "fonte": "R7",
-  "ts": 1797260297.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Veja imagens do incêndio e do desabamento em SP",
   "fonte": "Poder360",
   "ts": 1797260762.0,
@@ -72,27 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Jesus na gaiola, rosto deformado e muitos memes: relembre outros casos de 'obras de arte' que viralizaram por gafes",
-  "fonte": "O GLOBO",
-  "ts": 1797319800.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Vídeo: Aviões colidem em pista de aeroporto de NY e deixam três feridos",
-  "fonte": "CNN Brasil",
-  "ts": 1797321504.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Lula tenta conter desgaste antes de anunciar novos ministros",
   "fonte": "CNN Brasil",
   "ts": 1797316233.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
-  "fonte": "BBC",
-  "ts": 1797336392.0,
+  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
+  "fonte": "R7",
+  "ts": 1797260297.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Prefeito pede desculpas e anuncia mudanças após presépio com Menino Jesus em 'gaiola' viralizar em MG",
+  "fonte": "O GLOBO",
+  "ts": 1797294550.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+  "fonte": "G1",
+  "ts": 1797303747.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "IPVA 2027: Governo de Minas divulga valores e datas de vencimento do imposto",
+  "fonte": "Agência Minas",
+  "ts": 1797339594.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Coreia do Norte revisará planos nucleares e aponta Japão como alvo",
+  "fonte": "CNN Brasil",
+  "ts": 1797315977.0,
   "secao": "Mundo"
  }
 ]
