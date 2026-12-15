@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cúpula do G20: Lula posa de óculos escuros, e Trump fica ao lado de Xi Jinping em 'foto de família'",
-  "fonte": "G1",
-  "ts": 1797263977.0,
+  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
+  "fonte": "Poder360",
+  "ts": 1797279963.0,
   "secao": "Mundo"
  },
  {
@@ -42,27 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
-  "fonte": "G1",
-  "ts": 1797285342.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula convida presidente do partido de Tarcísio de Freitas para ministério",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1797282780.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Em discurso por vídeo no G20, Putin nega ter invadido a Ucrânia e critica sanções contra a Rússia",
   "fonte": "G1",
   "ts": 1797266918.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Bombeiros derrubam paredes e grades durante combate a incêndio na 25 de Março; prédio corre risco de novo colapso",
-  "fonte": "G1",
-  "ts": 1797277552.0,
+  "titulo": "Frente fria começa a se formar nesta segunda (14) e avança em direção à Bahia; veja áreas afetadas",
+  "fonte": "Jornal Correio",
+  "ts": 1797240063.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ceará inclui mais 13 cidades em situação de emergência por efeitos do El Niño; veja lista",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797250258.0,
+  "titulo": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+  "fonte": "Agência Brasil",
+  "ts": 1797249480.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Advogada morre após batida entre carro e moto na BR-230, em Lavras da Mangabeira",
-  "fonte": "O POVO",
-  "ts": 1797261262.0,
+  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
+  "fonte": "Poder360",
+  "ts": 1797269779.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
   "fonte": "G1",
   "ts": 1797219841.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Centenas de passageiros caminham pelos trilhos e lotam estação após falha na Linha 9-Esmeralda da ViaMobilidade",
+  "fonte": "G1",
+  "ts": 1797285295.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
+  "fonte": "CNN Brasil",
+  "ts": 1797236066.0,
   "secao": "Mundo"
  }
 ]

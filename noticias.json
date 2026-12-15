@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
+  "fonte": "Monitor Mercantil",
+  "ts": 1797295379.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje (15 de dezembro): Os preços mundiais do petróleo sobem ligeiramente.",
   "fonte": "Vietnam.vn",
   "ts": 1797294256.0
@@ -65,19 +70,24 @@
   "ts": 1797277639.0
  },
  {
-  "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
-  "fonte": "Monitor Mercantil",
-  "ts": 1797277254.0
- },
- {
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
   "fonte": "Clique Diário",
   "ts": 1797272581.0
  },
  {
+  "titulo": "Iraque registra produção recorde de petróleo bruto enquanto persiste disputa de cotas da OPEP",
+  "fonte": "IndexBox",
+  "ts": 1797272560.0
+ },
+ {
   "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
   "fonte": "Portal IN - Pompeu Vasconcelos",
   "ts": 1797270600.0
+ },
+ {
+  "titulo": "Petróleo Brent oscila entre aumento dos estoques e situação de segurança no Estreito de Ormuz: os riscos de oferta podem limitar a queda?",
+  "fonte": "Traders Union",
+  "ts": 1797269266.0
  },
  {
   "titulo": "Arábia Saudita reduziu produção de petróleo em mais de 10% em novembro, aponta Opep",
@@ -113,15 +123,5 @@
   "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
   "fonte": "boca.com.br",
   "ts": 1797262468.0
- },
- {
-  "titulo": "Com a diminuição gradual dos riscos geopolíticos, eles estão pressionando os preços mundiais do petróleo.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797261985.0
- },
- {
-  "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
-  "fonte": "InfoMoney",
-  "ts": 1797260715.0
  }
 ]
