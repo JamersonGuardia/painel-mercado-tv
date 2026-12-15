@@ -21,8 +21,8 @@
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797285840.0
+  "fonte": "Jornal Económico",
+  "ts": 1797285144.0
  },
  {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
@@ -60,11 +60,6 @@
   "ts": 1797279600.0
  },
  {
-  "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
-  "fonte": "Portal do Holanda",
-  "ts": 1797279180.0
- },
- {
   "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
   "fonte": "Canal Rural",
   "ts": 1797279159.0
@@ -73,6 +68,11 @@
   "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027 e reduz estimativas do PIB",
   "fonte": "agência eixos",
   "ts": 1797277639.0
+ },
+ {
+  "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
+  "fonte": "Portal do Holanda",
+  "ts": 1797275580.0
  },
  {
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
