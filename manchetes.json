@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Cacique Raoni morre aos 94 anos",
-  "fonte": "Poder360",
-  "ts": 1797290707.0,
+  "titulo": "Corpo ornamentado, choro e lamentos: como é o ritual fúnebre dos Kayapó, povo do cacique Raoni",
+  "fonte": "G1",
+  "ts": 1797293605.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
-  "fonte": "Poder360",
-  "ts": 1797279963.0,
+  "titulo": "Cúpula do G20: Lula posa de óculos escuros, e Trump fica ao lado de Xi Jinping em 'foto de família'",
+  "fonte": "G1",
+  "ts": 1797263977.0,
   "secao": "Mundo"
  },
  {
@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
-  "fonte": "G1",
-  "ts": 1797259023.0,
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "fonte": "G1",
+  "ts": 1797257706.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
   "fonte": "G1",
-  "ts": 1797257706.0,
+  "ts": 1797259023.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +66,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
+  "fonte": "G1",
+  "ts": 1797285342.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
+  "fonte": "Estadão",
+  "ts": 1797275459.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Leão XIV: a paz começa em consciências capazes de fazer silêncio e refletir",
   "fonte": "Vatican News",
   "ts": 1797251751.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
+  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
   "fonte": "O GLOBO",
-  "ts": 1797283571.0,
+  "ts": 1797293428.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
   "fonte": "CNN Brasil",
   "ts": 1797236066.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
-  "fonte": "CNN Brasil",
-  "ts": 1797291045.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
-  "fonte": "BBC",
-  "ts": 1797246637.0,
   "secao": "Mundo"
  }
 ]

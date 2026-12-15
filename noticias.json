@@ -21,8 +21,8 @@
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1797285144.0
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797285840.0
  },
  {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
@@ -80,11 +80,6 @@
   "ts": 1797272581.0
  },
  {
-  "titulo": "Iraque registra produção recorde de petróleo bruto enquanto persiste disputa de cotas da OPEP",
-  "fonte": "IndexBox",
-  "ts": 1797272560.0
- },
- {
   "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
   "fonte": "Portal IN - Pompeu Vasconcelos",
   "ts": 1797270600.0
@@ -123,5 +118,10 @@
   "titulo": "Produção de petróleo da OPEP aumenta 1,6% em novembro face a outubro",
   "fonte": "Jornal Económico",
   "ts": 1797262632.0
+ },
+ {
+  "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
+  "fonte": "boca.com.br",
+  "ts": 1797262468.0
  }
 ]
