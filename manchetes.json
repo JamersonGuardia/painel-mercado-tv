@@ -18,6 +18,18 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797243191.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fabio Serapião: Firma investigada pagou festa da filha de chefe do Dnit em Minas, diz PF",
+  "fonte": "UOL Notícias",
+  "ts": 1797323400.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
   "fonte": "Poder360",
   "ts": 1797279963.0,
@@ -30,21 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Polícia de cidade dos EUA renuncia após agressão de agente contra idosa",
-  "fonte": "CNN Brasil",
-  "ts": 1797252866.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
-  "fonte": "CNN Brasil",
-  "ts": 1797291045.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
-  "fonte": "R7",
-  "ts": 1797260297.0,
+  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "fonte": "G1",
+  "ts": 1797295376.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Cidade dos EUA fica sem policiais após agente atacar idosa de 70 anos com spray de pimenta e arma de choque",
+  "fonte": "G1",
+  "ts": 1797321600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+  "fonte": "G1",
+  "ts": 1797327975.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Colômbia rompe relações com Cuba e Nicarágua e anuncia novos cortes",
+  "fonte": "CNN Brasil",
+  "ts": 1797314243.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
-  "fonte": "G1",
-  "ts": 1797295376.0,
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
-  "fonte": "Poder360",
-  "ts": 1797269779.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797306374.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
   "fonte": "BBC",
   "ts": 1797246637.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Defesa Civil do RS alerta para mais temporais e risco de inundação em diferentes regiões do Estado",
-  "fonte": "Portal do Estado do Rio Grande do Sul",
-  "ts": 1797273480.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-  "fonte": "G1",
-  "ts": 1797257706.0,
   "secao": "Mundo"
  }
 ]

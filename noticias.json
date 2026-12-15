@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Preço do petróleo Brent se consolida, enquanto a pressão vendedora mantém o contrato abaixo da resistência",
+  "fonte": "Traders Union",
+  "ts": 1797326383.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1797325244.0
+  "ts": 1797325256.0
  },
  {
   "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
@@ -118,10 +123,5 @@
   "titulo": "A OPEP reduziu sua previsão de crescimento da demanda de petróleo para 2026",
   "fonte": "ADVFN",
   "ts": 1797265467.0
- },
- {
-  "titulo": "Petrobras retoma produção em Albacora e prevê acréscimo de pelo menos 30 mil barris por dia",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797263880.0
  }
 ]
