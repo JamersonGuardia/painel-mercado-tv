@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irão afirma que seis petroleiros bateram em minas navais no Estreito de Ormuz",
+  "fonte": "SIC Notícias",
+  "ts": 1797372484.0
+ },
+ {
   "titulo": "Navio gaseiro Al Kharsaah é atacado no estreito de Ormuz sem feridos",
   "fonte": "Data Portuaria",
   "ts": 1797365120.0
@@ -23,11 +28,6 @@
   "titulo": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
   "fonte": "CNN Brasil",
   "ts": 1797341057.0
- },
- {
-  "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
-  "fonte": "Demócrata",
-  "ts": 1797337602.0
  },
  {
   "titulo": "Dois navios são atingidos no Estreito de Ormuz",
@@ -65,13 +65,13 @@
   "ts": 1797315926.0
  },
  {
-  "titulo": "Quatro petroleiros no Estreito de Hormuz pegaram fogo nesta segunda (14). A Marinha do Irã atribuiu os incêndios a minas navais.",
-  "fonte": "www.portalviu.com.br",
-  "ts": 1797301496.0
- },
- {
   "titulo": "Unesp: 2ª fase tem questões sobre o Estreito de Ormuz, malária e air fryer",
   "fonte": "CNN Brasil",
   "ts": 1797292838.0
+ },
+ {
+  "titulo": "Petroleiro sofre ataque com projétil e incêndio no Estreito de Ormuz",
+  "fonte": "Data Portuaria",
+  "ts": 1797287720.0
  }
 ]
