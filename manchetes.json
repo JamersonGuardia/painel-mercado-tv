@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Cacique Raoni, uma das maiores lideranças indígenas do mundo, morre em Mato Grosso",
+  "titulo": "Morre Cacique Raoni aos 94 anos",
   "fonte": "G1",
-  "ts": 1797271521.0,
+  "ts": 1797288999.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
-  "fonte": "Estadão",
-  "ts": 1797275459.0,
+  "titulo": "Defesa Civil do RS alerta para mais temporais e risco de inundação em diferentes regiões do Estado",
+  "fonte": "Portal do Estado do Rio Grande do Sul",
+  "ts": 1797273480.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,39 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
+  "fonte": "Estadão",
+  "ts": 1797275459.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
+  "fonte": "G1",
+  "ts": 1797285342.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
   "fonte": "G1",
   "ts": 1797264682.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Jovem acusado de assassinar chef chinês em metrô de NY se declara inocente",
+  "titulo": "Análise: Discurso no G20 mostra que Putin não quer \"meio-termo\" com Ucrânia",
   "fonte": "CNN Brasil",
-  "ts": 1797273283.0,
+  "ts": 1797278347.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Segunda-feira deve ter chuva em todo o RS, com risco de temporais intensos no Oeste",
-  "fonte": "Correio do Povo",
-  "ts": 1797204273.0,
+  "titulo": "Lula convida presidente do partido de Tarcísio de Freitas para ministério",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797282780.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Em discurso por vídeo no G20, Putin nega ter invadido a Ucrânia e critica sanções contra a Rússia",
-  "fonte": "G1",
-  "ts": 1797266918.0,
+  "titulo": "Influenciador é morto a tiros durante transmissão ao vivo no Facebook",
+  "fonte": "Jovem Pan",
+  "ts": 1797266681.0,
   "secao": "Mundo"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ceará inclui mais 13 cidades em situação de emergência por efeitos do El Niño; veja lista",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797250258.0,
+  "titulo": "Advogada morre após batida entre carro e moto na BR-230, em Lavras da Mangabeira",
+  "fonte": "O POVO",
+  "ts": 1797261262.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Acidente entre carro e caminhão deixa uma pessoa morta na BR-381, em MG",
-  "fonte": "G1",
-  "ts": 1797252947.0,
+  "titulo": "Ceará inclui mais 13 cidades em situação de emergência por efeitos do El Niño; veja lista",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797250258.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Trump eleva a voz com Zelensky e pede negociação em Moscou, diz jornal",
   "fonte": "Poder360",
   "ts": 1797177937.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Moradora é baleada na perna em confronto na Cidade de Deus",
-  "fonte": "O Dia",
-  "ts": 1797263880.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump sugere Ivanka como próxima embaixadora na ONU; filha recusa",
-  "fonte": "G1",
-  "ts": 1797221213.0,
   "secao": "Mundo"
  }
 ]
