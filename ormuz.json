@@ -25,6 +25,11 @@
   "ts": 1797337310.0
  },
  {
+  "titulo": "Ataques a navios no Estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1797336480.0
+ },
+ {
   "titulo": "Ataque a dhow com gado no Estreito de Ormuz deixa dois marinheiros desaparecidos",
   "fonte": "Data Portuaria",
   "ts": 1797336320.0
@@ -68,10 +73,5 @@
   "titulo": "Vaticano pede diálogo ao Irã, que diz que mais 4 petroleiros bateram em minas em Ormuz",
   "fonte": "Gazeta do Povo",
   "ts": 1797275700.0
- },
- {
-  "titulo": "Ampliação | Irã comunica danos em mais seis navios por minas navais no estreito de Ormuz",
-  "fonte": "Demócrata",
-  "ts": 1797273027.0
  }
 ]
