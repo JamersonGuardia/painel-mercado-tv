@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Sucessor do cacique Raoni promete continuar luta pela preservação da Amazônia e dos povos indígenas",
-  "fonte": "G1",
-  "ts": 1797361191.0,
+  "titulo": "Alvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México",
+  "fonte": "O GLOBO",
+  "ts": 1797348203.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Brasil não assina declaração do G20 divulgada pelos EUA",
   "fonte": "G1",
-  "ts": 1797365423.0,
+  "ts": 1797373029.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia parceria com México e Canadá após encontrar Sheinbaum e Carney",
+  "titulo": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
   "fonte": "CNN Brasil",
-  "ts": 1797347808.0,
+  "ts": 1797349872.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas em linhas 8-Diamante e 9-Esmeralda",
-  "fonte": "Estadão",
-  "ts": 1797350100.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
-  "fonte": "BBC",
-  "ts": 1797336392.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Paralisação de motoristas de ônibus continua em BH na tarde desta terça-feira; prefeitura diz que vai reduzir valor pago às empresas",
   "fonte": "G1",
   "ts": 1797362925.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
+  "titulo": "Operação governamental contra gangues no Haiti deixa quase 300 mortos em nove dias",
+  "fonte": "UOL Notícias",
+  "ts": 1797332935.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Alcolumbre sinaliza votação a toque de caixa da PEC do fim da reeleição e pede entendimento entre líderes",
+  "fonte": "O GLOBO",
+  "ts": 1797367170.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
+  "fonte": "CNN Brasil",
+  "ts": 1797332812.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ex-BBB Felipe Prior esgota recursos e deve cumprir pena de 8 anos por estupro",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797336151.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Chef morto no metrô de NY: VÍDEO mostra agressão de adolescentes",
   "fonte": "G1",
-  "ts": 1797259023.0,
+  "ts": 1797346471.0,
   "secao": "Mundo"
  },
  {
@@ -54,33 +66,21 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
+  "fonte": "G1",
+  "ts": 1797259023.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda de trens em SP",
+  "fonte": "G1",
+  "ts": 1797349108.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
   "fonte": "G1",
   "ts": 1797295376.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Morte de empresário em Fortaleza pode ter relação com disputa de contratos públicos",
-  "fonte": "O POVO",
-  "ts": 1797345360.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Vídeos mostram momentos antes da morte de chef chinês no metrô de NY",
-  "fonte": "CNN Brasil",
-  "ts": 1797337379.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "IPVA 2027: Governo de Minas divulga valores e datas de vencimento do imposto",
-  "fonte": "Agência Minas",
-  "ts": 1797326447.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após 36 horas, ao menos 50 mineiros seguem presos em mina na Índia",
-  "fonte": "UOL Notícias",
-  "ts": 1797336045.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797332812.0,
+  "titulo": "Após 36 horas, ao menos 50 mineiros seguem presos em mina na Índia",
+  "fonte": "UOL Notícias",
+  "ts": 1797336045.0,
   "secao": "Mundo"
  }
 ]

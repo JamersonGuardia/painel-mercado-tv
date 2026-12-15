@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Brent cai 1,9% e marca mínima de quatro meses",
+  "fonte": "SpaceMoney",
+  "ts": 1797374580.0
+ },
+ {
+  "titulo": "Petróleo cai diante da perspectiva de excesso de oferta",
+  "fonte": "UOL Notícias",
+  "ts": 1797373444.0
+ },
+ {
   "titulo": "Petróleo recua quase 2% e atinge menor valor em quatro meses com receio sobre demanda",
   "fonte": "BPMoney",
   "ts": 1797372000.0
@@ -113,15 +123,5 @@
   "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
   "fonte": "Money Times",
   "ts": 1797324240.0
- },
- {
-  "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
-  "fonte": "Monitor Mercantil",
-  "ts": 1797316979.0
- },
- {
-  "titulo": "OPEP prevê crescimento de 2,6 milhões de barris por dia na demanda por petróleo em 2027; preços caem em novembro - Notícias e Estatísticas",
-  "fonte": "IndexBox",
-  "ts": 1797307232.0
  }
 ]
