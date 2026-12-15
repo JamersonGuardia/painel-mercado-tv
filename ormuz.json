@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Navio gaseiro Al Kharsaah é atacado no estreito de Ormuz sem feridos",
+  "fonte": "Data Portuaria",
+  "ts": 1797365120.0
+ },
+ {
   "titulo": "Conflito no Oriente Médio: Irã estabelece condições para reabrir o Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797362521.0
@@ -18,6 +23,11 @@
   "titulo": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
   "fonte": "CNN Brasil",
   "ts": 1797341057.0
+ },
+ {
+  "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
+  "fonte": "Demócrata",
+  "ts": 1797337602.0
  },
  {
   "titulo": "Dois navios são atingidos no Estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Petroleiro sofre ataque com projétil e incêndio no Estreito de Ormuz",
   "fonte": "Data Portuaria",
   "ts": 1797287720.0
- },
- {
-  "titulo": "Incidente no Estreito de Ormuz deixa três feridos e dois desaparecidos, diz UKMTO",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797276600.0
- },
- {
-  "titulo": "Vaticano pede diálogo ao Irã, que diz que mais 4 petroleiros bateram em minas em Ormuz",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797275700.0
  }
 ]

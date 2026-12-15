@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "NO G20, LULA COBRA FIM DOS COMBUSTÍVEIS FÓSSEIS ENQUANTO PETROBRAS DESPEJA US$ 87 BILHÕES NA PRODUÇÃO DE MAIS PETRÓLEO",
+  "fonte": "Diário 360",
+  "ts": 1797367860.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda diante de excesso de oferta global em 2027",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797367020.0
+ },
+ {
   "titulo": "Campo de Búzios supera 1,3 milhão de barris de petróleo por dia com impulso da plataforma P-78, diz Petrobras",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797365520.0
@@ -90,6 +100,11 @@
   "ts": 1797324240.0
  },
  {
+  "titulo": "Preço do Petróleo Hoje: Brent a US$85 Após Dois Petroleiros Atingidos ao Largo de Omã",
+  "fonte": "FinanceFeeds",
+  "ts": 1797321666.0
+ },
+ {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
   "fonte": "Monitor Mercantil",
   "ts": 1797316979.0
@@ -108,20 +123,5 @@
   "titulo": "Mercado de ésteres de oleato deve avançar até 2035 com demanda de lubrificantes e cuidados pessoais - Notícias e Estatísticas",
   "fonte": "IndexBox",
   "ts": 1797300385.0
- },
- {
-  "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797297885.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (15 de dezembro): Os preços mundiais do petróleo sobem ligeiramente.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797294256.0
- },
- {
-  "titulo": "Produção de petróleo da Venezuela atinge maior nível desde 2019 e reforça temor de excesso de oferta",
-  "fonte": "InvestNews",
-  "ts": 1797288414.0
  }
 ]
