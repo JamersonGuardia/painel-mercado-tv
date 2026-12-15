@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Dois navios são atingidos no Estreito de Ormuz",
+  "fonte": "O Liberal",
+  "ts": 1797337310.0
+ },
+ {
   "titulo": "Navio-tanque do Qatar atingido no estreito de Ormuz",
   "fonte": "Notícias ao Minuto",
   "ts": 1797321900.0
@@ -68,10 +73,5 @@
   "titulo": "Projétil atinge o navio-tanque Captain Leon no Estreito de Ormuz; Irã denuncia novos ataques",
   "fonte": "Data Portuaria",
   "ts": 1797252323.0
- },
- {
-  "titulo": "Três navios-tanque atingiram minas no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797241137.0
  }
 ]
