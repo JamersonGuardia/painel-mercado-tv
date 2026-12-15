@@ -5,6 +5,11 @@
   "ts": 1797358743.0
  },
  {
+  "titulo": "Tempo real: Ibovespa opera instável com Petrobras (PETR4) e ata do Copom; dólar sobe",
+  "fonte": "Money Times",
+  "ts": 1797350520.0
+ },
+ {
   "titulo": "Triumph lança linha própria de lubrificantes e produtos de manutenção no Brasil",
   "fonte": "Diário do Poder",
   "ts": 1797350400.0
@@ -118,10 +123,5 @@
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
   "fonte": "Jornal Económico",
   "ts": 1797285144.0
- },
- {
-  "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
-  "fonte": "SpaceMoney",
-  "ts": 1797283200.0
  }
 ]
