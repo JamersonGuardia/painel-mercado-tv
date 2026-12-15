@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "PF deflagra nova fase da Operação Compliance Zero, que investiga o caso Master",
+  "titulo": "PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero",
   "fonte": "G1",
   "ts": 1797332696.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rússia rebate críticas de europeus no G20 e diz que 'postura não colabora' para paz na Ucrânia",
+  "fonte": "G1",
+  "ts": 1797329987.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cacique Raoni: Lula decreta luto oficial de 3 dias por morte do 'amigo'; as reações no Brasil e no mundo",
+  "fonte": "BBC",
+  "ts": 1797280244.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
+  "titulo": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
   "fonte": "G1",
-  "ts": 1797302908.0,
+  "ts": 1797329540.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "De Sting a 'Avatar': relembre como o cacique Raoni marcou a cultura pop",
+  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
   "fonte": "G1",
-  "ts": 1797318000.0,
+  "ts": 1797327975.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
-  "fonte": "G1",
-  "ts": 1797329540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
-  "fonte": "Poder360",
-  "ts": 1797279963.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
-  "fonte": "G1",
-  "ts": 1797327975.0,
+  "titulo": "Lula tenta conter desgaste antes de anunciar novos ministros",
+  "fonte": "CNN Brasil",
+  "ts": 1797316233.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +60,39 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Corpo de instrutor que desapareceu em Copacabana é encontrado",
+  "fonte": "O GLOBO",
+  "ts": 1797330258.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Veja imagens do incêndio e do desabamento em SP",
   "fonte": "Poder360",
   "ts": 1797260762.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
-  "fonte": "G1",
-  "ts": 1797314400.0,
+  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
+  "fonte": "Poder360",
+  "ts": 1797279963.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Fabio Serapião: Empresa líder de 'cartel do asfalto' pagou propina no Dnit, suspeita PF",
   "fonte": "UOL Notícias",
-  "ts": 1797323400.0,
+  "ts": 1797336328.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Cidade dos EUA fica sem policiais após agente atacar idosa de 70 anos com spray de pimenta e arma de choque",
   "fonte": "G1",
   "ts": 1797321600.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Carlos Madeiro: Brasil soma 46 mortes e R$ 19 bi de prejuízos por conta do El Niño, diz CNM",
-  "fonte": "UOL Notícias",
-  "ts": 1797323400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Revista alemã chamou Ulrich Siegmund de 'o homem mais perigoso da Alemanha'; entenda",
-  "fonte": "G1",
-  "ts": 1796737801.0,
   "secao": "Mundo"
  }
 ]

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "OPEP regista queda de mais de 10% na produção de petróleo da Arábia Saudita",
+  "fonte": "IDNFinancials",
+  "ts": 1797336300.0
+ },
+ {
   "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
   "fonte": "BiodieselBR",
   "ts": 1797335302.0
@@ -118,10 +123,5 @@
   "titulo": "Arábia Saudita reduziu produção de petróleo em mais de 10% em novembro, aponta Opep",
   "fonte": "Notícias Agrícolas",
   "ts": 1797266271.0
- },
- {
-  "titulo": "OPEP mantém projeção de crescimento global em 3,1% para 2026 e 3,2% para 2027. EUA têm estimativas revisadas para cima",
-  "fonte": "ADVFN",
-  "ts": 1797265771.0
  }
 ]
