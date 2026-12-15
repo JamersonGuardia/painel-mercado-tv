@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços do petróleo aproximam-se do nível mais baixo em quatro meses, oferta sob escrutínio",
+  "fonte": "IDNFinancials",
+  "ts": 1797306600.0
+ },
+ {
   "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
   "fonte": "Vietnam.vn",
   "ts": 1797297885.0
@@ -21,8 +26,8 @@
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe um cêntimo para 84,78 dólares",
-  "fonte": "Jornal Económico",
-  "ts": 1797285144.0
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797285840.0
  },
  {
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
@@ -38,6 +43,11 @@
   "titulo": "Petróleo fecha em alta, buscando recuperação em meio a novas tensões no Oriente Médio",
   "fonte": "InfoMoney",
   "ts": 1797282750.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797282134.0
  },
  {
   "titulo": "Petróleo fecha em leve alta em meio a novas tensões no Oriente Médio",
@@ -113,15 +123,5 @@
   "titulo": "A Arábia Saudita reduziu drasticamente a produção de petróleo em novembro.",
   "fonte": "Vietnam.vn",
   "ts": 1797263529.0
- },
- {
-  "titulo": "Produção de petróleo da OPEP aumenta 1,6% em novembro face a outubro",
-  "fonte": "Jornal Económico",
-  "ts": 1797262632.0
- },
- {
-  "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
-  "fonte": "boca.com.br",
-  "ts": 1797262468.0
  }
 ]
