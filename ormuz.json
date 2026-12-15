@@ -5,11 +5,6 @@
   "ts": 1797343560.0
  },
  {
-  "titulo": "Irã diz que cinco petroleiros atingiram minas em Ormuz",
-  "fonte": "O Cafezinho",
-  "ts": 1797343200.0
- },
- {
   "titulo": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
   "fonte": "CNN Brasil",
   "ts": 1797341057.0
@@ -18,6 +13,11 @@
   "titulo": "Dois navios atacados no Estreito de Ormuz",
   "fonte": "noticiasdoplanalto.com.br",
   "ts": 1797339602.0
+ },
+ {
+  "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
+  "fonte": "Demócrata",
+  "ts": 1797337602.0
  },
  {
   "titulo": "Ataque a dhow com gado no Estreito de Ormuz deixa dois marinheiros desaparecidos",
