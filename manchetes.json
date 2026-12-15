@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Cacique Raoni morre aos 94 anos",
-  "fonte": "Poder360",
-  "ts": 1797290707.0,
+  "titulo": "Sting lamenta morte do cacique Raoni e presta homenagem: 'Jamais será esquecido'",
+  "fonte": "G1",
+  "ts": 1797299028.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cúpula do G20: Lula posa de óculos escuros, e Trump fica ao lado de Xi Jinping em 'foto de família'",
-  "fonte": "G1",
-  "ts": 1797263977.0,
+  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
+  "fonte": "Poder360",
+  "ts": 1797279963.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797276848.0,
+  "titulo": "Motoristas de ônibus fazem paralisação em BH após audiência no TRT suspender greve e terminar sem acordo",
+  "fonte": "G1",
+  "ts": 1797275178.0,
   "secao": "Brasil"
  },
  {
@@ -30,21 +30,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após 22 horas, incêndio segue ativo na Rua 25 de Março; prédio corre risco de novo colapso",
-  "fonte": "G1",
-  "ts": 1797298698.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Análise: Discurso no G20 mostra que Putin não quer \"meio-termo\" com Ucrânia",
   "fonte": "CNN Brasil",
   "ts": 1797278347.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Veja imagens do incêndio e do desabamento em SP",
+  "fonte": "Poder360",
+  "ts": 1797260762.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  },
  {
@@ -60,15 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ciclone vai organizar rio atmosférico com chuva forte e tempestades em vários estados do Sul, Centro-Oeste e Sudeste",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1797288533.0,
+  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
+  "fonte": "O GLOBO",
+  "ts": 1797293428.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
-  "fonte": "BBC",
-  "ts": 1797246637.0,
+  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
+  "fonte": "R7",
+  "ts": 1797260297.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-  "fonte": "G1",
-  "ts": 1797257706.0,
+  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
+  "fonte": "BBC",
+  "ts": 1797246637.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
-  "fonte": "O GLOBO",
-  "ts": 1797283571.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797293132.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1797243191.0,
+  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "fonte": "G1",
+  "ts": 1797257706.0,
   "secao": "Mundo"
  }
 ]
