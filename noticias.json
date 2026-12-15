@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras bate novo recorde em Búzios e supera 1,3 milhão de barris por dia",
+  "fonte": "Brasil 247",
+  "ts": 1797358743.0
+ },
+ {
   "titulo": "Triumph lança linha própria de lubrificantes e produtos de manutenção no Brasil",
   "fonte": "Diário do Poder",
   "ts": 1797350400.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo reage a ataques no Oriente Médio e sobe",
   "fonte": "SpaceMoney",
   "ts": 1797283200.0
- },
- {
-  "titulo": "Petróleo sobe com tensão no Oriente Médio mesmo após Opep cortar previsão de demanda",
-  "fonte": "BPMoney",
-  "ts": 1797282900.0
  }
 ]
