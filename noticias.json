@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
+  "fonte": "Marechal News",
+  "ts": 1797338906.0
+ },
+ {
   "titulo": "OPEP regista queda de mais de 10% na produção de petróleo da Arábia Saudita",
   "fonte": "IDNFinancials",
   "ts": 1797336300.0
@@ -15,6 +20,11 @@
   "ts": 1797332400.0
  },
  {
+  "titulo": "Dow Jones hoje: Oracle alivia temores com IA e petróleo recua em meio a tensões no Oriente Médio",
+  "fonte": "Estadão",
+  "ts": 1797332202.0
+ },
+ {
   "titulo": "Preço do petróleo Brent se consolida, enquanto a pressão vendedora mantém o contrato abaixo da resistência",
   "fonte": "Traders Union",
   "ts": 1797326383.0
@@ -28,6 +38,11 @@
   "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
   "fonte": "Money Times",
   "ts": 1797324240.0
+ },
+ {
+  "titulo": "Paraná - Caminhoneiro desaparecido é encontrado a 140 km do veículo depois de ser sequestrado e ter carga de óleo diesel roubada",
+  "fonte": "Marechal News",
+  "ts": 1797322740.0
  },
  {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
@@ -108,20 +123,5 @@
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
   "fonte": "Clique Diário",
   "ts": 1797272581.0
- },
- {
-  "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
-  "fonte": "Portal IN - Pompeu Vasconcelos",
-  "ts": 1797270600.0
- },
- {
-  "titulo": "Petróleo Brent oscila entre aumento dos estoques e situação de segurança no Estreito de Ormuz: os riscos de oferta podem limitar a queda?",
-  "fonte": "Traders Union",
-  "ts": 1797269266.0
- },
- {
-  "titulo": "Arábia Saudita reduziu produção de petróleo em mais de 10% em novembro, aponta Opep",
-  "fonte": "Notícias Agrícolas",
-  "ts": 1797266271.0
  }
 ]
