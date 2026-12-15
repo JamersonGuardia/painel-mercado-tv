@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Sting lamenta morte do cacique Raoni e presta homenagem: 'Jamais será esquecido'",
-  "fonte": "G1",
-  "ts": 1797299028.0,
+  "titulo": "Cacique Raoni morre aos 94 anos",
+  "fonte": "Poder360",
+  "ts": 1797290707.0,
   "secao": "Brasil"
  },
  {
@@ -12,21 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Motoristas de ônibus fazem paralisação em BH após audiência no TRT suspender greve e terminar sem acordo",
-  "fonte": "G1",
-  "ts": 1797275178.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1797243191.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
-  "fonte": "G1",
-  "ts": 1797264682.0,
+  "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797276848.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Veja imagens do incêndio e do desabamento em SP",
-  "fonte": "Poder360",
-  "ts": 1797260762.0,
+  "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
+  "fonte": "G1",
+  "ts": 1797264682.0,
   "secao": "Brasil"
  },
  {
@@ -48,33 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
-  "fonte": "Poder360",
-  "ts": 1797269779.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "titulo": "Após 22 horas, incêndio segue ativo na Rua 25 de Março; prédio corre risco de novo colapso",
   "fonte": "G1",
-  "ts": 1797295376.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
-  "fonte": "O GLOBO",
-  "ts": 1797293428.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-  "fonte": "G1",
-  "ts": 1797257706.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
-  "fonte": "Estadão",
-  "ts": 1797293710.0,
+  "ts": 1797298698.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
-  "fonte": "CNN Brasil",
-  "ts": 1797291045.0,
+  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
+  "fonte": "Poder360",
+  "ts": 1797269779.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+  "fonte": "G1",
+  "ts": 1797303600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ciclone vai organizar rio atmosférico com chuva forte e tempestades em vários estados do Sul, Centro-Oeste e Sudeste",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1797288533.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
   "fonte": "BBC",
   "ts": 1797246637.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
+  "fonte": "Estadão",
+  "ts": 1797293710.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "fonte": "G1",
+  "ts": 1797257706.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Motta e Alcolumbre se reúnem com Alckmin para discutir texto do supersalários",
+  "fonte": "O GLOBO",
+  "ts": 1797283571.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797243191.0,
   "secao": "Mundo"
  }
 ]
