@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
-  "fonte": "G1",
-  "ts": 1797303747.0,
+  "titulo": "Análise: Discurso no G20 mostra que Putin não quer \"meio-termo\" com Ucrânia",
+  "fonte": "CNN Brasil",
+  "ts": 1797278347.0,
   "secao": "Mundo"
  },
  {
@@ -30,15 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Discurso no G20 mostra que Putin não quer \"meio-termo\" com Ucrânia",
-  "fonte": "CNN Brasil",
-  "ts": 1797278347.0,
+  "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
+  "fonte": "G1",
+  "ts": 1797303747.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
-  "fonte": "G1",
-  "ts": 1797264682.0,
+  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
+  "fonte": "O GLOBO",
+  "ts": 1797293428.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
-  "fonte": "O GLOBO",
-  "ts": 1797293428.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797297040.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "fonte": "G1",
+  "ts": 1797257706.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
+  "fonte": "G1",
+  "ts": 1797264682.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Orçamento 2027: Governo propõe reduzir verbas de Pé-de-Meia, Farmácia Popular e custeio após PEC",
-  "fonte": "Estadão",
-  "ts": 1797293710.0,
+  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
+  "fonte": "CNN Brasil",
+  "ts": 1797291045.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
-  "fonte": "R7",
-  "ts": 1797260297.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Notícias",
-  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
-  "ts": 1797293132.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-  "fonte": "G1",
-  "ts": 1797257706.0,
+  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797243191.0,
   "secao": "Mundo"
  }
 ]
