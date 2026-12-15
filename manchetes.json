@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Alvos do tarifaço de Trump, Brasil e Canadá abrem negociação comercial e selam parceria com México",
-  "fonte": "O GLOBO",
-  "ts": 1797348203.0,
+  "titulo": "Sucessor do cacique Raoni promete continuar luta pela preservação da Amazônia e dos povos indígenas",
+  "fonte": "G1",
+  "ts": 1797361191.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil não assina declaração do G20 divulgada pelos EUA",
+  "titulo": "Brasil não assina declaração do G20 e diz que governo Trump omitiu 'temas relevantes'",
   "fonte": "G1",
   "ts": 1797373029.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
+  "titulo": "Lula anuncia parceria com México e Canadá após encontrar Sheinbaum e Carney",
   "fonte": "CNN Brasil",
-  "ts": 1797349872.0,
+  "ts": 1797347808.0,
   "secao": "Brasil"
  },
  {
@@ -54,18 +54,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Chef morto no metrô de NY: VÍDEO mostra agressão de adolescentes",
-  "fonte": "G1",
-  "ts": 1797346471.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
-  "fonte": "G1",
-  "ts": 1797327975.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
   "fonte": "G1",
   "ts": 1797259023.0,
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "titulo": "Chef morto no metrô de NY: VÍDEO mostra agressão de adolescentes",
   "fonte": "G1",
-  "ts": 1797295376.0,
+  "ts": 1797346471.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Após 36 horas, ao menos 50 mineiros seguem presos em mina na Índia",
-  "fonte": "UOL Notícias",
-  "ts": 1797336045.0,
+  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "fonte": "G1",
+  "ts": 1797295376.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+  "fonte": "G1",
+  "ts": 1797327975.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Índia e EUA anunciam acordo comercial com meta de US$ 500 bilhões até 2030",
+  "fonte": "G1",
+  "ts": 1797333078.0,
   "secao": "Mundo"
  }
 ]
