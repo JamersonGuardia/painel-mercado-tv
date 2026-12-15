@@ -18,27 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
-  "fonte": "Poder360",
-  "ts": 1797279963.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fabio Serapião: Empresa líder de 'cartel do asfalto' pagou propina no Dnit, suspeita PF",
-  "fonte": "UOL Notícias",
-  "ts": 1797323400.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
   "fonte": "CNN Brasil",
   "ts": 1797243191.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
-  "fonte": "Poder360",
-  "ts": 1797269779.0,
+  "titulo": "Fabio Serapião: Ibaneis Rocha, ex-governador do DF, é alvo de busca da PF no caso Master",
+  "fonte": "UOL Notícias",
+  "ts": 1797332916.0,
   "secao": "Brasil"
  },
  {
@@ -48,15 +36,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
+  "fonte": "Poder360",
+  "ts": 1797269779.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Aviões colidem em pista de aeroporto de Nova York e deixam três feridos",
+  "fonte": "CNN Brasil",
+  "ts": 1797321504.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Combate às chamas após incêndio na região da Rua 25 de Março passa de 24 horas, e prédio ainda corre risco de colapso em SP",
   "fonte": "O GLOBO",
   "ts": 1797325199.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cidade dos EUA fica sem policiais após agente atacar idosa de 70 anos com spray de pimenta e arma de choque",
-  "fonte": "G1",
-  "ts": 1797321600.0,
+  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
+  "fonte": "Poder360",
+  "ts": 1797279963.0,
   "secao": "Mundo"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+  "titulo": "Fabio Serapião: Empresa líder de 'cartel do asfalto' pagou propina no Dnit, suspeita PF",
+  "fonte": "UOL Notícias",
+  "ts": 1797323400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cidade dos EUA fica sem policiais após agente atacar idosa de 70 anos com spray de pimenta e arma de choque",
   "fonte": "G1",
-  "ts": 1797327975.0,
+  "ts": 1797321600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula tenta conter desgaste antes de anunciar novos ministros",
+  "fonte": "CNN Brasil",
+  "ts": 1797316233.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Revista alemã chamou Ulrich Siegmund de 'o homem mais perigoso da Alemanha'; entenda",
   "fonte": "G1",
   "ts": 1796737801.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana é localizado",
-  "fonte": "CNN Brasil",
-  "ts": 1797311623.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
   "secao": "Mundo"
  }
 ]
