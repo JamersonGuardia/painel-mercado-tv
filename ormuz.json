@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Navio-tanque do Qatar atingido por objeto no identificado no estreito de Ormuz",
+  "fonte": "Executive Digest",
+  "ts": 1797318300.0
+ },
+ {
   "titulo": "O Irã anuncia que um petroleiro atingiu uma mina no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797315926.0
@@ -65,13 +70,8 @@
   "ts": 1797252323.0
  },
  {
-  "titulo": "Três navios-tanque atingiram minas no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797241137.0
- },
- {
-  "titulo": "O Irã afirma que outros três navios colidiram com minas navais no Estreito de Ormuz",
-  "fonte": "Demócrata",
-  "ts": 1797237754.0
+  "titulo": "Preços do petróleo sobem com risco de minas em Hormuz, 14 dez 2026",
+  "fonte": "CMB News",
+  "ts": 1797246737.0
  }
 ]
