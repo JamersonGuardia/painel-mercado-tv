@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Morre Cacique Raoni aos 94 anos",
-  "fonte": "G1",
-  "ts": 1797288999.0,
+  "titulo": "Cacique Raoni morre aos 94 anos",
+  "fonte": "Poder360",
+  "ts": 1797290707.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "No G20, Lula contrapõe Trump e chama tarifaço de arma comercial",
-  "fonte": "Poder360",
-  "ts": 1797279963.0,
+  "titulo": "Cúpula do G20: Lula posa de óculos escuros, e Trump fica ao lado de Xi Jinping em 'foto de família'",
+  "fonte": "G1",
+  "ts": 1797263977.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
-  "fonte": "G1",
-  "ts": 1797285342.0,
+  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
+  "fonte": "Estadão",
+  "ts": 1797237000.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Discurso no G20 mostra que Putin não quer \"meio-termo\" com Ucrânia",
-  "fonte": "CNN Brasil",
-  "ts": 1797278347.0,
+  "titulo": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
+  "fonte": "G1",
+  "ts": 1797285342.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +54,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Em discurso por vídeo no G20, Putin nega ter invadido a Ucrânia e critica sanções contra a Rússia",
+  "fonte": "G1",
+  "ts": 1797266918.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Bombeiros derrubam paredes e grades durante combate a incêndio na 25 de Março; prédio corre risco de novo colapso",
+  "fonte": "G1",
+  "ts": 1797277552.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Influenciador é morto a tiros durante transmissão ao vivo no Facebook",
   "fonte": "Jovem Pan",
   "ts": 1797266681.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
-  "fonte": "Agência Brasil",
-  "ts": 1797249480.0,
+  "titulo": "Ceará inclui mais 13 cidades em situação de emergência por efeitos do El Niño; veja lista",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797250258.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Trump levantou a voz com Zelensky e pressiona ucraniano a ir a Moscou, diz jornal britânico",
+  "fonte": "O GLOBO",
+  "ts": 1797139911.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
   "fonte": "G1",
   "ts": 1797219841.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ceará inclui mais 13 cidades em situação de emergência por efeitos do El Niño; veja lista",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797250258.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump eleva a voz com Zelensky e pede negociação em Moscou, diz jornal",
-  "fonte": "Poder360",
-  "ts": 1797177937.0,
   "secao": "Mundo"
  }
 ]

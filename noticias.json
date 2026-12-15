@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços dos combustíveis hoje (15 de dezembro): Os preços mundiais do petróleo sobem ligeiramente.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797294256.0
+ },
+ {
   "titulo": "Produção de petróleo da Venezuela atinge maior nível desde 2019 e reforça temor de excesso de oferta",
   "fonte": "InvestNews",
   "ts": 1797288414.0
@@ -45,6 +50,11 @@
   "ts": 1797279600.0
  },
  {
+  "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
+  "fonte": "Portal do Holanda",
+  "ts": 1797279180.0
+ },
+ {
   "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
   "fonte": "Canal Rural",
   "ts": 1797279159.0
@@ -63,11 +73,6 @@
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
   "fonte": "Clique Diário",
   "ts": 1797272581.0
- },
- {
-  "titulo": "Iraque registra produção recorde de petróleo bruto enquanto persiste disputa de cotas da OPEP",
-  "fonte": "IndexBox",
-  "ts": 1797272560.0
  },
  {
   "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
@@ -118,10 +123,5 @@
   "titulo": "Opep eleva projeção de produção de líquidos do Brasil para 2027",
   "fonte": "InfoMoney",
   "ts": 1797260715.0
- },
- {
-  "titulo": "Opep mantém previsões para alta da oferta de petróleo fora da Opep+ em 2026 e 2027",
-  "fonte": "InfoMoney",
-  "ts": 1797260651.0
  }
 ]
