@@ -1,20 +1,8 @@
 [
  {
-  "titulo": "De Sting a 'Avatar': relembre como o cacique Raoni marcou a cultura pop",
+  "titulo": "PF deflagra nova fase da Operação Compliance Zero, que investiga o caso Master",
   "fonte": "G1",
-  "ts": 1797318000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
-  "fonte": "G1",
-  "ts": 1797314400.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Motoristas de ônibus fazem paralisação em BH após audiência no TRT suspender greve e terminar sem acordo",
-  "fonte": "G1",
-  "ts": 1797275178.0,
+  "ts": 1797332696.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fabio Serapião: Ibaneis Rocha, ex-governador do DF, é alvo de busca da PF no caso Master",
-  "fonte": "UOL Notícias",
-  "ts": 1797332916.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
   "fonte": "G1",
-  "ts": 1797295376.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
-  "fonte": "Poder360",
-  "ts": 1797269779.0,
+  "ts": 1797302908.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Combate às chamas após incêndio na região da Rua 25 de Março passa de 24 horas, e prédio ainda corre risco de colapso em SP",
-  "fonte": "O GLOBO",
-  "ts": 1797325199.0,
+  "titulo": "De Sting a 'Avatar': relembre como o cacique Raoni marcou a cultura pop",
+  "fonte": "G1",
+  "ts": 1797318000.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "fonte": "G1",
+  "ts": 1797295376.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
+  "fonte": "G1",
+  "ts": 1797329540.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +48,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Carlos Madeiro: Brasil soma 46 mortes e R$ 19 bi de prejuízos por conta do El Niño, diz CNM",
-  "fonte": "UOL Notícias",
-  "ts": 1797323400.0,
+  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+  "fonte": "G1",
+  "ts": 1797327975.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Colômbia rompe relações com Cuba e Nicarágua e anuncia novos cortes",
   "fonte": "CNN Brasil",
   "ts": 1797314243.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Veja imagens do incêndio e do desabamento em SP",
+  "fonte": "Poder360",
+  "ts": 1797260762.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
+  "fonte": "G1",
+  "ts": 1797314400.0,
   "secao": "Mundo"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula tenta conter desgaste antes de anunciar novos ministros",
-  "fonte": "CNN Brasil",
-  "ts": 1797316233.0,
+  "titulo": "Carlos Madeiro: Brasil soma 46 mortes e R$ 19 bi de prejuízos por conta do El Niño, diz CNM",
+  "fonte": "UOL Notícias",
+  "ts": 1797323400.0,
   "secao": "Brasil"
  },
  {

@@ -1,13 +1,13 @@
 [
  {
+  "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
+  "fonte": "BiodieselBR",
+  "ts": 1797335302.0
+ },
+ {
   "titulo": "Campo de petróleo na Bacia de Campos retoma produção com duas plataformas reativadas",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797332400.0
- },
- {
-  "titulo": "Dow Jones hoje: Oracle alivia temores com IA e petróleo recua em meio a tensões no Oriente Médio",
-  "fonte": "Estadão",
-  "ts": 1797330699.0
  },
  {
   "titulo": "Preço do petróleo Brent se consolida, enquanto a pressão vendedora mantém o contrato abaixo da resistência",
@@ -100,11 +100,6 @@
   "ts": 1797277639.0
  },
  {
-  "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
-  "fonte": "Portal do Holanda",
-  "ts": 1797275580.0
- },
- {
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
   "fonte": "Clique Diário",
   "ts": 1797272581.0
@@ -123,5 +118,10 @@
   "titulo": "Arábia Saudita reduziu produção de petróleo em mais de 10% em novembro, aponta Opep",
   "fonte": "Notícias Agrícolas",
   "ts": 1797266271.0
+ },
+ {
+  "titulo": "OPEP mantém projeção de crescimento global em 3,1% para 2026 e 3,2% para 2027. EUA têm estimativas revisadas para cima",
+  "fonte": "ADVFN",
+  "ts": 1797265771.0
  }
 ]
