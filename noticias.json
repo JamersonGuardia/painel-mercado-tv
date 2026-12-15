@@ -50,11 +50,6 @@
   "ts": 1797316979.0
  },
  {
-  "titulo": "Preços do petróleo aproximam-se do nível mais baixo em quatro meses, oferta sob escrutínio",
-  "fonte": "IDNFinancials",
-  "ts": 1797306600.0
- },
- {
   "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
   "fonte": "Vietnam.vn",
   "ts": 1797297885.0
@@ -123,5 +118,10 @@
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
   "fonte": "Clique Diário",
   "ts": 1797272581.0
+ },
+ {
+  "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
+  "fonte": "Portal IN - Pompeu Vasconcelos",
+  "ts": 1797270600.0
  }
 ]

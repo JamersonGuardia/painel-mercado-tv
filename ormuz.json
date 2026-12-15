@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
+  "fonte": "CNN Brasil",
+  "ts": 1797341057.0
+ },
+ {
+  "titulo": "Dois navios atacados no Estreito de Ormuz",
+  "fonte": "noticiasdoplanalto.com.br",
+  "ts": 1797339625.0
+ },
+ {
   "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
   "fonte": "Demócrata",
   "ts": 1797337602.0
@@ -63,15 +73,5 @@
   "titulo": "Unesp 2027: segunda fase aborda malária, Estreito de Ormuz e circuito elétrico de air fryer",
   "fonte": "Porto Ferreira Hoje",
   "ts": 1797259510.0
- },
- {
-  "titulo": "Irão diz que cinco petroleiros arderam no Estreito de Ormuz. Estados Unidos negam",
-  "fonte": "Observador",
-  "ts": 1797252900.0
- },
- {
-  "titulo": "Projétil atinge o navio-tanque Captain Leon no Estreito de Ormuz; Irã denuncia novos ataques",
-  "fonte": "Data Portuaria",
-  "ts": 1797252323.0
  }
 ]
