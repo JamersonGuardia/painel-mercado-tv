@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "A despeito da crise climática, consumo global de petróleo deve subir em 2027",
+  "fonte": "Observatório do Clima",
+  "ts": 1797343489.0
+ },
+ {
   "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
   "fonte": "Marechal News",
   "ts": 1797338906.0
@@ -43,11 +48,6 @@
   "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
   "fonte": "Money Times",
   "ts": 1797324240.0
- },
- {
-  "titulo": "Paraná - Caminhoneiro desaparecido é encontrado a 140 km do veículo depois de ser sequestrado e ter carga de óleo diesel roubada",
-  "fonte": "Marechal News",
-  "ts": 1797322740.0
  },
  {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",

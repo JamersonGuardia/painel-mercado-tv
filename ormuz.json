@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã diz que cinco petroleiros atingiram minas em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1797343200.0
+ },
+ {
   "titulo": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
   "fonte": "CNN Brasil",
   "ts": 1797341057.0
@@ -8,11 +13,6 @@
   "titulo": "Dois navios atacados no Estreito de Ormuz",
   "fonte": "noticiasdoplanalto.com.br",
   "ts": 1797339625.0
- },
- {
-  "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
-  "fonte": "Demócrata",
-  "ts": 1797337602.0
  },
  {
   "titulo": "Ataque a dhow com gado no Estreito de Ormuz deixa dois marinheiros desaparecidos",
@@ -35,9 +35,14 @@
   "ts": 1797315926.0
  },
  {
+  "titulo": "Dois navios são atingidos no Estreito de Ormuz",
+  "fonte": "Portal do Holanda",
+  "ts": 1797307680.0
+ },
+ {
   "titulo": "Unesp: 2ª fase tem questões sobre o Estreito de Ormuz, malária e air fryer",
   "fonte": "CNN Brasil",
-  "ts": 1797292838.0
+  "ts": 1797292863.0
  },
  {
   "titulo": "Petroleiro sofre ataque com projétil e incêndio no Estreito de Ormuz",
@@ -68,10 +73,5 @@
   "titulo": "Minas navais atingiram quatro petroleiros em Ormuz, afirma Irã",
   "fonte": "UOL Notícias",
   "ts": 1797260132.0
- },
- {
-  "titulo": "Petroleiros no Estreito de Hormuz pegam fogo e Irã atribui a minas navais",
-  "fonte": "www.portalviu.com.br",
-  "ts": 1797259680.0
  }
 ]
