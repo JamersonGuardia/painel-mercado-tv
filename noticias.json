@@ -5,6 +5,16 @@
   "ts": 1797343489.0
  },
  {
+  "titulo": "Lubrificantes: Motul distinguida nos Prémios Excelência",
+  "fonte": "Revista Pós-Venda",
+  "ts": 1797339796.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent abre a subir 4,79%, para 102,6 dólares",
+  "fonte": "RTP",
+  "ts": 1797339607.0
+ },
+ {
   "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
   "fonte": "Marechal News",
   "ts": 1797338906.0
@@ -25,11 +35,6 @@
   "ts": 1797334269.0
  },
  {
-  "titulo": "Lubrificantes: Castrol vencedora nos Prémios Excelência",
-  "fonte": "Revista Pós-Venda",
-  "ts": 1797333078.0
- },
- {
   "titulo": "Campo de petróleo na Bacia de Campos retoma produção com duas plataformas reativadas",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797332400.0
@@ -40,14 +45,19 @@
   "ts": 1797332202.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797330821.0
+ },
+ {
+  "titulo": "O plano de US$ 1,4 bilhão da BW Energy para tirar do papel um campo de petróleo que era da Petrobras",
+  "fonte": "Exame",
+  "ts": 1797329027.0
+ },
+ {
   "titulo": "Preço do petróleo Brent se consolida, enquanto a pressão vendedora mantém o contrato abaixo da resistência",
   "fonte": "Traders Union",
   "ts": 1797326383.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797325256.0
  },
  {
   "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo sobe com tensão no Oriente Médio, mas Opep reduz previsão de demanda",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797279720.0
- },
- {
-  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio. Brent e WTI recuperam parte das perdas",
-  "fonte": "ADVFN",
-  "ts": 1797279600.0
- },
- {
-  "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e revisão da Opep",
-  "fonte": "Canal Rural",
-  "ts": 1797279159.0
  }
 ]
