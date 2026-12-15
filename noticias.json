@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Barril de Brent cai para 83 dólares e atinge nível mais baixo desde agosto",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797371160.0
+ },
+ {
   "titulo": "NO G20, LULA COBRA FIM DOS COMBUSTÍVEIS FÓSSEIS ENQUANTO PETROBRAS DESPEJA US$ 87 BILHÕES NA PRODUÇÃO DE MAIS PETRÓLEO",
   "fonte": "Diário 360",
   "ts": 1797367860.0
@@ -28,11 +33,6 @@
   "titulo": "Petrobras bate novo recorde em Búzios e supera 1,3 milhão de barris por dia",
   "fonte": "Brasil 247",
   "ts": 1797358743.0
- },
- {
-  "titulo": "Tempo real: Ibovespa opera instável com Petrobras (PETR4) e ata do Copom; dólar sobe",
-  "fonte": "Money Times",
-  "ts": 1797350520.0
  },
  {
   "titulo": "Triumph lança linha própria de lubrificantes e produtos de manutenção no Brasil",

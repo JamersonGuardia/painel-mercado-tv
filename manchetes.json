@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Sucessor do cacique Raoni promete continuar luta pela preservação da Amazônia e dos povos indígenas",
-  "fonte": "G1",
-  "ts": 1797361191.0,
+  "titulo": "Caso Master: PF encontra R$ 407 mil em espécie e boné 'In DV We trust' em fase de operação que mirou Ibaneis",
+  "fonte": "O GLOBO",
+  "ts": 1797354081.0,
   "secao": "Brasil"
  },
  {
@@ -18,9 +18,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil fica de fora de declaração do G20 divulgada pelos EUA",
+  "titulo": "Saúde mental por um fio: os cubanos atingidos pelo endurecimento do bloqueio dos EUA",
   "fonte": "G1",
-  "ts": 1797365423.0,
+  "ts": 1797363749.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda de trens em SP",
+  "fonte": "G1",
+  "ts": 1797349108.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Casa Branca divulga declaração do G20 sem assinatura do Brasil",
+  "fonte": "Poder360",
+  "ts": 1797366194.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Sucessor do cacique Raoni promete continuar luta pela preservação da Amazônia e dos povos indígenas",
+  "fonte": "G1",
+  "ts": 1797361191.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
+  "fonte": "CNN Brasil",
+  "ts": 1797332812.0,
   "secao": "Mundo"
  },
  {
@@ -36,18 +60,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Presidente do STF, Edson Fachin, é levado ao hospital após indisposição",
-  "fonte": "G1",
-  "ts": 1797360184.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797332812.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Mulher que morreu em enxurrada em SP foi arrastada por 10 metros ao tentar ajudar amigas",
   "fonte": "G1",
   "ts": 1797348961.0,
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero",
+  "titulo": "Policial, empresário e servidor público são alvos de operação que investiga morte de dono de rádio em Fortaleza",
   "fonte": "G1",
-  "ts": 1797332696.0,
+  "ts": 1797349822.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Policial, empresário e servidor público são alvos de operação que investiga morte de dono de rádio em Fortaleza",
-  "fonte": "G1",
-  "ts": 1797349822.0,
+  "titulo": "IPVA 2027: Governo de Minas divulga valores e datas de vencimento do imposto",
+  "fonte": "Agência Minas",
+  "ts": 1797326447.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente da Finlândia prevê “catástrofe” com IA em seis meses; EUA fecham acordo tecnológico com Argentina",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797287400.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tarcísio anuncia intervenção em linhas da ViaMobilidade após novas falhas",
-  "fonte": "CNN Brasil",
-  "ts": 1797358408.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-  "fonte": "G1",
-  "ts": 1797257706.0,
+  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
+  "fonte": "BBC",
+  "ts": 1797336392.0,
   "secao": "Mundo"
  }
 ]
