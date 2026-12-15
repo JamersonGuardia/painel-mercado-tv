@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia rebate críticas de europeus no G20 e diz que 'postura não colabora' para paz na Ucrânia",
-  "fonte": "G1",
-  "ts": 1797329987.0,
+  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
+  "fonte": "CNN Brasil",
+  "ts": 1797332812.0,
   "secao": "Mundo"
  },
  {
@@ -36,27 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+  "titulo": "Duas mulheres morrem na capital paulista após fortes chuvas",
+  "fonte": "CNN Brasil",
+  "ts": 1797327905.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Colômbia rompe relações diplomáticas com Cuba e Nicarágua",
   "fonte": "G1",
-  "ts": 1797327975.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1797243191.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Veja imagens do incêndio e do desabamento em SP",
-  "fonte": "Poder360",
-  "ts": 1797260762.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Colômbia rompe relações com Cuba e Nicarágua e anuncia novos cortes",
-  "fonte": "CNN Brasil",
-  "ts": 1797314243.0,
+  "ts": 1797303747.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +54,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
-  "fonte": "Estadão",
-  "ts": 1797237000.0,
+  "titulo": "Vídeo: Aviões colidem em pista de aeroporto de NY e deixam três feridos",
+  "fonte": "CNN Brasil",
+  "ts": 1797321504.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula tenta conter desgaste antes de anunciar novos ministros",
-  "fonte": "CNN Brasil",
-  "ts": 1797316233.0,
+  "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana é encontrado",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797302517.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
+  "fonte": "R7",
+  "ts": 1797260297.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "IPVA 2027: Governo de Minas divulga valores e datas de vencimento do imposto",
+  "fonte": "Agência Minas",
+  "ts": 1797339594.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Índia e EUA anunciam acordo comercial com meta de US$ 500 bilhões até 2030",
   "fonte": "G1",
-  "ts": 1797257706.0,
+  "ts": 1797333078.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula avança em negociação com 'Centrão à direita', e convite ao Republicanos esbarra em 'fator Tarcísio'",
-  "fonte": "O GLOBO",
-  "ts": 1797316200.0,
+  "titulo": "Veja imagens do incêndio e do desabamento em SP",
+  "fonte": "Poder360",
+  "ts": 1797260762.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte revisará planos nucleares e aponta Japão como alvo",
-  "fonte": "CNN Brasil",
-  "ts": 1797315977.0,
+  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
+  "fonte": "BBC",
+  "ts": 1797336392.0,
   "secao": "Mundo"
  }
 ]

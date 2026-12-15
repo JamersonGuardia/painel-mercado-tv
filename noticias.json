@@ -11,8 +11,13 @@
  },
  {
   "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
-  "fonte": "BiodieselBR",
-  "ts": 1797335302.0
+  "fonte": "NovaCana",
+  "ts": 1797334269.0
+ },
+ {
+  "titulo": "Lubrificantes: Castrol vencedora nos Prémios Excelência",
+  "fonte": "Revista Pós-Venda",
+  "ts": 1797333078.0
  },
  {
   "titulo": "Campo de petróleo na Bacia de Campos retoma produção com duas plataformas reativadas",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras reforça investimentos na Bacia de Campos e consolida papel estratégico de Macaé com avanço do Projeto Raia",
   "fonte": "Clique Diário",
   "ts": 1797272581.0
- },
- {
-  "titulo": "Brasil está entre os protagonistas da expansão da oferta mundial de petróleo até 2027, projeta Opep",
-  "fonte": "Portal IN - Pompeu Vasconcelos",
-  "ts": 1797270600.0
  }
 ]
