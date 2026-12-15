@@ -80,6 +80,11 @@
   "ts": 1797316979.0
  },
  {
+  "titulo": "OPEP prevê crescimento de 2,6 milhões de barris por dia na demanda por petróleo em 2027; preços caem em novembro - Notícias e Estatísticas",
+  "fonte": "IndexBox",
+  "ts": 1797307232.0
+ },
+ {
   "titulo": "Preços do petróleo aproximam-se do nível mais baixo em quatro meses, oferta sob escrutínio",
   "fonte": "IDNFinancials",
   "ts": 1797306600.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo sobe com tensão no Oriente Médio mesmo após Opep cortar previsão de demanda",
   "fonte": "BPMoney",
   "ts": 1797282900.0
- },
- {
-  "titulo": "Petróleo fecha em alta, buscando recuperação em meio a novas tensões no Oriente Médio",
-  "fonte": "InfoMoney",
-  "ts": 1797282750.0
  }
 ]

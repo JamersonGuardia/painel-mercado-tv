@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo do cacique Raoni segue para aldeia para rituais fúnebres após velório em MT",
-  "fonte": "G1",
-  "ts": 1797332510.0,
+  "titulo": "Lula anuncia parceria com México e Canadá após encontrar Sheinbaum e Carney",
+  "fonte": "CNN Brasil",
+  "ts": 1797347808.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação de ônibus provoca retenções em avenidas de BH; veja os trechos afetados",
+  "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda de trens em SP",
   "fonte": "G1",
-  "ts": 1797344523.0,
+  "ts": 1797349108.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia parceria com México e Canadá após encontrar Sheinbaum e Carney",
-  "fonte": "CNN Brasil",
-  "ts": 1797347808.0,
+  "titulo": "Paralisação de ônibus provoca retenções em avenidas de BH; veja os trechos afetados",
+  "fonte": "G1",
+  "ts": 1797344523.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mulher que morreu em enxurrada em SP foi arrastada por 10 metros ao tentar ajudar amigas",
-  "fonte": "G1",
-  "ts": 1797348961.0,
+  "titulo": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
+  "fonte": "CNN Brasil",
+  "ts": 1797349872.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Policial, empresário e servidor público são alvos de operação que investiga morte de dono de rádio em Fortaleza",
-  "fonte": "G1",
-  "ts": 1797349822.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
-  "fonte": "BBC",
-  "ts": 1797336392.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda de trens em SP",
-  "fonte": "G1",
-  "ts": 1797349108.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Chefe de governo de Gibraltar se despede do cargo recriando dança de ‘Simplesmente Amor’",
-  "fonte": "R7",
-  "ts": 1797336895.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tiroteio na Cidade de Deus deixa 7 ônibus atravessados em ruas da comunidade",
-  "fonte": "G1",
-  "ts": 1797349836.0,
+  "titulo": "'Absolutamente contra o Republicanos assumir ministério no governo federal', diz Tarcísio",
+  "fonte": "O GLOBO",
+  "ts": 1797348198.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Novo governo israelense agradece ao Brasil em post e diz esperar retomada do diálogo",
   "fonte": "R7",
   "ts": 1797260297.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mulher que morreu em enxurrada em SP foi arrastada por 10 metros ao tentar ajudar amigas",
+  "fonte": "G1",
+  "ts": 1797348961.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
+  "fonte": "G1",
+  "ts": 1797295376.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Policial, empresário e servidor público são alvos de operação que investiga morte de dono de rádio em Fortaleza",
+  "fonte": "G1",
+  "ts": 1797349822.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
+  "fonte": "G1",
+  "ts": 1797257706.0,
   "secao": "Mundo"
  }
 ]
