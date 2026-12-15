@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ônibus atinge frentista durante troca de óleo no Paraná",
+  "fonte": "TNOnline",
+  "ts": 1797348296.0
+ },
+ {
   "titulo": "A despeito da crise climática, consumo global de petróleo deve subir em 2027",
   "fonte": "Observatório do Clima",
   "ts": 1797343489.0
@@ -16,8 +21,8 @@
  },
  {
   "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
-  "fonte": "Marechal News",
-  "ts": 1797338906.0
+  "fonte": "CGN",
+  "ts": 1797337500.0
  },
  {
   "titulo": "OPEP regista queda de mais de 10% na produção de petróleo da Arábia Saudita",
@@ -65,14 +70,14 @@
   "ts": 1797324240.0
  },
  {
+  "titulo": "Preço do Petróleo Hoje: Brent a US$85 Após Dois Petroleiros Atingidos ao Largo de Omã",
+  "fonte": "FinanceFeeds",
+  "ts": 1797321666.0
+ },
+ {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
   "fonte": "Monitor Mercantil",
   "ts": 1797316979.0
- },
- {
-  "titulo": "Preços do petróleo aproximam-se do nível mais baixo em quatro meses, oferta sob escrutínio",
-  "fonte": "IDNFinancials",
-  "ts": 1797306600.0
  },
  {
   "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
@@ -113,11 +118,6 @@
   "titulo": "Petróleo fecha em leve alta em meio a novas tensões no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1797280860.0
- },
- {
-  "titulo": "Petróleo sobe com risco geopolítico e ajuste na demanda",
-  "fonte": "SpaceMoney",
-  "ts": 1797279960.0
  },
  {
   "titulo": "Petróleo sobe com tensão no Oriente Médio, mas Opep reduz previsão de demanda",
