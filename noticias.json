@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797325244.0
+ },
+ {
   "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
   "fonte": "Money Times",
   "ts": 1797324240.0
@@ -48,11 +53,6 @@
   "titulo": "Petróleo fecha em alta, buscando recuperação em meio a novas tensões no Oriente Médio",
   "fonte": "InfoMoney",
   "ts": 1797282750.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797282134.0
  },
  {
   "titulo": "Petróleo fecha em leve alta em meio a novas tensões no Oriente Médio",
