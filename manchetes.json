@@ -12,21 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sindicato das empresas repudia paralisação de ônibus em BH e aponta ilegalidade; atos chegam à Pampulha",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797276848.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
-  "fonte": "CNN Brasil",
-  "ts": 1797243191.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fabio Serapião: Firma investigada pagou festa da filha de chefe do Dnit em Minas, diz PF",
-  "fonte": "UOL Notícias",
-  "ts": 1797323400.0,
+  "titulo": "Motoristas de ônibus fazem paralisação em BH após audiência no TRT suspender greve e terminar sem acordo",
+  "fonte": "G1",
+  "ts": 1797275178.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Veja imagens do incêndio e do desabamento em SP",
+  "titulo": "Fabio Serapião: Empresa líder de 'cartel do asfalto' pagou propina no Dnit, suspeita PF",
+  "fonte": "UOL Notícias",
+  "ts": 1797323400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+  "fonte": "CNN Brasil",
+  "ts": 1797243191.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula oferece Portos e Aeroportos a Marcos Pereira, que não deve aceitar",
   "fonte": "Poder360",
-  "ts": 1797260762.0,
+  "ts": 1797269779.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Carlos Madeiro: Brasil soma 46 mortes e R$ 19 bi de prejuízos por conta do El Niño, diz CNM",
-  "fonte": "UOL Notícias",
-  "ts": 1797323400.0,
+  "titulo": "Combate às chamas após incêndio na região da Rua 25 de Março passa de 24 horas, e prédio ainda corre risco de colapso em SP",
+  "fonte": "O GLOBO",
+  "ts": 1797325199.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
-  "fonte": "G1",
-  "ts": 1797327975.0,
+  "titulo": "Carlos Madeiro: Brasil soma 46 mortes e R$ 19 bi de prejuízos por conta do El Niño, diz CNM",
+  "fonte": "UOL Notícias",
+  "ts": 1797323400.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alckmin fará consultas antes do envio de projeto de supersalários prometido por Lula, diz líder do governo",
-  "fonte": "O GLOBO",
-  "ts": 1797293428.0,
+  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
+  "fonte": "G1",
+  "ts": 1797327975.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Revista alemã chamou Ulrich Siegmund de 'o homem mais perigoso da Alemanha'; entenda",
+  "fonte": "G1",
+  "ts": 1796737801.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Corpo de socorrista que desapareceu no mar de Copacabana é localizado",
+  "fonte": "CNN Brasil",
+  "ts": 1797311623.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Xi Jinping aposta no G-20 que laços pessoais com Trump podem distensionar relação bilateral",
   "fonte": "Estadão",
   "ts": 1797237000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Notícias",
-  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
-  "ts": 1797306374.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ciberataque: por que a Rússia pode estar por trás de ofensiva ao Reino Unido, segundo o governo britânico",
-  "fonte": "BBC",
-  "ts": 1797246637.0,
   "secao": "Mundo"
  }
 ]
