@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços mundiais do petróleo estão oscilando perto de seus níveis mais baixos em quatro meses.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797297885.0
+ },
+ {
   "titulo": "Livro resgata a história do general que ajudou a construir a Petrobras",
   "fonte": "Monitor Mercantil",
   "ts": 1797295379.0
@@ -118,10 +123,5 @@
   "titulo": "Produção de petróleo da OPEP aumenta 1,6% em novembro face a outubro",
   "fonte": "Jornal Económico",
   "ts": 1797262632.0
- },
- {
-  "titulo": "Opep revisa para baixo previsão de demanda global por petróleo em 2026",
-  "fonte": "boca.com.br",
-  "ts": 1797262468.0
  }
 ]
