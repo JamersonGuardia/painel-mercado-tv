@@ -12,39 +12,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
-  "fonte": "G1",
-  "ts": 1797425359.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
-  "fonte": "G1",
-  "ts": 1797397200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
-  "fonte": "G1",
-  "ts": 1797419140.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Paralisação de ônibus em BH é suspensa após acordo no TRT",
   "fonte": "G1",
   "ts": 1797430240.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797423022.0,
+  "titulo": "Secretário-geral da ONU cita Tancredo Neves em seu último encontro com jornalistas: 'Paciência, paciência, paciência...'",
+  "fonte": "G1",
+  "ts": 1797441818.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
+  "fonte": "O GLOBO",
+  "ts": 1797430399.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido anuncia taxa universal de 150 libras para financiar a BBC",
-  "fonte": "CNN Brasil",
-  "ts": 1797430714.0,
+  "titulo": "Rússia e Ucrânia fazem maior troca de prisioneiros; ataque mata 7 em Kiev",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797417420.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente do México rebate Trump no G20 por comentário sobre ter sido bailarina; VÍDEO",
-  "fonte": "G1",
-  "ts": 1797426350.0,
+  "titulo": "Reino Unido anuncia taxa universal de 150 libras para financiar a BBC",
+  "fonte": "CNN Brasil",
+  "ts": 1797430714.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA mantêm investigação sobre morte em protesto após denúncia contra agente federal",
-  "fonte": "UOL Notícias",
-  "ts": 1797377480.0,
+  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+  "fonte": "CNN Brasil",
+  "ts": 1797423022.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "GDF abre concurso para Saúde com 322 vagas e salários de R$ 4,1 mil",
-  "fonte": "Metrópoles",
-  "ts": 1797421320.0,
+  "titulo": "Defesa Civil emite alerta extremo de chuva com aviso sonoro para São Paulo",
+  "fonte": "G1",
+  "ts": 1797436478.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Extrema direita cria órgão de 'remigração' em estado da Alemanha para supervisionar deportação em massa de imigrantes",
+  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+  "fonte": "G1",
+  "ts": 1797425359.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mensagens, voos e 'encomendas': as provas citadas pela PF sobre atuação de Ibaneis no negócio entre Master e BRB",
   "fonte": "O GLOBO",
-  "ts": 1797347211.0,
+  "ts": 1797402600.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Por que Xi Jinping levou garrafa térmica e dispensou água de Trump? Segurança e hábito chinês podem explicar objeto que viralizou",
+  "fonte": "G1",
+  "ts": 1797402600.0,
   "secao": "Mundo"
  }
 ]
