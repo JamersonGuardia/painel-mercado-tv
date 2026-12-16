@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Brent para entrega em fevereiro sobe 3,66% e fecha nos 86,18 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797455100.0
+ },
+ {
   "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
   "fonte": "Regionalzão",
   "ts": 1797453714.0
@@ -33,11 +38,6 @@
   "titulo": "Raio-x da P-80: a plataforma gigante da Petrobras que chegou a Búzios, vai ligar 14 poços e tem até robô para operar poço sozinho",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797438240.0
- },
- {
-  "titulo": "Tempo real: Ibovespa firma alta com Petrobras (PETR4) e exterior positivo; dólar avança",
-  "fonte": "Money Times",
-  "ts": 1797436800.0
  },
  {
   "titulo": "Petróleo se recupera de mínimas de quatro meses após novos ataques a petroleiros",

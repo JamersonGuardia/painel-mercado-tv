@@ -10,14 +10,14 @@
   "ts": 1797450696.0
  },
  {
+  "titulo": "Quatro navios-tanque são atacados no estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1797450660.0
+ },
+ {
   "titulo": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797449006.0
- },
- {
-  "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
-  "fonte": "O Liberal",
-  "ts": 1797448314.0
  },
  {
   "titulo": "Irão anuncia \"nova fase de gestão\" do Estreito de Ormuz",
@@ -40,14 +40,19 @@
   "ts": 1797442560.0
  },
  {
+  "titulo": "O IRÃ VOLTA A AMEAÇAR ATACAR AS BASES DOS ESTADOS UNIDOS E OS VIZINHOS DO ESTREITO DE ORMUZ SE O BLOQUEIO NAVAL NÃO FOR SUSPENSO",
+  "fonte": "Petronotícias",
+  "ts": 1797433200.0
+ },
+ {
   "titulo": "Petróleo sobe com tensões em Ormuz, mas segue perto das mínimas de quatro meses",
   "fonte": "Valor Econômico",
   "ts": 1797425372.0
  },
  {
-  "titulo": "Petróleo Estável Com Fluxos no Estreito de Ormuz a Manterem-se Resilientes Apesar de Ataques",
-  "fonte": "Diario Economico",
-  "ts": 1797421755.0
+  "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
+  "fonte": "Portal do Holanda",
+  "ts": 1797418860.0
  },
  {
   "titulo": "O mundo pode reduzir sua dependência do estreito de Ormuz?",
@@ -68,10 +73,5 @@
   "titulo": "Goldman Sachs prevê que interrupções no Estreito de Ormuz impulsionem os investimentos globais em energia",
   "fonte": "TradingView",
   "ts": 1797397680.0
- },
- {
-  "titulo": "Guarda Revolucionária do Irã diz ter capturado terceiro drone naval dos EUA em Ormuz",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797376500.0
  }
 ]
