@@ -8,25 +8,13 @@
  {
   "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
   "fonte": "Poder360",
-  "ts": 1797420229.0,
+  "ts": 1797437958.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Enamed 2026: veja lista dos 58 cursos de Medicina com notas 1 e 2, consideradas insatisfatórias pelo MEC",
   "fonte": "G1",
   "ts": 1797427802.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797423022.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-  "fonte": "BBC",
-  "ts": 1797422408.0,
   "secao": "Brasil"
  },
  {
@@ -42,39 +30,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+  "fonte": "CNN Brasil",
+  "ts": 1797423022.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula isola Brasil no G20 e arrisca retaliação dos EUA, dizem especialistas",
+  "fonte": "CNN Brasil",
+  "ts": 1797408040.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Reino Unido anuncia taxa universal de 150 libras para financiar a BBC",
   "fonte": "CNN Brasil",
   "ts": 1797430714.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Esquema de Vorcaro ligado a Ibaneis usava mensagens codificadas para falar de propina, diz PF",
-  "fonte": "G1",
-  "ts": 1797434960.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Presidente do México rebate Trump no G20 por comentário sobre ter sido bailarina; VÍDEO",
-  "fonte": "G1",
-  "ts": 1797426350.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Concurso SES DF: sai edital com 2.379 vagas para especialista",
-  "fonte": "Qconcursos Folha Dirigida",
-  "ts": 1797417282.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Xi Jinping repercute ao ‘recusar’ água dos EUA e levar a própria garrafa ao G20; entenda o motivo",
-  "fonte": "R7",
-  "ts": 1797431900.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Inmet emite alerta de tempestade para 7 estados com chuva de 100 mm, ventos de até 100 km/h e granizo",
-  "fonte": "ND Mais",
-  "ts": 1797417099.0,
+  "titulo": "Concurso da Saúde do DF: veja o número de vagas por especialidade",
+  "fonte": "Metrópoles",
+  "ts": 1797432300.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Bloco de 15 partidos fecha apoio à reeleição de Hugo Motta",
-  "fonte": "Poder360",
-  "ts": 1797430588.0,
+  "titulo": "Incêndio atinge marina, destrói embarcações e deixa um ferido em Caraguatatuba, no litoral de SP",
+  "fonte": "G1",
+  "ts": 1797414708.0,
   "secao": "Brasil"
  },
  {
   "titulo": "EUA mantêm investigação sobre morte em protesto após denúncia contra agente federal",
   "fonte": "UOL Notícias",
   "ts": 1797377480.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
+  "fonte": "G1",
+  "ts": 1797397200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Carro-bomba mata general e 2 oficiais no centro de Kiev",
+  "fonte": "Poder360",
+  "ts": 1797004704.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Inmet emite alerta de tempestade para 7 estados com chuva de 100 mm, ventos de até 100 km/h e granizo",
+  "fonte": "ND Mais",
+  "ts": 1797417099.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Presidente do México rebate Trump no G20 por comentário sobre ter sido bailarina; VÍDEO",
+  "fonte": "G1",
+  "ts": 1797426350.0,
   "secao": "Mundo"
  }
 ]
