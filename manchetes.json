@@ -1,5 +1,29 @@
 [
  {
+  "titulo": "Paralisação de motoristas de ônibus prejudica volta para casa em BH nesta terça; prefeitura vai reduzir subsídio pago às empresas",
+  "fonte": "G1",
+  "ts": 1797362925.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
+  "fonte": "G1",
+  "ts": 1797338573.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
+  "fonte": "CNN Brasil",
+  "ts": 1797349872.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Agora no g1",
+  "fonte": "G1",
+  "ts": 1797295376.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo",
   "fonte": "Poder360",
   "ts": 1797369406.0,
@@ -12,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cacique Raoni será enterrado na terra indígena onde nasceu, em MT",
-  "fonte": "G1",
-  "ts": 1797390001.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump diz que amizade com Putin é 'positiva' e sugere que evitou '3ª guerra mundial'",
-  "fonte": "G1",
-  "ts": 1797374157.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
-  "fonte": "Poder360",
-  "ts": 1797371945.0,
+  "titulo": "Carlos Madeiro: 17º salário, aulas com IA: como a educação no PI pode levar Fonteles ao MEC",
+  "fonte": "UOL Notícias",
+  "ts": 1797409800.0,
   "secao": "Brasil"
  },
  {
@@ -36,45 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Caso Master: PF encontra R$ 407 mil em espécie e boné 'In DV We trust' em fase de operação que mirou Ibaneis",
-  "fonte": "O GLOBO",
-  "ts": 1797354081.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797332812.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vídeo: passageiros andam nos trilhos após falha na Linha 9-Esmeralda",
-  "fonte": "CNN Brasil",
-  "ts": 1797291045.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba anuncia perdão a mais de 700 presos após conversas com o papa Leão XIV",
-  "fonte": "G1",
-  "ts": 1797381222.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Funcionários chineses da BYD afirmam que colegas que protestaram no teto de fábrica da Bahia foram ameaçados",
-  "fonte": "G1",
-  "ts": 1797370889.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
-  "fonte": "G1",
-  "ts": 1797259023.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ex-BBB Felipe Prior esgota recursos e deve cumprir pena de 8 anos por estupro",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797336151.0,
+  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
+  "fonte": "Poder360",
+  "ts": 1797371945.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Tarcísio se opõe a Republicanos no governo Lula e expõe racha na sigla",
+  "titulo": "Trump critica Canadá e México por parceria comercial com o Brasil",
   "fonte": "Poder360",
-  "ts": 1797368894.0,
+  "ts": 1797378165.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "O que ainda funciona em Cuba",
-  "fonte": "Estadão",
-  "ts": 1797368400.0,
+  "titulo": "Coreia do Norte revisará planos nucleares e aponta Japão como alvo",
+  "fonte": "CNN Brasil",
+  "ts": 1797315977.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "ViaMobilidade diz que solução para problemas nas linhas 8 e 9 passa por reconhecer fragilidades do contrato original",
+  "fonte": "G1",
+  "ts": 1797366590.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Latino-americanos são atraídos por empregos falsos para Guerra da Ucrânia",
+  "fonte": "CNN Brasil",
+  "ts": 1797098455.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Funcionários chineses da BYD afirmam que colegas que protestaram no teto de fábrica da Bahia foram ameaçados",
+  "fonte": "G1",
+  "ts": 1797370889.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
   "secao": "Mundo"
  }
 ]

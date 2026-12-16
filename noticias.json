@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo Brent consolida próximo à resistência de US$ 83,85 em meio à indefinição direcional",
+  "fonte": "Traders Union",
+  "ts": 1797412727.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797411863.0
+ },
+ {
   "titulo": "Preços dos combustíveis em 16 de dezembro: os preços do petróleo bruto Brent e WTI diminuíram, enquanto os preços no mercado interno permaneceram inalterados.",
   "fonte": "Vietnam.vn",
   "ts": 1797384921.0
@@ -13,6 +23,11 @@
   "titulo": "Brent cai 1,9% e marca mínima de quatro meses",
   "fonte": "SpaceMoney",
   "ts": 1797374580.0
+ },
+ {
+  "titulo": "Preço do barril de Brent sobe 5,60% para 42,45 dólares",
+  "fonte": "RTP",
+  "ts": 1797374567.0
  },
  {
   "titulo": "Preço do barril do Brent cai 2,83% devido ao impacto das tarifas dos EUA",
@@ -108,20 +123,5 @@
   "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
   "fonte": "CGN",
   "ts": 1797337500.0
- },
- {
-  "titulo": "OPEP regista queda de mais de 10% na produção de petróleo da Arábia Saudita",
-  "fonte": "IDNFinancials",
-  "ts": 1797336300.0
- },
- {
-  "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
-  "fonte": "BiodieselBR",
-  "ts": 1797335302.0
- },
- {
-  "titulo": "Petróleo deve gerar mais de 1,4 mil vagas no Rio até 2027",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797335280.0
  }
 ]
