@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo; VÍDEO",
+  "titulo": "Lula faz crítica a Trump por não ter reconhecido resultado das eleições no Brasil e diz que presidente americano deu 'guarida' a quem perdeu pleito",
   "fonte": "G1",
-  "ts": 1797353594.0,
+  "ts": 1797380068.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil não assina declaração do G20 e diz que governo Trump omitiu 'temas relevantes'",
-  "fonte": "G1",
-  "ts": 1797365423.0,
+  "titulo": "Casa Branca divulga declaração do G20 sem assinatura do Brasil",
+  "fonte": "Poder360",
+  "ts": 1797378367.0,
   "secao": "Mundo"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação de motoristas de ônibus prejudica volta para casa em BH nesta terça; prefeitura vai reduzir subsídio pago às empresas",
+  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
+  "fonte": "Poder360",
+  "ts": 1797371945.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba anuncia perdão a mais de 700 presos após conversas com o papa Leão XIV",
   "fonte": "G1",
-  "ts": 1797362925.0,
+  "ts": 1797381222.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Caso Master: PF encontra R$ 407 mil em espécie e boné 'In DV We trust' em fase de operação que mirou Ibaneis",
+  "fonte": "O GLOBO",
+  "ts": 1797354081.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
-  "fonte": "Poder360",
-  "ts": 1797371945.0,
+  "titulo": "Paralisação de motoristas de ônibus prejudica volta para casa em BH nesta terça; prefeitura vai reduzir subsídio pago às empresas",
+  "fonte": "G1",
+  "ts": 1797362925.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Caso Master: PF encontra R$ 407 mil em espécie e boné 'In DV We trust' em fase de operação que mirou Ibaneis",
-  "fonte": "O GLOBO",
-  "ts": 1797354081.0,
+  "titulo": "Ex-BBB Felipe Prior esgota recursos e deve cumprir pena de 8 anos por estupro",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797336151.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ex-BBB Felipe Prior esgota recursos e deve cumprir pena de 8 anos por estupro",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797336151.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Operação governamental contra gangues no Haiti deixa quase 300 mortos em nove dias",
-  "fonte": "UOL Notícias",
-  "ts": 1797332935.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Brasil deve ter cinco frentes frias até o Natal; calor e chuva se mantém",
   "fonte": "CNN Brasil",
   "ts": 1797344332.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo",
-  "fonte": "Poder360",
-  "ts": 1797369406.0,
+  "titulo": "Operação governamental contra gangues no Haiti deixa quase 300 mortos em nove dias",
+  "fonte": "UOL Notícias",
+  "ts": 1797332935.0,
   "secao": "Mundo"
  }
 ]
