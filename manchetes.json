@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Dino suspende a diplomação de Deltan Dallagnol como senador pelo Paraná",
-  "fonte": "CartaCapital",
-  "ts": 1797425700.0,
+  "titulo": "Dino suspende diplomação de Dallagnol como senador",
+  "fonte": "Poder360",
+  "ts": 1797428582.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-  "fonte": "BBC",
-  "ts": 1797422408.0,
+  "titulo": "Enamed 2026: cursos de Medicina com nota baixa caem quase pela metade, mas diminuição no número de alunos avaliados acende alerta",
+  "fonte": "G1",
+  "ts": 1797427800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+  "titulo": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
   "fonte": "G1",
-  "ts": 1797425359.0,
+  "ts": 1797419140.0,
   "secao": "Mundo"
  },
  {
@@ -30,27 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Algo provavelmente irá acontecer' em Cuba: alerta de Trump pode indicar uma invasão americana?",
+  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
   "fonte": "BBC",
-  "ts": 1797356490.0,
+  "ts": 1797336392.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "GDF abre concurso para Saúde com 322 vagas e salários de R$ 4,1 mil",
-  "fonte": "Metrópoles",
-  "ts": 1797421320.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sheinbaum rebate Trump após ser chamada de \"ótima bailarina\" no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797421271.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Enamed 2026: cursos de Medicina com nota baixa caem quase pela metade, mas diminuição no número de alunos avaliados acende alerta",
-  "fonte": "G1",
-  "ts": 1797427800.0,
+  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+  "fonte": "BBC",
+  "ts": 1797422408.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
+  "titulo": "GDF abre concurso para Saúde com 322 vagas e salários de R$ 4,1 mil",
   "fonte": "Metrópoles",
-  "ts": 1797416700.0,
+  "ts": 1797421320.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Inmet emite alerta de tempestade para 7 estados com chuva de 100 mm, ventos de até 100 km/h e granizo",
-  "fonte": "ND Mais",
-  "ts": 1797417099.0,
+  "titulo": "Temporal transforma ruas em rios e deixa carros submersos na Zona Leste de SP; capital entra em estado de atenção para alagamentos",
+  "fonte": "G1",
+  "ts": 1797424886.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
+  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
   "fonte": "G1",
-  "ts": 1797338573.0,
+  "ts": 1797425359.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "O legado do Cacique Raoni e a luta indígena no Brasil - O Assunto #1867",
-  "fonte": "G1",
-  "ts": 1797391800.0,
+  "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
+  "fonte": "Metrópoles",
+  "ts": 1797416700.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Extrema direita cria órgão de 'remigração' em estado da Alemanha para supervisionar deportação em massa de imigrantes",
-  "fonte": "O GLOBO",
-  "ts": 1797347211.0,
+  "titulo": "Carro-bomba mata general e 2 oficiais no centro de Kiev",
+  "fonte": "Poder360",
+  "ts": 1797004704.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Paralisação na BYD da Bahia: Como trabalhadores chineses organizaram protesto na fábrica por salários atrasados",
+  "fonte": "BBC",
+  "ts": 1797416425.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba anuncia perdão a mais de 700 presos após conversas com o papa Leão XIV",
+  "fonte": "G1",
+  "ts": 1797381222.0,
   "secao": "Mundo"
  }
 ]
