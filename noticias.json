@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Etu Energias aposta na produção nacional de lubrificantes com nova fábrica em Luanda",
+  "fonte": "Jornal Mercado",
+  "ts": 1797422002.0
+ },
+ {
   "titulo": "Petróleo Brent consolida próximo à resistência de US$ 83,85 em meio à indefinição direcional",
   "fonte": "Traders Union",
   "ts": 1797412727.0
@@ -18,6 +23,11 @@
   "titulo": "Vagas falsas no setor de petróleo: golpes crescem e Petrobras alerta",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797377220.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent cai para 83 dólares e atinge nível mais baixo desde agosto",
+  "fonte": "Now Canal",
+  "ts": 1797376740.0
  },
  {
   "titulo": "Brent cai 1,9% e marca mínima de quatro meses",
@@ -113,15 +123,5 @@
   "titulo": "Ônibus atinge frentista durante troca de óleo no Paraná",
   "fonte": "TNOnline",
   "ts": 1797348296.0
- },
- {
-  "titulo": "A despeito da crise climática, consumo global de petróleo deve subir em 2027",
-  "fonte": "Observatório do Clima",
-  "ts": 1797343464.0
- },
- {
-  "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
-  "fonte": "CGN",
-  "ts": 1797337500.0
  }
 ]
