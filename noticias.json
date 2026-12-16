@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Dois homens são presos por estelionato e carga de lubrificantes avaliada em R$ 75 mil é recuperada em Uberlândia",
+  "fonte": "V9 Vitoriosa",
+  "ts": 1797425130.0
+ },
+ {
   "titulo": "Ações hoje: Ibovespa tenta reagir após quatro quedas, com futuros de Nova York em alta e petróleo se recuperando",
   "fonte": "Portal Canaã",
   "ts": 1797422760.0
@@ -118,10 +123,5 @@
   "titulo": "O petróleo Brent enfrenta riscos com mudanças nas previsões de oferta e desdobramentos geopolíticos",
   "fonte": "Traders Union",
   "ts": 1797355717.0
- },
- {
-  "titulo": "Triumph lança linha própria de lubrificantes e produtos de manutenção no Brasil",
-  "fonte": "Diário do Poder",
-  "ts": 1797350400.0
  }
 ]

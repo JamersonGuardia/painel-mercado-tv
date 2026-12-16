@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo sobe com tensões em Ormuz, mas segue perto das mínimas de quatro meses",
+  "fonte": "Valor Econômico",
+  "ts": 1797425372.0
+ },
+ {
   "titulo": "Petróleo Estável Com Fluxos no Estreito de Ormuz a Manterem-se Resilientes Apesar de Ataques",
   "fonte": "Diario Economico",
   "ts": 1797421755.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
   "fonte": "Demócrata",
   "ts": 1797337602.0
- },
- {
-  "titulo": "Ataque a dhow com gado no Estreito de Ormuz deixa dois marinheiros desaparecidos",
-  "fonte": "Data Portuaria",
-  "ts": 1797336320.0
  }
 ]
