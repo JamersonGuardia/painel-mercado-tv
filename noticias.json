@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Ações hoje: Ibovespa tenta reagir após quatro quedas, com futuros de Nova York em alta e petróleo se recuperando",
+  "fonte": "Portal Canaã",
+  "ts": 1797422760.0
+ },
+ {
+  "titulo": "Petróleo cai quase 5% com expectativas de redução da tensão no Médio Oriente",
+  "fonte": "24 Notícias",
+  "ts": 1797422417.0
+ },
+ {
   "titulo": "Etu Energias aposta na produção nacional de lubrificantes com nova fábrica em Luanda",
   "fonte": "Jornal Mercado",
   "ts": 1797422002.0
@@ -113,15 +123,5 @@
   "titulo": "Triumph lança linha própria de lubrificantes e produtos de manutenção no Brasil",
   "fonte": "Diário do Poder",
   "ts": 1797350400.0
- },
- {
-  "titulo": "China passou do pico do petróleo? O que muda no Brent e WTI",
-  "fonte": "EBC Financial Group",
-  "ts": 1797348960.0
- },
- {
-  "titulo": "Ônibus atinge frentista durante troca de óleo no Paraná",
-  "fonte": "TNOnline",
-  "ts": 1797348296.0
  }
 ]
