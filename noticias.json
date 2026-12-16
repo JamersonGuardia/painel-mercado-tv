@@ -70,6 +70,11 @@
   "ts": 1797350400.0
  },
  {
+  "titulo": "China passou do pico do petróleo? O que muda no Brent e WTI",
+  "fonte": "EBC Financial Group",
+  "ts": 1797348960.0
+ },
+ {
   "titulo": "Ônibus atinge frentista durante troca de óleo no Paraná",
   "fonte": "TNOnline",
   "ts": 1797348296.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1797330821.0
- },
- {
-  "titulo": "O plano de US$ 1,4 bilhão da BW Energy para tirar do papel um campo de petróleo que era da Petrobras",
-  "fonte": "Exame",
-  "ts": 1797329027.0
  }
 ]

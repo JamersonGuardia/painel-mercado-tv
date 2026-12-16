@@ -50,6 +50,11 @@
   "ts": 1797336320.0
  },
  {
+  "titulo": "Irã diz romper bloqueio naval dos EUA e cita minas em Ormuz",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797331500.0
+ },
+ {
   "titulo": "Irã barra em Ormuz navios com passagem por portos de Israel",
   "fonte": "Vero Notícias",
   "ts": 1797326880.0
@@ -60,18 +65,13 @@
   "ts": 1797324026.0
  },
  {
-  "titulo": "Navio-tanque do Qatar atingido por objeto não identificado no estreito de Ormuz",
-  "fonte": "Executive Digest",
-  "ts": 1797318300.0
+  "titulo": "Navio-tanque do Qatar atingido no estreito de Ormuz",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797321900.0
  },
  {
   "titulo": "O Irã anuncia que um petroleiro atingiu uma mina no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797315926.0
- },
- {
-  "titulo": "Dois navios são atingidos no Estreito de Ormuz",
-  "fonte": "Portal do Holanda",
-  "ts": 1797307680.0
  }
 ]
