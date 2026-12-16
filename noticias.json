@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Vagas falsas no setor de petróleo: golpes crescem e Petrobras alerta",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797377220.0
+ },
+ {
   "titulo": "Brent cai 1,9% e marca mínima de quatro meses",
   "fonte": "SpaceMoney",
   "ts": 1797374580.0
@@ -53,6 +58,11 @@
   "titulo": "Petrobras bate novo recorde em Búzios e supera 1,3 milhão de barris por dia",
   "fonte": "Brasil 247",
   "ts": 1797358743.0
+ },
+ {
+  "titulo": "O petróleo Brent enfrenta riscos com mudanças nas previsões de oferta e desdobramentos geopolíticos",
+  "fonte": "Traders Union",
+  "ts": 1797355717.0
  },
  {
   "titulo": "Triumph lança linha própria de lubrificantes e produtos de manutenção no Brasil",
@@ -113,15 +123,5 @@
   "titulo": "O plano de US$ 1,4 bilhão da BW Energy para tirar do papel um campo de petróleo que era da Petrobras",
   "fonte": "Exame",
   "ts": 1797329027.0
- },
- {
-  "titulo": "Preço do petróleo Brent se consolida, enquanto a pressão vendedora mantém o contrato abaixo da resistência",
-  "fonte": "Traders Union",
-  "ts": 1797326383.0
- },
- {
-  "titulo": "Petróleo tem pouca variação diante das preocupações com excesso de oferta",
-  "fonte": "Money Times",
-  "ts": 1797324240.0
  }
 ]

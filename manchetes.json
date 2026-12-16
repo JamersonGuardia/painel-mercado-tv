@@ -6,9 +6,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil não assina declaração do G20 e diz que governo Trump omitiu 'temas relevantes'",
+  "titulo": "Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo; VÍDEO",
   "fonte": "G1",
-  "ts": 1797373029.0,
+  "ts": 1797353594.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Paralisação de motoristas de ônibus prejudica volta para casa em BH nesta terça; prefeitura vai reduzir subsídio pago às empresas",
+  "fonte": "G1",
+  "ts": 1797362925.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Casa Branca divulga declaração do G20 sem assinatura do Brasil",
+  "fonte": "Poder360",
+  "ts": 1797378367.0,
   "secao": "Mundo"
  },
  {
@@ -24,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação de motoristas de ônibus continua em BH na tarde desta terça-feira; prefeitura diz que vai reduzir valor pago às empresas",
-  "fonte": "G1",
-  "ts": 1797362925.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Operação governamental contra gangues no Haiti deixa quase 300 mortos em nove dias",
-  "fonte": "UOL Notícias",
-  "ts": 1797332935.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alcolumbre sinaliza votação a toque de caixa da PEC do fim da reeleição e pede entendimento entre líderes",
-  "fonte": "O GLOBO",
-  "ts": 1797367170.0,
+  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
+  "fonte": "Poder360",
+  "ts": 1797371860.0,
   "secao": "Brasil"
  },
  {
@@ -54,6 +54,18 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Chef morto no metrô de NY: VÍDEO mostra agressão de adolescentes",
+  "fonte": "G1",
+  "ts": 1797346471.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Caso Master: PF encontra R$ 407 mil em espécie e boné 'In DV We trust' em fase de operação que mirou Ibaneis",
+  "fonte": "O GLOBO",
+  "ts": 1797354081.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
   "fonte": "G1",
   "ts": 1797259023.0,
@@ -66,27 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Chef morto no metrô de NY: VÍDEO mostra agressão de adolescentes",
-  "fonte": "G1",
-  "ts": 1797346471.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PF mira ex-governador do DF Ibaneis Rocha em nova fase da Operação Compliance Zero",
-  "fonte": "G1",
-  "ts": 1797332696.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Venezuela concede anistia a cerca de 1.200 pessoas, incluindo 300 presos políticos",
   "fonte": "G1",
   "ts": 1797295376.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
-  "fonte": "G1",
-  "ts": 1797327975.0,
+  "titulo": "Brasil deve ter cinco frentes frias até o Natal; calor e chuva se mantém",
+  "fonte": "CNN Brasil",
+  "ts": 1797344332.0,
   "secao": "Brasil"
  },
  {
