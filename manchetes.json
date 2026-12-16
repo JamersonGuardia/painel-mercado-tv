@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Chuva forte alaga partes da Marginal Tietê e coloca São Paulo em alerta",
-  "fonte": "CNN Brasil",
-  "ts": 1797452697.0,
+  "titulo": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe",
+  "fonte": "G1",
+  "ts": 1797450976.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
-  "fonte": "G1",
-  "ts": 1797456629.0,
+  "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
+  "fonte": "CartaCapital",
+  "ts": 1797443580.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
-  "fonte": "Poder360",
-  "ts": 1797437958.0,
+  "titulo": "Conselho de Segurança da ONU se reúne em última tentativa de eleger secretário-geral",
+  "fonte": "G1",
+  "ts": 1797440419.0,
   "secao": "Mundo"
  },
  {
@@ -42,15 +42,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Conselho de Segurança da ONU se reúne em última tentativa de eleger secretário-geral",
-  "fonte": "G1",
-  "ts": 1797440419.0,
+  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
+  "fonte": "Poder360",
+  "ts": 1797437958.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Mesmo com operações Verão e Tolerância Zero, Copacabana registra nova confusão e 10 ônibus são vandalizados",
   "fonte": "G1",
   "ts": 1797434291.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Sangue de São Januário não se liquefez em Nápoles. Fenómeno visto como mau presságio",
+  "fonte": "24 Notícias",
+  "ts": 1797436808.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
+  "fonte": "O GLOBO",
+  "ts": 1797457191.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Suspeito de matar ex-companheira e atirar contra ex-sogro é encontrado morto em Aurora",
-  "fonte": "Portal Miséria",
-  "ts": 1797452720.0,
+  "titulo": "Raoni é enterrado em aldeia Kayapó após cerimônias de despedida em MT",
+  "fonte": "UOL Notícias",
+  "ts": 1797447029.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
   "fonte": "CNN Brasil",
   "ts": 1797423022.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tarcísio oficializa intervenção na ViaMobilidade, afasta diretoria e proíbe distribuição de dividendos a acionistas",
-  "fonte": "G1",
-  "ts": 1797429542.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
-  "fonte": "ICL Notícias",
-  "ts": 1797251276.0,
   "secao": "Mundo"
  }
 ]

@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+  "fonte": "Agência Brasil",
+  "ts": 1797464820.0
+ },
+ {
+  "titulo": "Brent sobe 3,66% e fecha nos 86,18 dólares, após o mínimo desde agosto",
+  "fonte": "pressnet.pt",
+  "ts": 1797463594.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797463134.0
+ },
+ {
+  "titulo": "Cotação do Brent para entrega em fevereiro recupera e fecha nos 86,18 dólares",
+  "fonte": "Now Canal",
+  "ts": 1797461220.0
+ },
+ {
   "titulo": "Petróleo sobe 3% após ataques a petroleiros no Golfo Pérsico",
   "fonte": "TV Sim Brasil",
   "ts": 1797461128.0
@@ -20,9 +40,9 @@
   "ts": 1797456600.0
  },
  {
-  "titulo": "Brent para entrega em fevereiro sobe 3,66% e fecha nos 86,18 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797455100.0
+  "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85",
+  "fonte": "Jornal do Comércio",
+  "ts": 1797455587.0
  },
  {
   "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
@@ -33,11 +53,6 @@
   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797452580.0
- },
- {
-  "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85",
-  "fonte": "UOL Economia",
-  "ts": 1797451860.0
  },
  {
   "titulo": "Intensidade de emissões da produção de petróleo e gás sobe a 16,1 kgCO2eq por barril em 2025, ante 15,9, diz ANP",
@@ -95,11 +110,6 @@
   "ts": 1797419572.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797417035.0
- },
- {
   "titulo": "Petróleo Brent consolida próximo à resistência de US$ 83,85 em meio à indefinição direcional",
   "fonte": "Traders Union",
   "ts": 1797412727.0
@@ -113,15 +123,5 @@
   "titulo": "Vagas falsas no setor de petróleo: golpes crescem e Petrobras alerta",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797377220.0
- },
- {
-  "titulo": "Barril de petróleo Brent cai para 83 dólares e atinge nível mais baixo desde agosto",
-  "fonte": "Now Canal",
-  "ts": 1797376740.0
- },
- {
-  "titulo": "Brent cai 1,9% e marca mínima de quatro meses",
-  "fonte": "SpaceMoney",
-  "ts": 1797374580.0
  }
 ]
