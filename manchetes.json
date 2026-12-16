@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "Lula diz que EUA recebem \"milicianos da família Bolsonaro\"",
+  "titulo": "Lula isola Brasil no G20 e arrisca retaliação dos EUA, dizem especialistas",
+  "fonte": "CNN Brasil",
+  "ts": 1797408040.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
   "fonte": "Poder360",
-  "ts": 1797409598.0,
+  "ts": 1797420229.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Dino suspende diplomação de Deltan Dallagnol",
+  "fonte": "G1",
+  "ts": 1797425997.0,
   "secao": "Brasil"
  },
  {
@@ -18,51 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797332812.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Dino suspende diplomação de Deltan Dallagnol",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797424620.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Sheinbaum rebate Trump após ser chamada de \"ótima bailarina\" no G20",
   "fonte": "CNN Brasil",
   "ts": 1797421271.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
-  "fonte": "CNN Brasil",
-  "ts": 1797349872.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba anuncia perdão a mais de 700 presos após conversas com o papa Leão XIV",
+  "titulo": "Cacique Raoni será enterrado na terra indígena onde nasceu, em MT",
   "fonte": "G1",
-  "ts": 1797381222.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
-  "fonte": "Metrópoles",
-  "ts": 1797416700.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Convicção, ofertas econômicas ou enganos: assim centenas de latino-americanos se juntaram à guerra entre Rússia e Ucrânia",
-  "fonte": "R7",
-  "ts": 1797397201.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Organização criminosa chefiada por Adilsinho, com participação de 23 PMs, é alvo de operação da Polícia Civil e do MP",
-  "fonte": "O GLOBO",
-  "ts": 1797418390.0,
+  "ts": 1797390001.0,
   "secao": "Brasil"
  },
  {
@@ -78,21 +54,45 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Cuba anuncia perdão a mais de 700 presos após conversas com o papa Leão XIV",
+  "fonte": "G1",
+  "ts": 1797381222.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ministérios da Educação e da Saúde divulgam os resultados do Enamed 2026",
+  "fonte": "Governo Federal",
+  "ts": 1797367439.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Carro-bomba mata general e 2 oficiais no centro de Kiev",
+  "fonte": "Poder360",
+  "ts": 1797004704.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
+  "fonte": "Metrópoles",
+  "ts": 1797416700.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
   "fonte": "G1",
   "ts": 1797419140.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Trump critica Canadá e México por parceria comercial com o Brasil",
-  "fonte": "Poder360",
-  "ts": 1797378165.0,
+  "titulo": "Governo veta projeto de lei que proíbe alterações nos textos da Bíblia",
+  "fonte": "CNN Brasil",
+  "ts": 1797421903.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Após 36 horas, ao menos 50 mineiros seguem presos em mina na Índia",
-  "fonte": "UOL Notícias",
-  "ts": 1797336045.0,
+  "titulo": "Convicção, ofertas econômicas ou enganos: assim centenas de latino-americanos se juntaram à guerra entre Rússia e Ucrânia",
+  "fonte": "R7",
+  "ts": 1797397201.0,
   "secao": "Mundo"
  }
 ]
