@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo fecha em alta com dados de estoques nos EUA",
+  "fonte": "SpaceMoney",
+  "ts": 1797457320.0
+ },
+ {
+  "titulo": "Petróleo sobe 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
+  "fonte": "InfoMoney",
+  "ts": 1797457043.0
+ },
+ {
+  "titulo": "Petróleo dispara mais de 3% com tensão no Oriente Médio e estoques em queda nos EUA",
+  "fonte": "BPMoney",
+  "ts": 1797456600.0
+ },
+ {
   "titulo": "Brent para entrega em fevereiro sobe 3,66% e fecha nos 86,18 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1797455100.0
@@ -10,11 +25,6 @@
   "ts": 1797453714.0
  },
  {
-  "titulo": "Petróleo fecha em alta de 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
-  "fonte": "UOL Notícias",
-  "ts": 1797453597.0
- },
- {
   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797452580.0
@@ -23,6 +33,11 @@
   "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85",
   "fonte": "UOL Economia",
   "ts": 1797451860.0
+ },
+ {
+  "titulo": "Intensidade de emissões da produção de petróleo e gás sobe a 16,1 kgCO2eq por barril em 2025, ante 15,9, diz ANP",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797448440.0
  },
  {
   "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada e dois são presos em Uberlândia",
@@ -70,6 +85,11 @@
   "ts": 1797422417.0
  },
  {
+  "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120",
+  "fonte": "RTP",
+  "ts": 1797419572.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1797417035.0
@@ -103,25 +123,5 @@
   "titulo": "Preço do barril de Brent sobe 5,60% para 42,45 dólares",
   "fonte": "RTP",
   "ts": 1797374567.0
- },
- {
-  "titulo": "Preço do barril do Brent cai 2,83% devido ao impacto das tarifas dos EUA",
-  "fonte": "RTP",
-  "ts": 1797374567.0
- },
- {
-  "titulo": "Petróleo cai diante da perspectiva de excesso de oferta",
-  "fonte": "UOL Notícias",
-  "ts": 1797373444.0
- },
- {
-  "titulo": "Petróleo recua quase 2% e atinge menor valor em quatro meses com receio sobre demanda",
-  "fonte": "BPMoney",
-  "ts": 1797372000.0
- },
- {
-  "titulo": "Petróleo fecha em queda com expectativas de excedente de oferta global em 2027",
-  "fonte": "agência eixos",
-  "ts": 1797371787.0
  }
 ]

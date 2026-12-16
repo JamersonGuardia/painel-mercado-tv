@@ -30,15 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
-  "fonte": "O GLOBO",
-  "ts": 1797430399.0,
+  "titulo": "EUA preparam envio de militares a Cuba em meio a tensões com Havana, diz jornal",
+  "fonte": "Jovem Pan",
+  "ts": 1797420838.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
+  "titulo": "Tempestades com ventos intensos e chuva de até 100 mm deixam 13 estados em alerta para granizo e alagamentos nesta quarta",
+  "fonte": "NSC Total",
+  "ts": 1797413915.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-  "fonte": "BBC",
-  "ts": 1797422515.0,
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +60,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mesmo com operações Verão e Tolerância Zero, Copacabana registra nova confusão e 10 ônibus são vandalizados",
-  "fonte": "G1",
-  "ts": 1797434291.0,
+  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+  "fonte": "BBC",
+  "ts": 1797422515.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
   "fonte": "CNN Brasil",
   "ts": 1797423022.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mesmo com operações Verão e Tolerância Zero, Copacabana registra nova confusão e 10 ônibus são vandalizados",
+  "fonte": "G1",
+  "ts": 1797434291.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "Guaxinim mata bebê em creche na Flórida; animal será submetido a eutanásia",
   "fonte": "UOL Notícias",
   "ts": 1797355286.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Bloco de 15 partidos fecha apoio à reeleição de Hugo Motta",
-  "fonte": "Poder360",
-  "ts": 1797430588.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
-  "fonte": "ICL Notícias",
-  "ts": 1797251276.0,
   "secao": "Mundo"
  }
 ]
