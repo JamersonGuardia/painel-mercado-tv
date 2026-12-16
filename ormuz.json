@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Goldman Sachs prevê que interrupções no Estreito de Ormuz impulsionem os investimentos globais em energia",
+  "fonte": "TradingView",
+  "ts": 1797397680.0
+ },
+ {
   "titulo": "Guarda Revolucionária do Irã diz ter capturado terceiro drone naval dos EUA em Ormuz",
   "fonte": "Gazeta do Povo",
   "ts": 1797376500.0
@@ -7,7 +12,7 @@
  {
   "titulo": "Crise no estreito de Ormuz expõe fragilidades nas cadeias de suprimento globais, diz especialista",
   "fonte": "Tribuna do Sertão",
-  "ts": 1797375721.0
+  "ts": 1797375720.0
  },
  {
   "titulo": "Irão afirma que seis petroleiros bateram em minas navais no Estreito de Ormuz",
@@ -30,6 +35,11 @@
   "ts": 1797343560.0
  },
  {
+  "titulo": "Irã diz que cinco petroleiros atingiram minas em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1797343200.0
+ },
+ {
   "titulo": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
   "fonte": "CNN Brasil",
   "ts": 1797341057.0
@@ -45,6 +55,11 @@
   "ts": 1797337602.0
  },
  {
+  "titulo": "Ataques a navios no Estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1797336480.0
+ },
+ {
   "titulo": "Ataque a dhow com gado no Estreito de Ormuz deixa dois marinheiros desaparecidos",
   "fonte": "Data Portuaria",
   "ts": 1797336320.0
@@ -58,20 +73,5 @@
   "titulo": "Irã barra em Ormuz navios com passagem por portos de Israel",
   "fonte": "Vero Notícias",
   "ts": 1797326880.0
- },
- {
-  "titulo": "Estreito de Ormuz. Cinco petroleiros arderam, adianda a Marinha do Irão",
-  "fonte": "RTP",
-  "ts": 1797324026.0
- },
- {
-  "titulo": "Navio-tanque do Qatar atingido no estreito de Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797321900.0
- },
- {
-  "titulo": "O Irã anuncia que um petroleiro atingiu uma mina no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797315926.0
  }
 ]
