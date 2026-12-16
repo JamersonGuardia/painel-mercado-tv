@@ -10,6 +10,11 @@
   "ts": 1797374580.0
  },
  {
+  "titulo": "Preço do barril do Brent cai 2,83% devido ao impacto das tarifas dos EUA",
+  "fonte": "RTP",
+  "ts": 1797374567.0
+ },
+ {
   "titulo": "Petróleo cai diante da perspectiva de excesso de oferta",
   "fonte": "UOL Notícias",
   "ts": 1797373444.0
@@ -90,14 +95,14 @@
   "ts": 1797348296.0
  },
  {
-  "titulo": "Preço do barril do Brent cai 2,83% devido ao impacto das tarifas dos EUA",
-  "fonte": "RTP",
-  "ts": 1797347820.0
- },
- {
   "titulo": "A despeito da crise climática, consumo global de petróleo deve subir em 2027",
   "fonte": "Observatório do Clima",
   "ts": 1797343464.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent abre a subir 4,79%, para 102,6 dólares",
+  "fonte": "RTP",
+  "ts": 1797339607.0
  },
  {
   "titulo": "Funcionário de posto é atingido por ônibus enquanto trabalhava em valeta de troca de óleo em Cascavel",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo deve gerar mais de 1,4 mil vagas no Rio até 2027",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797335280.0
- },
- {
-  "titulo": "Campo de petróleo na Bacia de Campos retoma produção com duas plataformas reativadas",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797332400.0
  }
 ]
