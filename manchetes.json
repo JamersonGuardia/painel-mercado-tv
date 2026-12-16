@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Flavio Dino suspende diplomação da chapa de Deltan Dallagnol até que TSE julgue a inelegibilidade do candidato",
-  "fonte": "G1",
-  "ts": 1797425990.0,
+  "titulo": "Dino suspende a diplomação de Deltan Dallagnol como senador pelo Paraná",
+  "fonte": "CartaCapital",
+  "ts": 1797425700.0,
   "secao": "Brasil"
  },
  {
@@ -12,21 +12,57 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
-  "fonte": "BBC",
-  "ts": 1797413458.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
-  "fonte": "G1",
-  "ts": 1797338573.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Após paralisação, principais estações de ônibus de BH amanhecem funcionando normalmente",
   "fonte": "G1",
   "ts": 1797414533.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+  "fonte": "G1",
+  "ts": 1797425359.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula diz que EUA recebem \"milicianos da família Bolsonaro\"",
+  "fonte": "Poder360",
+  "ts": 1797409598.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
+  "fonte": "G1",
+  "ts": 1797419140.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Enamed 2026: cursos de Medicina com nota baixa caem quase pela metade, mas diminuição no número de alunos avaliados acende alerta",
+  "fonte": "G1",
+  "ts": 1797427800.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "G20: a reação de Trump ao discurso de Putin e às críticas de líderes europeus",
+  "fonte": "BBC",
+  "ts": 1797336392.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Inmet emite alerta de tempestade para 7 estados com chuva de 100 mm, ventos de até 100 km/h e granizo",
+  "fonte": "ND Mais",
+  "ts": 1797417099.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA mantêm investigação sobre morte em protesto após denúncia contra agente federal",
+  "fonte": "UOL Notícias",
+  "ts": 1797377480.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Pastor é preso no RJ em operação contra exploração sexual de crianças",
+  "fonte": "Metrópoles",
+  "ts": 1797416700.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Acusados de integrar quadrilha de Adilsinho são presos em operação",
-  "fonte": "O Dia",
-  "ts": 1797419076.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Convicção, ofertas econômicas ou enganos: assim centenas de latino-americanos se juntaram à guerra entre Rússia e Ucrânia",
-  "fonte": "R7",
-  "ts": 1797397201.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cacique Raoni será enterrado na terra indígena onde nasceu em MT",
-  "fonte": "G1",
-  "ts": 1797390001.0,
+  "titulo": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
+  "fonte": "CNN Brasil",
+  "ts": 1797349872.0,
   "secao": "Brasil"
  },
  {
@@ -66,33 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Sheinbaum rebate Trump após ser chamada de \"ótima bailarina\" no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797421271.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ministérios da Educação e da Saúde divulgam os resultados do Enamed 2026",
-  "fonte": "Governo Federal",
-  "ts": 1797367439.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797332812.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Paralisação na BYD da Bahia: Como trabalhadores chineses organizaram protesto na fábrica por salários atrasados",
-  "fonte": "BBC",
-  "ts": 1797416425.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
-  "fonte": "G1",
-  "ts": 1797419140.0,
+  "titulo": "Convicção, ofertas econômicas ou enganos: assim centenas de latino-americanos se juntaram à guerra entre Rússia e Ucrânia",
+  "fonte": "R7",
+  "ts": 1797397201.0,
   "secao": "Mundo"
  }
 ]
