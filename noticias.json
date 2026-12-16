@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços dos combustíveis em 16 de dezembro: os preços do petróleo bruto Brent e WTI diminuíram, enquanto os preços no mercado interno permaneceram inalterados.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797384921.0
+ },
+ {
   "titulo": "Vagas falsas no setor de petróleo: golpes crescem e Petrobras alerta",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797377220.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha quase estável, perto de mínimas de quatro meses, com previsões de excedente",
   "fonte": "BiodieselBR",
   "ts": 1797335302.0
- },
- {
-  "titulo": "Petróleo deve gerar mais de 1,4 mil vagas no Rio até 2027",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797335280.0
  }
 ]
