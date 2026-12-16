@@ -20,6 +20,11 @@
   "ts": 1797372000.0
  },
  {
+  "titulo": "Petróleo fecha em queda com expectativas de excedente de oferta global em 2027",
+  "fonte": "agência eixos",
+  "ts": 1797371787.0
+ },
+ {
   "titulo": "Barril de Brent cai para 83 dólares e atinge nível mais baixo desde agosto",
   "fonte": "Notícias ao Minuto",
   "ts": 1797371160.0
@@ -118,10 +123,5 @@
   "titulo": "Campo de petróleo na Bacia de Campos retoma produção com duas plataformas reativadas",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797332400.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797330821.0
  }
 ]

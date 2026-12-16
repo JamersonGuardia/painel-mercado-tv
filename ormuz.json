@@ -35,6 +35,11 @@
   "ts": 1797341057.0
  },
  {
+  "titulo": "Dois navios atacados no Estreito de Ormuz",
+  "fonte": "noticiasdoplanalto.com.br",
+  "ts": 1797339602.0
+ },
+ {
   "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
   "fonte": "Demócrata",
   "ts": 1797337602.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã anuncia que um petroleiro atingiu uma mina no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797315926.0
- },
- {
-  "titulo": "Dois navios são atingidos no Estreito de Ormuz",
-  "fonte": "Portal do Holanda",
-  "ts": 1797307680.0
  }
 ]
