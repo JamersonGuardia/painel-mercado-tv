@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Ruas alagadas, rio Tietê transbordando e mais de mil kms de congestionamento durante chuva em SP; acompanhe",
-  "fonte": "G1",
-  "ts": 1797450976.0,
+  "titulo": "Chuva forte alaga partes da Marginal Tietê e coloca São Paulo em alerta",
+  "fonte": "CNN Brasil",
+  "ts": 1797452697.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
-  "fonte": "Poder360",
-  "ts": 1797437958.0,
+  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
+  "fonte": "O GLOBO",
+  "ts": 1797430399.0,
   "secao": "Mundo"
  },
  {
@@ -30,18 +30,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA preparam envio de militares a Cuba em meio a tensões com Havana, diz jornal",
-  "fonte": "Jovem Pan",
-  "ts": 1797420838.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tempestades com ventos intensos e chuva de até 100 mm deixam 13 estados em alerta para granizo e alagamentos nesta quarta",
-  "fonte": "NSC Total",
-  "ts": 1797413915.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Secretário-geral da ONU cita Tancredo Neves em seu último encontro com jornalistas: 'Paciência, paciência, paciência...'; VÍDEO",
   "fonte": "G1",
   "ts": 1797441818.0,
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia e Ucrânia fazem maior troca de prisioneiros; ataque mata 7 em Kiev",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1797417420.0,
+  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
+  "fonte": "Poder360",
+  "ts": 1797437958.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797423022.0,
+  "titulo": "Rússia e Ucrânia fazem maior troca de prisioneiros; ataque mata 7 em Kiev",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797417420.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
-  "fonte": "ICL Notícias",
-  "ts": 1797251276.0,
+  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+  "fonte": "CNN Brasil",
+  "ts": 1797423022.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Guaxinim mata bebê em creche na Flórida; animal será submetido a eutanásia",
-  "fonte": "UOL Notícias",
-  "ts": 1797355286.0,
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Tarcísio oficializa intervenção na ViaMobilidade, afasta diretoria e proíbe distribuição de dividendos a acionistas",
+  "fonte": "G1",
+  "ts": 1797429542.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "\"Nos próximos seis meses vamos ter uma catástrofe\": o aviso é sobre a IA e vem dos principais líderes mundiais",
+  "fonte": "CNN Portugal",
+  "ts": 1797283200.0,
   "secao": "Mundo"
  }
 ]
