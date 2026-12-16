@@ -24,21 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
+  "titulo": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
+  "fonte": "BBC",
+  "ts": 1797413458.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
-  "fonte": "O GLOBO",
-  "ts": 1797430399.0,
+  "titulo": "EUA preparam envio de militares a Cuba em meio a tensões com Havana, diz jornal",
+  "fonte": "Jovem Pan",
+  "ts": 1797420838.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Mulheres trabalham quase o dobro dos homens em tarefas domésticas, diz IBGE",
-  "fonte": "UOL Economia",
-  "ts": 1797426000.0,
+  "titulo": "Quais são os melhores cursos de Medicina do País? Veja as notas no Enamed de todas as graduações",
+  "fonte": "Estadão",
+  "ts": 1797429004.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
-  "fonte": "BBC",
-  "ts": 1797413458.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Reino Unido anuncia taxa universal de 150 libras para financiar a BBC",
-  "fonte": "CNN Brasil",
-  "ts": 1797430714.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
-  "fonte": "Poder360",
-  "ts": 1797371945.0,
+  "titulo": "Mulheres trabalham quase o dobro dos homens em tarefas domésticas, diz IBGE",
+  "fonte": "UOL Economia",
+  "ts": 1797426000.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Defesa Civil emite alerta extremo de chuva com aviso sonoro para São Paulo",
-  "fonte": "G1",
-  "ts": 1797436478.0,
+  "titulo": "Alcolumbre quer votar fim da reeleição ainda nesta semana",
+  "fonte": "Poder360",
+  "ts": 1797371945.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mensagens, voos e 'encomendas': as provas citadas pela PF sobre atuação de Ibaneis no negócio entre Master e BRB",
-  "fonte": "O GLOBO",
-  "ts": 1797402600.0,
+  "titulo": "Mesmo com operações Verão e Tolerância Zero, Copacabana registra nova confusão e 10 ônibus são vandalizados",
+  "fonte": "G1",
+  "ts": 1797434291.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que Xi Jinping levou garrafa térmica e dispensou água de Trump? Segurança e hábito chinês podem explicar objeto que viralizou",
+  "titulo": "Presidente do México rebate Trump no G20 por comentário sobre ter sido bailarina; VÍDEO",
   "fonte": "G1",
-  "ts": 1797402600.0,
+  "ts": 1797426350.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Defesa Civil emite alerta extremo de chuva com aviso sonoro para São Paulo",
+  "fonte": "G1",
+  "ts": 1797436478.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Xi Jinping repercute ao ‘recusar’ água dos EUA e levar a própria garrafa ao G20; entenda o motivo",
+  "fonte": "R7",
+  "ts": 1797431900.0,
   "secao": "Mundo"
  }
 ]
