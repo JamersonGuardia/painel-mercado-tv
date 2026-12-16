@@ -50,11 +50,6 @@
   "ts": 1797339602.0
  },
  {
-  "titulo": "O Irã afirma que dois petroleiros colidiram com minas em Ormuz apesar da escolta dos EUA",
-  "fonte": "Demócrata",
-  "ts": 1797337602.0
- },
- {
   "titulo": "Ataques a navios no Estreito de Ormuz",
   "fonte": "Tribuna do Agreste",
   "ts": 1797336480.0
@@ -73,5 +68,10 @@
   "titulo": "Irã barra em Ormuz navios com passagem por portos de Israel",
   "fonte": "Vero Notícias",
   "ts": 1797326880.0
+ },
+ {
+  "titulo": "Estreito de Ormuz. Cinco petroleiros arderam, adianda a Marinha do Irão",
+  "fonte": "RTP",
+  "ts": 1797324026.0
  }
 ]
