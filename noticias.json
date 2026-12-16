@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
+  "fonte": "Regionalzão",
+  "ts": 1797453714.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta de 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
+  "fonte": "UOL Notícias",
+  "ts": 1797453597.0
+ },
+ {
   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797452580.0
@@ -15,9 +25,24 @@
   "ts": 1797447293.0
  },
  {
+  "titulo": "Petróleo Brent sobe ligeiramente com mudanças políticas nos EUA e em Israel em foco, em meio à redução do prêmio de risco do Oriente Médio",
+  "fonte": "Traders Union",
+  "ts": 1797444164.0
+ },
+ {
   "titulo": "Raio-x da P-80: a plataforma gigante da Petrobras que chegou a Búzios, vai ligar 14 poços e tem até robô para operar poço sozinho",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797438240.0
+ },
+ {
+  "titulo": "Tempo real: Ibovespa firma alta com Petrobras (PETR4) e exterior positivo; dólar avança",
+  "fonte": "Money Times",
+  "ts": 1797436800.0
+ },
+ {
+  "titulo": "Petróleo se recupera de mínimas de quatro meses após novos ataques a petroleiros",
+  "fonte": "Traders Union",
+  "ts": 1797436471.0
  },
  {
   "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada após golpe em MG",
@@ -98,30 +123,5 @@
   "titulo": "Petróleo fecha em queda com expectativas de excedente de oferta global em 2027",
   "fonte": "agência eixos",
   "ts": 1797371787.0
- },
- {
-  "titulo": "Barril de Brent cai para 83 dólares e atinge nível mais baixo desde agosto",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797371160.0
- },
- {
-  "titulo": "NO G20, LULA COBRA FIM DOS COMBUSTÍVEIS FÓSSEIS ENQUANTO PETROBRAS DESPEJA US$ 87 BILHÕES NA PRODUÇÃO DE MAIS PETRÓLEO",
-  "fonte": "Diário 360",
-  "ts": 1797367860.0
- },
- {
-  "titulo": "Petróleo fecha em queda diante de excesso de oferta global em 2027",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797367020.0
- },
- {
-  "titulo": "Lula cobra redução do uso de petróleo no G20, enquanto Petrobras amplia investimentos no setor",
-  "fonte": "Revista Oeste",
-  "ts": 1797365531.0
- },
- {
-  "titulo": "Campo de Búzios supera 1,3 milhão de barris de petróleo por dia com impulso da plataforma P-78, diz Petrobras",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797365520.0
  }
 ]
