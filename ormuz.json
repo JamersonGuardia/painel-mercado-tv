@@ -1,10 +1,5 @@
 [
  {
-  "titulo": "Guarda do Irã diz que quatro petroleiros explodiram e pegaram fogo em Ormuz",
-  "fonte": "O Cafezinho",
-  "ts": 1797509100.0
- },
- {
   "titulo": "Gás europeu sobe com ataques a petroleiros no Golfo e no Estreito de Ormuz",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1797500160.0
@@ -20,9 +15,9 @@
   "ts": 1797481200.0
  },
  {
-  "titulo": "Irã ataca petroleiro a 400 milhas de Ormuz, e drones atingem navios em Basra, no Iraque",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797477120.0
+  "titulo": "Vídeo mostra 4 petroleiros explodindo no Estreito de Ormuz após serem atingidos por minas e atacados por drones.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797477224.0
  },
  {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
@@ -33,11 +28,6 @@
   "titulo": "Petróleo sobe forte após queda inesperada nos estoques dos EUA e ataques a navios em Ormuz",
   "fonte": "Bom Dia Mercado",
   "ts": 1797452279.0
- },
- {
-  "titulo": "Quatro navios-tanque são atacados no estreito de Ormuz",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1797450660.0
  },
  {
   "titulo": "Quatro navios-tanque são alvejados nas proximidades do estreito de Ormuz",
@@ -53,6 +43,11 @@
   "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
   "fonte": "O Liberal",
   "ts": 1797448314.0
+ },
+ {
+  "titulo": "Irão anuncia \"nova fase de gestão\" do Estreito de Ormuz",
+  "fonte": "Executive Digest",
+  "ts": 1797444240.0
  },
  {
   "titulo": "Com Ormuz fechado, 25% do petróleo marítimo do mundo travou, e o Brasil ganha uma janela que pode não se repetir",
@@ -73,5 +68,10 @@
   "titulo": "O IRÃ VOLTA A AMEAÇAR ATACAR AS BASES DOS ESTADOS UNIDOS E OS VIZINHOS DO ESTREITO DE ORMUZ SE O BLOQUEIO NAVAL NÃO FOR SUSPENSO",
   "fonte": "Petronotícias",
   "ts": 1797433200.0
+ },
+ {
+  "titulo": "Petróleo sobe com tensões em Ormuz, mas segue perto das mínimas de quatro meses",
+  "fonte": "Valor Econômico",
+  "ts": 1797425372.0
  }
 ]

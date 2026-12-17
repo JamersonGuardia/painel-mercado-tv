@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
+  "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa",
   "fonte": "G1",
-  "ts": 1797501603.0,
+  "ts": 1797512342.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Epstein: Trump veta projeto de lei sobre arquivos do criminoso minutos antes de entrar em vigor",
+  "fonte": "BBC",
+  "ts": 1797506568.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Temporal deixa uma pessoa morta em Barra do Piraí, provoca alagamentos e coloca 21 cidades do RJ em alerta",
-  "fonte": "G1",
-  "ts": 1797500622.0,
+  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797499184.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
-  "fonte": "CNN Brasil",
-  "ts": 1797489657.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
-  "fonte": "CNN Brasil",
-  "ts": 1797479398.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Paralisação de ônibus em BH é suspensa após acordo no TRT",
+  "titulo": "Forte chuva causa alagamentos, enxurrada e deslizamento em Paracambi",
   "fonte": "G1",
-  "ts": 1797430240.0,
+  "ts": 1797503206.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Bebê morre após ataque de guaxinim criado em casa que funcionava como creche",
   "fonte": "Portal Mie",
   "ts": 1797485088.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PT de SP confirma presença de Erika Hilton, casal Boulos e outros ex-psolistas em ato de filiação com Lula; veja nomes",
+  "fonte": "O GLOBO",
+  "ts": 1797499331.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Relatório revela o que aconteceu nos minutos que antecederam queda de jato que matou nove pessoas na Flórida",
+  "fonte": "O GLOBO",
+  "ts": 1797499003.0,
   "secao": "Mundo"
  },
  {
@@ -60,21 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cerca de 9 mil clientes seguem sem energia em BH após temporal; Cemig prevê normalização nesta quinta",
-  "fonte": "G1",
-  "ts": 1797500572.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Relatório revela o que aconteceu nos minutos que antecederam queda de jato que matou nove pessoas na Flórida",
-  "fonte": "O GLOBO",
-  "ts": 1797499003.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE",
-  "fonte": "ICL Notícias",
-  "ts": 1797502486.0,
+  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
+  "fonte": "CNN Brasil",
+  "ts": 1797489657.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem levado por enxurrada em Cajamar (SP) é encontrado dormindo em casa",
-  "fonte": "CNN Brasil",
-  "ts": 1797498407.0,
+  "titulo": "Tietê: por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso",
+  "fonte": "BBC",
+  "ts": 1797502352.0,
   "secao": "Brasil"
  },
  {
