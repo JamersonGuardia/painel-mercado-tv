@@ -10,6 +10,11 @@
   "ts": 1797524732.0
  },
  {
+  "titulo": "Petróleo sobe com reavaliação dos riscos de oferta no Oriente Médio",
+  "fonte": "Traders Union",
+  "ts": 1797523044.0
+ },
+ {
   "titulo": "Preço do Petróleo Hoje: Brent a US$ 88,83 Após Ataques a Petroleiros Perto de Fujairah e Basra",
   "fonte": "FinanceFeeds",
   "ts": 1797518196.0
@@ -40,9 +45,24 @@
   "ts": 1797510397.0
  },
  {
+  "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes Por Reuters",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1797509880.0
+ },
+ {
   "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes",
-  "fonte": "UOL Economia",
-  "ts": 1797509926.0
+  "fonte": "TradingView",
+  "ts": 1797509544.0
+ },
+ {
+  "titulo": "Ações hoje: Ibovespa tenta emendar alta com futuros de Nova York e petróleo em avanço e Vale no radar",
+  "fonte": "Portal Canaã",
+  "ts": 1797509340.0
+ },
+ {
+  "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por mais 60 dias",
+  "fonte": "ClicRDC",
+  "ts": 1797503448.0
  },
  {
   "titulo": "Governo mantém taxação do petróleo diante de conflito entre EUA e Irã",
@@ -90,11 +110,6 @@
   "ts": 1797484800.0
  },
  {
-  "titulo": "Governo prorroga Imposto de 12% sobre exportação de petróleo por mais 60 dias",
-  "fonte": "Jornal Metropolitan",
-  "ts": 1797477695.0
- },
- {
   "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por 60 dias",
   "fonte": "Tribuna do Paraná",
   "ts": 1797476820.0
@@ -108,20 +123,5 @@
   "titulo": "Governo estende imposto de 12% sobre exportação de petróleo por 60 dias - aRede",
   "fonte": "aRede",
   "ts": 1797470297.0
- },
- {
-  "titulo": "OE2026. Governo estima queda do preço do petróleo para 65,4 dólares",
-  "fonte": "RTP",
-  "ts": 1797467951.0
- },
- {
-  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
-  "fonte": "RTP",
-  "ts": 1797467951.0
- },
- {
-  "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias",
-  "fonte": "SB24Horas",
-  "ts": 1797465838.0
  }
 ]
