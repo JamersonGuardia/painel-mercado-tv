@@ -12,27 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-  "fonte": "G1",
-  "ts": 1797521112.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Premiê do Reino Unido propõe fechar Câmara dos Lordes e trocar por Senado",
-  "fonte": "CNN Brasil",
-  "ts": 1797510033.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
   "fonte": "Poder360",
   "ts": 1797525000.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
-  "fonte": "CNN Brasil",
-  "ts": 1797509314.0,
+  "titulo": "Governo britânico anuncia plano para substituir Câmara dos Lordes por Senado eleito até 2030",
+  "fonte": "O GLOBO",
+  "ts": 1797512239.0,
   "secao": "Mundo"
  },
  {
@@ -42,27 +30,39 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
+  "fonte": "CNN Brasil",
+  "ts": 1797509314.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+  "fonte": "G1",
+  "ts": 1797521112.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
   "fonte": "G1",
   "ts": 1797499975.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ibaneis ligou para Vorcaro momentos antes de sancionar lei que autorizou BRB a comprar o Master",
-  "fonte": "G1",
-  "ts": 1797437612.0,
+  "titulo": "R$ 407 mil, 27 relógios de luxo e 8 carros: veja o que a PF apreendeu em operação que mirou Ibaneis",
+  "fonte": "R7",
+  "ts": 1797439661.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avião com pilota brasileira despedaçou no ar antes de cair, diz relatório",
+  "titulo": "Avião com piloto brasileira despedaçou no ar antes de cair, diz relatório",
   "fonte": "CNN Brasil",
   "ts": 1797507331.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Blocos de rua de BH x Cleitinho: entenda impasse após corte de patrocínio de R$ 15 milhões",
+  "titulo": "Entenda por que buscas por 15 desaparecidos de naufrágio foram suspensas no litoral do RS; 1 tripulante morreu e 9 sobreviveram",
   "fonte": "G1",
-  "ts": 1797490888.0,
+  "ts": 1797480000.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PT de SP confirma presença de Erika Hilton, casal Boulos e outros ex-psolistas em ato de filiação com Lula; veja nomes",
-  "fonte": "O GLOBO",
-  "ts": 1797499331.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
-  "fonte": "O GLOBO",
-  "ts": 1797496427.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
-  "fonte": "Terra",
-  "ts": 1797474600.0,
+  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797499184.0,
   "secao": "Brasil"
  },
  {
   "titulo": "‘Narco-submarinos’ e novas rotas: Europa enfrenta ‘tsunami’ de cocaína, diz relatório",
   "fonte": "R7",
   "ts": 1797483601.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Blocos de rua de BH x Cleitinho: entenda impasse após corte de patrocínio de R$ 15 milhões",
+  "fonte": "G1",
+  "ts": 1797490888.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Bebê de 4 meses morre após ser atacada por guaxinim em creche; VÍDEO mostra prisão",
+  "fonte": "G1",
+  "ts": 1797512901.0,
   "secao": "Mundo"
  }
 ]
