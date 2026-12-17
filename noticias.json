@@ -15,6 +15,11 @@
   "ts": 1797514323.0
  },
  {
+  "titulo": "Dólar recua 0,53% com Brent acima de US$ 88",
+  "fonte": "SpaceMoney",
+  "ts": 1797511080.0
+ },
+ {
   "titulo": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
   "fonte": "InfoMoney",
   "ts": 1797510397.0
@@ -70,6 +75,11 @@
   "ts": 1797484800.0
  },
  {
+  "titulo": "O petróleo bruto Brent registrou sua maior alta em mais de um mês.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797478853.0
+ },
+ {
   "titulo": "Governo prorroga Imposto de 12% sobre exportação de petróleo por mais 60 dias",
   "fonte": "Jornal Metropolitan",
   "ts": 1797477695.0
@@ -113,15 +123,5 @@
   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias",
   "fonte": "SB24Horas",
   "ts": 1797465838.0
- },
- {
-  "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-  "fonte": "Agência Brasil",
-  "ts": 1797464820.0
- },
- {
-  "titulo": "Brent sobe 3,66% e fecha nos 86,18 dólares, após o mínimo desde agosto",
-  "fonte": "pressnet.pt",
-  "ts": 1797463594.0
  }
 ]
