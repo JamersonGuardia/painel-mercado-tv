@@ -24,33 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
-  "fonte": "G1",
-  "ts": 1797501603.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
-  "fonte": "CNN Brasil",
-  "ts": 1797509314.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
-  "fonte": "G1",
-  "ts": 1797521112.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
-  "fonte": "G1",
-  "ts": 1797499975.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "R$ 407 mil, 27 relógios de luxo e 8 carros: veja o que a PF apreendeu em operação que mirou Ibaneis",
-  "fonte": "R7",
-  "ts": 1797439661.0,
+  "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+  "fonte": "Agência Brasil",
+  "ts": 1797503400.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +36,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Entenda por que buscas por 15 desaparecidos de naufrágio foram suspensas no litoral do RS; 1 tripulante morreu e 9 sobreviveram",
+  "titulo": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
   "fonte": "G1",
-  "ts": 1797480000.0,
+  "ts": 1797501603.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Defesa de Maduro vai pedir que acusações sejam retiradas nos EUA",
+  "fonte": "Terra",
+  "ts": 1797502860.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ibaneis ligou para Vorcaro momentos antes de sancionar lei que autorizou BRB a comprar o Master",
+  "fonte": "G1",
+  "ts": 1797437612.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
+  "fonte": "G1",
+  "ts": 1797499975.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+  "fonte": "G1",
+  "ts": 1797521112.0,
   "secao": "Brasil"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Bebê de 4 meses morre após ser atacada por guaxinim em creche; VÍDEO mostra prisão",
-  "fonte": "G1",
-  "ts": 1797512901.0,
+  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
+  "fonte": "O GLOBO",
+  "ts": 1797496427.0,
   "secao": "Mundo"
  }
 ]
