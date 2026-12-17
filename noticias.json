@@ -10,6 +10,11 @@
   "ts": 1797524732.0
  },
  {
+  "titulo": "Os preços do petróleo dispararam após uma série de ataques a petroleiros no Oriente Médio.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797524385.0
+ },
+ {
   "titulo": "Petróleo sobe com reavaliação dos riscos de oferta no Oriente Médio",
   "fonte": "Traders Union",
   "ts": 1797523044.0
@@ -118,10 +123,5 @@
   "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por 60 dias",
   "fonte": "Tribuna do Paraná",
   "ts": 1797476820.0
- },
- {
-  "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por mais 60 dias",
-  "fonte": "Metrópoles",
-  "ts": 1797472020.0
  }
 ]
