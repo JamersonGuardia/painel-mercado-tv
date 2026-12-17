@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
+  "fonte": "Money Times",
+  "ts": 1797538920.0
+ },
+ {
+  "titulo": "Petróleo sobe mais de 3% com novos ataques a navios no Golfo Pérsico",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797537900.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pode cair abaixo de R$ 35 mesmo com recuperação do petróleo? Veja os níveis decisivos",
+  "fonte": "Guia do Investidor",
+  "ts": 1797537475.0
+ },
+ {
   "titulo": "Manutenção de carros antigos exige atenção a peças, combustíveis e lubrificantes",
   "fonte": "33 Giga",
   "ts": 1797526933.0
@@ -23,6 +38,11 @@
   "titulo": "Preço do Petróleo Hoje: Brent a US$ 88,83 Após Ataques a Petroleiros Perto de Fujairah e Basra",
   "fonte": "FinanceFeeds",
   "ts": 1797518196.0
+ },
+ {
+  "titulo": "Governo mantém imposto de exportação de petróleo em 12% por até 60 dias",
+  "fonte": "Últimas Notícias",
+  "ts": 1797516661.0
  },
  {
   "titulo": "Por que e como o petróleo influencia os investimentos?",
@@ -103,25 +123,5 @@
   "titulo": "Petróleo amplia ganhos com ataques a petroleiros no Oriente Médio e preocupações com o abastecimento",
   "fonte": "Money Times",
   "ts": 1797497580.0
- },
- {
-  "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120",
-  "fonte": "RTP",
-  "ts": 1797492298.0
- },
- {
-  "titulo": "Petróleo Sobe 2% e Brent Aproxima-se dos US$ 88 Por Barril Após Novos Ataques a Petroleiros no Médio Oriente",
-  "fonte": "revista.tempo.co.mz",
-  "ts": 1797489594.0
- },
- {
-  "titulo": "Existências de petróleo dos EUA recuam e Brent e WTI sobem 3% em conjunto",
-  "fonte": "IDNFinancials",
-  "ts": 1797484800.0
- },
- {
-  "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por 60 dias",
-  "fonte": "Tribuna do Paraná",
-  "ts": 1797476820.0
  }
 ]

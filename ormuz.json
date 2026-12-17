@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
+  "fonte": "Money Times",
+  "ts": 1797538920.0
+ },
+ {
   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Ormuz e não vai resolver El Niño, diz Galípolo",
   "fonte": "ICL Notícias",
   "ts": 1797532992.0
@@ -8,11 +13,6 @@
   "titulo": "Economias - Estreito de Ormuz, guerras comerciais e inteligência artificial: o balanço de 2026 no comércio mundial",
   "fonte": "RFI",
   "ts": 1797530881.0
- },
- {
-  "titulo": "Teerão anuncia abate de drone norte-americano sobre Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797520020.0
  },
  {
   "titulo": "Guarda do Irã diz que quatro petroleiros explodiram e pegaram fogo em Ormuz",
@@ -30,9 +30,19 @@
   "ts": 1797491040.0
  },
  {
+  "titulo": "Uma série de navios-tanque explodiram e pegaram fogo no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797483984.0
+ },
+ {
   "titulo": "Qatar procura navios de GNL antigos para acelerar as exportações através do Estreito de Ormuz",
   "fonte": "IDNFinancials",
   "ts": 1797481200.0
+ },
+ {
+  "titulo": "Vídeo mostra 4 petroleiros explodindo no Estreito de Ormuz após serem atingidos por minas e atacados por drones.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797477224.0
  },
  {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
@@ -63,15 +73,5 @@
   "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
   "fonte": "eixos",
   "ts": 1797447660.0
- },
- {
-  "titulo": "Irão anuncia \"nova fase de gestão\" do Estreito de Ormuz",
-  "fonte": "Executive Digest",
-  "ts": 1797444240.0
- },
- {
-  "titulo": "Com Ormuz fechado, 25% do petróleo marítimo do mundo travou, e o Brasil ganha uma janela que pode não se repetir",
-  "fonte": "Revista Amazônia",
-  "ts": 1797443340.0
  }
 ]

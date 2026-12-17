@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia que Alexandre Padilha continua como ministro da Saúde",
-  "fonte": "UOL Notícias",
-  "ts": 1797521534.0,
+  "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+  "fonte": "Agência Brasil",
+  "ts": 1797503400.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
-  "fonte": "Agência Brasil",
-  "ts": 1797503400.0,
+  "titulo": "Greve de ônibus em BH continua após assembleia de motoristas",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797532929.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve de ônibus em BH continua após assembleia de motoristas",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797532929.0,
+  "titulo": "Propina para Ibaneis foi transportada em “sacolas amassadas”, diz PF",
+  "fonte": "Poder360",
+  "ts": 1797512779.0,
   "secao": "Brasil"
  },
  {
@@ -66,33 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Avião com piloto brasileira despedaçou no ar antes de cair, diz relatório",
-  "fonte": "CNN Brasil",
-  "ts": 1797507331.0,
+  "titulo": "Zelensky diz que aceita renunciar se Rússia acabar com guerra e Trump alfineta: “Deveria”",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797420060.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Blocos de rua de BH x Cleitinho: entenda impasse após corte de patrocínio de R$ 15 milhões",
+  "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
   "fonte": "G1",
-  "ts": 1797490888.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Senado das Filipinas aprova impeachment da vice-presidente Sara Duterte",
-  "fonte": "G1",
-  "ts": 1797499975.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Orçamento 2027: Relator apresenta parecer com R$ 68,9 bilhões em emendas parlamentares",
-  "fonte": "Estadão",
-  "ts": 1797506423.0,
+  "ts": 1797521112.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Bebê de 4 meses morre após ser atacada por guaxinim em creche; VÍDEO mostra prisão",
   "fonte": "G1",
   "ts": 1797512901.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Senado pode votar PEC do fim da reeleição que prevê mandatos de cinco anos e unifica eleições; veja ponto a ponto",
+  "fonte": "O GLOBO",
+  "ts": 1797476400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
+  "fonte": "O GLOBO",
+  "ts": 1797496427.0,
   "secao": "Mundo"
  }
 ]
