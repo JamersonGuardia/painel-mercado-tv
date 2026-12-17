@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preço do petróleo Brent sobe, enquanto condições de sobrecompra recomendam cautela aos compradores",
+  "fonte": "Traders Union",
+  "ts": 1797499182.0
+ },
+ {
   "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
   "fonte": "Exame",
   "ts": 1797498295.0
@@ -55,16 +60,6 @@
   "ts": 1797467951.0
  },
  {
-  "titulo": "Governo mantém taxação de 12% sobre exportação de petróleo diante de crise no Oriente Médio",
-  "fonte": "Plantão Brasil",
-  "ts": 1797467393.0
- },
- {
-  "titulo": "Gecex mantém imposto de 12% sobre exportações de petróleo por mais 60 dias",
-  "fonte": "83 Agora",
-  "ts": 1797467028.0
- },
- {
   "titulo": "Mercado financeiro brasileiro se recupera com alta do Ibovespa e petróleo",
   "fonte": "Metrô News Jornal",
   "ts": 1797466080.0
@@ -80,14 +75,14 @@
   "ts": 1797464820.0
  },
  {
+  "titulo": "Brent sobe 3,66% e fecha nos 86,18 dólares, após o mínimo desde agosto",
+  "fonte": "pressnet.pt",
+  "ts": 1797463594.0
+ },
+ {
   "titulo": "Petróleo sobe 3% após ataques a petroleiros no Golfo Pérsico",
   "fonte": "TV Sim Brasil",
   "ts": 1797461128.0
- },
- {
-  "titulo": "Petróleo fecha em alta com dados de estoques nos EUA",
-  "fonte": "SpaceMoney",
-  "ts": 1797457320.0
  },
  {
   "titulo": "Petróleo sobe 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
@@ -123,5 +118,10 @@
   "titulo": "Petróleo sobe 3% com ameaças ao transporte no Golfo; Brent fica acima dos US$ 85",
   "fonte": "UOL Economia",
   "ts": 1797451860.0
+ },
+ {
+  "titulo": "Nova geração do jogo do bicho diversifica negócios e chega aos dutos da Petrobras",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797451740.0
  }
 ]

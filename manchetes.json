@@ -1,26 +1,14 @@
 [
  {
-  "titulo": "AO VIVO: Jardim Pantanal amanhece debaixo d'água em SP após temporal que fez Rio Tietê transbordar; acompanhe",
+  "titulo": "Preparatórios de R$ 30 mil pagos pela faculdade, rotina de simulados e média mais alta: como cursos de medicina tentaram 'sair do buraco' no Enamed",
   "fonte": "G1",
-  "ts": 1797499628.0,
+  "ts": 1797490800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
-  "fonte": "G1",
-  "ts": 1797487200.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
-  "fonte": "CartaCapital",
-  "ts": 1797443580.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Análise: Líderes mundiais cobram regulação da IA no G20, mas Trump rejeita",
-  "fonte": "CNN Brasil",
-  "ts": 1797429009.0,
+  "titulo": "Maduro vai pedir que acusações sejam retiradas nos EUA",
+  "fonte": "UOL Notícias",
+  "ts": 1797478266.0,
   "secao": "Mundo"
  },
  {
@@ -30,15 +18,51 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Zelensky diz que aceita renunciar se Rússia acabar com guerra e Trump alfineta: “Deveria”",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797420060.0,
+  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
+  "fonte": "G1",
+  "ts": 1797487200.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
   "fonte": "Terra",
   "ts": 1797474604.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Líderes mundiais cobram regulação da IA no G20, mas Trump rejeita",
+  "fonte": "CNN Brasil",
+  "ts": 1797429009.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
+  "fonte": "CNN Brasil",
+  "ts": 1797489657.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+  "fonte": "CNN Brasil",
+  "ts": 1797423022.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Chuva faz Tietê transbordar, bloqueia Marginal e alaga mais de 50 vias",
+  "fonte": "R7",
+  "ts": 1797464452.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Zelensky diz que aceita renunciar se Rússia acabar com guerra e Trump alfineta: “Deveria”",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797420060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Forte chuva derruba árvores, bloqueia vias e provoca alertas em BH e em cidades da Região Metropolitana",
+  "fonte": "G1",
+  "ts": 1797475113.0,
   "secao": "Brasil"
  },
  {
@@ -69,30 +93,6 @@
   "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
   "fonte": "Poder360",
   "ts": 1797437958.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Enamed: após disputa na Justiça, nova lei muda regras para punir cursos de Medicina; entenda o que vale para 2025 e 2026",
-  "fonte": "G1",
-  "ts": 1797427801.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA preparam envio de militares a Cuba em meio a tensões com Havana, diz jornal",
-  "fonte": "Jovem Pan",
-  "ts": 1797420838.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara aprova PL que regulamenta negociação no serviço público",
-  "fonte": "Poder360",
-  "ts": 1797454358.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797423022.0,
   "secao": "Mundo"
  }
 ]
