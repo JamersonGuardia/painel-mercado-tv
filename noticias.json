@@ -47,7 +47,7 @@
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1797498044.0
+  "ts": 1797498198.0
  },
  {
   "titulo": "Tensão no Oriente Médio faz governo manter imposto sobre petróleo",
@@ -100,11 +100,6 @@
   "ts": 1797470297.0
  },
  {
-  "titulo": "Prorrogação do Imposto de Exportação de Petróleo por 60 Dias é Confirmada",
-  "fonte": "Metrô News Jornal",
-  "ts": 1797469500.0
- },
- {
   "titulo": "OE2026. Governo estima queda do preço do petróleo para 65,4 dólares",
   "fonte": "RTP",
   "ts": 1797467951.0
@@ -123,5 +118,10 @@
   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias",
   "fonte": "SB24Horas",
   "ts": 1797465838.0
+ },
+ {
+  "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+  "fonte": "Agência Brasil",
+  "ts": 1797464820.0
  }
 ]
