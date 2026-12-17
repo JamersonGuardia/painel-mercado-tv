@@ -15,11 +15,6 @@
   "ts": 1797481200.0
  },
  {
-  "titulo": "Vídeo mostra 4 petroleiros explodindo no Estreito de Ormuz após serem atingidos por minas e atacados por drones.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797477224.0
- },
- {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797454560.0
@@ -73,5 +68,10 @@
   "titulo": "O IRÃ VOLTA A AMEAÇAR ATACAR AS BASES DOS ESTADOS UNIDOS E OS VIZINHOS DO ESTREITO DE ORMUZ SE O BLOQUEIO NAVAL NÃO FOR SUSPENSO",
   "fonte": "Petronotícias",
   "ts": 1797433200.0
+ },
+ {
+  "titulo": "Petróleo sobe com tensões em Ormuz, mas segue perto das mínimas de quatro meses",
+  "fonte": "Valor Econômico",
+  "ts": 1797425372.0
  }
 ]
