@@ -1,26 +1,26 @@
 [
  {
-  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
-  "fonte": "CNN Brasil",
-  "ts": 1797489657.0,
+  "titulo": "AO VIVO: Jardim Pantanal amanhece debaixo d'água em SP após temporal que fez Rio Tietê transbordar; acompanhe",
+  "fonte": "G1",
+  "ts": 1797499628.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump veta lei que exigia divulgação de mais ficheiros do caso Epstein",
-  "fonte": "Público",
-  "ts": 1797496862.0,
+  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
+  "fonte": "CNN Brasil",
+  "ts": 1797509314.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Preparatórios de R$ 30 mil pagos pela faculdade, rotina de simulados e média mais alta: como cursos de medicina tentaram 'sair do buraco' no Enamed",
-  "fonte": "G1",
-  "ts": 1797490800.0,
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Maduro vai pedir que acusações sejam retiradas nos EUA",
-  "fonte": "UOL Notícias",
-  "ts": 1797478266.0,
+  "titulo": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
+  "fonte": "CNN Brasil",
+  "ts": 1797479398.0,
   "secao": "Mundo"
  },
  {
@@ -38,19 +38,7 @@
  {
   "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
   "fonte": "Terra",
-  "ts": 1797474604.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
-  "fonte": "G1",
-  "ts": 1797487200.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "AO VIVO: Jardim Pantanal amanhece debaixo d'água em SP após temporal que fez Rio Tietê transbordar; acompanhe",
-  "fonte": "G1",
-  "ts": 1797499628.0,
+  "ts": 1797474600.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +48,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
+  "fonte": "CNN Brasil",
+  "ts": 1797489657.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Sede do partido de extrema direita Vox, em Madri, é alvo de buscas em investigação por suspeita de fraude",
+  "fonte": "O GLOBO",
+  "ts": 1797496427.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Cerca de 9 mil clientes seguem sem energia em BH após temporal; Cemig prevê normalização nesta quinta",
   "fonte": "G1",
   "ts": 1797500572.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797412222.0,
+  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
+  "fonte": "G1",
+  "ts": 1797487200.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
-  "fonte": "Poder360",
-  "ts": 1797437958.0,
+  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+  "fonte": "CNN Brasil",
+  "ts": 1797412222.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE",
-  "fonte": "ICL Notícias",
-  "ts": 1797502486.0,
+  "titulo": "Homem levado por enxurrada em Cajamar (SP) é encontrado dormindo em casa",
+  "fonte": "CNN Brasil",
+  "ts": 1797498407.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Zelensky diz que aceita renunciar se Rússia acabar com guerra e Trump alfineta: “Deveria”",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797420060.0,
+  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
+  "fonte": "Poder360",
+  "ts": 1797437958.0,
   "secao": "Mundo"
  }
 ]
