@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Preparatórios de R$ 30 mil pagos pela faculdade, rotina de simulados e média mais alta: como cursos de medicina tentaram 'sair do buraco' no Enamed",
-  "fonte": "G1",
-  "ts": 1797490800.0,
+  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
+  "fonte": "CNN Brasil",
+  "ts": 1797489657.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797499184.0,
+  "titulo": "Temporal provoca caos em São Paulo, deixa carros submersos e causa mais de mil quilômetros de congestionamento",
+  "fonte": "G1",
+  "ts": 1797465407.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA e Colômbia fecham acordo para reduzir tarifas comerciais",
+  "fonte": "CNN Brasil",
+  "ts": 1797470395.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
-  "fonte": "Terra",
-  "ts": 1797474604.0,
+  "titulo": "Paralisação dos ônibus reacende na Estação Barreiro, em BH, após reunião entre sindicato e empresas",
+  "fonte": "O Tempo",
+  "ts": 1797454301.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Líderes mundiais cobram regulação da IA no G20, mas Trump rejeita",
-  "fonte": "CNN Brasil",
-  "ts": 1797429009.0,
+  "titulo": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
+  "fonte": "G1",
+  "ts": 1797502659.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
-  "fonte": "CNN Brasil",
-  "ts": 1797489657.0,
+  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
+  "fonte": "Terra",
+  "ts": 1797474604.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva faz Tietê transbordar, bloqueia Marginal e alaga mais de 50 vias",
-  "fonte": "R7",
-  "ts": 1797464452.0,
+  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+  "fonte": "BBC",
+  "ts": 1797422515.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Líderes mundiais cobram regulação da IA no G20, mas Trump rejeita",
+  "fonte": "CNN Brasil",
+  "ts": 1797429009.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Início da reforma tributária pode ficar para abril de 2027",
+  "fonte": "Poder360",
+  "ts": 1797374380.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Forte chuva derruba árvores, bloqueia vias e provoca alertas em BH e em cidades da Região Metropolitana",
-  "fonte": "G1",
-  "ts": 1797475113.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
-  "fonte": "ICL Notícias",
-  "ts": 1797251276.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-  "fonte": "BBC",
-  "ts": 1797422515.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-  "fonte": "G1",
-  "ts": 1797437363.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Homem levado por enxurrada em Cajamar (SP) é encontrado dormindo em casa",
   "fonte": "CNN Brasil",
   "ts": 1797498407.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
-  "fonte": "Poder360",
-  "ts": 1797437958.0,
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
   "secao": "Mundo"
  }
 ]
