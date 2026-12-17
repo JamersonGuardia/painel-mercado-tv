@@ -2,7 +2,7 @@
  {
   "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa",
   "fonte": "G1",
-  "ts": 1797512342.0,
+  "ts": 1797516706.0,
   "secao": "Brasil"
  },
  {
@@ -12,21 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
+  "titulo": "Tietê: por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso",
+  "fonte": "BBC",
+  "ts": 1797502352.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
+  "titulo": "Premiê do Reino Unido propõe fechar Câmara dos Lordes e trocar por Senado",
   "fonte": "CNN Brasil",
-  "ts": 1797509314.0,
+  "ts": 1797510033.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797499184.0,
+  "titulo": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
+  "fonte": "G1",
+  "ts": 1797501603.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Forte chuva causa alagamentos, enxurrada e deslizamento em Paracambi",
-  "fonte": "G1",
-  "ts": 1797503206.0,
+  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797499184.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Bebê morre após ataque de guaxinim criado em casa que funcionava como creche",
-  "fonte": "Portal Mie",
-  "ts": 1797485088.0,
+  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
+  "fonte": "CNN Brasil",
+  "ts": 1797509314.0,
   "secao": "Mundo"
  },
  {
@@ -66,6 +66,18 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
+  "fonte": "O GLOBO",
+  "ts": 1797496427.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Empresário é investigado por suposta fraude de R$ 51,3 milhões em eventos do GDF que nunca executou",
+  "fonte": "G1",
+  "ts": 1797505922.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "EUA e Colômbia fecham acordo para reduzir tarifas comerciais",
   "fonte": "CNN Brasil",
   "ts": 1797470395.0,
@@ -75,18 +87,6 @@
   "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
   "fonte": "CNN Brasil",
   "ts": 1797489657.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
-  "fonte": "O GLOBO",
-  "ts": 1797496427.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tietê: por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso",
-  "fonte": "BBC",
-  "ts": 1797502352.0,
   "secao": "Brasil"
  },
  {
