@@ -1,8 +1,33 @@
 [
  {
+  "titulo": "Existências de petróleo dos EUA recuam e Brent e WTI sobem 3% em conjunto",
+  "fonte": "IDNFinancials",
+  "ts": 1797484800.0
+ },
+ {
+  "titulo": "Governo prorroga Imposto de 12% sobre exportação de petróleo por mais 60 dias",
+  "fonte": "Jornal Metropolitan",
+  "ts": 1797477695.0
+ },
+ {
+  "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por 60 dias",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1797476820.0
+ },
+ {
+  "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por mais 60 dias",
+  "fonte": "Metrópoles",
+  "ts": 1797472020.0
+ },
+ {
   "titulo": "Governo mantém taxação de 12% sobre exportação de petróleo diante de crise no Oriente Médio",
   "fonte": "Plantão Brasil",
   "ts": 1797467283.0
+ },
+ {
+  "titulo": "Gecex mantém imposto de 12% sobre exportações de petróleo por mais 60 dias",
+  "fonte": "83 Agora",
+  "ts": 1797467028.0
  },
  {
   "titulo": "Mercado financeiro brasileiro se recupera com alta do Ibovespa e petróleo",
@@ -10,19 +35,24 @@
   "ts": 1797466080.0
  },
  {
+  "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias",
+  "fonte": "SB24Horas",
+  "ts": 1797465838.0
+ },
+ {
   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
   "fonte": "Agência Brasil",
   "ts": 1797464820.0
  },
  {
-  "titulo": "Brent sobe 3,66% e fecha nos 86,18 dólares, após o mínimo desde agosto",
-  "fonte": "pressnet.pt",
-  "ts": 1797463594.0
- },
- {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1797463134.0
+ },
+ {
+  "titulo": "Governador do Mato Grosso do Sul cobra Petrobras por fábrica de fertilizantes e mais gás para MS",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797462600.0
  },
  {
   "titulo": "Cotação do Brent para entrega em fevereiro recupera e fecha nos 86,18 dólares",
@@ -50,14 +80,14 @@
   "ts": 1797456600.0
  },
  {
-  "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85",
-  "fonte": "Jornal do Comércio",
-  "ts": 1797455587.0
- },
- {
   "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
   "fonte": "Regionalzão",
   "ts": 1797453714.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta em meio a tensões no Oriente Médio",
+  "fonte": "Money Times",
+  "ts": 1797453300.0
  },
  {
   "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76",
@@ -70,9 +100,9 @@
   "ts": 1797452580.0
  },
  {
-  "titulo": "Intensidade de emissões da produção de petróleo e gás sobe a 16,1 kgCO2eq por barril em 2025, ante 15,9, diz ANP",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797448440.0
+  "titulo": "Petróleo sobe 3% com ameaças ao transporte no Golfo; Brent fica acima dos US$ 85",
+  "fonte": "UOL Economia",
+  "ts": 1797451860.0
  },
  {
   "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada e dois são presos em Uberlândia",
@@ -85,11 +115,6 @@
   "ts": 1797444164.0
  },
  {
-  "titulo": "Raio-x da P-80: a plataforma gigante da Petrobras que chegou a Búzios, vai ligar 14 poços e tem até robô para operar poço sozinho",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797438240.0
- },
- {
   "titulo": "Petróleo se recupera de mínimas de quatro meses após novos ataques a petroleiros",
   "fonte": "Traders Union",
   "ts": 1797436471.0
@@ -98,30 +123,5 @@
   "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada após golpe em MG",
   "fonte": "G1",
   "ts": 1797435019.0
- },
- {
-  "titulo": "Dois homens são presos por estelionato e carga de lubrificantes avaliada em R$ 75 mil é recuperada em Uberlândia",
-  "fonte": "V9 Vitoriosa",
-  "ts": 1797425130.0
- },
- {
-  "titulo": "Etu Energias aposta na produção nacional de lubrificantes com nova fábrica em Luanda",
-  "fonte": "Jornal Mercado",
-  "ts": 1797422909.0
- },
- {
-  "titulo": "Ações hoje: Ibovespa tenta reagir após quatro quedas, com futuros de Nova York em alta e petróleo se recuperando",
-  "fonte": "Portal Canaã",
-  "ts": 1797422760.0
- },
- {
-  "titulo": "Petróleo cai quase 5% com expectativas de redução da tensão no Médio Oriente",
-  "fonte": "24 Notícias",
-  "ts": 1797422417.0
- },
- {
-  "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120",
-  "fonte": "RTP",
-  "ts": 1797419572.0
  }
 ]

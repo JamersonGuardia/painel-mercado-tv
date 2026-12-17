@@ -1,20 +1,8 @@
 [
  {
-  "titulo": "SP acumula em 72 horas chuva prevista para 20 dias e tem 3 alertas da Defesa Civil no mesmo dia; rio Tietê transbordou",
+  "titulo": "Temporal provoca caos em São Paulo, deixa carros submersos e causa mais de mil quilômetros de congestionamento",
   "fonte": "G1",
-  "ts": 1797449525.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
-  "fonte": "O GLOBO",
-  "ts": 1797430399.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
-  "fonte": "CartaCapital",
-  "ts": 1797443580.0,
+  "ts": 1797465407.0,
   "secao": "Brasil"
  },
  {
@@ -24,33 +12,45 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
+  "fonte": "CartaCapital",
+  "ts": 1797443580.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Volodymyr Zelensky e aliados europeus criticam aproximação entre Trump e Putin",
+  "fonte": "G1",
+  "ts": 1797467485.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Pressão do governo Lula faz Câmara adiar votação da PEC da Maioridade Penal para o próximo ano",
+  "fonte": "Estadão",
+  "ts": 1797445329.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
+  "fonte": "G1",
+  "ts": 1797457036.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
   "fonte": "Agência Brasil",
   "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-  "fonte": "G1",
-  "ts": 1797437363.0,
+  "titulo": "Sangue de São Januário não se liquefez na festa de hoje em Nápoles",
+  "fonte": "Templário de Maria",
+  "ts": 1797457928.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Mesmo com operações Verão e Tolerância Zero, Copacabana registra nova confusão e 10 ônibus são vandalizados",
-  "fonte": "G1",
-  "ts": 1797434291.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sangue de São Januário não se liquefez em Nápoles. Fenómeno visto como mau presságio",
-  "fonte": "24 Notícias",
-  "ts": 1797436808.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
+  "titulo": "Congresso aprova MP do novo Desenrola e texto vai à sanção",
   "fonte": "O GLOBO",
-  "ts": 1797457191.0,
+  "ts": 1797481051.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Empresário suspeito de matar ex-mulher em Lavras da Mangabeira é encontrado morto no Interior do CE",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797453240.0,
+  "titulo": "Chuvas podem adiar aulas para março em MS",
+  "fonte": "Campo Grande News",
+  "ts": 1797465540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Jato tentou desviar de mau tempo antes de queda que matou 9 na Flórida",
-  "fonte": "UOL Notícias",
-  "ts": 1797461823.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-  "fonte": "BBC",
-  "ts": 1797422515.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia e Ucrânia fazem maior troca de prisioneiros; ataque mata 7 em Kiev",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1797417420.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Raoni é enterrado em aldeia Kayapó após cerimônias de despedida em MT",
-  "fonte": "UOL Notícias",
-  "ts": 1797447029.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
   "fonte": "G1",
-  "ts": 1797425359.0,
+  "ts": 1797437363.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
+  "fonte": "O GLOBO",
+  "ts": 1797457191.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara aprova PL que regulamenta negociação no serviço público",
+  "fonte": "Poder360",
+  "ts": 1797454358.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
+  "fonte": "O GLOBO",
+  "ts": 1797430399.0,
   "secao": "Mundo"
  }
 ]

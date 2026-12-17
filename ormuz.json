@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Qatar procura navios de GNL antigos para acelerar as exportações através do Estreito de Ormuz",
+  "fonte": "IDNFinancials",
+  "ts": 1797481200.0
+ },
+ {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797454560.0
@@ -7,7 +12,7 @@
  {
   "titulo": "Quatro navios-tanque são alvejados nas proximidades do estreito de Ormuz",
   "fonte": "Tribuna do Sertão",
-  "ts": 1797450696.0
+  "ts": 1797450660.0
  },
  {
   "titulo": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
@@ -45,6 +50,11 @@
   "ts": 1797425372.0
  },
  {
+  "titulo": "Petróleo Estável Com Fluxos no Estreito de Ormuz a Manterem-se Resilientes Apesar de Ataques",
+  "fonte": "Diario Economico",
+  "ts": 1797421755.0
+ },
+ {
   "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
   "fonte": "Portal do Holanda",
   "ts": 1797418860.0
@@ -63,15 +73,5 @@
   "titulo": "Dois navios petroleiros explodem após colidir com minas navais perto de Ormuz",
   "fonte": "Opera Mundi",
   "ts": 1797402632.0
- },
- {
-  "titulo": "Goldman Sachs prevê que interrupções no Estreito de Ormuz impulsionem os investimentos globais em energia",
-  "fonte": "TradingView",
-  "ts": 1797397680.0
- },
- {
-  "titulo": "Guarda Revolucionária do Irã diz ter capturado terceiro drone naval dos EUA em Ormuz",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797376500.0
  }
 ]
