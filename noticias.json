@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo salta mais de 3% e Brent volta a rondar os US$ 90 após ataques no Golfo Pérsico",
+  "fonte": "BPMoney",
+  "ts": 1797540300.0
+ },
+ {
   "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
   "fonte": "Money Times",
   "ts": 1797538920.0
@@ -118,10 +123,5 @@
   "titulo": "Tensão no Oriente Médio faz governo manter imposto sobre petróleo",
   "fonte": "TV Sim Brasil",
   "ts": 1797497610.0
- },
- {
-  "titulo": "Petróleo amplia ganhos com ataques a petroleiros no Oriente Médio e preocupações com o abastecimento",
-  "fonte": "Money Times",
-  "ts": 1797497580.0
  }
 ]
