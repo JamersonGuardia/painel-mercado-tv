@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Temporal provoca caos em São Paulo, deixa carros submersos e causa mais de mil quilômetros de congestionamento",
+  "titulo": "AO VIVO: Jardim Pantanal amanhece debaixo d'água em SP após temporal que fez Rio Tietê transbordar; acompanhe",
   "fonte": "G1",
-  "ts": 1797465407.0,
+  "ts": 1797499628.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
-  "fonte": "Poder360",
-  "ts": 1797437958.0,
+  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
+  "fonte": "G1",
+  "ts": 1797487200.0,
   "secao": "Mundo"
  },
  {
@@ -18,63 +18,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Volodymyr Zelensky e aliados europeus criticam aproximação entre Trump e Putin",
-  "fonte": "G1",
-  "ts": 1797467485.0,
+  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
+  "fonte": "Poder360",
+  "ts": 1797437958.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Pressão do governo Lula faz Câmara adiar votação da PEC da Maioridade Penal para o próximo ano",
-  "fonte": "Estadão",
-  "ts": 1797445329.0,
+  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797499184.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
-  "fonte": "G1",
-  "ts": 1797457036.0,
+  "titulo": "Zelensky diz que aceita renunciar se Rússia acabar com guerra e Trump alfineta: “Deveria”",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797420060.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sangue de São Januário não se liquefez na festa de hoje em Nápoles",
-  "fonte": "Templário de Maria",
-  "ts": 1797457928.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Congresso aprova MP do novo Desenrola e texto vai à sanção",
-  "fonte": "O GLOBO",
-  "ts": 1797481051.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797423022.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Chuvas podem adiar aulas para março em MS",
-  "fonte": "Campo Grande News",
-  "ts": 1797465540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-  "fonte": "G1",
-  "ts": 1797437363.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
-  "fonte": "O GLOBO",
-  "ts": 1797457191.0,
+  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
+  "fonte": "Terra",
+  "ts": 1797474604.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara aprova PL que regulamenta negociação no serviço público",
-  "fonte": "Poder360",
-  "ts": 1797454358.0,
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Mesmo sem ação militar, a tomada de controle da economia de Cuba pelos EUA já começou",
+  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
+  "fonte": "G1",
+  "ts": 1797437363.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+  "fonte": "BBC",
+  "ts": 1797422515.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
+  "fonte": "CNN Brasil",
+  "ts": 1797423022.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Congresso aprova MP do novo Desenrola e texto vai à sanção",
   "fonte": "O GLOBO",
-  "ts": 1797430399.0,
+  "ts": 1797468567.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA preparam envio de militares a Cuba em meio a tensões com Havana, diz jornal",
+  "fonte": "Jovem Pan",
+  "ts": 1797420838.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Câmara aprova punição a bancos que negarem conta ou crédito a políticos",
+  "fonte": "Metrópoles",
+  "ts": 1797457980.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Sistema antimíssil euro-ucraniano vai ser testado no início de 2027",
+  "fonte": "CNN Portugal",
+  "ts": 1797461489.0,
   "secao": "Mundo"
  }
 ]

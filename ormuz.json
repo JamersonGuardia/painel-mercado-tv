@@ -1,13 +1,38 @@
 [
  {
+  "titulo": "Gás europeu sobe com ataques a petroleiros no Golfo e no Estreito de Ormuz",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1797500160.0
+ },
+ {
+  "titulo": "Crise no Estreito de Ormuz faz aumentar consumo mundial de carvão em 2026",
+  "fonte": "Jornal PT Green",
+  "ts": 1797491040.0
+ },
+ {
   "titulo": "Qatar procura navios de GNL antigos para acelerar as exportações através do Estreito de Ormuz",
   "fonte": "IDNFinancials",
   "ts": 1797481200.0
  },
  {
+  "titulo": "Vídeo mostra 4 petroleiros explodindo no Estreito de Ormuz após serem atingidos por minas e atacados por drones.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797477224.0
+ },
+ {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797454560.0
+ },
+ {
+  "titulo": "Petróleo sobe forte após queda inesperada nos estoques dos EUA e ataques a navios em Ormuz",
+  "fonte": "Bom Dia Mercado",
+  "ts": 1797452279.0
+ },
+ {
+  "titulo": "Quatro navios-tanque são atacados no estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1797450660.0
  },
  {
   "titulo": "Quatro navios-tanque são alvejados nas proximidades do estreito de Ormuz",
@@ -18,6 +43,11 @@
   "titulo": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797449006.0
+ },
+ {
+  "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
+  "fonte": "O Liberal",
+  "ts": 1797448314.0
  },
  {
   "titulo": "Irão anuncia \"nova fase de gestão\" do Estreito de Ormuz",
@@ -43,35 +73,5 @@
   "titulo": "O IRÃ VOLTA A AMEAÇAR ATACAR AS BASES DOS ESTADOS UNIDOS E OS VIZINHOS DO ESTREITO DE ORMUZ SE O BLOQUEIO NAVAL NÃO FOR SUSPENSO",
   "fonte": "Petronotícias",
   "ts": 1797433200.0
- },
- {
-  "titulo": "Petróleo sobe com tensões em Ormuz, mas segue perto das mínimas de quatro meses",
-  "fonte": "Valor Econômico",
-  "ts": 1797425372.0
- },
- {
-  "titulo": "Petróleo Estável Com Fluxos no Estreito de Ormuz a Manterem-se Resilientes Apesar de Ataques",
-  "fonte": "Diario Economico",
-  "ts": 1797421755.0
- },
- {
-  "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
-  "fonte": "Portal do Holanda",
-  "ts": 1797418860.0
- },
- {
-  "titulo": "O mundo pode reduzir sua dependência do estreito de Ormuz?",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1797410760.0
- },
- {
-  "titulo": "O Irã declarou que poderia reabrir o Estreito de Ormuz em 24 horas se os EUA cumprirem seus compromissos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797404567.0
- },
- {
-  "titulo": "Dois navios petroleiros explodem após colidir com minas navais perto de Ormuz",
-  "fonte": "Opera Mundi",
-  "ts": 1797402632.0
  }
 ]

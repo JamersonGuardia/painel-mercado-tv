@@ -1,13 +1,33 @@
 [
  {
+  "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
+  "fonte": "Exame",
+  "ts": 1797498295.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797498044.0
+ },
+ {
+  "titulo": "Tensão no Oriente Médio faz governo manter imposto sobre petróleo",
+  "fonte": "TV Sim Brasil",
+  "ts": 1797497610.0
+ },
+ {
+  "titulo": "Petróleo amplia ganhos com ataques a petroleiros no Oriente Médio e preocupações com o abastecimento",
+  "fonte": "Money Times",
+  "ts": 1797497580.0
+ },
+ {
+  "titulo": "Petróleo Sobe 2% e Brent Aproxima-se dos US$ 88 Por Barril Após Novos Ataques a Petroleiros no Médio Oriente",
+  "fonte": "O.Económico",
+  "ts": 1797487194.0
+ },
+ {
   "titulo": "Existências de petróleo dos EUA recuam e Brent e WTI sobem 3% em conjunto",
   "fonte": "IDNFinancials",
   "ts": 1797484800.0
- },
- {
-  "titulo": "Governo prorroga Imposto de 12% sobre exportação de petróleo por mais 60 dias",
-  "fonte": "Jornal Metropolitan",
-  "ts": 1797477695.0
  },
  {
   "titulo": "Governo mantém imposto de 12% sobre exportação de petróleo por 60 dias",
@@ -20,9 +40,19 @@
   "ts": 1797472020.0
  },
  {
-  "titulo": "Governo mantém taxação de 12% sobre exportação de petróleo diante de crise no Oriente Médio",
-  "fonte": "Plantão Brasil",
-  "ts": 1797467283.0
+  "titulo": "Governo estende imposto de 12% sobre exportação de petróleo por 60 dias - aRede",
+  "fonte": "aRede",
+  "ts": 1797470297.0
+ },
+ {
+  "titulo": "OE2026. Governo estima queda do preço do petróleo para 65,4 dólares",
+  "fonte": "RTP",
+  "ts": 1797467951.0
+ },
+ {
+  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
+  "fonte": "RTP",
+  "ts": 1797467951.0
  },
  {
   "titulo": "Gecex mantém imposto de 12% sobre exportações de petróleo por mais 60 dias",
@@ -45,29 +75,14 @@
   "ts": 1797464820.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797463134.0
- },
- {
-  "titulo": "Governador do Mato Grosso do Sul cobra Petrobras por fábrica de fertilizantes e mais gás para MS",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797462600.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em fevereiro recupera e fecha nos 86,18 dólares",
-  "fonte": "Now Canal",
-  "ts": 1797461220.0
+  "titulo": "Brent sobe 3,66% e fecha nos 86,18 dólares, após o mínimo desde agosto",
+  "fonte": "pressnet.pt",
+  "ts": 1797463594.0
  },
  {
   "titulo": "Petróleo sobe 3% após ataques a petroleiros no Golfo Pérsico",
   "fonte": "TV Sim Brasil",
   "ts": 1797461128.0
- },
- {
-  "titulo": "Petróleo fecha em alta com dados de estoques nos EUA",
-  "fonte": "SpaceMoney",
-  "ts": 1797457320.0
  },
  {
   "titulo": "Petróleo sobe 3% após queda inesperada de estoques nos EUA e ataques a petroleiros",
@@ -80,6 +95,11 @@
   "ts": 1797456600.0
  },
  {
+  "titulo": "Brent para entrega em fevereiro sobe 3,66% e fecha nos 86,18 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797455100.0
+ },
+ {
   "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
   "fonte": "Regionalzão",
   "ts": 1797453714.0
@@ -88,11 +108,6 @@
   "titulo": "Petróleo fecha em alta em meio a tensões no Oriente Médio",
   "fonte": "Money Times",
   "ts": 1797453300.0
- },
- {
-  "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76",
-  "fonte": "Exame",
-  "ts": 1797453144.0
  },
  {
   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86",
@@ -105,23 +120,8 @@
   "ts": 1797451860.0
  },
  {
-  "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada e dois são presos em Uberlândia",
-  "fonte": "ALÔ UBERLÂNDIA",
-  "ts": 1797447293.0
- },
- {
-  "titulo": "Petróleo Brent sobe ligeiramente com mudanças políticas nos EUA e em Israel em foco, em meio à redução do prêmio de risco do Oriente Médio",
-  "fonte": "Traders Union",
-  "ts": 1797444164.0
- },
- {
-  "titulo": "Petróleo se recupera de mínimas de quatro meses após novos ataques a petroleiros",
-  "fonte": "Traders Union",
-  "ts": 1797436471.0
- },
- {
-  "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada após golpe em MG",
-  "fonte": "G1",
-  "ts": 1797435019.0
+  "titulo": "Nova geração do jogo do bicho diversifica negócios e chega aos dutos da Petrobras",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797451740.0
  }
 ]
