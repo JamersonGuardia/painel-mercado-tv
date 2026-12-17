@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "AO VIVO: Jardim Pantanal amanhece debaixo d'água em SP após temporal que fez Rio Tietê transbordar; acompanhe",
+  "titulo": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
   "fonte": "G1",
-  "ts": 1797499628.0,
+  "ts": 1797501603.0,
   "secao": "Brasil"
  },
  {
@@ -12,33 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
-  "fonte": "CNN Brasil",
-  "ts": 1797479398.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797499184.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA e Colômbia fecham acordo para reduzir tarifas comerciais",
-  "fonte": "CNN Brasil",
-  "ts": 1797470395.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
-  "fonte": "Terra",
-  "ts": 1797474600.0,
+  "titulo": "Temporal deixa uma pessoa morta em Barra do Piraí, provoca alagamentos e coloca 21 cidades do RJ em alerta",
+  "fonte": "G1",
+  "ts": 1797500622.0,
   "secao": "Brasil"
  },
  {
@@ -54,9 +30,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Sede do partido de extrema direita Vox, em Madri, é alvo de buscas em investigação por suspeita de fraude",
-  "fonte": "O GLOBO",
-  "ts": 1797496427.0,
+  "titulo": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
+  "fonte": "CNN Brasil",
+  "ts": 1797479398.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Paralisação de ônibus em BH é suspensa após acordo no TRT",
+  "fonte": "G1",
+  "ts": 1797430240.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Bebê morre após ataque de guaxinim criado em casa que funcionava como creche",
+  "fonte": "Portal Mie",
+  "ts": 1797485088.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
+  "fonte": "Terra",
+  "ts": 1797474600.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA e Colômbia fecham acordo para reduzir tarifas comerciais",
+  "fonte": "CNN Brasil",
+  "ts": 1797470395.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
-  "fonte": "G1",
-  "ts": 1797487200.0,
+  "titulo": "Relatório revela o que aconteceu nos minutos que antecederam queda de jato que matou nove pessoas na Flórida",
+  "fonte": "O GLOBO",
+  "ts": 1797499003.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Em nota, Google aponta riscos para o futuro digital do Brasil",
-  "fonte": "Brasil 247",
-  "ts": 1797495792.0,
+  "titulo": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE",
+  "fonte": "ICL Notícias",
+  "ts": 1797502486.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Bife, linguado e torta de limão: Veja o menu do jantar entre Trump e Xi",
-  "fonte": "CNN Brasil",
-  "ts": 1797412222.0,
+  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
+  "fonte": "O GLOBO",
+  "ts": 1797496427.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que não gosta \"nem um pouco\" de alguns líderes do G20",
-  "fonte": "Poder360",
-  "ts": 1797437958.0,
+  "titulo": "Sangue de São Januário não se liquefaz em celebração católica; fiéis acreditam em mau presságio",
+  "fonte": "G1",
+  "ts": 1797487200.0,
   "secao": "Mundo"
  }
 ]
