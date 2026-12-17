@@ -12,21 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fux contraria Dino e autoriza diplomação de Deltan como senador",
-  "fonte": "Poder360",
-  "ts": 1797462478.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
-  "fonte": "G1",
-  "ts": 1797437363.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
-  "fonte": "Agência Brasil",
-  "ts": 1797427860.0,
+  "titulo": "Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol",
+  "fonte": "CartaCapital",
+  "ts": 1797443580.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação de ônibus em BH é suspensa após acordo no TRT",
-  "fonte": "G1",
-  "ts": 1797430240.0,
+  "titulo": "Enamed: 49 cursos de medicina ficam com nota máxima no exame",
+  "fonte": "Agência Brasil",
+  "ts": 1797427860.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+  "titulo": "Em despedida, secretário-geral da ONU fala em 'década de extremos' e faz apelo pela paz",
   "fonte": "G1",
-  "ts": 1797425359.0,
+  "ts": 1797437363.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Dez ônibus são vandalizados na saída das praias do Rio",
-  "fonte": "O Dia",
-  "ts": 1797419940.0,
+  "titulo": "Mesmo com operações Verão e Tolerância Zero, Copacabana registra nova confusão e 10 ônibus são vandalizados",
+  "fonte": "G1",
+  "ts": 1797434291.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
-  "fonte": "BBC",
-  "ts": 1797422515.0,
+  "titulo": "Câmara altera texto do Senado e volta a prever punição a bancos que recusarem serviços a políticos investigados",
+  "fonte": "O GLOBO",
+  "ts": 1797457191.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Tarcísio oficializa intervenção na ViaMobilidade, afasta diretoria e proíbe distribuição de dividendos a acionistas",
-  "fonte": "G1",
-  "ts": 1797429542.0,
+  "titulo": "Empresário suspeito de matar ex-mulher em Lavras da Mangabeira é encontrado morto no Interior do CE",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797453240.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avião que despencou do céu na Flórida desviou rota para evitar mau tempo, mas voou direto para região de turbulência, diz relatório",
-  "fonte": "G1",
-  "ts": 1797457036.0,
+  "titulo": "Jato tentou desviar de mau tempo antes de queda que matou 9 na Flórida",
+  "fonte": "UOL Notícias",
+  "ts": 1797461823.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara decide votar mudança no Simples, e governo Lula cobra compensação por perda de receita",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1797442980.0,
+  "titulo": "G20: Lula adota papel de antagonista e tom de enfrentamento no 'quintal de Trump', diz Bloomberg",
+  "fonte": "BBC",
+  "ts": 1797422515.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Rússia e Ucrânia fazem maior troca de prisioneiros; ataque mata 7 em Kiev",
   "fonte": "Folha de S.Paulo",
   "ts": 1797417420.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Raoni é enterrado em aldeia Kayapó após cerimônias de despedida em MT",
+  "fonte": "UOL Notícias",
+  "ts": 1797447029.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Zelensky diz que renunciaria se Rússia acabar com a guerra e que EUA estão ajudando Putin a se salvar politicamente",
+  "fonte": "G1",
+  "ts": 1797425359.0,
   "secao": "Mundo"
  }
 ]

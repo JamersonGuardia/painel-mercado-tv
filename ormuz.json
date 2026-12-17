@@ -10,11 +10,6 @@
   "ts": 1797450696.0
  },
  {
-  "titulo": "Quatro navios-tanque são atacados no estreito de Ormuz",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1797450660.0
- },
- {
   "titulo": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797449006.0
@@ -73,5 +68,10 @@
   "titulo": "Goldman Sachs prevê que interrupções no Estreito de Ormuz impulsionem os investimentos globais em energia",
   "fonte": "TradingView",
   "ts": 1797397680.0
+ },
+ {
+  "titulo": "Guarda Revolucionária do Irã diz ter capturado terceiro drone naval dos EUA em Ormuz",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797376500.0
  }
 ]

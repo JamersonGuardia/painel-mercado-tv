@@ -50,6 +50,11 @@
   "ts": 1797456600.0
  },
  {
+  "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85",
+  "fonte": "Jornal do Comércio",
+  "ts": 1797455587.0
+ },
+ {
   "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
   "fonte": "Regionalzão",
   "ts": 1797453714.0
@@ -63,11 +68,6 @@
   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797452580.0
- },
- {
-  "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85",
-  "fonte": "UOL Economia",
-  "ts": 1797451860.0
  },
  {
   "titulo": "Intensidade de emissões da produção de petróleo e gás sobe a 16,1 kgCO2eq por barril em 2025, ante 15,9, diz ANP",
