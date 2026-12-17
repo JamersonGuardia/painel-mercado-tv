@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Atualização: Ibovespa em alta com Petrobras, Vale e bancos",
+  "fonte": "Finance News",
+  "ts": 1797524732.0
+ },
+ {
   "titulo": "Preço do Petróleo Hoje: Brent a US$ 88,83 Após Ataques a Petroleiros Perto de Fujairah e Basra",
   "fonte": "FinanceFeeds",
   "ts": 1797518196.0
@@ -118,10 +123,5 @@
   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias",
   "fonte": "SB24Horas",
   "ts": 1797465838.0
- },
- {
-  "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
-  "fonte": "Agência Brasil",
-  "ts": 1797464820.0
  }
 ]

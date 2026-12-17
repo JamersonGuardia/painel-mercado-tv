@@ -2,7 +2,7 @@
  {
   "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
   "fonte": "Poder360",
-  "ts": 1797515200.0,
+  "ts": 1797525000.0,
   "secao": "Brasil"
  },
  {
@@ -12,27 +12,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
+  "fonte": "G1",
+  "ts": 1797523728.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Premiê do Reino Unido propõe fechar Câmara dos Lordes e trocar por Senado",
+  "fonte": "CNN Brasil",
+  "ts": 1797510033.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "MEC reduz vagas e suspende novos contratos do Fies e do Prouni em cursos de Medicina com nota baixa no Enamed",
   "fonte": "G1",
   "ts": 1797501603.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Burnham quer fechar Câmara dos Lordes no Reino Unido; ele pode fazer isso?",
+  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
   "fonte": "CNN Brasil",
-  "ts": 1797510033.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797499184.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Relatório revela o que aconteceu nos minutos que antecederam queda de jato que matou nove pessoas na Flórida",
-  "fonte": "O GLOBO",
-  "ts": 1797499003.0,
+  "ts": 1797509314.0,
   "secao": "Mundo"
  },
  {
@@ -48,39 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "TSE julga candidatura de Dallagnol ao Senado após impasse entre Dino e Fux",
-  "fonte": "CNN Brasil",
-  "ts": 1797489657.0,
+  "titulo": "José Sarney é internado com pneumonia e insuficiência cardíaca em São Luís",
+  "fonte": "G1",
+  "ts": 1797518853.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "O sangue de San Gennaro não se liquefez na Itália: entenda o significado do ritual napolitano e o que a tradição diz sobre o fato",
-  "fonte": "CNN Brasil",
-  "ts": 1797510914.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Briga entre integrantes do PL termina com taça de vinho no rosto de senador eleito em festa",
-  "fonte": "Terra",
-  "ts": 1797474600.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Maduro e Cilia Flores voltam a tribunal em Nova York; o que está em jogo?",
-  "fonte": "CNN Brasil",
-  "ts": 1797509314.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tietê: por que Londres conseguiu limpar seu maior rio e São Paulo ainda não fez isso",
-  "fonte": "BBC",
-  "ts": 1797502352.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "‘Narco-submarinos’ e novas rotas: Europa enfrenta ‘tsunami’ de cocaína, diz relatório",
-  "fonte": "R7",
-  "ts": 1797483601.0,
+  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
+  "fonte": "O GLOBO",
+  "ts": 1797496427.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Procuradoria Europeia faz buscas na sede do partido de extrema direita espanhol Vox por suspeita de desvio de recursos",
-  "fonte": "O GLOBO",
-  "ts": 1797496427.0,
+  "titulo": "Avião com pilota brasileira despedaçou no ar antes de cair, diz relatório",
+  "fonte": "CNN Brasil",
+  "ts": 1797507331.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve de ônibus em BH: movimento entra no quinto dia com parte dos motoristas parados",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797499184.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O sangue de San Gennaro não se liquefez na Itália: entenda o significado do ritual napolitano e o que a tradição diz sobre o fato",
+  "fonte": "CNN Brasil",
+  "ts": 1797510914.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Festa do PL termina com briga entre senadores e Bia Kicis vai parar no hospital",
+  "fonte": "NSC Total",
+  "ts": 1797504949.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "‘Narco-submarinos’ e novas rotas: Europa enfrenta ‘tsunami’ de cocaína, diz relatório",
+  "fonte": "R7",
+  "ts": 1797483601.0,
   "secao": "Mundo"
  }
 ]
