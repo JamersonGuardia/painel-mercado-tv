@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Guarda do Irã diz que quatro petroleiros explodiram e pegaram fogo em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1797509100.0
+ },
+ {
   "titulo": "Gás europeu sobe com ataques a petroleiros no Golfo e no Estreito de Ormuz",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1797500160.0
@@ -68,10 +73,5 @@
   "titulo": "O IRÃ VOLTA A AMEAÇAR ATACAR AS BASES DOS ESTADOS UNIDOS E OS VIZINHOS DO ESTREITO DE ORMUZ SE O BLOQUEIO NAVAL NÃO FOR SUSPENSO",
   "fonte": "Petronotícias",
   "ts": 1797433200.0
- },
- {
-  "titulo": "Petróleo sobe com tensões em Ormuz, mas segue perto das mínimas de quatro meses",
-  "fonte": "Valor Econômico",
-  "ts": 1797425372.0
  }
 ]
