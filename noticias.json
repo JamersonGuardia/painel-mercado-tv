@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Governo mantém taxação de 12% sobre exportação de petróleo diante de crise no Oriente Médio",
+  "fonte": "Plantão Brasil",
+  "ts": 1797467283.0
+ },
+ {
+  "titulo": "Mercado financeiro brasileiro se recupera com alta do Ibovespa e petróleo",
+  "fonte": "Metrô News Jornal",
+  "ts": 1797466080.0
+ },
+ {
   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
   "fonte": "Agência Brasil",
   "ts": 1797464820.0
@@ -40,6 +50,16 @@
   "ts": 1797456600.0
  },
  {
+  "titulo": "PM prende dois homens e recupera carga de lubrificantes de R$ 75 mil em Uberlândia",
+  "fonte": "Regionalzão",
+  "ts": 1797453714.0
+ },
+ {
+  "titulo": "Ibovespa tenta frear 4ª queda com Petrobras em alta; dólar recua a R$ 5,76",
+  "fonte": "Exame",
+  "ts": 1797453144.0
+ },
+ {
   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797452580.0
@@ -53,6 +73,11 @@
   "titulo": "Intensidade de emissões da produção de petróleo e gás sobe a 16,1 kgCO2eq por barril em 2025, ante 15,9, diz ANP",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1797448440.0
+ },
+ {
+  "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada e dois são presos em Uberlândia",
+  "fonte": "ALÔ UBERLÂNDIA",
+  "ts": 1797447293.0
  },
  {
   "titulo": "Petróleo Brent sobe ligeiramente com mudanças políticas nos EUA e em Israel em foco, em meio à redução do prêmio de risco do Oriente Médio",
@@ -70,6 +95,21 @@
   "ts": 1797436471.0
  },
  {
+  "titulo": "Carga de lubrificantes avaliada em R$ 75 mil é recuperada após golpe em MG",
+  "fonte": "G1",
+  "ts": 1797435019.0
+ },
+ {
+  "titulo": "Dois homens são presos por estelionato e carga de lubrificantes avaliada em R$ 75 mil é recuperada em Uberlândia",
+  "fonte": "V9 Vitoriosa",
+  "ts": 1797425130.0
+ },
+ {
+  "titulo": "Etu Energias aposta na produção nacional de lubrificantes com nova fábrica em Luanda",
+  "fonte": "Jornal Mercado",
+  "ts": 1797422909.0
+ },
+ {
   "titulo": "Ações hoje: Ibovespa tenta reagir após quatro quedas, com futuros de Nova York em alta e petróleo se recuperando",
   "fonte": "Portal Canaã",
   "ts": 1797422760.0
@@ -80,48 +120,8 @@
   "ts": 1797422417.0
  },
  {
-  "titulo": "Petróleo Brent consolida próximo à resistência de US$ 83,85 em meio à indefinição direcional",
-  "fonte": "Traders Union",
-  "ts": 1797412727.0
- },
- {
-  "titulo": "Preços dos combustíveis em 16 de dezembro: os preços do petróleo bruto Brent e WTI diminuíram, enquanto os preços no mercado interno permaneceram inalterados.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797384921.0
- },
- {
-  "titulo": "Vagas falsas no setor de petróleo: golpes crescem e Petrobras alerta",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797377220.0
- },
- {
-  "titulo": "Barril de petróleo Brent cai para 83 dólares e atinge nível mais baixo desde agosto",
-  "fonte": "Now Canal",
-  "ts": 1797376740.0
- },
- {
-  "titulo": "Brent cai 1,9% e marca mínima de quatro meses",
-  "fonte": "SpaceMoney",
-  "ts": 1797374580.0
- },
- {
-  "titulo": "Preço do barril de Brent sobe 5,60% para 42,45 dólares",
+  "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120",
   "fonte": "RTP",
-  "ts": 1797374567.0
- },
- {
-  "titulo": "Preço do barril do Brent cai 2,83% devido ao impacto das tarifas dos EUA",
-  "fonte": "RTP",
-  "ts": 1797374567.0
- },
- {
-  "titulo": "Petróleo cai diante da perspectiva de excesso de oferta",
-  "fonte": "UOL Notícias",
-  "ts": 1797373444.0
- },
- {
-  "titulo": "Petróleo recua quase 2% e atinge menor valor em quatro meses com receio sobre demanda",
-  "fonte": "BPMoney",
-  "ts": 1797372000.0
+  "ts": 1797419572.0
  }
 ]
