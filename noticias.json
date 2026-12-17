@@ -1,5 +1,40 @@
 [
  {
+  "titulo": "Petróleo dispara e arrasta Petrobras; em Buenos Aires, Merval salta 3,79%",
+  "fonte": "redeutv.com.br",
+  "ts": 1797544800.0
+ },
+ {
+  "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e ‘cola-se’ aos 90 dólares",
+  "fonte": "Jornal Económico",
+  "ts": 1797544800.0
+ },
+ {
+  "titulo": "Ibovespa Sobe Quase 1% com Petrobras e Petróleo; Dólar Cai a R$ 5,67",
+  "fonte": "Forbes Brasil",
+  "ts": 1797544589.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
+  "fonte": "CNN Brasil",
+  "ts": 1797544106.0
+ },
+ {
+  "titulo": "Petróleo Brent sobe 4,04% após ataques a petroleiros",
+  "fonte": "Claudio Dantas",
+  "ts": 1797544006.0
+ },
+ {
+  "titulo": "Ibovespa sobe 0,87% com Petrobras; Merval avança 3,79%",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797543900.0
+ },
+ {
+  "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
+  "fonte": "UOL Economia",
+  "ts": 1797543360.0
+ },
+ {
   "titulo": "Petróleo salta mais de 3% e Brent volta a rondar os US$ 90 após ataques no Golfo Pérsico",
   "fonte": "BPMoney",
   "ts": 1797540300.0
@@ -88,40 +123,5 @@
   "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes Por Reuters",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1797509880.0
- },
- {
-  "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes",
-  "fonte": "TradingView",
-  "ts": 1797509544.0
- },
- {
-  "titulo": "Ações hoje: Ibovespa tenta emendar alta com futuros de Nova York e petróleo em avanço e Vale no radar",
-  "fonte": "Portal Canaã",
-  "ts": 1797509340.0
- },
- {
-  "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por mais 60 dias",
-  "fonte": "ClicRDC",
-  "ts": 1797503448.0
- },
- {
-  "titulo": "Governo mantém taxação do petróleo diante de conflito entre EUA e Irã",
-  "fonte": "Primeira Página",
-  "ts": 1797503376.0
- },
- {
-  "titulo": "Preço do petróleo Brent sobe, enquanto condições de sobrecompra recomendam cautela aos compradores",
-  "fonte": "Traders Union",
-  "ts": 1797499182.0
- },
- {
-  "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
-  "fonte": "Exame",
-  "ts": 1797498295.0
- },
- {
-  "titulo": "Tensão no Oriente Médio faz governo manter imposto sobre petróleo",
-  "fonte": "TV Sim Brasil",
-  "ts": 1797497610.0
  }
 ]

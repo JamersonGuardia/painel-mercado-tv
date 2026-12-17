@@ -40,19 +40,9 @@
   "ts": 1797491040.0
  },
  {
-  "titulo": "Uma série de navios-tanque explodiram e pegaram fogo no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797483984.0
- },
- {
   "titulo": "Qatar procura navios de GNL antigos para acelerar as exportações através do Estreito de Ormuz",
   "fonte": "IDNFinancials",
   "ts": 1797481200.0
- },
- {
-  "titulo": "Vídeo mostra 4 petroleiros explodindo no Estreito de Ormuz após serem atingidos por minas e atacados por drones.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797477224.0
  },
  {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
@@ -73,5 +63,15 @@
   "titulo": "Quatro navios-tanque são alvejados nas proximidades do estreito de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1797450660.0
+ },
+ {
+  "titulo": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
+  "fonte": "Valor Econômico",
+  "ts": 1797449006.0
+ },
+ {
+  "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
+  "fonte": "eixos",
+  "ts": 1797447660.0
  }
 ]
