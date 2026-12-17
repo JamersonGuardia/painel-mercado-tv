@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Manutenção de carros antigos exige atenção a peças, combustíveis e lubrificantes",
+  "fonte": "33 Giga",
+  "ts": 1797526933.0
+ },
+ {
   "titulo": "Atualização: Ibovespa em alta com Petrobras, Vale e bancos",
   "fonte": "Finance News",
   "ts": 1797524732.0
@@ -76,8 +81,8 @@
  },
  {
   "titulo": "Petróleo Sobe 2% e Brent Aproxima-se dos US$ 88 Por Barril Após Novos Ataques a Petroleiros no Médio Oriente",
-  "fonte": "revista.tempo.co.mz",
-  "ts": 1797489594.0
+  "fonte": "O.Económico",
+  "ts": 1797487194.0
  },
  {
   "titulo": "Existências de petróleo dos EUA recuam e Brent e WTI sobem 3% em conjunto",
@@ -113,11 +118,6 @@
   "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
   "fonte": "RTP",
   "ts": 1797467951.0
- },
- {
-  "titulo": "Mercado financeiro brasileiro se recupera com alta do Ibovespa e petróleo",
-  "fonte": "Metrô News Jornal",
-  "ts": 1797466080.0
  },
  {
   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias",
