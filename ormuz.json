@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petroleiro é atingido por projétil não identificado no Estreito de Ormuz, perto de Omã",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797542220.0
+ },
+ {
   "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
   "fonte": "Money Times",
   "ts": 1797538920.0
@@ -15,9 +20,14 @@
   "ts": 1797530881.0
  },
  {
-  "titulo": "Teerão anuncia abate de drone norte-americano sobre Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797520020.0
+  "titulo": "Com Ormuz sob tensão, Brasil estende imposto de 12% sobre petróleo exportado",
+  "fonte": "BNamericas",
+  "ts": 1797520752.0
+ },
+ {
+  "titulo": "Guarda do Irã diz que quatro petroleiros explodiram e pegaram fogo em Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1797509100.0
  },
  {
   "titulo": "Gás europeu sobe com ataques a petroleiros no Golfo e no Estreito de Ormuz",
@@ -30,9 +40,19 @@
   "ts": 1797491040.0
  },
  {
+  "titulo": "Uma série de navios-tanque explodiram e pegaram fogo no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797483984.0
+ },
+ {
   "titulo": "Qatar procura navios de GNL antigos para acelerar as exportações através do Estreito de Ormuz",
   "fonte": "IDNFinancials",
   "ts": 1797481200.0
+ },
+ {
+  "titulo": "Vídeo mostra 4 petroleiros explodindo no Estreito de Ormuz após serem atingidos por minas e atacados por drones.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797477224.0
  },
  {
   "titulo": "UKMTO relata naufrágio de petroleiro e ataques a navios perto de Ormuz e Bab el-Mandeb",
@@ -45,33 +65,13 @@
   "ts": 1797452279.0
  },
  {
-  "titulo": "Quatro navios-tanque são alvejados nas proximidades do estreito de Ormuz",
-  "fonte": "Tribuna do Sertão",
+  "titulo": "Quatro navios-tanque são atacados no estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
   "ts": 1797450660.0
  },
  {
-  "titulo": "Irã amplia ataques e anuncia 'nova fase de gestão' no Estreito de Ormuz",
-  "fonte": "Valor Econômico",
-  "ts": 1797449006.0
- },
- {
-  "titulo": "UKMTO: petroleiro afunda e ataques atingem navios perto de Ormuz e Bab el-Mandeb",
-  "fonte": "eixos",
-  "ts": 1797447660.0
- },
- {
-  "titulo": "Irão anuncia \"nova fase de gestão\" do Estreito de Ormuz",
-  "fonte": "Executive Digest",
-  "ts": 1797444240.0
- },
- {
-  "titulo": "Com Ormuz fechado, 25% do petróleo marítimo do mundo travou, e o Brasil ganha uma janela que pode não se repetir",
-  "fonte": "Revista Amazônia",
-  "ts": 1797443340.0
- },
- {
-  "titulo": "Quatro petroleiros estão em chamas no Estreito de Ormuz, diz Guarda Revolucionária do Irã",
-  "fonte": "UOL Notícias",
-  "ts": 1797442614.0
+  "titulo": "Quatro navios-tanque são alvejados nas proximidades do estreito de Ormuz",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1797450660.0
  }
 ]
