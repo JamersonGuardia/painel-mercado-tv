@@ -15,11 +15,6 @@
   "ts": 1797592150.0
  },
  {
-  "titulo": "O Irã atacou uma série de petroleiros no Golfo Pérsico, no Estreito de Ormuz e no Golfo de Omã.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797589886.0
- },
- {
   "titulo": "Irã afirma que quatro petroleiros explodiram ao atingir minas no estreito de Hormuz",
   "fonte": "Agenda do Poder",
   "ts": 1797576780.0
@@ -73,5 +68,10 @@
   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Ormuz e não vai resolver El Niño, diz Galípolo",
   "fonte": "ICL Notícias",
   "ts": 1797532992.0
+ },
+ {
+  "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+  "fonte": "Jornal de Brasília",
+  "ts": 1797531368.0
  }
 ]
