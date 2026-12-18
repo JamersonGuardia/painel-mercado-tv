@@ -1,13 +1,23 @@
 [
  {
+  "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797594360.0
+ },
+ {
+  "titulo": "Pelo menos seis petroleiros atingidos perto de Ormuz, Guarda Revolucionária anuncia \"nova fase\" de controlo",
+  "fonte": "Euronews.com",
+  "ts": 1797592553.0
+ },
+ {
+  "titulo": "Irã reforça controle no Estreito de Ormuz e aumenta tensão global",
+  "fonte": "band.com.br",
+  "ts": 1797592150.0
+ },
+ {
   "titulo": "Irã afirma que quatro petroleiros explodiram ao atingir minas no estreito de Hormuz",
   "fonte": "Agenda do Poder",
   "ts": 1797576780.0
- },
- {
-  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797568713.0
  },
  {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
@@ -30,11 +40,6 @@
   "ts": 1797565303.0
  },
  {
-  "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
-  "fonte": "Correio do Povo",
-  "ts": 1797562649.0
- },
- {
   "titulo": "Mais quatro petroleiros colidem com minas e provocam explosões no Estreito de Ormuz, diz Irã",
   "fonte": "Estadão",
   "ts": 1797561896.0
@@ -43,6 +48,11 @@
   "titulo": "Irã afirma que quatro petroleiros explodiram após atingir minas no Estreito de Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797556320.0
+ },
+ {
+  "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
+  "fonte": "UOL Notícias",
+  "ts": 1797555858.0
  },
  {
   "titulo": "Fechamento do estreito de Ormuz pressiona mercado global de petróleo, diz especialista",
@@ -63,15 +73,5 @@
   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Ormuz e não vai resolver El Niño, diz Galípolo",
   "fonte": "ICL Notícias",
   "ts": 1797532992.0
- },
- {
-  "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-  "fonte": "Jornal de Brasília",
-  "ts": 1797531368.0
- },
- {
-  "titulo": "Economias - Estreito de Ormuz, guerras comerciais e inteligência artificial: o balanço de 2026 no comércio mundial",
-  "fonte": "RFI",
-  "ts": 1797530881.0
  }
 ]

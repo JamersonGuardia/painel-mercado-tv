@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797594360.0
+ },
+ {
   "titulo": "Brent segue perto de US$ 90 em meio a novos ataques",
   "fonte": "SpaceMoney",
   "ts": 1797590940.0
+ },
+ {
+  "titulo": "Dólar cai a R$ 5,67 e Ibovespa sobe com petróleo e bolsas dos EUA",
+  "fonte": "Vitória News",
+  "ts": 1797587917.0
  },
  {
   "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
@@ -31,6 +41,11 @@
  },
  {
   "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
+  "fonte": "RTP",
+  "ts": 1797577603.0
+ },
+ {
+  "titulo": "Angola produziu 1,163 milhões de barris de petróleo por dia em março",
   "fonte": "RTP",
   "ts": 1797577603.0
  },
@@ -108,20 +123,5 @@
   "titulo": "Ibovespa sobe 0,87% com Petrobras; Merval avança 3,79%",
   "fonte": "Gazeta do Povo",
   "ts": 1797543900.0
- },
- {
-  "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
-  "fonte": "TNOnline",
-  "ts": 1797543360.0
- },
- {
-  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
-  "fonte": "eixos",
-  "ts": 1797542299.0
- },
- {
-  "titulo": "Petróleo salta mais de 3% e Brent volta a rondar os US$ 90 após ataques no Golfo Pérsico",
-  "fonte": "BPMoney",
-  "ts": 1797540300.0
  }
 ]
