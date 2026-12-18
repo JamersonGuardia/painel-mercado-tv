@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Guerra no Oriente Médio teve 200 ataques a navios mercantes em Ormuz",
+  "fonte": "Jornal de Brasília",
+  "ts": 1797618085.0
+ },
+ {
+  "titulo": "UE chama ataques do Irã a navios de “inaceitáveis”, e oito países pedem reabrir Ormuz",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797615900.0
+ },
+ {
   "titulo": "200 ataques a navios comerciais em Ormuz desde o início do conflito",
   "fonte": "Notícias ao Minuto",
   "ts": 1797613440.0
@@ -40,6 +50,11 @@
   "ts": 1797575002.0
  },
  {
+  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797568713.0
+ },
+ {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
   "fonte": "O GLOBO",
   "ts": 1797566263.0
@@ -58,20 +73,5 @@
   "titulo": "Mais quatro petroleiros colidem com minas e provocam explosões no Estreito de Ormuz, diz Irã",
   "fonte": "Estadão",
   "ts": 1797561896.0
- },
- {
-  "titulo": "Irã afirma que quatro petroleiros explodiram após atingir minas no Estreito de Ormuz",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797556320.0
- },
- {
-  "titulo": "Fechamento do estreito de Ormuz pressiona mercado global de petróleo, diz especialista",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1797549360.0
- },
- {
-  "titulo": "Petroleiro é atingido por projétil não identificado no Estreito de Ormuz, perto de Omã",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797542220.0
  }
 ]

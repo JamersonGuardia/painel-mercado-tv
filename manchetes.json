@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Após guerra de liminares sobre Dallagnol, Fachin cobra solução do TSE e pede freio a decisões individuais no STF",
-  "fonte": "CartaCapital",
-  "ts": 1797602520.0,
+  "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
+  "fonte": "Poder360",
+  "ts": 1797604702.0,
   "secao": "Brasil"
  },
  {
@@ -18,6 +18,18 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Cuba reforça defesas enquanto risco de invasão dos EUA aumenta",
+  "fonte": "CNN Brasil",
+  "ts": 1797612433.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
+  "fonte": "G1",
+  "ts": 1797579079.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
   "fonte": "G1",
   "ts": 1797611505.0,
@@ -30,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
-  "fonte": "CNN Brasil",
-  "ts": 1797580551.0,
+  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
+  "fonte": "G1",
+  "ts": 1797592568.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba reforça defesas enquanto risco de invasão dos EUA aumenta",
+  "titulo": "EUA: Congresso aprova projeto para banir veículos chineses ao menos 15 anos",
   "fonte": "CNN Brasil",
-  "ts": 1797612433.0,
+  "ts": 1797597587.0,
   "secao": "Mundo"
  },
  {
@@ -60,21 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
-  "fonte": "Estadão",
-  "ts": 1797529560.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
-  "fonte": "G1",
-  "ts": 1797600515.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+  "titulo": "Lula revê plano para o Itamaraty e Audo Faleiro ganha força na disputa",
   "fonte": "Poder360",
-  "ts": 1797525293.0,
+  "ts": 1797607350.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1797532560.0,
+  "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
+  "fonte": "Estadão",
+  "ts": 1797529560.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
+  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
   "fonte": "G1",
-  "ts": 1797586823.0,
+  "ts": 1797600515.0,
   "secao": "Mundo"
  }
 ]
