@@ -1,8 +1,33 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797584509.0
+ },
+ {
+  "titulo": "Fitch prevê aumento do excedente de petróleo no mercado mundial em 2027 e descida dos preços",
+  "fonte": "Jornal Mercado",
+  "ts": 1797584424.0
+ },
+ {
+  "titulo": "Irã atinge 8 petroleiros no Estreito de Ormuz, e Brent sobe 4%",
+  "fonte": "TV Sim Brasil",
+  "ts": 1797565303.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
+  "fonte": "Acionista.com.br",
+  "ts": 1797560389.0
+ },
+ {
   "titulo": "Analista de Planejamento Estratégico Pleno · Lubrificantes - Raízen | Vagas",
   "fonte": "jornaldebarueri.com.br",
   "ts": 1797556853.0
+ },
+ {
+  "titulo": "Muito além das cotas: a aposta da Petrobras para mudar a cara de quem manda no petróleo",
+  "fonte": "pravdapt.com",
+  "ts": 1797553200.0
  },
  {
   "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e 'cola-se' aos 90 dólares",
@@ -15,9 +40,29 @@
   "ts": 1797551339.0
  },
  {
+  "titulo": "Petróleo sobe mais de 4% e Brent se aproxima dos US$ 90 após ataques no Golfo Pérsico",
+  "fonte": "Acesse Política",
+  "ts": 1797549862.0
+ },
+ {
   "titulo": "Petrobras (PETR4) pode cair abaixo de R$ 30? Entenda os riscos e o cenário para as ações",
   "fonte": "O Petróleo",
   "ts": 1797548561.0
+ },
+ {
+  "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
+  "fonte": "RTP",
+  "ts": 1797548468.0
+ },
+ {
+  "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares",
+  "fonte": "RTP",
+  "ts": 1797545663.0
+ },
+ {
+  "titulo": "Cotação do Brent caiu 2,17%, atingindo os 86,66 dólares por barril",
+  "fonte": "RTP",
+  "ts": 1797545663.0
  },
  {
   "titulo": "Petróleo dispara e arrasta Petrobras; em Buenos Aires, Merval salta 3,79%",
@@ -70,58 +115,13 @@
   "ts": 1797537475.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797532159.0
+  "titulo": "Preços do petróleo disparam mais de 3% com escalada de ataques do Irã a petroleiros no Oriente Médio",
+  "fonte": "TradingKey",
+  "ts": 1797529550.0
  },
  {
   "titulo": "Manutenção de carros antigos exige atenção a peças, combustíveis e lubrificantes",
   "fonte": "33 Giga",
   "ts": 1797526933.0
- },
- {
-  "titulo": "Atualização: Ibovespa em alta com Petrobras, Vale e bancos",
-  "fonte": "Finance News",
-  "ts": 1797524732.0
- },
- {
-  "titulo": "Os preços do petróleo dispararam após uma série de ataques a petroleiros no Oriente Médio.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797524385.0
- },
- {
-  "titulo": "Petróleo sobe com reavaliação dos riscos de oferta no Oriente Médio",
-  "fonte": "Traders Union",
-  "ts": 1797523044.0
- },
- {
-  "titulo": "Preço do Petróleo Hoje: Brent a US$ 88,83 Após Ataques a Petroleiros Perto de Fujairah e Basra",
-  "fonte": "FinanceFeeds",
-  "ts": 1797518196.0
- },
- {
-  "titulo": "Governo mantém imposto de exportação de petróleo em 12% por até 60 dias",
-  "fonte": "Últimas Notícias",
-  "ts": 1797516661.0
- },
- {
-  "titulo": "Por que e como o petróleo influencia os investimentos?",
-  "fonte": "Investidor Sardinha",
-  "ts": 1797516564.0
- },
- {
-  "titulo": "XTB prevê petróleo entre 75 e 85 dólares em 2027, mas alerta para pressão nos preços dos bens alimentares",
-  "fonte": "Jornal Económico",
-  "ts": 1797514631.0
- },
- {
-  "titulo": "Lula prorroga imposto sobre exportação de petróleo",
-  "fonte": "40graus.com.br",
-  "ts": 1797514323.0
- },
- {
-  "titulo": "Raízen avalia entrada de sócios na distribuição de combustíveis e lubrificantes",
-  "fonte": "ISTOÉ DINHEIRO",
-  "ts": 1797513534.0
  }
 ]

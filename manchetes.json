@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
+  "titulo": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
   "fonte": "G1",
-  "ts": 1797551706.0,
+  "ts": 1797557979.0,
   "secao": "Brasil"
  },
  {
@@ -12,21 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1797532560.0,
+  "titulo": "Propina para Ibaneis foi transportada em “sacolas amassadas”, diz PF",
+  "fonte": "Poder360",
+  "ts": 1797512779.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA realizam planejamento militar para possível operação em Cuba, diz fonte",
-  "fonte": "CNN Brasil",
-  "ts": 1797549251.0,
+  "titulo": "O que é a Câmara dos Lordes do Reino Unido? Primeiro-ministro quer senadores eleitos no lugar",
+  "fonte": "G1",
+  "ts": 1797570000.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
-  "fonte": "Estadão",
-  "ts": 1797529560.0,
+  "titulo": "Leia a decisão de Fux que restabeleceu diplomação de Deltan Dallagnol",
+  "fonte": "CartaCapital",
+  "ts": 1797554700.0,
   "secao": "Brasil"
  },
  {
@@ -36,63 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve de ônibus em BH: motoristas rejeitam acordo e continuam a paralisação",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797532929.0,
+  "titulo": "Congresso derruba vetos a reajustes de servidores da Justiça, MPU, Senado e TCU — Senado Notícias",
+  "fonte": "Senado Federal",
+  "ts": 1797547883.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Argentina muda regras eleitorais a menos de 1 ano do pleito",
-  "fonte": "Poder360",
-  "ts": 1797510057.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Justiça manda Prefeitura de SP desligar enfeites de Natal na Paulista e no centro por risco de choque",
+  "titulo": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral",
   "fonte": "Folha de S.Paulo",
-  "ts": 1797545340.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Governo britânico anuncia plano para substituir Câmara dos Lordes por Senado eleito até 2030",
-  "fonte": "O GLOBO",
-  "ts": 1797512239.0,
+  "ts": 1797451080.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Imagens mostram execução de vereador de Tanguá dentro de comitê; testemunhas correram",
-  "fonte": "G1",
-  "ts": 1797522948.0,
+  "titulo": "“Tá falando dele mesmo”: Dino ironiza Fux durante julgamento no STF.",
+  "fonte": "Metrópoles",
+  "ts": 1797547440.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "“Quem será o próximo?”: disputa pela Casa Branca em 2028 começa sem favorito claro",
-  "fonte": "InfoMoney",
-  "ts": 1797473491.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
-  "fonte": "Poder360",
-  "ts": 1797525293.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
+  "titulo": "Cuba denuncia \"escalada agressiva\" dos EUA e alerta para resposta a ataque",
   "fonte": "CNN Brasil",
-  "ts": 1797479398.0,
+  "ts": 1797543034.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Operação da Polícia Civil de SP investiga invasão a instituição financeira e desvio de R$ 8 milhões",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1797508980.0,
+  "titulo": "Chuva faz Tietê transbordar, bloqueia Marginal, alaga mais de 50 vias na cidade e rodízio é suspenso",
+  "fonte": "Estadão",
+  "ts": 1797443687.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Volodymyr Zelensky e aliados europeus criticam aproximação entre Trump e Putin",
-  "fonte": "G1",
-  "ts": 1797467485.0,
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+  "fonte": "Agência Brasil",
+  "ts": 1797516900.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Líderes europeus saem em defesa de Zelensky após críticas de Trump",
+  "fonte": "CNN Brasil",
+  "ts": 1797466714.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF",
+  "fonte": "Valor Econômico",
+  "ts": 1797536912.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula de óculos e Rússia de fora: veja tradicional 'foto de família' de líderes do G20",
+  "fonte": "Terra",
+  "ts": 1797268740.0,
   "secao": "Mundo"
  }
 ]
