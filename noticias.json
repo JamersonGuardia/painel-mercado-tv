@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ações hoje: Ibovespa tenta emendar terceira alta com Europa positiva, mas futuros de Nova York e petróleo recuam",
+  "fonte": "Portal Canaã",
+  "ts": 1797596280.0
+ },
+ {
   "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797594360.0
@@ -33,6 +38,11 @@
   "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
   "fonte": "RTP",
   "ts": 1797582958.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
+  "fonte": "RTP",
+  "ts": 1797580937.0
  },
  {
   "titulo": "Barril de petróleo Brent abre a subir 4,79%, para 102,6 dólares",
@@ -113,15 +123,5 @@
   "titulo": "Ibovespa Sobe Quase 1% com Petrobras e Petróleo; Dólar Cai a R$ 5,67",
   "fonte": "Forbes Brasil",
   "ts": 1797544589.0
- },
- {
-  "titulo": "Petróleo Brent sobe 4,04% após ataques a petroleiros",
-  "fonte": "Claudio Dantas",
-  "ts": 1797544006.0
- },
- {
-  "titulo": "Ibovespa sobe 0,87% com Petrobras; Merval avança 3,79%",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797543900.0
  }
 ]
