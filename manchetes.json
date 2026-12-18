@@ -1,20 +1,8 @@
 [
  {
-  "titulo": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+  "titulo": "Motoristas de ônibus de BH e região fazem nova paralisação nesta sexta",
   "fonte": "G1",
-  "ts": 1797557979.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Arquivos de Epstein: fúria com veto de Trump à divulgação de novos documentos une republicanos e democratas para derrotá-lo no Congresso",
-  "fonte": "BBC",
-  "ts": 1797540914.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Propina para Ibaneis foi transportada em “sacolas amassadas”, diz PF",
-  "fonte": "Poder360",
-  "ts": 1797512779.0,
+  "ts": 1797585621.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +12,33 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+  "fonte": "Agência Brasil",
+  "ts": 1797558060.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mortos em explosão de mina na Índia chegam a 42; famílias de desaparecidos perdem esperança",
+  "fonte": "G1",
+  "ts": 1797575950.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Leia a decisão de Fux que restabeleceu diplomação de Deltan Dallagnol",
   "fonte": "CartaCapital",
   "ts": 1797554700.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Arquivos de Epstein: fúria com veto de Trump à divulgação de novos documentos une republicanos e democratas para derrotá-lo no Congresso",
+  "fonte": "BBC",
+  "ts": 1797540914.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Artur Rodrigues: Após falha, gestão Nunes autoriza aumento de câmeras e verba do Smart Sampa",
+  "fonte": "UOL Notícias",
+  "ts": 1797582600.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Congresso derruba vetos a reajustes de servidores da Justiça, MPU, Senado e TCU — Senado Notícias",
-  "fonte": "Senado Federal",
-  "ts": 1797547883.0,
+  "titulo": "Congresso derruba 18 vetos de Lula total ou parcialmente",
+  "fonte": "Poder360",
+  "ts": 1797554814.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "“Tá falando dele mesmo”: Dino ironiza Fux durante julgamento no STF.",
-  "fonte": "Metrópoles",
-  "ts": 1797547440.0,
+  "titulo": "Propina para Ibaneis foi transportada em “sacolas amassadas”, diz PF",
+  "fonte": "Poder360",
+  "ts": 1797512779.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva faz Tietê transbordar, bloqueia Marginal, alaga mais de 50 vias na cidade e rodízio é suspenso",
-  "fonte": "Estadão",
-  "ts": 1797443687.0,
+  "titulo": "Após PT vetar, Alece não votará pedido do PL de título de cidadão cearense a Luciano Hang, da Havan",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797448920.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
-  "fonte": "Agência Brasil",
-  "ts": 1797516900.0,
+  "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa no próximo mandato",
+  "fonte": "G1",
+  "ts": 1797512342.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Líderes europeus saem em defesa de Zelensky após críticas de Trump",
   "fonte": "CNN Brasil",
   "ts": 1797466714.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF",
-  "fonte": "Valor Econômico",
-  "ts": 1797536912.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Lula de óculos e Rússia de fora: veja tradicional 'foto de família' de líderes do G20",
-  "fonte": "Terra",
-  "ts": 1797268740.0,
   "secao": "Mundo"
  }
 ]

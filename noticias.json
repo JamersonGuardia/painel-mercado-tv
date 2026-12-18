@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Brent segue perto de US$ 90 em meio a novos ataques",
+  "fonte": "SpaceMoney",
+  "ts": 1797590940.0
+ },
+ {
+  "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
+  "fonte": "InfoMoney",
+  "ts": 1797586200.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1797584509.0
@@ -8,6 +18,21 @@
   "titulo": "Fitch prevê aumento do excedente de petróleo no mercado mundial em 2027 e descida dos preços",
   "fonte": "Jornal Mercado",
   "ts": 1797584424.0
+ },
+ {
+  "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
+  "fonte": "RTP",
+  "ts": 1797582958.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent abre a subir 4,79%, para 102,6 dólares",
+  "fonte": "RTP",
+  "ts": 1797577603.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
+  "fonte": "RTP",
+  "ts": 1797577603.0
  },
  {
   "titulo": "Irã atinge 8 petroleiros no Estreito de Ormuz, e Brent sobe 4%",
@@ -86,7 +111,7 @@
  },
  {
   "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
-  "fonte": "UOL Economia",
+  "fonte": "TNOnline",
   "ts": 1797543360.0
  },
  {
@@ -98,30 +123,5 @@
   "titulo": "Petróleo salta mais de 3% e Brent volta a rondar os US$ 90 após ataques no Golfo Pérsico",
   "fonte": "BPMoney",
   "ts": 1797540300.0
- },
- {
-  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
-  "fonte": "Money Times",
-  "ts": 1797538920.0
- },
- {
-  "titulo": "Petróleo sobe mais de 3% com novos ataques a navios no Golfo Pérsico",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797537900.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode cair abaixo de R$ 35 mesmo com recuperação do petróleo? Veja os níveis decisivos",
-  "fonte": "Guia do Investidor",
-  "ts": 1797537475.0
- },
- {
-  "titulo": "Preços do petróleo disparam mais de 3% com escalada de ataques do Irã a petroleiros no Oriente Médio",
-  "fonte": "TradingKey",
-  "ts": 1797529550.0
- },
- {
-  "titulo": "Manutenção de carros antigos exige atenção a peças, combustíveis e lubrificantes",
-  "fonte": "33 Giga",
-  "ts": 1797526933.0
  }
 ]
