@@ -36,18 +36,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Desabamento deixa PM e dois filhos mortos na zona Leste de SP",
-  "fonte": "CNN Brasil",
-  "ts": 1797587920.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
-  "fonte": "G1",
-  "ts": 1797600515.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Erika Hilton confirma filiação ao PT após reunião com Lula",
   "fonte": "Terra",
   "ts": 1797561480.0,
@@ -60,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
+  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+  "fonte": "Poder360",
+  "ts": 1797525293.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
   "fonte": "G1",
-  "ts": 1797579079.0,
+  "ts": 1797600515.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula celebra avanços do SUS e confirma Padilha na Saúde no próximo mandato",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1797529320.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
-  "fonte": "Poder360",
-  "ts": 1797525293.0,
+  "titulo": "Vai piorar: chuva que gerou caos na 4ª em SP deve se repetir e agravar no verão, diz meteorologista",
+  "fonte": "Estadão",
+  "ts": 1797525480.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fachin cobra julgamento no TSE e pede cautela a ministros do STF sobre decisões no caso Dallagnol",
-  "fonte": "R7",
-  "ts": 1797593771.0,
+  "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1797532560.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Terremoto de magnitude 7,1 atinge costa do Japão e gera alerta de tsunami",
-  "fonte": "UOL Notícias",
-  "ts": 1797602160.0,
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
   "secao": "Mundo"
  }
 ]

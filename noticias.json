@@ -40,11 +40,6 @@
   "ts": 1797590940.0
  },
  {
-  "titulo": "Dólar cai a R$ 5,67 e Ibovespa sobe com petróleo e bolsas dos EUA",
-  "fonte": "Vitória News",
-  "ts": 1797587917.0
- },
- {
   "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
   "fonte": "InfoMoney",
   "ts": 1797586200.0
@@ -63,6 +58,11 @@
   "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
   "fonte": "RTP",
   "ts": 1797582958.0
+ },
+ {
+  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797581938.0
  },
  {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
