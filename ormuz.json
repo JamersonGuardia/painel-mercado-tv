@@ -60,11 +60,6 @@
   "ts": 1797575002.0
  },
  {
-  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797568713.0
- },
- {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
   "fonte": "O GLOBO",
   "ts": 1797566263.0
@@ -73,5 +68,10 @@
   "titulo": "Irã atinge 8 petroleiros no Estreito de Ormuz, e Brent sobe 4%",
   "fonte": "TV Sim Brasil",
   "ts": 1797565303.0
+ },
+ {
+  "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
+  "fonte": "Correio do Povo",
+  "ts": 1797562649.0
  }
 ]

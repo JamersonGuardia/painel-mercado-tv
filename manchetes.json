@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
-  "fonte": "Poder360",
-  "ts": 1797604702.0,
+  "titulo": "'Em 2005, o senhor falou a mesma coisa': mulher cobra Lula sobre promessa",
+  "fonte": "Estado de Minas",
+  "ts": 1797625260.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+  "fonte": "G1",
+  "ts": 1797613423.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
+  "fonte": "G1",
+  "ts": 1797613111.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "'Em 2005, o senhor falou a mesma coisa': mulher cobra Lula sobre promessa",
-  "fonte": "Estado de Minas",
-  "ts": 1797625260.0,
+  "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
+  "fonte": "Poder360",
+  "ts": 1797604702.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-  "fonte": "BBC",
-  "ts": 1797593459.0,
+  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
+  "fonte": "G1",
+  "ts": 1797592568.0,
   "secao": "Mundo"
  },
  {
@@ -36,21 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "José Sarney é transferido para hospital em SP com quadro de pneumonia e insuficiência cardíaca",
-  "fonte": "Terra",
-  "ts": 1797602880.0,
+  "titulo": "Cleitinho confirma posse de novo governo em cidade no Norte de Minas",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797620058.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
-  "fonte": "G1",
-  "ts": 1797613423.0,
+  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+  "fonte": "BBC",
+  "ts": 1797593459.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula pode anunciar Boulos como ministro em evento de filiação enquanto posterga anúncio de nomes do PT",
-  "fonte": "O GLOBO",
-  "ts": 1797562800.0,
+  "titulo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
+  "fonte": "G1",
+  "ts": 1797620338.0,
   "secao": "Brasil"
  },
  {
@@ -66,33 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA: Congresso aprova projeto para banir veículos chineses ao menos 15 anos",
+  "titulo": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
+  "fonte": "G1",
+  "ts": 1797462863.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Erika Hilton confirma filiação ao PT após reunião com Lula",
+  "fonte": "Terra",
+  "ts": 1797561480.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Relembre o caso de Luigi Mangione, que aguarda sentença nos EUA",
   "fonte": "CNN Brasil",
-  "ts": 1797597587.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho confirma posse de novo governo em cidade no Norte de Minas",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797620058.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cúpula da discórdia: Sem consensos e com recados diretos a Trump, reunião nos EUA expõe fraturas no G20",
-  "fonte": "O GLOBO",
-  "ts": 1797304448.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Equipe de Cleitinho estima rombo de até R$ 14 bilhões em Minas em 2027",
-  "fonte": "Estado de Minas",
-  "ts": 1797612360.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia avança com as negociações para a adesão à UE em todas as frentes",
-  "fonte": "Público",
-  "ts": 1797526570.0,
+  "ts": 1797584422.0,
   "secao": "Mundo"
  }
 ]
