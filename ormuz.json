@@ -15,6 +15,11 @@
   "ts": 1797615900.0
  },
  {
+  "titulo": "200 ataques a navios comerciais em Ormuz desde o início do conflito",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797613440.0
+ },
+ {
   "titulo": "BARRIL DO BRENT VOLTA A SUPERAR US$ 90 APÓS NOVOS ATAQUES A PETROLEIROS NO ESTREITO DE ORMUZ",
   "fonte": "Petronotícias",
   "ts": 1797602400.0
@@ -31,7 +36,7 @@
  },
  {
   "titulo": "Pelo menos seis petroleiros atingidos perto de Ormuz, Guarda Revolucionária anuncia \"nova fase\" de controlo",
-  "fonte": "Euronews.com",
+  "fonte": "Euronews",
   "ts": 1797592553.0
  },
  {
@@ -68,10 +73,5 @@
   "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
   "fonte": "Correio do Povo",
   "ts": 1797562649.0
- },
- {
-  "titulo": "Mais quatro petroleiros colidem com minas e provocam explosões no Estreito de Ormuz, diz Irã",
-  "fonte": "Estadão",
-  "ts": 1797561896.0
  }
 ]

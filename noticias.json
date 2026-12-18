@@ -1,8 +1,28 @@
 [
  {
+  "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
+  "fonte": "SpaceMoney",
+  "ts": 1797622980.0
+ },
+ {
+  "titulo": "Brent recua a US$ 88,80 mas acumula alta de mais de 5% na semana após ataques no Golfo",
+  "fonte": "BPMoney",
+  "ts": 1797622300.0
+ },
+ {
+  "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
+  "fonte": "RTP",
+  "ts": 1797614324.0
+ },
+ {
   "titulo": "Realizações 2026: ICL amplia cooperação institucional e fortalece combate ao mercado ilegal de combustíveis e lubrificantes",
   "fonte": "Instituto Combustível Legal",
   "ts": 1797612926.0
+ },
+ {
+  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
+  "fonte": "RTP",
+  "ts": 1797608188.0
  },
  {
   "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
@@ -103,25 +123,5 @@
   "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
   "fonte": "Acionista.com.br",
   "ts": 1797560389.0
- },
- {
-  "titulo": "Ibovespa sobe 0,87% com petróleo; dólar cai e fecha em R$ 5,67",
-  "fonte": "Revista Investidor Institucional",
-  "ts": 1797559026.0
- },
- {
-  "titulo": "Muito além das cotas: a aposta da Petrobras para mudar a cara de quem manda no petróleo",
-  "fonte": "pravdapt.com",
-  "ts": 1797553200.0
- },
- {
-  "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e 'cola-se' aos 90 dólares",
-  "fonte": "Now Canal",
-  "ts": 1797552180.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje, 18 de dezembro: os preços mundiais do petróleo sobem acentuadamente, enquanto os preços da gasolina no mercado interno caem em geral.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797551339.0
  }
 ]
