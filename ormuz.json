@@ -45,11 +45,6 @@
   "ts": 1797592553.0
  },
  {
-  "titulo": "Irã reforça controle no Estreito de Ormuz e aumenta tensão global",
-  "fonte": "band.com.br",
-  "ts": 1797592150.0
- },
- {
   "titulo": "Irã afirma que quatro petroleiros explodiram ao atingir minas no estreito de Hormuz",
   "fonte": "Agenda do Poder",
   "ts": 1797576780.0
@@ -58,6 +53,11 @@
   "titulo": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
   "fonte": "RTP",
   "ts": 1797575002.0
+ },
+ {
+  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797568713.0
  },
  {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",

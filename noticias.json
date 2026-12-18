@@ -20,6 +20,11 @@
   "ts": 1797625560.0
  },
  {
+  "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
+  "fonte": "RTP",
+  "ts": 1797623576.0
+ },
+ {
   "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
   "fonte": "SpaceMoney",
   "ts": 1797622980.0
@@ -118,10 +123,5 @@
   "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
   "fonte": "RTP",
   "ts": 1797582958.0
- },
- {
-  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797581938.0
  }
 ]

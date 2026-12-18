@@ -1,38 +1,14 @@
 [
  {
-  "titulo": "'Em 2005, o senhor falou a mesma coisa': mulher cobra Lula sobre promessa",
-  "fonte": "Estado de Minas",
-  "ts": 1797625260.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
-  "fonte": "G1",
-  "ts": 1797613423.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
-  "fonte": "G1",
-  "ts": 1797613111.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
-  "fonte": "CNN Brasil",
-  "ts": 1797598526.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
+  "titulo": "Lula promete prótese, e mulher diz: \"Em 2005, o senhor falou a mesma coisa\"",
   "fonte": "Poder360",
-  "ts": 1797604702.0,
+  "ts": 1797630427.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
+  "titulo": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
   "fonte": "G1",
-  "ts": 1797592568.0,
+  "ts": 1797629329.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
-  "fonte": "G1",
-  "ts": 1797588216.0,
+  "titulo": "EUA anunciam sanções a Cuba em meio a planos para possível ação militar",
+  "fonte": "CNN Brasil",
+  "ts": 1797630728.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-  "fonte": "BBC",
-  "ts": 1797593459.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
+  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
   "fonte": "G1",
-  "ts": 1797620338.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
-  "fonte": "G1",
-  "ts": 1797593251.0,
+  "ts": 1797592568.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +42,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
+  "titulo": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
+  "fonte": "CNN Brasil",
+  "ts": 1797598526.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Após guerra de liminares sobre Dallagnol, Fachin cobra solução do TSE e pede freio a decisões individuais no STF",
+  "fonte": "CartaCapital",
+  "ts": 1797602520.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
   "fonte": "G1",
-  "ts": 1797462863.0,
+  "ts": 1797588216.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Relembre o caso de Luigi Mangione, que aguarda sentença nos EUA",
+  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+  "fonte": "BBC",
+  "ts": 1797593459.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+  "fonte": "G1",
+  "ts": 1797593375.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Coreia do Norte acusa Japão de se transformar em Estado de guerra",
   "fonte": "CNN Brasil",
-  "ts": 1797584422.0,
+  "ts": 1797590667.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
+  "fonte": "Poder360",
+  "ts": 1797627727.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
+  "fonte": "G1",
+  "ts": 1797600515.0,
   "secao": "Mundo"
  }
 ]
