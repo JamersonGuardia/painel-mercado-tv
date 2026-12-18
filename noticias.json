@@ -10,6 +10,11 @@
   "ts": 1797594360.0
  },
  {
+  "titulo": "Petrobras apresenta à indústria o Plano de Negócios 2027-2031",
+  "fonte": "Fator Brasil",
+  "ts": 1797591316.0
+ },
+ {
   "titulo": "Brent segue perto de US$ 90 em meio a novos ataques",
   "fonte": "SpaceMoney",
   "ts": 1797590940.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo dispara e arrasta Petrobras; em Buenos Aires, Merval salta 3,79%",
   "fonte": "redeutv.com.br",
   "ts": 1797544800.0
- },
- {
-  "titulo": "Ibovespa Sobe Quase 1% com Petrobras e Petróleo; Dólar Cai a R$ 5,67",
-  "fonte": "Forbes Brasil",
-  "ts": 1797544589.0
  }
 ]

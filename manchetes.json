@@ -1,26 +1,14 @@
 [
  {
-  "titulo": "STF encerra ano judiciário em meio a nova guerra de liminares; entenda",
-  "fonte": "CNN Brasil",
-  "ts": 1797575448.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que é a Câmara dos Lordes do Reino Unido? Primeiro-ministro quer senadores eleitos no lugar",
-  "fonte": "G1",
-  "ts": 1797570000.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Motoristas de ônibus de BH e região fazem nova paralisação nesta sexta",
   "fonte": "G1",
   "ts": 1797585621.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
+  "titulo": "Burnham busca acordo com Rei Charles para acabar com Câmara dos Lordes",
   "fonte": "CNN Brasil",
-  "ts": 1797580551.0,
+  "ts": 1797586468.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +18,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Arquivos de Epstein: fúria com veto de Trump à divulgação de novos documentos une republicanos e democratas para derrotá-lo no Congresso",
-  "fonte": "BBC",
-  "ts": 1797540914.0,
+  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
+  "fonte": "CNN Brasil",
+  "ts": 1797580551.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "STF encerra ano judiciário em meio a nova guerra de liminares; entenda",
+  "fonte": "CNN Brasil",
+  "ts": 1797575448.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
+  "fonte": "G1",
+  "ts": 1797566446.0,
   "secao": "Mundo"
  },
  {
@@ -42,27 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
-  "fonte": "G1",
-  "ts": 1797588216.0,
+  "titulo": "Arquivos de Epstein: fúria com veto de Trump à divulgação de novos documentos une republicanos e democratas para derrotá-lo no Congresso",
+  "fonte": "BBC",
+  "ts": 1797540914.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
-  "fonte": "G1",
-  "ts": 1797585768.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
-  "fonte": "G1",
-  "ts": 1797550561.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Dino dá 24 horas para TRE-PR explicar diplomação de Deltan Dallagnol",
-  "fonte": "CartaCapital",
-  "ts": 1797546240.0,
+  "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+  "fonte": "Agência Brasil",
+  "ts": 1797525540.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
-  "fonte": "CNN Brasil",
-  "ts": 1797547200.0,
+  "titulo": "Policial civil do RJ é preso por vazar dados de operações para milícia",
+  "fonte": "Metrópoles",
+  "ts": 1797586020.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Mortos em explosão de mina na Índia chegam a 42; famílias de desaparecidos perdem esperança",
+  "titulo": "Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
   "fonte": "G1",
-  "ts": 1797575950.0,
+  "ts": 1797550561.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Em impasse histórico, ONU não consegue eleger próximo secretário-geral",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1797451080.0,
+  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
+  "fonte": "G1",
+  "ts": 1797588216.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Edital Receita Federal 2027: 146 vagas e iniciais até R$ 24 mil!",
+  "fonte": "Estratégia Concursos",
+  "ts": 1797588149.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após queda de Orbán, Hungria é escolhida país do ano pela The Economist",
+  "fonte": "G1",
+  "ts": 1797545764.0,
   "secao": "Mundo"
  }
 ]
