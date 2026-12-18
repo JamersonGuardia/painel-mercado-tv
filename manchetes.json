@@ -18,19 +18,31 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
+  "titulo": "Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
   "fonte": "G1",
-  "ts": 1797586823.0,
+  "ts": 1797566446.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Sarney é transferido para SP com insuficiência cardíaca e pneumonia",
-  "fonte": "CNN Brasil",
-  "ts": 1797544035.0,
+  "titulo": "IBGE: 19,2% das mulheres brasileiras de 15 a 49 anos sofreram violência sexual ao longo da vida; 12% tinham menos de 14 anos",
+  "fonte": "G1",
+  "ts": 1797598800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Parlamento da Alemanha se diz a favor de criar de comissão que pode banir AfD, e extrema direita protesta: 'Ataque à democracia'",
+  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
+  "fonte": "CNN Brasil",
+  "ts": 1797580551.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Desabamento deixa PM e dois filhos mortos na zona Leste de SP",
+  "fonte": "CNN Brasil",
+  "ts": 1797587920.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
   "fonte": "G1",
   "ts": 1797600515.0,
   "secao": "Mundo"
@@ -42,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Relembre o caso de Luigi Mangione, que aguarda sentença nos EUA",
+  "titulo": "Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
+  "fonte": "G1",
+  "ts": 1797542992.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
+  "fonte": "G1",
+  "ts": 1797579079.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
   "fonte": "CNN Brasil",
-  "ts": 1797584422.0,
+  "ts": 1797598526.0,
   "secao": "Mundo"
  },
  {
@@ -54,39 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
+  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
   "fonte": "G1",
-  "ts": 1797542992.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula celebra avanços do SUS e confirma Padilha na Saúde no próximo mandato",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1797529320.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-  "fonte": "G1",
-  "ts": 1797592568.0,
+  "ts": 1797586823.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Fachin cobra julgamento no TSE e pede cautela a ministros do STF sobre decisões no caso Dallagnol",
   "fonte": "R7",
   "ts": 1797593771.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Burnham busca acordo com Rei Charles para acabar com Câmara dos Lordes",
-  "fonte": "CNN Brasil",
-  "ts": 1797586468.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1797532560.0,
   "secao": "Brasil"
  },
  {
