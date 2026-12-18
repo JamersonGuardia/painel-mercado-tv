@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
-  "fonte": "Poder360",
-  "ts": 1797604650.0,
+  "titulo": "Após guerra de liminares sobre Dallagnol, Fachin cobra solução do TSE e pede freio a decisões individuais no STF",
+  "fonte": "CartaCapital",
+  "ts": 1797602520.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "IBGE: 19,2% das mulheres brasileiras de 15 a 49 anos sofreram violência sexual ao longo da vida; 12% tinham menos de 14 anos",
-  "fonte": "G1",
-  "ts": 1797598800.0,
+  "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+  "fonte": "Agência Brasil",
+  "ts": 1797598860.0,
   "secao": "Brasil"
  },
  {
@@ -42,15 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
-  "fonte": "G1",
-  "ts": 1797542992.0,
+  "titulo": "Cuba reforça defesas enquanto risco de invasão dos EUA aumenta",
+  "fonte": "CNN Brasil",
+  "ts": 1797612433.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-  "fonte": "G1",
-  "ts": 1797593375.0,
+  "titulo": "Lula celebra avanços do SUS e confirma Padilha na Saúde no próximo mandato",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1797529320.0,
   "secao": "Brasil"
  },
  {
@@ -72,18 +72,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula celebra avanços do SUS e confirma Padilha na Saúde no próximo mandato",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1797529320.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
-  "fonte": "G1",
-  "ts": 1797586823.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
   "fonte": "Poder360",
   "ts": 1797525293.0,
@@ -93,6 +81,18 @@
   "titulo": "China afirma que Trump disse não apoiar opiniões do líder de Taiwan; EUA chamam declaração de 'imprecisa'",
   "fonte": "CBN",
   "ts": 1797594030.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1797532560.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
+  "fonte": "G1",
+  "ts": 1797586823.0,
   "secao": "Mundo"
  }
 ]
