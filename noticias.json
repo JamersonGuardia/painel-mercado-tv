@@ -20,6 +20,11 @@
   "ts": 1797625560.0
  },
  {
+  "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
+  "fonte": "RTP",
+  "ts": 1797623576.0
+ },
+ {
   "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
   "fonte": "SpaceMoney",
   "ts": 1797622980.0
@@ -28,6 +33,11 @@
   "titulo": "Brent recua a US$ 88,80 mas acumula alta de mais de 5% na semana após ataques no Golfo",
   "fonte": "BPMoney",
   "ts": 1797622300.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
+  "fonte": "RTP",
+  "ts": 1797622177.0
  },
  {
   "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
@@ -110,17 +120,7 @@
   "ts": 1797582958.0
  },
  {
-  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797581938.0
- },
- {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
-  "fonte": "RTP",
-  "ts": 1797580937.0
- },
- {
-  "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
   "fonte": "RTP",
   "ts": 1797580937.0
  }
