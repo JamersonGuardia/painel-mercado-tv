@@ -5,11 +5,6 @@
   "ts": 1797612926.0
  },
  {
-  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
-  "fonte": "RTP",
-  "ts": 1797608188.0
- },
- {
   "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
   "fonte": "Minaspetro",
   "ts": 1797601974.0
@@ -55,6 +50,11 @@
   "ts": 1797590940.0
  },
  {
+  "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
+  "fonte": "InfoMoney",
+  "ts": 1797586200.0
+ },
+ {
   "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui",
   "fonte": "Traders Union",
   "ts": 1797585526.0
@@ -68,11 +68,6 @@
   "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
   "fonte": "RTP",
   "ts": 1797582958.0
- },
- {
-  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797581938.0
  },
  {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
@@ -115,13 +110,18 @@
   "ts": 1797559026.0
  },
  {
-  "titulo": "Analista de Planejamento Estratégico Pleno · Lubrificantes - Raízen | Vagas",
-  "fonte": "jornaldebarueri.com.br",
-  "ts": 1797556853.0
- },
- {
   "titulo": "Muito além das cotas: a aposta da Petrobras para mudar a cara de quem manda no petróleo",
   "fonte": "pravdapt.com",
   "ts": 1797553200.0
+ },
+ {
+  "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e 'cola-se' aos 90 dólares",
+  "fonte": "Now Canal",
+  "ts": 1797552180.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje, 18 de dezembro: os preços mundiais do petróleo sobem acentuadamente, enquanto os preços da gasolina no mercado interno caem em geral.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797551339.0
  }
 ]
