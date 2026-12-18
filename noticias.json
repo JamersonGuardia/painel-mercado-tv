@@ -1,23 +1,33 @@
 [
  {
-  "titulo": "Petróleo dispara e arrasta Petrobras; em Buenos Aires, Merval salta 3,79%",
-  "fonte": "redeutv.com.br",
-  "ts": 1797544800.0
+  "titulo": "Analista de Planejamento Estratégico Pleno · Lubrificantes - Raízen | Vagas",
+  "fonte": "jornaldebarueri.com.br",
+  "ts": 1797556853.0
  },
  {
-  "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e ‘cola-se’ aos 90 dólares",
-  "fonte": "Jornal Económico",
+  "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e 'cola-se' aos 90 dólares",
+  "fonte": "Now Canal",
+  "ts": 1797552180.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje, 18 de dezembro: os preços mundiais do petróleo sobem acentuadamente, enquanto os preços da gasolina no mercado interno caem em geral.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797551339.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pode cair abaixo de R$ 30? Entenda os riscos e o cenário para as ações",
+  "fonte": "O Petróleo",
+  "ts": 1797548561.0
+ },
+ {
+  "titulo": "Petróleo dispara e arrasta Petrobras; em Buenos Aires, Merval salta 3,79%",
+  "fonte": "redeutv.com.br",
   "ts": 1797544800.0
  },
  {
   "titulo": "Ibovespa Sobe Quase 1% com Petrobras e Petróleo; Dólar Cai a R$ 5,67",
   "fonte": "Forbes Brasil",
   "ts": 1797544589.0
- },
- {
-  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
-  "fonte": "CNN Brasil",
-  "ts": 1797544106.0
  },
  {
   "titulo": "Petróleo Brent sobe 4,04% após ataques a petroleiros",
@@ -33,6 +43,11 @@
   "titulo": "Ibovespa sobe com apetite ao risco no exterior; petróleo impulsiona Petrobras",
   "fonte": "UOL Economia",
   "ts": 1797543360.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico",
+  "fonte": "eixos",
+  "ts": 1797542299.0
  },
  {
   "titulo": "Petróleo salta mais de 3% e Brent volta a rondar os US$ 90 após ataques no Golfo Pérsico",
@@ -108,20 +123,5 @@
   "titulo": "Raízen avalia entrada de sócios na distribuição de combustíveis e lubrificantes",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1797513534.0
- },
- {
-  "titulo": "Dólar recua 0,53% com Brent acima de US$ 88",
-  "fonte": "SpaceMoney",
-  "ts": 1797511080.0
- },
- {
-  "titulo": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?",
-  "fonte": "InfoMoney",
-  "ts": 1797510397.0
- },
- {
-  "titulo": "Raízen inicia avaliação de sócios na distribuição de combustíveis e lubrificantes Por Reuters",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1797509880.0
  }
 ]

@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura",
+  "titulo": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
   "fonte": "G1",
-  "ts": 1797542000.0,
+  "ts": 1797551706.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,45 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+  "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1797532560.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA realizam planejamento militar para possível operação em Cuba, diz fonte",
+  "fonte": "CNN Brasil",
+  "ts": 1797549251.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
+  "fonte": "Estadão",
+  "ts": 1797529560.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Justiça argentina flexibiliza visitas e retira tornozeleira da ex-presidente Cristina Kirchner",
+  "fonte": "G1",
+  "ts": 1797550561.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve de ônibus em BH: motoristas rejeitam acordo e continuam a paralisação",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797532929.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Argentina muda regras eleitorais a menos de 1 ano do pleito",
   "fonte": "Poder360",
-  "ts": 1797525293.0,
+  "ts": 1797510057.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Justiça manda Prefeitura de SP desligar enfeites de Natal na Paulista e no centro por risco de choque",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797545340.0,
   "secao": "Brasil"
  },
  {
@@ -24,57 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vai piorar: chuva que gerou caos na 4ª em SP deve se repetir e agravar no verão, diz meteorologista",
-  "fonte": "Estadão",
-  "ts": 1797525480.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Deputado argentino veterano da guerra das Malvinas rasga bandeira britânica",
-  "fonte": "G1",
-  "ts": 1797528515.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Motoristas de ônibus rejeitam acordo com empresas após assembleia em BH",
-  "fonte": "G1",
-  "ts": 1797536949.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba denuncia \"escalada agressiva\" dos EUA e alerta para resposta a ataque",
-  "fonte": "CNN Brasil",
-  "ts": 1797543034.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho anuncia apoio privado ao carnaval de BH após cortar R$ 15 milhões de patrocínio estatal",
-  "fonte": "G1",
-  "ts": 1797522506.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kremlin acusa Europa de travar 'guerra híbrida' contra a Rússia",
-  "fonte": "G1",
-  "ts": 1797502659.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Imagens mostram execução de vereador de Tanguá dentro de comitê; testemunhas correram",
   "fonte": "G1",
   "ts": 1797522948.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Zelensky diz que aceita renunciar se Rússia acabar com guerra e Trump alfineta: “Deveria”",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797420060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Nova Lei de Parcelamento, Uso e Ocupação do Solo é aprovada na Câmara de Fortaleza",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797534269.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Senado pode votar PEC do fim da reeleição que prevê mandatos de cinco anos e unifica eleições; veja ponto a ponto",
-  "fonte": "O GLOBO",
-  "ts": 1797476400.0,
+  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+  "fonte": "Poder360",
+  "ts": 1797525293.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Kim Jong-un pede ampliação da produção de armas na Coreia do Norte",
   "fonte": "CNN Brasil",
   "ts": 1797479398.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Operação da Polícia Civil de SP investiga invasão a instituição financeira e desvio de R$ 8 milhões",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797508980.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Volodymyr Zelensky e aliados europeus criticam aproximação entre Trump e Putin",
+  "fonte": "G1",
+  "ts": 1797467485.0,
   "secao": "Mundo"
  }
 ]
