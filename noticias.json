@@ -5,6 +5,11 @@
   "ts": 1797626432.0
  },
  {
+  "titulo": "Petróleo deve registrar alta semanal com ataques a petroleiros no Oriente Médio",
+  "fonte": "Notícias Agrícolas",
+  "ts": 1797626163.0
+ },
+ {
   "titulo": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos ameaçados",
   "fonte": "InfoMoney",
   "ts": 1797626061.0
@@ -33,11 +38,6 @@
   "titulo": "Angola pode produzir 1,4 milhões de barris de petróleo",
   "fonte": "RTP",
   "ts": 1797614324.0
- },
- {
-  "titulo": "Realizações 2026: ICL amplia cooperação institucional e fortalece combate ao mercado ilegal de combustíveis e lubrificantes",
-  "fonte": "Instituto Combustível Legal",
-  "ts": 1797612926.0
  },
  {
   "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
@@ -90,6 +90,11 @@
   "ts": 1797590940.0
  },
  {
+  "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
+  "fonte": "InfoMoney",
+  "ts": 1797586200.0
+ },
+ {
   "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui",
   "fonte": "Traders Union",
   "ts": 1797585526.0
@@ -105,6 +110,11 @@
   "ts": 1797582958.0
  },
  {
+  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797581938.0
+ },
+ {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
   "fonte": "RTP",
   "ts": 1797580937.0
@@ -113,15 +123,5 @@
   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
   "fonte": "RTP",
   "ts": 1797580937.0
- },
- {
-  "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120",
-  "fonte": "RTP",
-  "ts": 1797580937.0
- },
- {
-  "titulo": "Barril de petróleo Brent abre a subir 4,79%, para 102,6 dólares",
-  "fonte": "RTP",
-  "ts": 1797577603.0
  }
 ]

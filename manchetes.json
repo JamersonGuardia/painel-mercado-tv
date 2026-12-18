@@ -1,5 +1,17 @@
 [
  {
+  "titulo": "Lula repete para mulher promessa de prótese feita em 2005",
+  "fonte": "O Antagonista",
+  "ts": 1797619500.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+  "fonte": "G1",
+  "ts": 1797613423.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Fachin ameaça atuar no caso Deltan se TSE não decidir já",
   "fonte": "Poder360",
   "ts": 1797604702.0,
@@ -12,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula repete para mulher promessa de prótese feita em 2005",
-  "fonte": "O Antagonista",
-  "ts": 1797619500.0,
+  "titulo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
+  "fonte": "G1",
+  "ts": 1797620338.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
+  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
   "fonte": "G1",
-  "ts": 1797613111.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
-  "fonte": "G1",
-  "ts": 1797566446.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "José Sarney é transferido para hospital em SP com quadro de pneumonia e insuficiência cardíaca",
-  "fonte": "Terra",
-  "ts": 1797602880.0,
+  "ts": 1797579079.0,
   "secao": "Brasil"
  },
  {
@@ -48,39 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
-  "fonte": "G1",
-  "ts": 1797620338.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA: Congresso aprova projeto para banir veículos chineses ao menos 15 anos",
-  "fonte": "CNN Brasil",
-  "ts": 1797597587.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
   "fonte": "Agência Brasil",
   "ts": 1797598860.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
-  "fonte": "G1",
-  "ts": 1797613423.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula pode anunciar Boulos como ministro em evento de filiação enquanto posterga anúncio de nomes do PT",
-  "fonte": "O GLOBO",
-  "ts": 1797562800.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China afirma que Trump disse não apoiar opiniões do líder de Taiwan; EUA chamam declaração de 'imprecisa'",
-  "fonte": "CBN",
-  "ts": 1797594030.0,
+  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+  "fonte": "BBC",
+  "ts": 1797593459.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-  "fonte": "BBC",
-  "ts": 1797593459.0,
+  "titulo": "Senado dos EUA aprova proibição de carros chineses por 15 anos",
+  "fonte": "InfoMoney",
+  "ts": 1797521257.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Erika Hilton confirma filiação ao PT após reunião com Lula",
+  "fonte": "Terra",
+  "ts": 1797561480.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
+  "fonte": "G1",
+  "ts": 1797611505.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cleitinho e Falcão escolhem cidade do Norte de Minas para posse",
+  "fonte": "Estado de Minas",
+  "ts": 1797622380.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cúpula da discórdia: Sem consensos e com recados diretos a Trump, reunião nos EUA expõe fraturas no G20",
+  "fonte": "O GLOBO",
+  "ts": 1797304448.0,
   "secao": "Mundo"
  }
 ]
