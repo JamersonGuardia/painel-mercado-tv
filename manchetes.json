@@ -6,6 +6,18 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+  "fonte": "G1",
+  "ts": 1797613423.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
+  "fonte": "G1",
+  "ts": 1797579079.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
   "fonte": "BBC",
   "ts": 1797593459.0,
@@ -15,18 +27,6 @@
   "titulo": "Motoristas de ônibus de BH e região fazem nova paralisação nesta sexta",
   "fonte": "G1",
   "ts": 1797585621.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba reforça defesas enquanto risco de invasão dos EUA aumenta",
-  "fonte": "CNN Brasil",
-  "ts": 1797612433.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
-  "fonte": "G1",
-  "ts": 1797579079.0,
   "secao": "Brasil"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-  "fonte": "G1",
-  "ts": 1797592568.0,
+  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
+  "fonte": "CNN Brasil",
+  "ts": 1797581169.0,
   "secao": "Mundo"
  },
  {
@@ -72,15 +72,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula revê plano para o Itamaraty e Audo Faleiro ganha força na disputa",
+  "titulo": "Lula revê plano e escolhe Audo Faleiro para o Itamaraty",
   "fonte": "Poder360",
-  "ts": 1797607350.0,
+  "ts": 1797615618.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "China afirma que Trump disse não apoiar opiniões do líder de Taiwan; EUA chamam declaração de 'imprecisa'",
-  "fonte": "CBN",
-  "ts": 1797594030.0,
+  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
+  "fonte": "G1",
+  "ts": 1797600515.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
+  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
   "fonte": "G1",
-  "ts": 1797600515.0,
+  "ts": 1797588216.0,
   "secao": "Mundo"
  }
 ]

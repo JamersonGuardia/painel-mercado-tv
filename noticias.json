@@ -5,14 +5,14 @@
   "ts": 1797612926.0
  },
  {
+  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
+  "fonte": "RTP",
+  "ts": 1797608188.0
+ },
+ {
   "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
   "fonte": "Minaspetro",
   "ts": 1797601974.0
- },
- {
-  "titulo": "Ações hoje: Ibovespa tenta emendar terceira alta com Europa positiva, mas futuros de Nova York e petróleo recuam",
-  "fonte": "Portal Canaã",
-  "ts": 1797596280.0
  },
  {
   "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares",
@@ -53,11 +53,6 @@
   "titulo": "Brent segue perto de US$ 90 em meio a novos ataques",
   "fonte": "SpaceMoney",
   "ts": 1797590940.0
- },
- {
-  "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
-  "fonte": "InfoMoney",
-  "ts": 1797586200.0
  },
  {
   "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui",
@@ -123,5 +118,10 @@
   "titulo": "Analista de Planejamento Estratégico Pleno · Lubrificantes - Raízen | Vagas",
   "fonte": "jornaldebarueri.com.br",
   "ts": 1797556853.0
+ },
+ {
+  "titulo": "Muito além das cotas: a aposta da Petrobras para mudar a cara de quem manda no petróleo",
+  "fonte": "pravdapt.com",
+  "ts": 1797553200.0
  }
 ]
