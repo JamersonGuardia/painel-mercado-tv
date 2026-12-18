@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
+  "fonte": "Minaspetro",
+  "ts": 1797601974.0
+ },
+ {
   "titulo": "Ações hoje: Ibovespa tenta emendar terceira alta com Europa positiva, mas futuros de Nova York e petróleo recuam",
   "fonte": "Portal Canaã",
   "ts": 1797596280.0
+ },
+ {
+  "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo",
+  "fonte": "RTP",
+  "ts": 1797595117.0
  },
  {
   "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC",
@@ -45,11 +55,6 @@
   "ts": 1797582958.0
  },
  {
-  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797581938.0
- },
- {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
   "fonte": "RTP",
   "ts": 1797580937.0
@@ -78,6 +83,11 @@
   "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
   "fonte": "Acionista.com.br",
   "ts": 1797560389.0
+ },
+ {
+  "titulo": "Ibovespa sobe 0,87% com petróleo; dólar cai e fecha em R$ 5,67",
+  "fonte": "Revista Investidor Institucional",
+  "ts": 1797559026.0
  },
  {
   "titulo": "Analista de Planejamento Estratégico Pleno · Lubrificantes - Raízen | Vagas",
@@ -113,15 +123,5 @@
   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
   "fonte": "RTP",
   "ts": 1797548468.0
- },
- {
-  "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares",
-  "fonte": "RTP",
-  "ts": 1797545663.0
- },
- {
-  "titulo": "Cotação do Brent caiu 2,17%, atingindo os 86,66 dólares por barril",
-  "fonte": "RTP",
-  "ts": 1797545663.0
  }
 ]

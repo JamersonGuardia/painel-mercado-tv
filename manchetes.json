@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
-  "fonte": "G1",
-  "ts": 1797579079.0,
+  "titulo": "Desabamento deixa duas crianças e um adulto mortos na zona Leste de SP",
+  "fonte": "CNN Brasil",
+  "ts": 1797587920.0,
   "secao": "Brasil"
  },
  {
@@ -24,15 +24,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "STF encerra ano judiciário em meio a nova guerra de liminares; entenda",
-  "fonte": "CNN Brasil",
-  "ts": 1797575448.0,
+  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
+  "fonte": "G1",
+  "ts": 1797579079.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
+  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
   "fonte": "G1",
-  "ts": 1797566446.0,
+  "ts": 1797592568.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fachin cobra julgamento no TSE e pede cautela a ministros do STF sobre decisões no caso Dallagnol",
+  "fonte": "R7",
+  "ts": 1797593771.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Relembre o caso de Luigi Mangione, que aguarda sentença nos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1797584422.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte acusa Japão de se transformar em estado de guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1797590667.0,
+  "titulo": "Ucrânia ataca novamente ponte que liga Crimeia à Rússia, e tráfego é suspenso, dizem autoridades",
+  "fonte": "O GLOBO",
+  "ts": 1797583914.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia ataca novamente ponte que liga Crimeia à Rússia, e tráfego é suspenso, dizem autoridades",
-  "fonte": "O GLOBO",
-  "ts": 1797583914.0,
+  "titulo": "Coreia do Norte acusa Japão de se transformar em estado de guerra",
+  "fonte": "CNN Brasil",
+  "ts": 1797590667.0,
   "secao": "Mundo"
  },
  {
@@ -72,21 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho explica indicação de Euclydes Pettersen para secretaria",
-  "fonte": "Estado de Minas",
-  "ts": 1797577200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
-  "fonte": "CNN Brasil",
-  "ts": 1797580551.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Em vídeo, Wagner Moura, Angélica e Porchat pressionam Lula a reconduzir Marina Silva ao Ministério do Meio Ambiente",
-  "fonte": "O GLOBO",
-  "ts": 1797562800.0,
+  "titulo": "'Passa Tudo': policial civil é preso por vazar informações para milícia",
+  "fonte": "O Dia",
+  "ts": 1797588060.0,
   "secao": "Brasil"
  },
  {
