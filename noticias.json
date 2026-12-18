@@ -45,6 +45,11 @@
   "ts": 1797582958.0
  },
  {
+  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797581938.0
+ },
+ {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
   "fonte": "RTP",
   "ts": 1797580937.0
@@ -118,10 +123,5 @@
   "titulo": "Cotação do Brent caiu 2,17%, atingindo os 86,66 dólares por barril",
   "fonte": "RTP",
   "ts": 1797545663.0
- },
- {
-  "titulo": "Petróleo dispara e arrasta Petrobras; em Buenos Aires, Merval salta 3,79%",
-  "fonte": "redeutv.com.br",
-  "ts": 1797544800.0
  }
 ]

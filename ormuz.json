@@ -20,6 +20,11 @@
   "ts": 1797576780.0
  },
  {
+  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797568713.0
+ },
+ {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
   "fonte": "O GLOBO",
   "ts": 1797566263.0
@@ -27,6 +32,11 @@
  {
   "titulo": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
   "fonte": "Lusa",
+  "ts": 1797565440.0
+ },
+ {
+  "titulo": "Teerão afirma quatro petroleiros atingiram minas no estreito de Ormuz",
+  "fonte": "Notícias ao Minuto",
   "ts": 1797565440.0
  },
  {
@@ -43,11 +53,6 @@
   "titulo": "Irã afirma que quatro petroleiros explodiram após atingir minas no Estreito de Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797556320.0
- },
- {
-  "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
-  "fonte": "UOL Notícias",
-  "ts": 1797555858.0
  },
  {
   "titulo": "Fechamento do estreito de Ormuz pressiona mercado global de petróleo, diz especialista",
@@ -68,10 +73,5 @@
   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Ormuz e não vai resolver El Niño, diz Galípolo",
   "fonte": "ICL Notícias",
   "ts": 1797532992.0
- },
- {
-  "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-  "fonte": "Jornal de Brasília",
-  "ts": 1797531368.0
  }
 ]
