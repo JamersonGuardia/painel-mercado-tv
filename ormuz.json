@@ -5,6 +5,11 @@
   "ts": 1797602400.0
  },
  {
+  "titulo": "Sem novas negociações, Irã faz bloqueio no Estreito de Ormuz e ataca oito navios em sequência",
+  "fonte": "CBN",
+  "ts": 1797599278.0
+ },
+ {
   "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797594360.0
@@ -25,9 +30,9 @@
   "ts": 1797576780.0
  },
  {
-  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797568713.0
+  "titulo": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
+  "fonte": "RTP",
+  "ts": 1797575002.0
  },
  {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
@@ -35,19 +40,14 @@
   "ts": 1797566263.0
  },
  {
-  "titulo": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
-  "fonte": "Lusa",
-  "ts": 1797565440.0
- },
- {
-  "titulo": "Teerão afirma quatro petroleiros atingiram minas no estreito de Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797565440.0
- },
- {
   "titulo": "Irã atinge 8 petroleiros no Estreito de Ormuz, e Brent sobe 4%",
   "fonte": "TV Sim Brasil",
   "ts": 1797565303.0
+ },
+ {
+  "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
+  "fonte": "Correio do Povo",
+  "ts": 1797562649.0
  },
  {
   "titulo": "Mais quatro petroleiros colidem com minas e provocam explosões no Estreito de Ormuz, diz Irã",
