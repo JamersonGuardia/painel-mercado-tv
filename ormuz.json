@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "União Europeia exige ao Irão a cessação imediata de ataques a navios no Estreito de Ormuz",
+  "fonte": "Observador",
+  "ts": 1797623400.0
+ },
+ {
   "titulo": "A cúpula de Miami e o apelo de Mohammed bin Salman: segurança marítima e retorno à normalidade no Estreito de Ormuz",
   "fonte": "Monitor Mercantil",
   "ts": 1797619140.0
@@ -45,11 +50,6 @@
   "ts": 1797592150.0
  },
  {
-  "titulo": "As negociações entre os EUA e o Irã estão paralisadas, e as tensões no Estreito de Ormuz continuam a aumentar.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797589476.0
- },
- {
   "titulo": "Irã afirma que quatro petroleiros explodiram ao atingir minas no estreito de Hormuz",
   "fonte": "Agenda do Poder",
   "ts": 1797576780.0
@@ -60,6 +60,11 @@
   "ts": 1797575002.0
  },
  {
+  "titulo": "As negociações entre Irã e Estados Unidos estão paralisadas em meio às tensões no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797568713.0
+ },
+ {
   "titulo": "Irã diz que quatro navios explodiram após colisão com minas no estreito de Ormuz",
   "fonte": "O GLOBO",
   "ts": 1797566263.0
@@ -68,10 +73,5 @@
   "titulo": "Irã atinge 8 petroleiros no Estreito de Ormuz, e Brent sobe 4%",
   "fonte": "TV Sim Brasil",
   "ts": 1797565303.0
- },
- {
-  "titulo": "Irã afirma que quatro navios explodiram após colidir com minas em Ormuz",
-  "fonte": "Correio do Povo",
-  "ts": 1797562649.0
  }
 ]
