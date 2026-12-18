@@ -1,5 +1,17 @@
 [
  {
+  "titulo": "Gilmar Mendes critica excesso de decisões individuais no STF: 'Comprometem seriedade da Corte'",
+  "fonte": "G1",
+  "ts": 1797602295.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Parlamento da Alemanha se diz a favor de criar de comissão que pode banir AfD, e extrema direita protesta: 'Ataque à democracia'",
+  "fonte": "G1",
+  "ts": 1797600515.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Motoristas de ônibus de BH e região fazem nova paralisação nesta sexta",
   "fonte": "G1",
   "ts": 1797585621.0,
@@ -12,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "STF encerra ano judiciário em meio a nova guerra de liminares; entenda",
-  "fonte": "CNN Brasil",
-  "ts": 1797575448.0,
+  "titulo": "José Sarney chega ao hospital Sírio-Libanês, em SP, com quadro de pneumonia e insuficiência cardíaca",
+  "fonte": "G1",
+  "ts": 1797579079.0,
   "secao": "Brasil"
  },
  {
@@ -24,33 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sobreviventes relatam estalo e rachaduras antes de desabamento de sobrado que matou PM e dois filhos; veja quem são as vítimas",
-  "fonte": "G1",
-  "ts": 1797595315.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-  "fonte": "G1",
-  "ts": 1797592568.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Erika Hilton confirma filiação ao PT após reunião com Lula",
   "fonte": "Terra",
   "ts": 1797561480.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Burnham busca acordo com Rei Charles para acabar com Câmara dos Lordes",
-  "fonte": "CNN Brasil",
-  "ts": 1797586468.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
-  "fonte": "Poder360",
-  "ts": 1797525293.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +48,51 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
+  "fonte": "Poder360",
+  "ts": 1797525293.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
+  "fonte": "G1",
+  "ts": 1797592568.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Desabamento deixa PM e dois filhos mortos na zona Leste de SP",
+  "fonte": "CNN Brasil",
+  "ts": 1797587920.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
+  "fonte": "CNN Brasil",
+  "ts": 1797598526.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Lula celebra avanços do SUS e confirma Padilha na Saúde no próximo mandato",
   "fonte": "Partido dos Trabalhadores",
   "ts": 1797529320.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte acusa Japão de se transformar em estado de guerra",
+  "titulo": "Burnham busca acordo com Rei Charles para acabar com Câmara dos Lordes",
   "fonte": "CNN Brasil",
-  "ts": 1797590667.0,
+  "ts": 1797586468.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Policial civil é preso por vazar informações sigilosas para milícia de Zinho no Rio",
-  "fonte": "G1",
-  "ts": 1797585768.0,
+  "titulo": "Em vídeo, Wagner Moura, Angélica e Porchat pressionam Lula a reconduzir Marina Silva ao Ministério do Meio Ambiente",
+  "fonte": "O GLOBO",
+  "ts": 1797562800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
-  "fonte": "G1",
-  "ts": 1797588216.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho explica indicação de Euclydes Pettersen para secretaria",
-  "fonte": "Estado de Minas",
-  "ts": 1797577200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após queda de Orbán, Hungria é escolhida país do ano pela The Economist",
-  "fonte": "G1",
-  "ts": 1797545764.0,
+  "titulo": "Terremoto de magnitude 7,1 atinge costa do Japão e gera alerta de tsunami",
+  "fonte": "UOL Notícias",
+  "ts": 1797602160.0,
   "secao": "Mundo"
  }
 ]
