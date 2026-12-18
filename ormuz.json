@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "200 ataques a navios comerciais em Ormuz desde o início do conflito",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797613440.0
+ },
+ {
   "titulo": "BARRIL DO BRENT VOLTA A SUPERAR US$ 90 APÓS NOVOS ATAQUES A PETROLEIROS NO ESTREITO DE ORMUZ",
   "fonte": "Petronotícias",
   "ts": 1797602400.0
@@ -68,10 +73,5 @@
   "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
   "fonte": "Money Times",
   "ts": 1797538920.0
- },
- {
-  "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Ormuz e não vai resolver El Niño, diz Galípolo",
-  "fonte": "ICL Notícias",
-  "ts": 1797532992.0
  }
 ]

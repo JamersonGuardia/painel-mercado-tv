@@ -18,15 +18,39 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Apoiadores de Luigi Mangione acampam em frente a tribunal de NY na véspera da leitura da sentença; juíza pode condená-lo à prisão perpétua",
+  "titulo": "Luigi Mangione chega a tribunal em NY para ouvir sentença; juíza pode condená-lo à prisão perpétua",
   "fonte": "G1",
-  "ts": 1797566446.0,
+  "ts": 1797611505.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Erika Hilton deixa PSOL e anuncia filiação ao PT após reunião com Lula",
+  "titulo": "IBGE: 19,2% das mulheres brasileiras de 15 a 49 anos sofreram violência sexual ao longo da vida; 12% tinham menos de 14 anos",
+  "fonte": "G1",
+  "ts": 1797598800.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Japão anuncia maior expansão militar desde a Segunda Guerra Mundial",
   "fonte": "CNN Brasil",
-  "ts": 1797549739.0,
+  "ts": 1797580551.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Erika Hilton confirma filiação ao PT após reunião com Lula",
+  "fonte": "Terra",
+  "ts": 1797561480.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba denuncia aumento de voos de reconhecimento dos EUA ao redor da ilha neste ano",
+  "fonte": "G1",
+  "ts": 1797542992.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
+  "fonte": "G1",
+  "ts": 1797593375.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sobreviventes relatam estalo e rachaduras antes de desabamento de sobrado que matou PM e dois filhos; veja quem são as vítimas",
-  "fonte": "G1",
-  "ts": 1797595315.0,
+  "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
+  "fonte": "Estadão",
+  "ts": 1797529560.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
+  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
   "fonte": "G1",
-  "ts": 1797586823.0,
+  "ts": 1797600515.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba denuncia \"escalada agressiva\" dos EUA e alerta para resposta a ataque",
-  "fonte": "CNN Brasil",
-  "ts": 1797543034.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quando SP teve a maior chuva da história? Temporal da semana entrou na lista? Veja ranking",
-  "fonte": "Estadão",
-  "ts": 1797529560.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
+  "titulo": "Congresso dos EUA aprova proibição da importação de carros chineses",
   "fonte": "G1",
-  "ts": 1797588216.0,
+  "ts": 1797586823.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lilian Cintra de Melo: Inteligência artificial nas sentenças pede lugar na reforma do Judiciário",
-  "fonte": "UOL",
-  "ts": 1797582000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-  "fonte": "G1",
-  "ts": 1797592568.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
+  "titulo": "Lula confirma Márcio Elias Rosa como ministro da Defesa",
   "fonte": "Poder360",
-  "ts": 1797560558.0,
+  "ts": 1797525293.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
-  "fonte": "CNN Brasil",
-  "ts": 1797598526.0,
+  "titulo": "China afirma que Trump disse não apoiar opiniões do líder de Taiwan; EUA chamam declaração de 'imprecisa'",
+  "fonte": "CBN",
+  "ts": 1797594030.0,
   "secao": "Mundo"
  }
 ]
