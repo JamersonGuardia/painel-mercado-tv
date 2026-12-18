@@ -60,11 +60,6 @@
   "ts": 1797582958.0
  },
  {
-  "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797581938.0
- },
- {
   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
   "fonte": "RTP",
   "ts": 1797580937.0
@@ -123,5 +118,10 @@
   "titulo": "Preços dos combustíveis hoje, 18 de dezembro: os preços mundiais do petróleo sobem acentuadamente, enquanto os preços da gasolina no mercado interno caem em geral.",
   "fonte": "Vietnam.vn",
   "ts": 1797551339.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pode cair abaixo de R$ 30? Entenda os riscos e o cenário para as ações",
+  "fonte": "O Petróleo",
+  "ts": 1797548561.0
  }
 ]
