@@ -20,11 +20,6 @@
   "ts": 1797625560.0
  },
  {
-  "titulo": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos do Oriente Médio ameaçados",
-  "fonte": "eixos",
-  "ts": 1797625320.0
- },
- {
   "titulo": "Petrobras amplia plano de investimentos e tem dividendos de 2027 atrelados ao Brent",
   "fonte": "Traders Union",
   "ts": 1797623683.0
@@ -123,5 +118,10 @@
   "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
   "fonte": "InfoMoney",
   "ts": 1797586200.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui",
+  "fonte": "Traders Union",
+  "ts": 1797585526.0
  }
 ]

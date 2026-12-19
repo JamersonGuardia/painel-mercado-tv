@@ -48,6 +48,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+  "fonte": "G1",
+  "ts": 1797595692.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Protesto pró-Netanyahu em Jerusalém termina com 11 pessoas presas",
+  "fonte": "UOL Notícias",
+  "ts": 1797592275.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
   "fonte": "Agência Brasil",
   "ts": 1797598860.0,
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal",
-  "fonte": "G1",
-  "ts": 1797593375.0,
+  "titulo": "Lula revê plano e escolhe Audo Faleiro para o Itamaraty",
+  "fonte": "Poder360",
+  "ts": 1797615618.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
-  "fonte": "Poder360",
-  "ts": 1797627727.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Norte acusa Japão de se transformar em Estado de guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1797590667.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
   "fonte": "G1",
   "ts": 1797613111.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Parlamento da Alemanha abre caminho para banimento da AfD, e extrema direita protesta: 'Ataque à democracia'",
-  "fonte": "G1",
-  "ts": 1797600515.0,
+  "titulo": "Coreia do Norte acusa Japão de se transformar em Estado de guerra",
+  "fonte": "CNN Brasil",
+  "ts": 1797590667.0,
   "secao": "Mundo"
  }
 ]
