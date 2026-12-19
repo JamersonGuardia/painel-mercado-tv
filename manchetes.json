@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "Lula promete prótese, e mulher diz: \"Em 2005, o senhor falou a mesma coisa\"",
-  "fonte": "Poder360",
-  "ts": 1797630427.0,
+  "titulo": "Paralisação dos motoristas de ônibus na Grande BH impacta cerca de 65 mil passageiros nesta sexta, diz Seinfra",
+  "fonte": "G1",
+  "ts": 1797615135.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Por que uma operação dos EUA em Cuba seria diferente da Venezuela",
+  "fonte": "CNN Brasil",
+  "ts": 1797640004.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fortaleza cria plano para plantar quase 30 mil árvores e 'florestas de bolso'; entenda",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797627633.0,
   "secao": "Brasil"
  },
  {
@@ -12,69 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Paralisação dos motoristas de ônibus na Grande BH impacta cerca de 65 mil passageiros nesta sexta, diz Seinfra",
-  "fonte": "G1",
-  "ts": 1797615135.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA anunciam sanções a Cuba em meio a planos para possível ação militar",
-  "fonte": "CNN Brasil",
-  "ts": 1797630728.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho confirma posse de novo governo em cidade no Norte de Minas",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797620058.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-  "fonte": "G1",
-  "ts": 1797592568.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após guerra de liminares sobre Dallagnol, Fachin cobra solução do TSE e pede freio a decisões individuais no STF",
+  "titulo": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
   "fonte": "CartaCapital",
-  "ts": 1797602520.0,
+  "ts": 1797645720.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia ataca Ponte da Crimeia dias antes de cessar-fogo de Natal",
-  "fonte": "CNN Brasil",
-  "ts": 1797598526.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+  "titulo": "Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
   "fonte": "G1",
-  "ts": 1797595692.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Protesto pró-Netanyahu em Jerusalém termina com 11 pessoas presas",
-  "fonte": "UOL Notícias",
-  "ts": 1797592275.0,
+  "ts": 1797649200.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
-  "fonte": "Agência Brasil",
-  "ts": 1797598860.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Deslizamento de terra nos Andes peruanos deixa 19 mortos",
-  "fonte": "G1",
-  "ts": 1797588216.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula revê plano e escolhe Audo Faleiro para o Itamaraty",
+  "titulo": "Lula promete prótese, e mulher diz: \"Em 2005, o senhor falou a mesma coisa\"",
   "fonte": "Poder360",
-  "ts": 1797615618.0,
+  "ts": 1797630427.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +48,51 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
+  "fonte": "G1",
+  "ts": 1797640484.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Protesto pró-Netanyahu em Jerusalém termina com 11 pessoas presas",
+  "fonte": "UOL Notícias",
+  "ts": 1797592275.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "“Nenhum partido fez mais pelo nosso País”, diz Boulos em ato de filiação do PT",
+  "fonte": "Brasil 247",
+  "ts": 1797639480.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
+  "fonte": "G1",
+  "ts": 1797593251.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
+  "fonte": "Poder360",
+  "ts": 1797627727.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+  "fonte": "G1",
+  "ts": 1797637864.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
   "fonte": "G1",
   "ts": 1797613111.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Norte acusa Japão de se transformar em Estado de guerra",
-  "fonte": "CNN Brasil",
-  "ts": 1797590667.0,
+  "titulo": "Em alfinetada a Taiwan, Trump aponta China como líder na fabricação de chips",
+  "fonte": "O GLOBO",
+  "ts": 1797636245.0,
   "secao": "Mundo"
  }
 ]

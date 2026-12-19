@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Petrobras identifica petróleo em três intervalos de poço na costa do Amapá e planeja nova perfuração",
+  "fonte": "NCNews",
+  "ts": 1797645620.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje, 19 de dezembro de 2026: Os preços mundiais do petróleo continuam a subir ligeiramente.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797644628.0
+ },
+ {
+  "titulo": "Arrecadação federal atinge recorde em novembro com avanço do petróleo e dos royalties",
+  "fonte": "O Cafezinho",
+  "ts": 1797634560.0
+ },
+ {
+  "titulo": "Ineep recomenda mudança nas isenções do setor de petróleo",
+  "fonte": "Monitor Mercantil",
+  "ts": 1797634320.0
+ },
+ {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas em pregão de baixa liquidez",
   "fonte": "Valor Econômico",
   "ts": 1797626432.0
@@ -15,9 +35,14 @@
   "ts": 1797626061.0
  },
  {
-  "titulo": "Petróleo fecha sem direção definida, mas Brent acumula alta de 6% na semana diante de tensões no Oriente Médio",
+  "titulo": "Petróleo fecha sem direção definida, mas Brent avança 6% na semana diante de tensões no Oriente Médio",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797625560.0
+ },
+ {
+  "titulo": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos do Oriente Médio ameaçados",
+  "fonte": "eixos",
+  "ts": 1797625320.0
  },
  {
   "titulo": "Petrobras amplia plano de investimentos e tem dividendos de 2027 atrelados ao Brent",
@@ -26,6 +51,11 @@
  },
  {
   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
+  "fonte": "RTP",
+  "ts": 1797623576.0
+ },
+ {
+  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
   "fonte": "RTP",
   "ts": 1797623576.0
  },
@@ -70,58 +100,28 @@
   "ts": 1797614324.0
  },
  {
+  "titulo": "Brent supera US$ 90 com ataques a petroleiros no Oriente Médio reacendendo temores sobre a oferta",
+  "fonte": "Traders Union",
+  "ts": 1797609211.0
+ },
+ {
   "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
   "fonte": "RTP",
   "ts": 1797608188.0
  },
  {
-  "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
-  "fonte": "Minaspetro",
-  "ts": 1797601974.0
- },
- {
-  "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares",
-  "fonte": "RTP",
-  "ts": 1797595117.0
- },
- {
-  "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo",
-  "fonte": "RTP",
-  "ts": 1797595117.0
- },
- {
   "titulo": "Exportações de petróleo do Iraque atingem recorde de 11.000 milhões de dólares",
   "fonte": "RTP",
-  "ts": 1797595117.0
- },
- {
-  "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797594360.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797591644.0
+  "ts": 1797605835.0
  },
  {
   "titulo": "Petrobras apresenta à indústria o Plano de Negócios 2027-2031",
-  "fonte": "Fator Brasil",
-  "ts": 1797591316.0
+  "fonte": "Revista Meio Filtrante",
+  "ts": 1797605657.0
  },
  {
-  "titulo": "Brent segue perto de US$ 90 em meio a novos ataques",
-  "fonte": "SpaceMoney",
-  "ts": 1797590940.0
- },
- {
-  "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
-  "fonte": "InfoMoney",
-  "ts": 1797586200.0
- },
- {
-  "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui",
-  "fonte": "Traders Union",
-  "ts": 1797585526.0
+  "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
+  "fonte": "Minaspetro",
+  "ts": 1797601974.0
  }
 ]
