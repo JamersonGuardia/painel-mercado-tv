@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra",
+  "fonte": "RTP",
+  "ts": 1797700543.0
+ },
+ {
   "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
   "fonte": "RTP",
   "ts": 1797689321.0
@@ -70,11 +75,6 @@
   "ts": 1797627480.0
  },
  {
-  "titulo": "ANP adia decisão sobre leilões compulsórios de gás da Petrobras em meio a impasse jurídico",
-  "fonte": "Valor Econômico",
-  "ts": 1797626833.0
- },
- {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas em pregão de baixa liquidez",
   "fonte": "Valor Econômico",
   "ts": 1797626432.0
@@ -110,11 +110,6 @@
   "ts": 1797623683.0
  },
  {
-  "titulo": "Preço do petróleo Brent cai 1,72% devido a receio de regresso da oferta da Líbia",
-  "fonte": "RTP",
-  "ts": 1797623576.0
- },
- {
   "titulo": "Angola produziu 1,163 milhões de barris de petróleo por dia em março",
   "fonte": "RTP",
   "ts": 1797623576.0
@@ -123,5 +118,10 @@
   "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
   "fonte": "SpaceMoney",
   "ts": 1797622980.0
+ },
+ {
+  "titulo": "Brent recua a US$ 88,80 mas acumula alta de mais de 5% na semana após ataques no Golfo",
+  "fonte": "BPMoney",
+  "ts": 1797622300.0
  }
 ]

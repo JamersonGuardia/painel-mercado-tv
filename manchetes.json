@@ -1,26 +1,50 @@
 [
  {
-  "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
-  "fonte": "G1",
-  "ts": 1797697007.0,
+  "titulo": "Governo propõe acordo para adiar início de novos impostos da Reforma Tributária para março",
+  "fonte": "CNN Brasil",
+  "ts": 1797707507.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
-  "fonte": "G1",
-  "ts": 1797697309.0,
+  "titulo": "'Inspirada' na captura de Maduro, possível intervenção dos EUA em Cuba tem cenário complexo e perigoso; entenda",
+  "fonte": "O GLOBO",
+  "ts": 1797703398.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Manifestantes protestam na porta da Prefeitura de BH em apoio à paralisação dos motoristas de ônibus",
-  "fonte": "G1",
-  "ts": 1797630560.0,
+  "titulo": "Tarcísio visita cidades alagadas e diz não saber como resolver o problema",
+  "fonte": "UOL Notícias",
+  "ts": 1797710890.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'Natal do povo': novos protestos preocupam autoridades na França",
-  "fonte": "UOL Notícias",
-  "ts": 1797680137.0,
+  "titulo": "Polícia prende 662 pessoas em protestos contra custo de vida na França",
+  "fonte": "G1",
+  "ts": 1797709114.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
+  "fonte": "G1",
+  "ts": 1797700411.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness",
+  "fonte": "G1",
+  "ts": 1797712474.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Deltan é vítima de infame perseguição, diz Everardo Maciel",
+  "fonte": "Poder360",
+  "ts": 1797694176.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "‘Um menino narcisista e mimado’: o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
+  "fonte": "BBC",
+  "ts": 1797697126.0,
   "secao": "Mundo"
  },
  {
@@ -30,27 +54,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Ladrão invade supermercados com lança-chamas improvisado; veja vídeo",
+  "fonte": "R7",
+  "ts": 1797699894.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Manifestantes protestam na porta da Prefeitura de BH em apoio à paralisação dos motoristas de ônibus",
+  "fonte": "G1",
+  "ts": 1797630560.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "EUA abrem caminho para a deportação de mais de 4.400 refugiados somalis",
   "fonte": "UOL Notícias",
   "ts": 1797660395.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula critica emendas parlamentares e promete reação: ‘Primeira briga no novo mandato’",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1797683160.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cubanos estarão \"muito melhores\" com intervenção dos EUA, diz futuro secretário de Trump",
+  "titulo": "Dosimetria: Moraes reduz pena de mais 40 condenados pelo 8 de Janeiro; total chega a 107",
   "fonte": "CNN Brasil",
-  "ts": 1797692316.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
-  "fonte": "CartaCapital",
-  "ts": 1797645720.0,
+  "ts": 1797701370.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Notícias",
-  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
-  "ts": 1797697937.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Líderes da UE chamam Zelensky a Bruxelas para desmentir acusações de Trump",
-  "fonte": "Público",
-  "ts": 1797458393.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fortaleza cria plano para plantar quase 30 mil árvores e 'florestas de bolso'; entenda",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797627633.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
+  "titulo": "Sarney segue internado na UTI e está clinicamente estável, diz boletim do Sírio",
   "fonte": "G1",
-  "ts": 1797684790.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Inmet emite alerta de perigo de tempestade para 5 Estados; veja previsão",
-  "fonte": "R7",
-  "ts": 1797679584.0,
+  "ts": 1797710631.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
-  "fonte": "G1",
-  "ts": 1797637864.0,
+  "titulo": "Trump ameaça retirar tropas americanas da Coreia do Sul",
+  "fonte": "CNN Brasil",
+  "ts": 1797640599.0,
   "secao": "Mundo"
  }
 ]
