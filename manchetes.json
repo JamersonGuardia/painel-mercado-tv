@@ -1,32 +1,44 @@
 [
  {
-  "titulo": "Paralisação dos motoristas de ônibus na Grande BH impacta cerca de 65 mil passageiros nesta sexta, diz Seinfra",
+  "titulo": "Motoristas de ônibus de BH rejeitam proposta patronal após uma semana de paralisações; TRT marca nova audiência",
   "fonte": "G1",
-  "ts": 1797615135.0,
+  "ts": 1797629816.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Por que uma operação dos EUA em Cuba seria diferente da Venezuela",
+  "titulo": "EUA intensificam pressão sobre Cuba; Havana se prepara para possível invasão militar",
   "fonte": "CNN Brasil",
-  "ts": 1797640004.0,
+  "ts": 1797663608.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fortaleza cria plano para plantar quase 30 mil árvores e 'florestas de bolso'; entenda",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797627633.0,
+  "titulo": "Piscinão de R$ 145 milhões no entorno do estádio do Morumbi registra alagamento antes de ser inaugurado",
+  "fonte": "G1",
+  "ts": 1797667200.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Luigi Mangione é condenado a mais de 35 anos de prisão por assassinato de CEO",
-  "fonte": "G1",
-  "ts": 1797629329.0,
+  "titulo": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
+  "fonte": "BBC",
+  "ts": 1797631455.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
-  "fonte": "CartaCapital",
-  "ts": 1797645720.0,
+  "titulo": "SP tem alerta de tempestades, rajadas de vento e calor neste sábado",
+  "fonte": "UOL Notícias",
+  "ts": 1797667581.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA abrem caminho para a deportação de mais de 4.400 refugiados somalis",
+  "fonte": "UOL Notícias",
+  "ts": 1797660395.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+  "fonte": "Agência Brasil",
+  "ts": 1797645540.0,
   "secao": "Brasil"
  },
  {
@@ -36,45 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula promete prótese, e mulher diz: \"Em 2005, o senhor falou a mesma coisa\"",
-  "fonte": "Poder360",
-  "ts": 1797630427.0,
+  "titulo": "TRE responde Dino e justifica diplomação de Deltan Dallagnol",
+  "fonte": "CartaCapital",
+  "ts": 1797645720.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump: oposição ao presidente após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-  "fonte": "BBC",
-  "ts": 1797593459.0,
+  "titulo": "Ucrânia avança com as negociações para a adesão à UE em todas as frentes",
+  "fonte": "Público",
+  "ts": 1797526570.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
-  "fonte": "G1",
-  "ts": 1797640484.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Protesto pró-Netanyahu em Jerusalém termina com 11 pessoas presas",
-  "fonte": "UOL Notícias",
-  "ts": 1797592275.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "“Nenhum partido fez mais pelo nosso País”, diz Boulos em ato de filiação do PT",
-  "fonte": "Brasil 247",
-  "ts": 1797639480.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Norte acusa Japão de se tornar 'Estado de guerra' por mudança de doutrina militar",
-  "fonte": "G1",
-  "ts": 1797593251.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Divergência no G20 impulsou saída de Vieira do Itamaraty",
-  "fonte": "Poder360",
-  "ts": 1797627727.0,
+  "titulo": "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
+  "fonte": "UOL Economia",
+  "ts": 1797669000.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes manda arquivar inquérito sobre suspeita de interferência de Bolsonaro na Polícia Federal",
-  "fonte": "G1",
-  "ts": 1797613111.0,
+  "titulo": "Inmet emite alerta de perigo de tempestade para 5 Estados; veja previsão",
+  "fonte": "R7",
+  "ts": 1797679584.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Em alfinetada a Taiwan, Trump aponta China como líder na fabricação de chips",
+  "titulo": "Enchentes graves já deixaram 11 mortos e 12 desaparecidos até o momento no Equador",
   "fonte": "O GLOBO",
-  "ts": 1797636245.0,
+  "ts": 1797651956.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marcela Mattos: Ala do Republicanos defende afastamento de quem virar ministro de Lula",
+  "fonte": "UOL Notícias",
+  "ts": 1797685375.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
+  "fonte": "ICL Notícias",
+  "ts": 1797251276.0,
   "secao": "Mundo"
  }
 ]

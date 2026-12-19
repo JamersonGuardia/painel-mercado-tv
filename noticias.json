@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
+  "fonte": "RTP",
+  "ts": 1797675802.0
+ },
+ {
+  "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
+  "fonte": "RTP",
+  "ts": 1797668014.0
+ },
+ {
+  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
+  "fonte": "RTP",
+  "ts": 1797668014.0
+ },
+ {
   "titulo": "Petrobras identifica petróleo em três intervalos de poço na costa do Amapá e planeja nova perfuração",
   "fonte": "NCNews",
   "ts": 1797645620.0
@@ -18,6 +33,11 @@
   "titulo": "Ineep recomenda mudança nas isenções do setor de petróleo",
   "fonte": "Monitor Mercantil",
   "ts": 1797634320.0
+ },
+ {
+  "titulo": "Brent fecha acima de US$ 90 e acumula alta de 6,19% na semana",
+  "fonte": "Canal Rural",
+  "ts": 1797630170.0
  },
  {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas em pregão de baixa liquidez",
@@ -55,7 +75,17 @@
   "ts": 1797623576.0
  },
  {
+  "titulo": "Preço do petróleo Brent cai 1,72% devido a receio de regresso da oferta da Líbia",
+  "fonte": "RTP",
+  "ts": 1797623576.0
+ },
+ {
   "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
+  "fonte": "RTP",
+  "ts": 1797623576.0
+ },
+ {
+  "titulo": "Angola produziu 1,163 milhões de barris de petróleo por dia em março",
   "fonte": "RTP",
   "ts": 1797623576.0
  },
@@ -90,38 +120,8 @@
   "ts": 1797619067.0
  },
  {
-  "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
-  "fonte": "RTP",
-  "ts": 1797614324.0
- },
- {
   "titulo": "Angola pode produzir 1,4 milhões de barris de petróleo",
   "fonte": "RTP",
   "ts": 1797614324.0
- },
- {
-  "titulo": "Brent supera US$ 90 com ataques a petroleiros no Oriente Médio reacendendo temores sobre a oferta",
-  "fonte": "Traders Union",
-  "ts": 1797609211.0
- },
- {
-  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
-  "fonte": "RTP",
-  "ts": 1797608188.0
- },
- {
-  "titulo": "Exportações de petróleo do Iraque atingem recorde de 11.000 milhões de dólares",
-  "fonte": "RTP",
-  "ts": 1797605835.0
- },
- {
-  "titulo": "Petrobras apresenta à indústria o Plano de Negócios 2027-2031",
-  "fonte": "Revista Meio Filtrante",
-  "ts": 1797605657.0
- },
- {
-  "titulo": "Petróleo cai 29%, mas deve continuar pressionado em 2027",
-  "fonte": "Minaspetro",
-  "ts": 1797601974.0
  }
 ]

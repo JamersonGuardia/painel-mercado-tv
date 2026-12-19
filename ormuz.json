@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "UE exige ao Irã cessação de ataques a navios no estreito de Ormuz",
+  "fonte": "Notícias ao Minuto Brasil",
+  "ts": 1797671156.0
+ },
+ {
+  "titulo": "Guarda Revolucionária diz que 2 petroleiros pegaram fogo ao bater em minas em Ormuz; Irã acusa Europa",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797669900.0
+ },
+ {
   "titulo": "Irã volta a espalhar minas navais no estreito de Ormuz e ameaça rota do petróleo",
   "fonte": "R7",
   "ts": 1797638950.0
@@ -25,11 +35,6 @@
   "ts": 1797615900.0
  },
  {
-  "titulo": "200 ataques a navios comerciais em Ormuz desde o início do conflito",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797613440.0
- },
- {
   "titulo": "Guerra no Oriente Médio teve 200 ataques a navios mercantes em Ormuz",
   "fonte": "UOL Notícias",
   "ts": 1797611659.0
@@ -51,7 +56,7 @@
  },
  {
   "titulo": "Pelo menos seis petroleiros atingidos perto de Ormuz, Guarda Revolucionária anuncia \"nova fase\" de controlo",
-  "fonte": "Euronews",
+  "fonte": "Euronews.com",
   "ts": 1797592553.0
  },
  {
@@ -60,18 +65,13 @@
   "ts": 1797592150.0
  },
  {
+  "titulo": "O Irã atacou uma série de petroleiros no Golfo Pérsico, no Estreito de Ormuz e no Golfo de Omã.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797589886.0
+ },
+ {
   "titulo": "As negociações entre os EUA e o Irã estão paralisadas, e as tensões no Estreito de Ormuz continuam a aumentar.",
   "fonte": "Vietnam.vn",
   "ts": 1797589476.0
- },
- {
-  "titulo": "Irã afirma que quatro petroleiros explodiram ao atingir minas no estreito de Hormuz",
-  "fonte": "Agenda do Poder",
-  "ts": 1797576780.0
- },
- {
-  "titulo": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
-  "fonte": "RTP",
-  "ts": 1797575002.0
  }
 ]
