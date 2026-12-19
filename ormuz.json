@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã amplia ataques a navios ancorados fora do Estreito de Ormuz",
+  "fonte": "UOL Notícias",
+  "ts": 1797701747.0
+ },
+ {
   "titulo": "UE exige ao Irã cessação de ataques a navios no estreito de Ormuz",
   "fonte": "Notícias ao Minuto Brasil",
   "ts": 1797671156.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã atacou uma série de petroleiros no Golfo Pérsico, no Estreito de Ormuz e no Golfo de Omã.",
   "fonte": "Vietnam.vn",
   "ts": 1797589886.0
- },
- {
-  "titulo": "As negociações entre os EUA e o Irã estão paralisadas, e as tensões no Estreito de Ormuz continuam a aumentar.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797589476.0
  }
 ]

@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
+  "fonte": "RTP",
+  "ts": 1797689321.0
+ },
+ {
+  "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
+  "fonte": "RTP",
+  "ts": 1797687141.0
+ },
+ {
+  "titulo": "OPEP espera que consumo mundial de petróleo suba 2,4% no segundo semestre",
+  "fonte": "RTP",
+  "ts": 1797680151.0
+ },
+ {
+  "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
+  "fonte": "RTP",
+  "ts": 1797680151.0
+ },
+ {
   "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
   "fonte": "RTP",
   "ts": 1797675802.0
@@ -40,6 +60,21 @@
   "ts": 1797630170.0
  },
  {
+  "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
+  "fonte": "RTP",
+  "ts": 1797628758.0
+ },
+ {
+  "titulo": "Navio de apoio Bram Manaus, contratado pela Petrobras, é lançado em Navegantes com investimento de cerca de R$ 450 milhões",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797627480.0
+ },
+ {
+  "titulo": "ANP adia decisão sobre leilões compulsórios de gás da Petrobras em meio a impasse jurídico",
+  "fonte": "Valor Econômico",
+  "ts": 1797626833.0
+ },
+ {
   "titulo": "Petróleo Brent e WTI fecham em direções opostas em pregão de baixa liquidez",
   "fonte": "Valor Econômico",
   "ts": 1797626432.0
@@ -65,22 +100,17 @@
   "ts": 1797625320.0
  },
  {
+  "titulo": "Petrobras (PETR4) é alvo; queda do petróleo e dólar é tendência",
+  "fonte": "Acionista.com.br",
+  "ts": 1797624212.0
+ },
+ {
   "titulo": "Petrobras amplia plano de investimentos e tem dividendos de 2027 atrelados ao Brent",
   "fonte": "Traders Union",
   "ts": 1797623683.0
  },
  {
-  "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
-  "fonte": "RTP",
-  "ts": 1797623576.0
- },
- {
   "titulo": "Preço do petróleo Brent cai 1,72% devido a receio de regresso da oferta da Líbia",
-  "fonte": "RTP",
-  "ts": 1797623576.0
- },
- {
-  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
   "fonte": "RTP",
   "ts": 1797623576.0
  },
@@ -93,35 +123,5 @@
   "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
   "fonte": "SpaceMoney",
   "ts": 1797622980.0
- },
- {
-  "titulo": "Brent recua a US$ 88,80 mas acumula alta de mais de 5% na semana após ataques no Golfo",
-  "fonte": "BPMoney",
-  "ts": 1797622300.0
- },
- {
-  "titulo": "OPEP espera que consumo mundial de petróleo suba 2,4% no segundo semestre",
-  "fonte": "RTP",
-  "ts": 1797622177.0
- },
- {
-  "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
-  "fonte": "RTP",
-  "ts": 1797622177.0
- },
- {
-  "titulo": "Piso do petróleo bruto na terça-feira deixa dados CoT de ICE Brent e WTI desalinhados, diz Rory Johnston",
-  "fonte": "Traders Union",
-  "ts": 1797619915.0
- },
- {
-  "titulo": "Petróleo Brent sobe com ataques iranianos a petroleiros elevando riscos para o abastecimento no Golfo",
-  "fonte": "Traders Union",
-  "ts": 1797619067.0
- },
- {
-  "titulo": "Angola pode produzir 1,4 milhões de barris de petróleo",
-  "fonte": "RTP",
-  "ts": 1797614324.0
  }
 ]

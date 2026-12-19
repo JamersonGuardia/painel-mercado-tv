@@ -1,32 +1,32 @@
 [
  {
-  "titulo": "Motoristas de ônibus de BH rejeitam proposta patronal após uma semana de paralisações; TRT marca nova audiência",
+  "titulo": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
   "fonte": "G1",
-  "ts": 1797629816.0,
+  "ts": 1797697007.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA intensificam pressão sobre Cuba; Havana se prepara para possível invasão militar",
-  "fonte": "CNN Brasil",
-  "ts": 1797663608.0,
+  "titulo": "'Um menino narcisista e mimado': o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
+  "fonte": "G1",
+  "ts": 1797697309.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Piscinão de R$ 145 milhões no entorno do estádio do Morumbi registra alagamento antes de ser inaugurado",
+  "titulo": "Manifestantes protestam na porta da Prefeitura de BH em apoio à paralisação dos motoristas de ônibus",
   "fonte": "G1",
-  "ts": 1797667200.0,
+  "ts": 1797630560.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
-  "fonte": "BBC",
-  "ts": 1797631455.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "SP tem alerta de tempestades, rajadas de vento e calor neste sábado",
+  "titulo": "'Natal do povo': novos protestos preocupam autoridades na França",
   "fonte": "UOL Notícias",
-  "ts": 1797667581.0,
+  "ts": 1797680137.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Chuva coloca toda a cidade de SP em estado de atenção para alagamentos neste sábado; Defesa Civil emite alerta severo",
+  "fonte": "G1",
+  "ts": 1797699370.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
-  "fonte": "Agência Brasil",
-  "ts": 1797645540.0,
+  "titulo": "Lula critica emendas parlamentares e promete reação: ‘Primeira briga no novo mandato’",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1797683160.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Militar dos EUA é condenado por lucrar R$ 2,2 milhões com apostas sobre captura de Maduro",
-  "fonte": "G1",
-  "ts": 1797649200.0,
+  "titulo": "Cubanos estarão \"muito melhores\" com intervenção dos EUA, diz futuro secretário de Trump",
+  "fonte": "CNN Brasil",
+  "ts": 1797692316.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +54,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia avança com as negociações para a adesão à UE em todas as frentes",
-  "fonte": "Público",
-  "ts": 1797526570.0,
+  "titulo": "Enchentes graves já deixaram 11 mortos e 12 desaparecidos até o momento no Equador",
+  "fonte": "O GLOBO",
+  "ts": 1797651956.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo inicia fiscalização da 5x2 com déficit de pelo menos 1.000 fiscais",
-  "fonte": "UOL Economia",
-  "ts": 1797669000.0,
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797697937.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+  "titulo": "Líderes da UE chamam Zelensky a Bruxelas para desmentir acusações de Trump",
+  "fonte": "Público",
+  "ts": 1797458393.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fortaleza cria plano para plantar quase 30 mil árvores e 'florestas de bolso'; entenda",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797627633.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
   "fonte": "G1",
-  "ts": 1797637864.0,
+  "ts": 1797684790.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Enchentes graves já deixaram 11 mortos e 12 desaparecidos até o momento no Equador",
-  "fonte": "O GLOBO",
-  "ts": 1797651956.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Marcela Mattos: Ala do Republicanos defende afastamento de quem virar ministro de Lula",
-  "fonte": "UOL Notícias",
-  "ts": 1797685375.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’",
-  "fonte": "ICL Notícias",
-  "ts": 1797251276.0,
+  "titulo": "Trump diz que vai se reunir com Kim Jong-un, da Coreia do Norte, em 2027",
+  "fonte": "G1",
+  "ts": 1797637864.0,
   "secao": "Mundo"
  }
 ]
