@@ -20,6 +20,16 @@
   "ts": 1797625560.0
  },
  {
+  "titulo": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos do Oriente Médio ameaçados",
+  "fonte": "eixos",
+  "ts": 1797625320.0
+ },
+ {
+  "titulo": "Petrobras amplia plano de investimentos e tem dividendos de 2027 atrelados ao Brent",
+  "fonte": "Traders Union",
+  "ts": 1797623683.0
+ },
+ {
   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
   "fonte": "RTP",
   "ts": 1797623576.0
@@ -48,6 +58,11 @@
   "titulo": "Piso do petróleo bruto na terça-feira deixa dados CoT de ICE Brent e WTI desalinhados, diz Rory Johnston",
   "fonte": "Traders Union",
   "ts": 1797619915.0
+ },
+ {
+  "titulo": "Petróleo Brent sobe com ataques iranianos a petroleiros elevando riscos para o abastecimento no Golfo",
+  "fonte": "Traders Union",
+  "ts": 1797619067.0
  },
  {
   "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
@@ -108,20 +123,5 @@
   "titulo": "Fim do subsídio ao diesel: quem ganha e perde entre Petrobras, PRIO, Vibra e Ipiranga",
   "fonte": "InfoMoney",
   "ts": 1797586200.0
- },
- {
-  "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui",
-  "fonte": "Traders Union",
-  "ts": 1797585526.0
- },
- {
-  "titulo": "Fitch prevê aumento do excedente de petróleo no mercado mundial em 2027 e descida dos preços",
-  "fonte": "Jornal Mercado",
-  "ts": 1797584424.0
- },
- {
-  "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
-  "fonte": "RTP",
-  "ts": 1797582958.0
  }
 ]
