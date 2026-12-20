@@ -6,63 +6,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Não cederemos', diz primeiro-ministro de Israel após manifestações convocadas por Netanyahu terminarem em caos",
+  "titulo": "Fora do cargo, Netanyahu leva às ruas a campanha contra o novo governo de Eisenkot",
+  "fonte": "CNN Brasil",
+  "ts": 1797776305.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+  "fonte": "Estadão",
+  "ts": 1797787680.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Em desafio ao governo, Hezbollah leva quase 200 mil às ruas no Líbano; atirador mata duas pessoas em Beirute",
   "fonte": "O GLOBO",
-  "ts": 1797784449.0,
+  "ts": 1797794595.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "\"Não preciso levantar para ninguém, ali somos um bando de iguais\", diz Lula sobre ignorar chegada de Trump no G20",
-  "fonte": "CNN Brasil",
-  "ts": 1797778868.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Análise: Trump anuncia um relatório sobre fraude eleitoral e interferência estrangeira em eleições",
-  "fonte": "CNN Brasil",
-  "ts": 1797777364.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabuco está à frente das negociações sobre possível adiamento da reforma tributária",
-  "fonte": "Valor Econômico",
-  "ts": 1797716529.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
-  "fonte": "G1",
-  "ts": 1797762496.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Dois turistas mineiros morrem afogados em praia no litoral de SP",
-  "fonte": "Terra",
-  "ts": 1797772620.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
-  "fonte": "G1",
-  "ts": 1797765381.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
-  "fonte": "UOL Notícias",
-  "ts": 1797773400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida",
-  "fonte": "G1",
-  "ts": 1797692905.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
-  "fonte": "G1",
-  "ts": 1797721648.0,
+  "titulo": "Cleitinho compara reajuste do salário mínimo a cotas parlamentares e promete plebiscito para definir salários do Executivo mineiro",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797786404.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "ONG critica insegurança jurídica após decisões sobre Dallagnol",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797720600.0,
+  "titulo": "Elmano de Freitas anuncia novo secretário da Casa Civil do Ceará",
+  "fonte": "G1",
+  "ts": 1797789881.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Conflitos múltiplos da Colômbia testam aposta de Espriella de usar só força contra grupos armados",
-  "fonte": "O GLOBO",
-  "ts": 1797735600.0,
+  "titulo": "Trump diz ter concluído relatório sobre fraude eleitoral",
+  "fonte": "Poder360",
+  "ts": 1797796175.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Cenário de perigo por chuva excessiva e tempestades no Rio Grande do Sul",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1797780819.0,
+  "titulo": "Novo temporal atinge Belo Horizonte neste domingo",
+  "fonte": "G1",
+  "ts": 1797798474.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Equador busca ajuda internacional após El Niño deixar 74 mortos",
+  "titulo": "Explosão em veículo mata 'especialista' ligado ao setor nuclear do Irã; incidente é tratado como 'assassinato seletivo'",
+  "fonte": "O GLOBO",
+  "ts": 1797789729.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "‘Como é que resolve? Não sei’, diz Tarcísio sobre enchentes em cidades do Estado de SP",
+  "fonte": "Estadão",
+  "ts": 1797767880.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Sobe para 22 o número de mortos em deslizamento no Peru",
   "fonte": "UOL Notícias",
-  "ts": 1797727755.0,
+  "ts": 1797786091.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
+  "fonte": "UOL Notícias",
+  "ts": 1797755400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA emitem alertas de perigo para voos em zona que inclui espaço aéreo de Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1797791972.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797779380.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
+  "fonte": "G1",
+  "ts": 1797765381.0,
   "secao": "Mundo"
  }
 ]

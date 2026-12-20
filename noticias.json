@@ -1,8 +1,33 @@
 [
  {
+  "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
+  "fonte": "ADVFN",
+  "ts": 1797797356.0
+ },
+ {
+  "titulo": "Petrobras planeja retirar nove plataformas de petróleo da costa do Ceará até 2031",
+  "fonte": "Repórter Ceará",
+  "ts": 1797796435.0
+ },
+ {
+  "titulo": "Petrobras deve retirar nove plataformas de extração de petróleo do Ceará",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797793200.0
+ },
+ {
   "titulo": "Por que a Petrobras ainda aposta tudo no pré-sal de Búzios",
   "fonte": "TV Sim Brasil",
   "ts": 1797787777.0
+ },
+ {
+  "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
+  "fonte": "RTP",
+  "ts": 1797784233.0
+ },
+ {
+  "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
+  "fonte": "CNN Brasil",
+  "ts": 1797778907.0
  },
  {
   "titulo": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027",
@@ -35,6 +60,11 @@
   "ts": 1797756855.0
  },
  {
+  "titulo": "Preço do petróleo Brent supera 87,5 dólares com intensificação dos ataques",
+  "fonte": "RTP",
+  "ts": 1797756504.0
+ },
+ {
   "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
   "fonte": "RTP",
   "ts": 1797755827.0
@@ -55,22 +85,7 @@
   "ts": 1797720451.0
  },
  {
-  "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares",
-  "fonte": "RTP",
-  "ts": 1797720451.0
- },
- {
   "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares",
-  "fonte": "RTP",
-  "ts": 1797720451.0
- },
- {
-  "titulo": "Cotação do barril Brent em forte baixa de 6,75% para 68,62 dólares",
-  "fonte": "RTP",
-  "ts": 1797720451.0
- },
- {
-  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
   "fonte": "RTP",
   "ts": 1797720451.0
  },
@@ -108,20 +123,5 @@
   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
   "fonte": "RTP",
   "ts": 1797633667.0
- },
- {
-  "titulo": "Brent fecha acima de US$ 90 e acumula alta de 6,19% na semana",
-  "fonte": "Canal Rural",
-  "ts": 1797630170.0
- },
- {
-  "titulo": "Navio de apoio Bram Manaus, contratado pela Petrobras, é lançado em Navegantes com investimento de cerca de R$ 450 milhões",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797627480.0
- },
- {
-  "titulo": "Petróleo Brent e WTI fecham em direções opostas em pregão de baixa liquidez",
-  "fonte": "Valor Econômico",
-  "ts": 1797626432.0
  }
 ]
