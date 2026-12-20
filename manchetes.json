@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Governo propõe acordo para adiar início de novos impostos da Reforma Tributária para março",
-  "fonte": "CNN Brasil",
-  "ts": 1797707507.0,
+  "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+  "fonte": "G1",
+  "ts": 1797705306.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "'Inspirada' na captura de Maduro, possível intervenção dos EUA em Cuba tem cenário complexo e perigoso; entenda",
-  "fonte": "O GLOBO",
-  "ts": 1797703398.0,
+  "titulo": "Pressionado pelos EUA, presidente de Cuba ameaça: Ilha será \"inferno na terra\" para invasores",
+  "fonte": "CNN Brasil",
+  "ts": 1797719629.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Tarcísio visita cidades alagadas e diz não saber como resolver o problema",
-  "fonte": "UOL Notícias",
-  "ts": 1797710890.0,
+  "titulo": "Tarcísio visita Alto Tietê e diz não ter solução imediata para alagamentos em SP: ‘Eu não sei, gostaria de ter a solução’",
+  "fonte": "G1",
+  "ts": 1797721648.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
-  "fonte": "G1",
-  "ts": 1797700411.0,
+  "titulo": "Dosimetria: Moraes reduz pena de mais 40 condenados pelo 8 de Janeiro; total chega a 107",
+  "fonte": "CNN Brasil",
+  "ts": 1797701370.0,
   "secao": "Brasil"
  },
  {
@@ -42,45 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "‘Um menino narcisista e mimado’: o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
-  "fonte": "BBC",
-  "ts": 1797697126.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Chuva coloca toda a cidade de SP em estado de atenção para alagamentos neste sábado; Defesa Civil emite alerta severo",
+  "titulo": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
   "fonte": "G1",
-  "ts": 1797699370.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ladrão invade supermercados com lança-chamas improvisado; veja vídeo",
-  "fonte": "R7",
-  "ts": 1797699894.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Manifestantes protestam na porta da Prefeitura de BH em apoio à paralisação dos motoristas de ônibus",
-  "fonte": "G1",
-  "ts": 1797630560.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA abrem caminho para a deportação de mais de 4.400 refugiados somalis",
-  "fonte": "UOL Notícias",
-  "ts": 1797660395.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Dosimetria: Moraes reduz pena de mais 40 condenados pelo 8 de Janeiro; total chega a 107",
-  "fonte": "CNN Brasil",
-  "ts": 1797701370.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Enchentes graves já deixaram 11 mortos e 12 desaparecidos até o momento no Equador",
-  "fonte": "O GLOBO",
-  "ts": 1797651956.0,
+  "ts": 1797706826.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +54,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump ameaça retirar tropas americanas da Coreia do Sul",
-  "fonte": "CNN Brasil",
-  "ts": 1797640599.0,
+  "titulo": "Houthis dizem ter atacado instalações de energia em toda a Arábia Saudita",
+  "fonte": "UOL Notícias",
+  "ts": 1797630264.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Chuva coloca toda a cidade de SP em estado de atenção para alagamentos neste sábado; Defesa Civil emite alerta severo",
+  "fonte": "G1",
+  "ts": 1797699370.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "‘Um menino narcisista e mimado’: o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
+  "fonte": "BBC",
+  "ts": 1797697126.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
+  "fonte": "G1",
+  "ts": 1797700411.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ladrão invade supermercados com lança-chamas improvisado; veja vídeo",
+  "fonte": "R7",
+  "ts": 1797699894.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Três pessoas morrem após carro capotar no Preá, em Cruz",
+  "fonte": "O POVO",
+  "ts": 1797691019.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA abrem caminho para a deportação de mais de 4.400 refugiados somalis",
+  "fonte": "UOL Notícias",
+  "ts": 1797660395.0,
   "secao": "Mundo"
  }
 ]

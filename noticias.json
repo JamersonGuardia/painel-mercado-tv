@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Caminhões menos poluentes exigem novos cuidados na troca de óleo: entenda o que mudou",
+  "fonte": "Portal do Trânsito",
+  "ts": 1797712463.0
+ },
+ {
   "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra",
   "fonte": "RTP",
   "ts": 1797700543.0
@@ -118,10 +123,5 @@
   "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
   "fonte": "SpaceMoney",
   "ts": 1797622980.0
- },
- {
-  "titulo": "Brent recua a US$ 88,80 mas acumula alta de mais de 5% na semana após ataques no Golfo",
-  "fonte": "BPMoney",
-  "ts": 1797622300.0
  }
 ]
