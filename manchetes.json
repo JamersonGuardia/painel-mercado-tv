@@ -1,8 +1,32 @@
 [
  {
-  "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
+  "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
   "fonte": "G1",
-  "ts": 1797721648.0,
+  "ts": 1797779964.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'Não cederemos', diz primeiro-ministro de Israel após manifestações convocadas por Netanyahu terminarem em caos",
+  "fonte": "O GLOBO",
+  "ts": 1797784449.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "\"Não preciso levantar para ninguém, ali somos um bando de iguais\", diz Lula sobre ignorar chegada de Trump no G20",
+  "fonte": "CNN Brasil",
+  "ts": 1797778868.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Trump anuncia um relatório sobre fraude eleitoral e interferência estrangeira em eleições",
+  "fonte": "CNN Brasil",
+  "ts": 1797777364.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabuco está à frente das negociações sobre possível adiamento da reforma tributária",
+  "fonte": "Valor Econômico",
+  "ts": 1797716529.0,
   "secao": "Brasil"
  },
  {
@@ -12,87 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
-  "fonte": "CNN Brasil",
-  "ts": 1797707507.0,
+  "titulo": "Dois turistas mineiros morrem afogados em praia no litoral de SP",
+  "fonte": "Terra",
+  "ts": 1797772620.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ex-ministro de Israel é derrubado por jato de água da polícia em protesto",
-  "fonte": "Poder360",
-  "ts": 1797723661.0,
+  "titulo": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
+  "fonte": "G1",
+  "ts": 1797765381.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Turista de MG morre e pai é socorrido em estado grave após família ser arrastada por correnteza no litoral de SP",
+  "titulo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
+  "fonte": "UOL Notícias",
+  "ts": 1797773400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida",
   "fonte": "G1",
-  "ts": 1797721237.0,
+  "ts": 1797692905.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
+  "fonte": "G1",
+  "ts": 1797721648.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+  "fonte": "G1",
+  "ts": 1797774640.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "ONG critica insegurança jurídica após decisões sobre Dallagnol",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797720600.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Conflitos múltiplos da Colômbia testam aposta de Espriella de usar só força contra grupos armados",
+  "fonte": "O GLOBO",
+  "ts": 1797735600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cenário de perigo por chuva excessiva e tempestades no Rio Grande do Sul",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1797780819.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Equador busca ajuda internacional após El Niño deixar 74 mortos",
   "fonte": "UOL Notícias",
   "ts": 1797727755.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
-  "fonte": "G1",
-  "ts": 1797753600.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
-  "fonte": "BBC",
-  "ts": 1797726130.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
-  "fonte": "UOL Notícias",
-  "ts": 1797755400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Polícia prende 662 pessoas em protestos contra custo de vida na França",
-  "fonte": "G1",
-  "ts": 1797709114.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Greve de ônibus em BH: o que se sabe sobre a paralisação",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797680643.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Eisenkot diz que Israel vai continuar com presença militar \"mais forte possível\" em Gaza",
-  "fonte": "CNN Brasil",
-  "ts": 1797677577.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Governistas querem que novo ministro da Defesa enfrente privilégios militares",
-  "fonte": "ICL Notícias",
-  "ts": 1797620439.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novos ataques do Exército dos EUA a barcos de supostos traficantes deixam quatro mortos no Caribe; assista",
-  "fonte": "O GLOBO",
-  "ts": 1797753617.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Moraes reduz de 17 para 11 anos e 6 meses a pena de Fátima de Tubarão",
-  "fonte": "Poder360",
-  "ts": 1797719985.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump ameaça retirar tropas da Coreia do Sul por défice comercial e custos de defesa",
-  "fonte": "Euronews.com",
-  "ts": 1797702359.0,
   "secao": "Mundo"
  }
 ]
