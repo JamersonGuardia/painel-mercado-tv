@@ -40,6 +40,11 @@
   "ts": 1797669900.0
  },
  {
+  "titulo": "Interrupção em Ormuz impulsiona investimentos em infraestrutura de petróleo e gás - Notícias e Estatísticas",
+  "fonte": "IndexBox",
+  "ts": 1797640332.0
+ },
+ {
   "titulo": "Irã volta a espalhar minas navais no estreito de Ormuz e ameaça rota do petróleo",
   "fonte": "R7",
   "ts": 1797638950.0
@@ -68,10 +73,5 @@
   "titulo": "Guerra no Oriente Médio teve 200 ataques a navios mercantes em Ormuz",
   "fonte": "UOL Notícias",
   "ts": 1797611659.0
- },
- {
-  "titulo": "BARRIL DO BRENT VOLTA A SUPERAR US$ 90 APÓS NOVOS ATAQUES A PETROLEIROS NO ESTREITO DE ORMUZ",
-  "fonte": "Petronotícias",
-  "ts": 1797602400.0
  }
 ]

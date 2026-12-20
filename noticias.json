@@ -1,5 +1,40 @@
 [
  {
+  "titulo": "Preços dos combustíveis em 20 de dezembro: Os preços da gasolina e do diesel no mercado interno caem simultaneamente, enquanto o petróleo Brent caminha para um aumento de mais de 6% esta semana.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797733219.0
+ },
+ {
+  "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
+  "fonte": "Estadão",
+  "ts": 1797729591.0
+ },
+ {
+  "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
+  "fonte": "RTP",
+  "ts": 1797720451.0
+ },
+ {
+  "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares",
+  "fonte": "RTP",
+  "ts": 1797720451.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
+  "fonte": "RTP",
+  "ts": 1797720451.0
+ },
+ {
+  "titulo": "Cotação do barril Brent em forte baixa de 6,75% para 68,62 dólares",
+  "fonte": "RTP",
+  "ts": 1797720451.0
+ },
+ {
+  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
+  "fonte": "RTP",
+  "ts": 1797720451.0
+ },
+ {
   "titulo": "Caminhões menos poluentes exigem novos cuidados na troca de óleo: entenda o que mudou",
   "fonte": "Portal do Trânsito",
   "ts": 1797712463.0
@@ -18,31 +53,6 @@
   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
   "fonte": "RTP",
   "ts": 1797687141.0
- },
- {
-  "titulo": "OPEP espera que consumo mundial de petróleo suba 2,4% no segundo semestre",
-  "fonte": "RTP",
-  "ts": 1797680151.0
- },
- {
-  "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
-  "fonte": "RTP",
-  "ts": 1797680151.0
- },
- {
-  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
-  "fonte": "RTP",
-  "ts": 1797675802.0
- },
- {
-  "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
-  "fonte": "RTP",
-  "ts": 1797668014.0
- },
- {
-  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
-  "fonte": "RTP",
-  "ts": 1797668014.0
  },
  {
   "titulo": "Petrobras identifica petróleo em três intervalos de poço na costa do Amapá e planeja nova perfuração",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras amplia plano de investimentos e tem dividendos de 2027 atrelados ao Brent",
   "fonte": "Traders Union",
   "ts": 1797623683.0
- },
- {
-  "titulo": "Angola produziu 1,163 milhões de barris de petróleo por dia em março",
-  "fonte": "RTP",
-  "ts": 1797623576.0
- },
- {
-  "titulo": "Brent cai 1% após ataques, mas projeta alta semanal acima de 5%",
-  "fonte": "SpaceMoney",
-  "ts": 1797622980.0
  }
 ]

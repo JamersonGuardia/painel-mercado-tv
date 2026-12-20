@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
+  "titulo": "Tarcísio visita Alto Tietê e diz que não há ‘solução mágica’ para alagamentos em SP",
   "fonte": "G1",
-  "ts": 1797705306.0,
+  "ts": 1797721648.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Pressionado pelos EUA, presidente de Cuba ameaça: Ilha será \"inferno na terra\" para invasores",
-  "fonte": "CNN Brasil",
-  "ts": 1797719629.0,
+  "titulo": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
+  "fonte": "G1",
+  "ts": 1797739581.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Tarcísio visita Alto Tietê e diz não ter solução imediata para alagamentos em SP: ‘Eu não sei, gostaria de ter a solução’",
-  "fonte": "G1",
-  "ts": 1797721648.0,
+  "titulo": "IPVA 2027: veja quais carros estão isentos no Ceará",
+  "fonte": "Diário do Nordeste",
+  "ts": 1797705046.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Dosimetria: Moraes reduz pena de mais 40 condenados pelo 8 de Janeiro; total chega a 107",
-  "fonte": "CNN Brasil",
-  "ts": 1797701370.0,
+  "titulo": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
+  "fonte": "Agência Brasil",
+  "ts": 1797715200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ex-ministro de Israel é derrubado por jato de água da polícia em protesto",
+  "fonte": "Poder360",
+  "ts": 1797723661.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses",
+  "fonte": "Poder360",
+  "ts": 1797677621.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Deltan é vítima de infame perseguição, diz Everardo Maciel",
-  "fonte": "Poder360",
-  "ts": 1797694176.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
-  "fonte": "G1",
-  "ts": 1797706826.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Sarney segue internado na UTI e está clinicamente estável, diz boletim do Sírio",
-  "fonte": "G1",
-  "ts": 1797710631.0,
+  "titulo": "STF termina ano rachado, após 2026 marcado por guerra de decisões e brigas",
+  "fonte": "Metrópoles",
+  "ts": 1797703680.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva coloca toda a cidade de SP em estado de atenção para alagamentos neste sábado; Defesa Civil emite alerta severo",
-  "fonte": "G1",
-  "ts": 1797699370.0,
+  "titulo": "Alcolumbre deixa Dallagnol sem gabinete enquanto busca votos para reeleição",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797709560.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "‘Um menino narcisista e mimado’: o desabafo da viúva de executivo morto por Luigi Mangione durante julgamento",
-  "fonte": "BBC",
-  "ts": 1797697126.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Avião de propaganda cai no mar em Ipanema; vídeo mostra queda",
-  "fonte": "G1",
-  "ts": 1797700411.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ladrão invade supermercados com lança-chamas improvisado; veja vídeo",
-  "fonte": "R7",
-  "ts": 1797699894.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Três pessoas morrem após carro capotar no Preá, em Cruz",
-  "fonte": "O POVO",
-  "ts": 1797691019.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA abrem caminho para a deportação de mais de 4.400 refugiados somalis",
+  "titulo": "Equador busca ajuda internacional após El Niño deixar 74 mortos",
   "fonte": "UOL Notícias",
-  "ts": 1797660395.0,
+  "ts": 1797727755.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Sarney segue internado na UTI e está clinicamente estável, diz boletim do Sírio",
+  "fonte": "G1",
+  "ts": 1797710631.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Romênia acusa Rússia de atacar três cargueiros na costa do país",
+  "fonte": "G1",
+  "ts": 1797728043.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Após dia de calor, temporal com granizo e ventos de 112 km/h, Defesa Civil emite segundo alerta de chuva forte no Rio",
+  "fonte": "O GLOBO",
+  "ts": 1797709971.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
+  "fonte": "G1",
+  "ts": 1797706826.0,
   "secao": "Mundo"
  }
 ]
