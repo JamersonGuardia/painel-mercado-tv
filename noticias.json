@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Produção de petróleo da Opep cresceu 447 mil barris por dia em novembro",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797764400.0
+ },
+ {
+  "titulo": "Vale (VALE3) e Petrobras (PETR4): o que esperar dos dividendos em 2027?",
+  "fonte": "O Petróleo",
+  "ts": 1797764152.0
+ },
+ {
+  "titulo": "Brent sobe com escalada dos ataques do Irã a navios, mas tombo ainda é possível",
+  "fonte": "Invezz",
+  "ts": 1797756855.0
+ },
+ {
+  "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
+  "fonte": "RTP",
+  "ts": 1797755827.0
+ },
+ {
   "titulo": "Preços dos combustíveis em 20 de dezembro: Os preços da gasolina e do diesel no mercado interno caem simultaneamente, enquanto o petróleo Brent caminha para um aumento de mais de 6% esta semana.",
   "fonte": "Vietnam.vn",
   "ts": 1797733219.0
@@ -20,7 +40,7 @@
   "ts": 1797720451.0
  },
  {
-  "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
+  "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares",
   "fonte": "RTP",
   "ts": 1797720451.0
  },
@@ -45,16 +65,6 @@
   "ts": 1797700543.0
  },
  {
-  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
-  "fonte": "RTP",
-  "ts": 1797689321.0
- },
- {
-  "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
-  "fonte": "RTP",
-  "ts": 1797687141.0
- },
- {
   "titulo": "Petrobras identifica petróleo em três intervalos de poço na costa do Amapá e planeja nova perfuração",
   "fonte": "NCNews",
   "ts": 1797645620.0
@@ -75,14 +85,14 @@
   "ts": 1797634320.0
  },
  {
+  "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção",
+  "fonte": "RTP",
+  "ts": 1797633667.0
+ },
+ {
   "titulo": "Brent fecha acima de US$ 90 e acumula alta de 6,19% na semana",
   "fonte": "Canal Rural",
   "ts": 1797630170.0
- },
- {
-  "titulo": "OPEP. Produção de petróleo da Rússia cai 4,55% este ano",
-  "fonte": "RTP",
-  "ts": 1797628758.0
  },
  {
   "titulo": "Navio de apoio Bram Manaus, contratado pela Petrobras, é lançado em Navegantes com investimento de cerca de R$ 450 milhões",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos do Oriente Médio ameaçados",
   "fonte": "eixos",
   "ts": 1797625320.0
- },
- {
-  "titulo": "Petrobras (PETR4) é alvo; queda do petróleo e dólar é tendência",
-  "fonte": "Acionista.com.br",
-  "ts": 1797624212.0
- },
- {
-  "titulo": "Petrobras amplia plano de investimentos e tem dividendos de 2027 atrelados ao Brent",
-  "fonte": "Traders Union",
-  "ts": 1797623683.0
  }
 ]

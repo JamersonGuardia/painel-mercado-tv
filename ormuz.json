@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "EUA: O fluxo de energia pelo Estreito de Ormuz foi restaurado a 80%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797754662.0
+ },
+ {
   "titulo": "Hormuz, Sanaa e Mar Negro: navios e caminhões sob fogo, autoria em disputa",
   "fonte": "Painel Político",
   "ts": 1797720844.0
@@ -12,11 +17,6 @@
  {
   "titulo": "Quatro petroleiros pegaram fogo no Estreito de Ormuz após explosões, segundo mídia estatal iraniana",
   "fonte": "UOL Notícias",
-  "ts": 1797706980.0
- },
- {
-  "titulo": "Quatro petroleiros pegaram fogo no Estreito de Ormuz após explosões, segundo mídia estatal iraniana Por Reuters",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1797706980.0
  },
  {
@@ -38,11 +38,6 @@
   "titulo": "Guarda Revolucionária diz que 2 petroleiros pegaram fogo ao bater em minas em Ormuz; Irã acusa Europa",
   "fonte": "Gazeta do Povo",
   "ts": 1797669900.0
- },
- {
-  "titulo": "Interrupção em Ormuz impulsiona investimentos em infraestrutura de petróleo e gás - Notícias e Estatísticas",
-  "fonte": "IndexBox",
-  "ts": 1797640332.0
  },
  {
   "titulo": "Irã volta a espalhar minas navais no estreito de Ormuz e ameaça rota do petróleo",
@@ -73,5 +68,10 @@
   "titulo": "Guerra no Oriente Médio teve 200 ataques a navios mercantes em Ormuz",
   "fonte": "UOL Notícias",
   "ts": 1797611659.0
+ },
+ {
+  "titulo": "BARRIL DO BRENT VOLTA A SUPERAR US$ 90 APÓS NOVOS ATAQUES A PETROLEIROS NO ESTREITO DE ORMUZ",
+  "fonte": "Petronotícias",
+  "ts": 1797602400.0
  }
 ]

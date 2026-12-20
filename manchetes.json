@@ -6,27 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
+  "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
   "fonte": "G1",
-  "ts": 1797739581.0,
+  "ts": 1797762496.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "IPVA 2027: veja quais carros estão isentos no Ceará",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797705046.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Polícia prende 662 pessoas em protestos contra custo de vida na França",
-  "fonte": "G1",
-  "ts": 1797709114.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
-  "fonte": "Agência Brasil",
-  "ts": 1797715200.0,
+  "titulo": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
+  "fonte": "CNN Brasil",
+  "ts": 1797707507.0,
   "secao": "Brasil"
  },
  {
@@ -36,33 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes reduz pena de Débora do Batom para 9 anos e 6 meses",
-  "fonte": "Poder360",
-  "ts": 1797677621.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness",
+  "titulo": "Turista de MG morre e pai é socorrido em estado grave após família ser arrastada por correnteza no litoral de SP",
   "fonte": "G1",
-  "ts": 1797712474.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "STF termina ano rachado, após 2026 marcado por guerra de decisões e brigas",
-  "fonte": "Metrópoles",
-  "ts": 1797703680.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Houthis dizem ter atacado instalações de energia em toda a Arábia Saudita",
-  "fonte": "UOL Notícias",
-  "ts": 1797630264.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alcolumbre deixa Dallagnol sem gabinete enquanto busca votos para reeleição",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797709560.0,
+  "ts": 1797721237.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sarney segue internado na UTI e está clinicamente estável, diz boletim do Sírio",
+  "titulo": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
   "fonte": "G1",
-  "ts": 1797710631.0,
+  "ts": 1797753600.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Romênia acusa Rússia de atacar três cargueiros na costa do país",
-  "fonte": "G1",
-  "ts": 1797728043.0,
+  "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
+  "fonte": "BBC",
+  "ts": 1797726130.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Após dia de calor, temporal com granizo e ventos de 112 km/h, Defesa Civil emite segundo alerta de chuva forte no Rio",
-  "fonte": "O GLOBO",
-  "ts": 1797709971.0,
+  "titulo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
+  "fonte": "UOL Notícias",
+  "ts": 1797755400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Inteligência dos EUA aponta Rússia como responsável por explosões em fábrica na Sérvia, diz NYT",
+  "titulo": "Polícia prende 662 pessoas em protestos contra custo de vida na França",
   "fonte": "G1",
-  "ts": 1797706826.0,
+  "ts": 1797709114.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve de ônibus em BH: o que se sabe sobre a paralisação",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797680643.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Eisenkot diz que Israel vai continuar com presença militar \"mais forte possível\" em Gaza",
+  "fonte": "CNN Brasil",
+  "ts": 1797677577.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governistas querem que novo ministro da Defesa enfrente privilégios militares",
+  "fonte": "ICL Notícias",
+  "ts": 1797620439.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novos ataques do Exército dos EUA a barcos de supostos traficantes deixam quatro mortos no Caribe; assista",
+  "fonte": "O GLOBO",
+  "ts": 1797753617.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes reduz de 17 para 11 anos e 6 meses a pena de Fátima de Tubarão",
+  "fonte": "Poder360",
+  "ts": 1797719985.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump ameaça retirar tropas da Coreia do Sul por défice comercial e custos de defesa",
+  "fonte": "Euronews.com",
+  "ts": 1797702359.0,
   "secao": "Mundo"
  }
 ]
