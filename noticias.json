@@ -15,9 +15,14 @@
   "ts": 1797858180.0
  },
  {
-  "titulo": "COLUNA-Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
-  "fonte": "UOL Notícias",
-  "ts": 1797853217.0
+  "titulo": "Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
+  "fonte": "InfoMoney",
+  "ts": 1797856292.0
+ },
+ {
+  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
+  "fonte": "RTP",
+  "ts": 1797851123.0
  },
  {
   "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
@@ -118,10 +123,5 @@
   "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
   "fonte": "RTP",
   "ts": 1797802752.0
- },
- {
-  "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
-  "fonte": "ADVFN",
-  "ts": 1797797356.0
  }
 ]

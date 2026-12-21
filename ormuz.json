@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Agencia británica reporta tres ataques contra buques en Omán y el estrecho de Ormuz",
+  "fonte": "Jornal Portuário",
+  "ts": 1797859829.0
+ },
+ {
   "titulo": "Dois navios em chamas após serem atingidos por projéteis em Ormuz",
   "fonte": "RTP",
   "ts": 1797853662.0
@@ -68,10 +73,5 @@
   "titulo": "Dow Jones 49.575: Futuros Reabrem Após Incêndios em Petroleiros no Hormuz",
   "fonte": "FinanceFeeds",
   "ts": 1797776805.0
- },
- {
-  "titulo": "EUA: O fluxo de energia pelo Estreito de Ormuz foi restaurado a 80%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797754662.0
  }
 ]
