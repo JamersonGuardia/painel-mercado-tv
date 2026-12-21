@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1797854400.0,
+  "titulo": "Câmara tem sessão nesta segunda e concentra esforços para aprovar marco legal da IA",
+  "fonte": "R7",
+  "ts": 1797829200.0,
   "secao": "Brasil"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Familiares alemães de Trump foram membros do partido nazista",
-  "fonte": "DW.com",
-  "ts": 1797846476.0,
+  "titulo": "Groenlândia diz ter feito plano em caso de EUA capturarem premiê do território",
+  "fonte": "G1",
+  "ts": 1797879888.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
-  "fonte": "BBC",
-  "ts": 1797801725.0,
+  "titulo": "Fora do cargo, Netanyahu leva às ruas a campanha contra o novo governo de Eisenkot",
+  "fonte": "CNN Brasil",
+  "ts": 1797776305.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Fora do cargo, Netanyahu leva às ruas a campanha contra o novo governo de Eisenkot",
-  "fonte": "CNN Brasil",
-  "ts": 1797776305.0,
+  "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
+  "fonte": "Poder360",
+  "ts": 1797801966.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Greve de ônibus em BH: veja a situação das estações nesta segunda, dia de nova assembleia",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797846032.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
+  "fonte": "UOL Notícias",
+  "ts": 1797738161.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
-  "fonte": "Poder360",
-  "ts": 1797801966.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Motoristas aprovam acordo e encerram a greve de ônibus em BH",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797880501.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
-  "fonte": "UOL Notícias",
-  "ts": 1797738161.0,
+  "titulo": "Familiares alemães de Trump foram membros do partido nazista",
+  "fonte": "DW.com",
+  "ts": 1797846476.0,
   "secao": "Mundo"
  }
 ]
