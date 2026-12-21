@@ -12,21 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Prefeita de Aracaju diz que seu carro foi alvo de tiros; não houve feridos",
-  "fonte": "CNN Brasil",
-  "ts": 1797808465.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
-  "fonte": "G1",
-  "ts": 1797763171.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
-  "fonte": "CNN Brasil",
-  "ts": 1797855709.0,
+  "titulo": "Boletim UOL em 8: fraudes em compras de livros e ameaças dos EUA a Cuba",
+  "fonte": "UOL Notícias",
+  "ts": 1797853676.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Boletim UOL em 8: fraudes em compras de livros e ameaças dos EUA a Cuba",
+  "titulo": "Carro que conduzia prefeita de Aracaju é alvo de tiros; ela não se feriu",
   "fonte": "UOL Notícias",
-  "ts": 1797853676.0,
+  "ts": 1797813999.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que cartéis matam influenciadores ao vivo no México?",
-  "fonte": "UOL Notícias",
-  "ts": 1797592391.0,
+  "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
+  "fonte": "G1",
+  "ts": 1797763171.0,
   "secao": "Mundo"
  },
  {
@@ -54,27 +42,39 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Em desafio ao governo, Hezbollah leva quase 200 mil às ruas no Líbano; atirador mata duas pessoas em Beirute",
+  "fonte": "O GLOBO",
+  "ts": 1797794595.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+  "fonte": "Agência Brasil",
+  "ts": 1797850920.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
   "fonte": "Poder360",
   "ts": 1797801966.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
-  "fonte": "Agência Brasil",
-  "ts": 1797784560.0,
+  "titulo": "Lula tem 8 ministros confirmados; saiba como está a Esplanada",
+  "fonte": "Poder360",
+  "ts": 1797783205.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump anuncia relatório sobre fraude eleitoral, mas mantém documento sob sigilo",
-  "fonte": "R7",
-  "ts": 1797785397.0,
+  "titulo": "Por que cartéis matam influenciadores ao vivo no México?",
+  "fonte": "UOL Notícias",
+  "ts": 1797592391.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Perspectivas 2027: El Niño 'invisível' cruza fronteiras e impacta a vida em todo o planeta para muito além do clima; saiba como",
-  "fonte": "O GLOBO",
-  "ts": 1797822000.0,
+  "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
+  "fonte": "CNN Brasil",
+  "ts": 1797855709.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara deve analisar Marco da IA nesta 2ª feira; leia o que pode mudar",
-  "fonte": "Poder360",
-  "ts": 1797843736.0,
+  "titulo": "Draco mira braço armado da milícia de Juninho Varão em operação na Baixada Fluminense",
+  "fonte": "G1",
+  "ts": 1797846085.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão em veículo mata 'especialista' ligado ao setor nuclear do Irã; incidente é tratado como 'assassinato seletivo'",
-  "fonte": "O GLOBO",
-  "ts": 1797789729.0,
+  "titulo": "Análise: Trump anuncia um relatório sobre fraude eleitoral e interferência estrangeira em eleições",
+  "fonte": "CNN Brasil",
+  "ts": 1797777364.0,
   "secao": "Mundo"
  }
 ]
