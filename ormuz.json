@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "UKMTO confirma ataques a dois navios no Estreito de Ormuz em meio a nova alta do petróleo",
+  "fonte": "CEO Economy",
+  "ts": 1797870996.0
+ },
+ {
   "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
   "fonte": "Portal NN1",
   "ts": 1797867600.0
@@ -68,10 +73,5 @@
   "titulo": "UKMTO: Dois navios em chamas após serem atingidos por projéteis em Ormuz",
   "fonte": "Notícias ao Minuto",
   "ts": 1797828180.0
- },
- {
-  "titulo": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
-  "fonte": "TV Sim Brasil",
-  "ts": 1797823888.0
  }
 ]

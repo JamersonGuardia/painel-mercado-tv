@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ibovespa avança com alta da Petrobras, petróleo e atenção ao Relatório Focus",
+  "fonte": "BH 24 Horas",
+  "ts": 1797880019.0
+ },
+ {
   "titulo": "Petrobras ou PRIO: quem ganha com o petróleo?",
   "fonte": "Acionista.com.br",
   "ts": 1797876661.0
@@ -28,6 +33,11 @@
   "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797859593.0
+ },
+ {
+  "titulo": "Petróleo dispara acima de US$ 90 o barril com yield dos Treasuries de 10 anos perto de 5% em meio a temores no Oriente Médio",
+  "fonte": "CEO Economy",
+  "ts": 1797859529.0
  },
  {
   "titulo": "Demanda mundial de petróleo cai 2,7 milhões de barris por dia em 2026 e sobe 2,2 milhões em 2027, prevê a AIE",
@@ -113,15 +123,5 @@
   "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
   "fonte": "Estadão",
   "ts": 1797822089.0
- },
- {
-  "titulo": "Investimento de US$ 29,5 bilhões da Petrobras deve sustentar economia em 2027",
-  "fonte": "Portal IN - Pompeu Vasconcelos",
-  "ts": 1797822060.0
- },
- {
-  "titulo": "Preços do petróleo sobem, Brent aproxima-se de US$91 por barril",
-  "fonte": "IDNFinancials",
-  "ts": 1797819600.0
  }
 ]
