@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
-  "fonte": "G1",
-  "ts": 1797872412.0,
+  "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+  "fonte": "Agência Brasil",
+  "ts": 1797875160.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano deve levar principal concorrente de Aldigueri ao secretariado e facilitar reeleição na Alece",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797874219.0,
+  "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
+  "fonte": "Portal da Câmara dos Deputados",
+  "ts": 1797854400.0,
   "secao": "Brasil"
  },
  {
@@ -24,33 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Motoristas aprovam acordo e encerram a greve de ônibus em BH",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797880501.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
-  "fonte": "BBC",
-  "ts": 1797801725.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Gilmar vê risco de \"autofagia\" no STF e critica Fux em voto",
-  "fonte": "Poder360",
-  "ts": 1797870467.0,
+  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
+  "fonte": "G1",
+  "ts": 1797878339.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Familiares alemães de Trump foram membros do partido nazista",
-  "fonte": "G1",
-  "ts": 1797847371.0,
+  "fonte": "DW.com",
+  "ts": 1797846476.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Casas desabam após chuvas e deixam mortos e desaparecidos em Juiz de Fora, em MG; Bombeiros fazem buscas",
-  "fonte": "CNN Brasil",
-  "ts": 1797858640.0,
+  "titulo": "Fabio Serapião: Mendonça autoriza abertura de inquérito contra Hugo Motta no caso Master",
+  "fonte": "UOL Notícias",
+  "ts": 1797883233.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "O que o Congresso deixou para votar ainda em 2026, antes do recesso",
-  "fonte": "Metrópoles",
-  "ts": 1797751800.0,
+  "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
+  "fonte": "CNN Brasil",
+  "ts": 1797855709.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
+  "fonte": "BBC",
+  "ts": 1797801725.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Nikolas passa mal na última sessão da Câmara em 2026",
+  "fonte": "Estado de Minas",
+  "ts": 1797880980.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Onde os famosos vão passar o Réveillon? Veja os destinos em alta",
-  "fonte": "O GLOBO",
-  "ts": 1797836400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
-  "fonte": "UOL Notícias",
-  "ts": 1797738161.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027 e muda pagamentos do INSS, BPC, PIS/Pasep e seguro-desemprego",
-  "fonte": "ND Mais",
-  "ts": 1797786054.0,
+  "titulo": "Casas desabam após chuvas e deixam mortos e desaparecidos em Juiz de Fora, em MG; Bombeiros fazem buscas",
+  "fonte": "CNN Brasil",
+  "ts": 1797858640.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
   "fonte": "Poder360",
   "ts": 1797801966.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Motoristas aprovam acordo e encerram a greve de ônibus em BH",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797880501.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
+  "fonte": "UOL Notícias",
+  "ts": 1797738161.0,
   "secao": "Mundo"
  }
 ]

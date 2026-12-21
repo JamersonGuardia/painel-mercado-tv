@@ -25,6 +25,11 @@
   "ts": 1797870996.0
  },
  {
+  "titulo": "Ataques do Irã a navios em Hormuz se intensificam e levam juros do Treasury de 10 anos acima de 5% e petróleo perto de US$ 91",
+  "fonte": "CEO Economy",
+  "ts": 1797869593.0
+ },
+ {
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
   "fonte": "Traders Union",
   "ts": 1797863813.0
@@ -45,6 +50,11 @@
   "ts": 1797859593.0
  },
  {
+  "titulo": "Petróleo dispara acima de US$ 90 o barril com yield dos Treasuries de 10 anos perto de 5% em meio a temores no Oriente Médio",
+  "fonte": "CEO Economy",
+  "ts": 1797859529.0
+ },
+ {
   "titulo": "Demanda mundial de petróleo cai 2,7 milhões de barris por dia em 2026 e sobe 2,2 milhões em 2027, prevê a AIE",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797859500.0
@@ -61,11 +71,6 @@
  },
  {
   "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
-  "fonte": "RTP",
-  "ts": 1797851123.0
- },
- {
-  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
   "fonte": "RTP",
   "ts": 1797851123.0
  },
@@ -118,10 +123,5 @@
   "titulo": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
   "fonte": "TV Sim Brasil",
   "ts": 1797823888.0
- },
- {
-  "titulo": "Caminhões menos poluentes exigem novos cuidados na troca de óleo: entenda o que mudou",
-  "fonte": "Portal do Trânsito",
-  "ts": 1797823717.0
  }
 ]
