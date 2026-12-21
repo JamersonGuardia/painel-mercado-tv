@@ -5,6 +5,11 @@
   "ts": 1797838953.0
  },
  {
+  "titulo": "Navio de carga atingido por projétil no estreito de Ormuz",
+  "fonte": "Jornal de Negócios",
+  "ts": 1797838642.0
+ },
+ {
   "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
   "fonte": "Data Portuaria",
   "ts": 1797838520.0
@@ -18,11 +23,6 @@
   "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
   "fonte": "24 Notícias",
   "ts": 1797838187.0
- },
- {
-  "titulo": "Dois navios em chamas após serem atingidos em Ormuz",
-  "fonte": "Observador",
-  "ts": 1797835314.0
  },
  {
   "titulo": "Estreito de Ormuz: Irã busca novo ponto de conexão no fluxo de petróleo.",
@@ -43,11 +43,6 @@
   "titulo": "O Irã alerta para o aumento das represálias, enquanto as tensões no Estreito de Ormuz crescem.",
   "fonte": "Vietnam.vn",
   "ts": 1797821620.0
- },
- {
-  "titulo": "Navio de carga atingido no Estreito de Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797814320.0
  },
  {
   "titulo": "Ataque para bombeamento de petróleo; explosões em Ormuz",
@@ -73,5 +68,10 @@
   "titulo": "EUA: O fluxo de energia pelo Estreito de Ormuz foi restaurado a 80%.",
   "fonte": "Vietnam.vn",
   "ts": 1797754662.0
+ },
+ {
+  "titulo": "Hormuz, Sanaa e Mar Negro: navios e caminhões sob fogo, autoria em disputa",
+  "fonte": "Painel Político",
+  "ts": 1797720844.0
  }
 ]

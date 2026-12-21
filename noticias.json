@@ -1,5 +1,35 @@
 [
  {
+  "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
+  "fonte": "Finance News",
+  "ts": 1797850104.0
+ },
+ {
+  "titulo": "Preço do petróleo hoje: Brent recua abaixo de US$ 90 com alta dos riscos marítimos",
+  "fonte": "Invezz",
+  "ts": 1797848832.0
+ },
+ {
+  "titulo": "Retrospectiva de 2026: o que esperar do ouro e do petróleo em 2027",
+  "fonte": "Invezz",
+  "ts": 1797848832.0
+ },
+ {
+  "titulo": "Petróleo: Brent cai abaixo dos 90 dólares mesmo com ataques no Médio Oriente, o que pesa mais nos preços?",
+  "fonte": "Executive Digest",
+  "ts": 1797847080.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797843927.0
+ },
+ {
+  "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
+  "fonte": "RTP",
+  "ts": 1797837732.0
+ },
+ {
   "titulo": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
   "fonte": "TV Sim Brasil",
   "ts": 1797823888.0
@@ -93,35 +123,5 @@
   "titulo": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027",
   "fonte": "O Petróleo",
   "ts": 1797777109.0
- },
- {
-  "titulo": "Petrobras recebe plataforma P-80 no campo de Búzios, com capacidade para produzir 225 mil barris por dia",
-  "fonte": "Fato Amazônico",
-  "ts": 1797770815.0
- },
- {
-  "titulo": "Produção de petróleo da Opep cresceu 447 mil barris por dia em novembro",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797764400.0
- },
- {
-  "titulo": "Vale (VALE3) e Petrobras (PETR4): o que esperar dos dividendos em 2027?",
-  "fonte": "O Petróleo",
-  "ts": 1797764152.0
- },
- {
-  "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo",
-  "fonte": "RTP",
-  "ts": 1797757285.0
- },
- {
-  "titulo": "Brent sobe com escalada dos ataques do Irã a navios, mas tombo ainda é possível",
-  "fonte": "Invezz",
-  "ts": 1797756855.0
- },
- {
-  "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril",
-  "fonte": "RTP",
-  "ts": 1797756504.0
  }
 ]
