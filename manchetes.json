@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "De Caracas a Havana: como Trump aumentou a pressão sobre Cuba desde a captura de Maduro",
-  "fonte": "CNN Brasil",
-  "ts": 1797844428.0,
+  "titulo": "Polícia acha 124 estrangeiros e suspeita de cativeiro na Tailândia",
+  "fonte": "UOL Notícias",
+  "ts": 1797838775.0,
   "secao": "Mundo"
  },
  {
@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que cartéis matam influenciadores ao vivo no México?",
-  "fonte": "UOL Notícias",
-  "ts": 1797592391.0,
+  "titulo": "De Caracas a Havana: como Trump aumentou a pressão sobre Cuba desde a captura de Maduro",
+  "fonte": "CNN Brasil",
+  "ts": 1797844428.0,
   "secao": "Mundo"
  },
  {
@@ -30,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz ter concluído relatório sobre fraude eleitoral",
-  "fonte": "Poder360",
-  "ts": 1797796175.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Relação tensa com os EUA e aproximação com a China: o que esperar do futuro ministro do Itamaraty de Lula",
-  "fonte": "O GLOBO",
-  "ts": 1797836400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
-  "fonte": "G1",
-  "ts": 1797763171.0,
+  "titulo": "Por que cartéis matam influenciadores ao vivo no México?",
+  "fonte": "UOL Notícias",
+  "ts": 1797592391.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +42,39 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+  "titulo": "Trump diz ter concluído relatório sobre fraude eleitoral",
+  "fonte": "Poder360",
+  "ts": 1797796175.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+  "fonte": "Agência Brasil",
+  "ts": 1797784560.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
   "fonte": "G1",
-  "ts": 1797774640.0,
+  "ts": 1797763171.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Notícias",
   "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
   "ts": 1797811225.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+  "fonte": "G1",
+  "ts": 1797774640.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Temporal com ventos de 112,7 km/h derruba mais de 200 árvores no Rio; moradores estão há mais de 24 horas sem luz",
+  "fonte": "G1",
+  "ts": 1797847393.0,
   "secao": "Brasil"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "O Papa: o bem-estar, devemos usá-lo em benefício daqueles que estão à margem",
   "fonte": "Vatican News",
   "ts": 1797783835.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "O legado de Raoni, o cacique que levou a Amazônia ao mundo",
-  "fonte": "G1",
-  "ts": 1797813006.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
-  "fonte": "BBC",
-  "ts": 1797726130.0,
   "secao": "Mundo"
  }
 ]

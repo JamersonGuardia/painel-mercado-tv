@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
+  "fonte": "ADVFN",
+  "ts": 1797851051.0
+ },
+ {
   "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797850104.0
@@ -118,10 +123,5 @@
   "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
   "fonte": "CNN Brasil",
   "ts": 1797778907.0
- },
- {
-  "titulo": "Petróleo volta aos US$ 90, Selic segue elevada e Banco Central acende alerta para 2027",
-  "fonte": "O Petróleo",
-  "ts": 1797777109.0
  }
 ]
