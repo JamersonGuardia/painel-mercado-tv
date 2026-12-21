@@ -55,6 +55,11 @@
   "ts": 1797838953.0
  },
  {
+  "titulo": "Navio de carga atingido por projétil no estreito de Ormuz",
+  "fonte": "Jornal de Negócios",
+  "ts": 1797838642.0
+ },
+ {
   "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
   "fonte": "Data Portuaria",
   "ts": 1797838520.0
@@ -68,10 +73,5 @@
   "titulo": "Estreito de Ormuz: Irã busca novo ponto de conexão no fluxo de petróleo.",
   "fonte": "Vietnam.vn",
   "ts": 1797833517.0
- },
- {
-  "titulo": "UKMTO: Dois navios em chamas após serem atingidos por projéteis em Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797828180.0
  }
 ]

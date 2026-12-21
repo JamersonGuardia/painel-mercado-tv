@@ -15,6 +15,16 @@
   "ts": 1797873915.0
  },
  {
+  "titulo": "Tensões no Oriente Médio acendem alerta no mercado de petróleo e repercutem nas commodities agrícolas",
+  "fonte": "Portal Debate",
+  "ts": 1797871721.0
+ },
+ {
+  "titulo": "UKMTO confirma ataques a dois navios no Estreito de Ormuz em meio a nova alta do petróleo",
+  "fonte": "CEO Economy",
+  "ts": 1797870996.0
+ },
+ {
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
   "fonte": "Traders Union",
   "ts": 1797863813.0
@@ -33,11 +43,6 @@
   "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797859593.0
- },
- {
-  "titulo": "Petróleo dispara acima de US$ 90 o barril com yield dos Treasuries de 10 anos perto de 5% em meio a temores no Oriente Médio",
-  "fonte": "CEO Economy",
-  "ts": 1797859529.0
  },
  {
   "titulo": "Demanda mundial de petróleo cai 2,7 milhões de barris por dia em 2026 e sobe 2,2 milhões em 2027, prevê a AIE",
@@ -118,10 +123,5 @@
   "titulo": "Caminhões menos poluentes exigem novos cuidados na troca de óleo: entenda o que mudou",
   "fonte": "Portal do Trânsito",
   "ts": 1797823717.0
- },
- {
-  "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
-  "fonte": "Estadão",
-  "ts": 1797822089.0
  }
 ]
