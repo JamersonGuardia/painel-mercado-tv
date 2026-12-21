@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
+  "fonte": "Finance News",
+  "ts": 1797859593.0
+ },
+ {
+  "titulo": "Demanda mundial de petróleo cai 2,7 milhões de barris por dia em 2026 e sobe 2,2 milhões em 2027, prevê a AIE",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797859500.0
+ },
+ {
+  "titulo": "Leilão da ANP arrecada R$ 3,54 bi; Petrobras leva 19 blocos",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797858180.0
+ },
+ {
   "titulo": "COLUNA-Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
   "fonte": "UOL Notícias",
   "ts": 1797853217.0
@@ -8,11 +23,6 @@
   "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
   "fonte": "ADVFN",
   "ts": 1797851051.0
- },
- {
-  "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
-  "fonte": "Finance News",
-  "ts": 1797850104.0
  },
  {
   "titulo": "Preço do petróleo hoje: Brent recua abaixo de US$ 90 com alta dos riscos marítimos",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
   "fonte": "ADVFN",
   "ts": 1797797356.0
- },
- {
-  "titulo": "Petrobras planeja retirar nove plataformas de petróleo da costa do Ceará até 2031",
-  "fonte": "Repórter Ceará",
-  "ts": 1797796435.0
- },
- {
-  "titulo": "Petrobras deve retirar nove plataformas de extração de petróleo do Ceará",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797793200.0
  }
 ]
