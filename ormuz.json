@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1797887220.0
+ },
+ {
+  "titulo": "Ataques no Levante e no Estreito de Ormuz mantêm o risco no espaço aéreo elevado, enquanto o El Niño atinge o pico e muda o clima do inverno",
+  "fonte": "Avi-Go",
+  "ts": 1797877114.0
+ },
+ {
   "titulo": "UKMTO confirma ataques a dois navios no Estreito de Ormuz em meio a nova alta do petróleo",
   "fonte": "CEO Economy",
   "ts": 1797870996.0
@@ -35,11 +45,6 @@
   "ts": 1797859829.0
  },
  {
-  "titulo": "Dois navios em chamas após serem atingidos por projéteis em Ormuz",
-  "fonte": "RTP",
-  "ts": 1797853662.0
- },
- {
   "titulo": "EUA não estão perto de encerrar guerra com o Irã, diz Rubio, em meio a ataques em Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797853560.0
@@ -68,10 +73,5 @@
   "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
   "fonte": "24 Notícias",
   "ts": 1797838187.0
- },
- {
-  "titulo": "Estreito de Ormuz: Irã busca novo ponto de conexão no fluxo de petróleo.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797833517.0
  }
 ]

@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Brent fecha a US$ 90,61 com ataques no Oriente Médio",
+  "fonte": "SpaceMoney",
+  "ts": 1797888000.0
+ },
+ {
+  "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1797887220.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
+  "fonte": "G1",
+  "ts": 1797887056.0
+ },
+ {
+  "titulo": "Combustíveis na Argentina: como evoluiu o preço da gasolina em relação ao petróleo",
+  "fonte": "Data Portuaria",
+  "ts": 1797886359.0
+ },
+ {
   "titulo": "Brent sobe 0,66% e fecha a US$ 90,61 com tensão no Oriente Médio",
   "fonte": "Gazeta do Povo",
   "ts": 1797885300.0
@@ -20,11 +40,6 @@
   "ts": 1797873915.0
  },
  {
-  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
-  "fonte": "Portal do Holanda",
-  "ts": 1797871860.0
- },
- {
   "titulo": "Tensões no Oriente Médio acendem alerta no mercado de petróleo e repercutem nas commodities agrícolas",
   "fonte": "Portal Debate",
   "ts": 1797871721.0
@@ -38,6 +53,11 @@
   "titulo": "Ataques do Irã a navios em Hormuz se intensificam e levam juros do Treasury de 10 anos acima de 5% e petróleo perto de US$ 91",
   "fonte": "CEO Economy",
   "ts": 1797869593.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
+  "fonte": "Portal do Holanda",
+  "ts": 1797868260.0
  },
  {
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
@@ -85,6 +105,11 @@
   "ts": 1797851123.0
  },
  {
+  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
+  "fonte": "RTP",
+  "ts": 1797851123.0
+ },
+ {
   "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
   "fonte": "ADVFN",
   "ts": 1797851051.0
@@ -98,30 +123,5 @@
   "titulo": "Preço do petróleo hoje: Brent recua abaixo de US$ 90 com alta dos riscos marítimos",
   "fonte": "Invezz",
   "ts": 1797848832.0
- },
- {
-  "titulo": "Retrospectiva de 2026: o que esperar do ouro e do petróleo em 2027",
-  "fonte": "Invezz",
-  "ts": 1797848832.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797848446.0
- },
- {
-  "titulo": "Petróleo: Brent cai abaixo dos 90 dólares mesmo com ataques no Médio Oriente, o que pesa mais nos preços?",
-  "fonte": "Executive Digest",
-  "ts": 1797847080.0
- },
- {
-  "titulo": "O petróleo Brent cai em meio à persistente pressão vendedora de curto prazo e a indicadores técnicos que confirmam sobrevenda",
-  "fonte": "Traders Union",
-  "ts": 1797844779.0
- },
- {
-  "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
-  "fonte": "RTP",
-  "ts": 1797837732.0
  }
 ]
