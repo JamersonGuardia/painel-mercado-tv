@@ -20,11 +20,6 @@
   "ts": 1797838953.0
  },
  {
-  "titulo": "Navio de carga atingido por projétil no estreito de Ormuz",
-  "fonte": "Jornal de Negócios",
-  "ts": 1797838642.0
- },
- {
   "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
   "fonte": "Data Portuaria",
   "ts": 1797838520.0
@@ -73,5 +68,10 @@
   "titulo": "Dow Jones 49.575: Futuros Reabrem Após Incêndios em Petroleiros no Hormuz",
   "fonte": "FinanceFeeds",
   "ts": 1797776805.0
+ },
+ {
+  "titulo": "EUA: O fluxo de energia pelo Estreito de Ormuz foi restaurado a 80%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797754662.0
  }
 ]
