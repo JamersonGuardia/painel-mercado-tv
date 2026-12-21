@@ -1,26 +1,14 @@
 [
  {
-  "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-  "fonte": "Agência Brasil",
-  "ts": 1797875160.0,
+  "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+  "fonte": "G1",
+  "ts": 1797872412.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente do México pede 'que não haja intervenção militar em Cuba'",
-  "fonte": "G1",
-  "ts": 1797876854.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
-  "fonte": "G1",
-  "ts": 1797878339.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Britânica abusada e dopada pelo ex-marido por anos relata gravidez",
-  "fonte": "UOL Notícias",
-  "ts": 1797858792.0,
+  "titulo": "Entenda a tensão entre Estados Unidos e Cuba e o risco de uma invasão americana",
+  "fonte": "CNN Brasil",
+  "ts": 1797876510.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +18,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Groenlândia diz ter feito plano em caso de EUA capturarem premiê do território",
+  "titulo": "Conselho de Segurança da ONU escolhe Catherine Pollard como secretária-geral interina em meio a impasse",
   "fonte": "G1",
-  "ts": 1797879888.0,
+  "ts": 1797886767.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
+  "fonte": "G1",
+  "ts": 1797878339.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é sentenciado à prisão perpétua",
+  "fonte": "BBC",
+  "ts": 1797874048.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Islândia mata dois ursos-polares, possivelmente mãe e filhote, após animais chegarem ao país",
-  "fonte": "O GLOBO",
-  "ts": 1797884583.0,
+  "titulo": "Groenlândia diz ter feito plano em caso de EUA capturarem premiê do território",
+  "fonte": "G1",
+  "ts": 1797879888.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +54,45 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Motorista perde controle, bate em casa e capota o carro nos EUA; veja o vídeo",
+  "fonte": "R7",
+  "ts": 1797878848.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Gilmar vê risco de \"autofagia\" no STF e critica Fux em voto",
+  "fonte": "Poder360",
+  "ts": 1797870467.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
+  "fonte": "BBC",
+  "ts": 1797870350.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Motoristas de ônibus de BH aceitam acordo salarial com empresas, e TRT encerra impasse que motivou paralisações",
+  "fonte": "G1",
+  "ts": 1797881602.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Islândia mata dois ursos-polares, possivelmente mãe e filhote, após animais chegarem ao país",
+  "fonte": "O GLOBO",
+  "ts": 1797884583.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula ignora Milei e convida vice-presidente da Argentina para posse",
+  "fonte": "Diário do Centro do Mundo",
+  "ts": 1797880620.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
   "fonte": "G1",
   "ts": 1797763171.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
-  "fonte": "CNN Brasil",
-  "ts": 1797855709.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
-  "fonte": "G1",
-  "ts": 1797869479.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Greve de ônibus em BH: veja a situação das estações nesta segunda, dia de nova assembleia",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797846032.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
-  "fonte": "BBC",
-  "ts": 1797801725.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Casas desabam após chuvas e deixam mortos e desaparecidos em Juiz de Fora, em MG; Bombeiros fazem buscas",
-  "fonte": "CNN Brasil",
-  "ts": 1797858640.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
-  "fonte": "UOL Notícias",
-  "ts": 1797738161.0,
   "secao": "Mundo"
  }
 ]

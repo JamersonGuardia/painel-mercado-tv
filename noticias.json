@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",
+  "fonte": "SpaceMoney",
+  "ts": 1797889020.0
+ },
+ {
   "titulo": "Brent fecha a US$ 90,61 com ataques no Oriente Médio",
   "fonte": "SpaceMoney",
   "ts": 1797888000.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio",
+  "fonte": "InfoMoney",
+  "ts": 1797887263.0
  },
  {
   "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
@@ -55,11 +65,6 @@
   "ts": 1797869593.0
  },
  {
-  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
-  "fonte": "Portal do Holanda",
-  "ts": 1797868260.0
- },
- {
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
   "fonte": "Traders Union",
   "ts": 1797863813.0
@@ -101,11 +106,6 @@
  },
  {
   "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
-  "fonte": "RTP",
-  "ts": 1797851123.0
- },
- {
-  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
   "fonte": "RTP",
   "ts": 1797851123.0
  },

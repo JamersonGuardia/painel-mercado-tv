@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ultimato de Israel ao Hamas, mobilização do Hezbollah no Líbano e novos incidentes no estreito de Ormuz",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1797889794.0
+ },
+ {
   "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
   "fonte": "Tribuna do Paraná",
   "ts": 1797887220.0
@@ -18,6 +23,11 @@
   "titulo": "Ataques do Irã a navios em Hormuz se intensificam e levam juros do Treasury de 10 anos acima de 5% e petróleo perto de US$ 91",
   "fonte": "CEO Economy",
   "ts": 1797869593.0
+ },
+ {
+  "titulo": "Estreito de Hormuz: Dois Navios Atingidos com Brent Perto de US$90",
+  "fonte": "FinanceFeeds",
+  "ts": 1797868283.0
  },
  {
   "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
@@ -63,15 +73,5 @@
   "titulo": "Estreito de Ormuz: Por quanto tempo poderá durar o fluxo de petróleo?",
   "fonte": "Vietnam.vn",
   "ts": 1797838953.0
- },
- {
-  "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
-  "fonte": "Data Portuaria",
-  "ts": 1797838520.0
- },
- {
-  "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
-  "fonte": "24 Notícias",
-  "ts": 1797838187.0
  }
 ]
