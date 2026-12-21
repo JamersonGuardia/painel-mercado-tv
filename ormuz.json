@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "00h Mais um navio de carga atingido no Estreito de Ormuz.",
+  "fonte": "RTP",
+  "ts": 1797812342.0
+ },
+ {
   "titulo": "Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz",
-  "fonte": "Euronews.com",
+  "fonte": "Euronews",
   "ts": 1797791477.0
+ },
+ {
+  "titulo": "Guerra no Golfo, bloqueio de Ormuz e morte de Khamenei: o que mudou no Médio Oriente em 2026 na análise de Nuno Rogeiro",
+  "fonte": "Expresso",
+  "ts": 1797782400.0
  },
  {
   "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
@@ -63,15 +73,5 @@
   "titulo": "Irã volta a espalhar minas navais no estreito de Ormuz e ameaça rota do petróleo",
   "fonte": "R7",
   "ts": 1797638950.0
- },
- {
-  "titulo": "União Europeia exige ao Irão a cessação imediata de ataques a navios no Estreito de Ormuz",
-  "fonte": "Observador",
-  "ts": 1797623400.0
- },
- {
-  "titulo": "A cúpula de Miami e o apelo de Mohammed bin Salman: segurança marítima e retorno à normalidade no Estreito de Ormuz",
-  "fonte": "Monitor Mercantil",
-  "ts": 1797619140.0
  }
 ]
