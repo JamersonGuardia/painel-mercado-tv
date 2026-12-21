@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Dois navios em chamas após serem atingidos por projéteis em Ormuz",
+  "fonte": "RTP",
+  "ts": 1797853662.0
+ },
+ {
   "titulo": "EUA não estão perto de encerrar guerra com o Irã, diz Rubio, em meio a ataques em Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797853560.0
@@ -23,11 +28,6 @@
   "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
   "fonte": "Data Portuaria",
   "ts": 1797838520.0
- },
- {
-  "titulo": "Dois navios em chamas após serem atingidos por projéteis em Ormuz",
-  "fonte": "RTP",
-  "ts": 1797838463.0
  },
  {
   "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
