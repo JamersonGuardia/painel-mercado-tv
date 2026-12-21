@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "COLUNA-Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
+  "fonte": "UOL Notícias",
+  "ts": 1797853217.0
+ },
+ {
   "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
   "fonte": "ADVFN",
   "ts": 1797851051.0
@@ -33,6 +38,11 @@
   "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
   "fonte": "RTP",
   "ts": 1797837732.0
+ },
+ {
+  "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares",
+  "fonte": "RTP",
+  "ts": 1797837070.0
  },
  {
   "titulo": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras deve retirar nove plataformas de extração de petróleo do Ceará",
   "fonte": "Diário do Nordeste",
   "ts": 1797793200.0
- },
- {
-  "titulo": "Por que a Petrobras ainda aposta tudo no pré-sal de Búzios",
-  "fonte": "TV Sim Brasil",
-  "ts": 1797787777.0
- },
- {
-  "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
-  "fonte": "CNN Brasil",
-  "ts": 1797778907.0
  }
 ]
