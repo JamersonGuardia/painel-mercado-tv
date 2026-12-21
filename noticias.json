@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
+  "fonte": "Traders Union",
+  "ts": 1797863813.0
+ },
+ {
   "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797859593.0
@@ -116,11 +121,6 @@
  },
  {
   "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
-  "fonte": "RTP",
-  "ts": 1797802752.0
- },
- {
-  "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
   "fonte": "RTP",
   "ts": 1797802752.0
  }
