@@ -25,6 +25,11 @@
   "ts": 1797859829.0
  },
  {
+  "titulo": "Dois navios em chamas após serem atingidos por projéteis em Ormuz",
+  "fonte": "RTP",
+  "ts": 1797853662.0
+ },
+ {
   "titulo": "EUA não estão perto de encerrar guerra com o Irã, diz Rubio, em meio a ataques em Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1797853560.0
@@ -45,6 +50,11 @@
   "ts": 1797838953.0
  },
  {
+  "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
+  "fonte": "Data Portuaria",
+  "ts": 1797838520.0
+ },
+ {
   "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
   "fonte": "24 Notícias",
   "ts": 1797838187.0
@@ -63,15 +73,5 @@
   "titulo": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
   "fonte": "TV Sim Brasil",
   "ts": 1797823888.0
- },
- {
-  "titulo": "O Irã alerta para o aumento das represálias, enquanto as tensões no Estreito de Ormuz crescem.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797821620.0
- },
- {
-  "titulo": "Ataque para bombeamento de petróleo; explosões em Ormuz",
-  "fonte": "Misto Brasil",
-  "ts": 1797813382.0
  }
 ]

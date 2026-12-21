@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Meu marido me drogou e permitiu que outros homens me estuprassem. É algo que pode acontecer com qualquer pessoa'",
-  "fonte": "BBC",
-  "ts": 1797345224.0,
+  "titulo": "Britânico é condenado à prisão perpétua por dopar esposa e permitir que outros a estuprassem",
+  "fonte": "G1",
+  "ts": 1797873425.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Como o estudante sul-coreano que virou referência em provas e foi alvo de suspeitas de fraude com IA acabou encontrado morto",
+  "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
   "fonte": "G1",
-  "ts": 1797809277.0,
+  "ts": 1797869479.0,
   "secao": "Mundo"
  },
  {
@@ -48,6 +48,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Fachin convoca STF para definir se ministros podem anular atos de colegas",
+  "fonte": "Poder360",
+  "ts": 1797858547.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
+  "fonte": "BBC",
+  "ts": 1797801725.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Manchas de óleo avançam pelo litoral do nordeste e sujam banhistas em praia da Paraíba",
   "fonte": "G1",
   "ts": 1797855585.0,
@@ -60,21 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fachin convoca STF para definir se ministros podem anular atos de colegas",
-  "fonte": "Poder360",
-  "ts": 1797858547.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
-  "fonte": "UOL Notícias",
-  "ts": 1797738161.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Boletim UOL em 8: fraudes em compras de livros e ameaças dos EUA a Cuba",
-  "fonte": "UOL Notícias",
-  "ts": 1797853676.0,
+  "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027 e muda pagamentos do INSS, BPC, PIS/Pasep e seguro-desemprego",
+  "fonte": "ND Mais",
+  "ts": 1797786054.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027 e muda pagamentos do INSS, BPC, PIS/Pasep e seguro-desemprego",
-  "fonte": "ND Mais",
-  "ts": 1797786054.0,
+  "titulo": "Helena é o nome mais registrado no Brasil pelo 3º ano seguido; veja o ranking de 2026",
+  "fonte": "G1",
+  "ts": 1797873304.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Gato surdo bate recorde mundial com miado de 82,7 decibéis. Veja vídeo",
-  "fonte": "O Tempo",
-  "ts": 1797703414.0,
+  "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
+  "fonte": "UOL Notícias",
+  "ts": 1797738161.0,
   "secao": "Mundo"
  }
 ]

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras ou PRIO: quem ganha com o petróleo?",
+  "fonte": "Acionista.com.br",
+  "ts": 1797876661.0
+ },
+ {
   "titulo": "Previsão do preço do petróleo em 2027: Brent e WTI",
   "fonte": "XTB.com",
   "ts": 1797873915.0
@@ -8,6 +13,16 @@
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
   "fonte": "Traders Union",
   "ts": 1797863813.0
+ },
+ {
+  "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares",
+  "fonte": "RTP",
+  "ts": 1797860934.0
+ },
+ {
+  "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
+  "fonte": "RTP",
+  "ts": 1797860934.0
  },
  {
   "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
@@ -31,6 +46,11 @@
  },
  {
   "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
+  "fonte": "RTP",
+  "ts": 1797851123.0
+ },
+ {
+  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
   "fonte": "RTP",
   "ts": 1797851123.0
  },
@@ -103,25 +123,5 @@
   "titulo": "Preços do petróleo sobem, Brent aproxima-se de US$91 por barril",
   "fonte": "IDNFinancials",
   "ts": 1797819600.0
- },
- {
-  "titulo": "Os preços do petróleo bruto Brent estão se aproximando de US$ 91 por barril após as ações militares do Irã.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797819013.0
- },
- {
-  "titulo": "Os preços do petróleo bruto Brent estão se aproximando da marca de US$ 91 por barril.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797818427.0
- },
- {
-  "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra",
-  "fonte": "RTP",
-  "ts": 1797802752.0
- },
- {
-  "titulo": "Barril de petróleo Brent afundou-se 26% até 33,36 dólares",
-  "fonte": "RTP",
-  "ts": 1797802752.0
  }
 ]
