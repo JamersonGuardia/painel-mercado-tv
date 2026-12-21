@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+  "titulo": "STF julga data de entrada em vigor da reforma tributária; Fux acompanha Toffoli pelo adiamento para 1º de março de 2027",
   "fonte": "G1",
-  "ts": 1797872412.0,
+  "ts": 1797887720.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
-  "fonte": "G1",
-  "ts": 1797878339.0,
+  "titulo": "Nikolas ironiza protestos em supermercados: \"Vou na Cacau Show\"",
+  "fonte": "Poder360",
+  "ts": 1797821455.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
-  "fonte": "Portal da Câmara dos Deputados",
-  "ts": 1797854400.0,
+  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
+  "fonte": "G1",
+  "ts": 1797878339.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nikolas passa mal na última sessão da Câmara em 2026",
-  "fonte": "Estado de Minas",
-  "ts": 1797880980.0,
+  "titulo": "Lula dá 3 ministérios e liderança do governo no Congresso para o MDB",
+  "fonte": "Metrópoles",
+  "ts": 1797872040.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Gilmar vê risco de \"autofagia\" no STF e critica Fux em voto",
-  "fonte": "Poder360",
-  "ts": 1797870467.0,
+  "titulo": "Governo Lula deve usar regulamentação da IA para controlar Big Techs",
+  "fonte": "O Antagonista",
+  "ts": 1797856560.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Motoristas de ônibus de BH aceitam acordo salarial com empresas, e TRT encerra impasse que motivou paralisações",
-  "fonte": "G1",
-  "ts": 1797881602.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Islândia mata dois ursos-polares, possivelmente mãe e filhote, após animais chegarem ao país",
-  "fonte": "O GLOBO",
-  "ts": 1797884583.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula ignora Milei e convida vice-presidente da Argentina para posse",
-  "fonte": "Diário do Centro do Mundo",
-  "ts": 1797880620.0,
+  "titulo": "Nikolas passa mal na última sessão da Câmara em 2026",
+  "fonte": "Estado de Minas",
+  "ts": 1797880980.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
   "fonte": "G1",
   "ts": 1797763171.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Motoristas de ônibus de BH aceitam acordo salarial com empresas, e TRT encerra impasse que motivou paralisações",
+  "fonte": "G1",
+  "ts": 1797881602.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+  "fonte": "G1",
+  "ts": 1797869479.0,
   "secao": "Mundo"
  }
 ]

@@ -40,6 +40,11 @@
   "ts": 1797880019.0
  },
  {
+  "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União",
+  "fonte": "Portal do Zacarias",
+  "ts": 1797878940.0
+ },
+ {
   "titulo": "Petrobras ou PRIO: quem ganha com o petróleo?",
   "fonte": "Acionista.com.br",
   "ts": 1797876880.0
@@ -63,6 +68,11 @@
   "titulo": "Ataques do Irã a navios em Hormuz se intensificam e levam juros do Treasury de 10 anos acima de 5% e petróleo perto de US$ 91",
   "fonte": "CEO Economy",
   "ts": 1797869593.0
+ },
+ {
+  "titulo": "Petrobras (PETR4): dividendos de 2027 dependem do Brent",
+  "fonte": "Guia do Investidor",
+  "ts": 1797868537.0
  },
  {
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
@@ -113,15 +123,5 @@
   "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
   "fonte": "ADVFN",
   "ts": 1797851051.0
- },
- {
-  "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo",
-  "fonte": "RTP",
-  "ts": 1797849202.0
- },
- {
-  "titulo": "Preço do petróleo hoje: Brent recua abaixo de US$ 90 com alta dos riscos marítimos",
-  "fonte": "Invezz",
-  "ts": 1797848832.0
  }
 ]
