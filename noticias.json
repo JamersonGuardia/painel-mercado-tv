@@ -10,11 +10,6 @@
   "ts": 1797863813.0
  },
  {
-  "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares",
-  "fonte": "RTP",
-  "ts": 1797860934.0
- },
- {
   "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
   "fonte": "Finance News",
   "ts": 1797859593.0
@@ -121,6 +116,11 @@
  },
  {
   "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra",
+  "fonte": "RTP",
+  "ts": 1797802752.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent afundou-se 26% até 33,36 dólares",
   "fonte": "RTP",
   "ts": 1797802752.0
  }
