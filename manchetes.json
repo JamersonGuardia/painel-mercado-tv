@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Câmara deve analisar Marco da IA nesta 2ª feira; leia o que pode mudar",
-  "fonte": "Poder360",
-  "ts": 1797843736.0,
+  "titulo": "Guerra de decisões monocráticas leva Fachin a convocar sessão extraordinária no STF",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797858120.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Advogado suspeito de atirar contra o carro em que prefeita de Aracaju estava é preso",
-  "fonte": "G1",
-  "ts": 1797849206.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em desafio ao governo, Hezbollah leva quase 200 mil às ruas no Líbano; atirador mata duas pessoas em Beirute",
-  "fonte": "O GLOBO",
-  "ts": 1797794595.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Manchas de óleo avançam pelo litoral do nordeste e sujam banhistas em praia da Paraíba",
-  "fonte": "G1",
-  "ts": 1797855585.0,
+  "titulo": "Prefeita de Aracaju diz que seu carro foi alvo de tiros; não houve feridos",
+  "fonte": "CNN Brasil",
+  "ts": 1797808465.0,
   "secao": "Brasil"
  },
  {
@@ -48,15 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "ANPD publica edital de concurso com 50 vagas e salários de R$ 17,7 mil; veja como participar",
-  "fonte": "G1",
-  "ts": 1797848431.0,
+  "titulo": "Asfalto cede na Marginal Tietê e forma nova cratera; três faixas são interditadas",
+  "fonte": "Estadão",
+  "ts": 1797858540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
-  "fonte": "BBC",
-  "ts": 1797801725.0,
+  "titulo": "Em desafio ao governo, Hezbollah leva quase 200 mil às ruas no Líbano; atirador mata duas pessoas em Beirute",
+  "fonte": "O GLOBO",
+  "ts": 1797794595.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
-  "fonte": "Poder360",
-  "ts": 1797801966.0,
+  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
+  "fonte": "BBC",
+  "ts": 1797801725.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Ucrânia volta a atacar ponte da Crimeia; Rússia reage e mata 4",
+  "fonte": "Poder360",
+  "ts": 1797801966.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "ANPD publica edital de concurso com 50 vagas e salários de R$ 17,7 mil; veja como participar",
+  "fonte": "G1",
+  "ts": 1797848431.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
   "fonte": "UOL Notícias",
   "ts": 1797738161.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fachin marca sessão extraordinária para analisar proposta que impede ministros do STF de derrubar decisões de colegas",
-  "fonte": "CNN Brasil",
-  "ts": 1797855709.0,
+  "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+  "fonte": "Agência Brasil",
+  "ts": 1797850920.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa saúda cessar-fogos de Natal na Ucrânia e clama por paz justa",
-  "fonte": "Agência Brasil",
-  "ts": 1797791100.0,
+  "titulo": "Gato surdo bate recorde mundial com miado de 82,7 decibéis. Veja vídeo",
+  "fonte": "O Tempo",
+  "ts": 1797703414.0,
   "secao": "Mundo"
  }
 ]

@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
+  "fonte": "Portal NN1",
+  "ts": 1797867600.0
+ },
+ {
+  "titulo": "Petroleiro que navegava por Ormuz é atingido nas proximidades de Omã",
+  "fonte": "Monitor Mercantil",
+  "ts": 1797867375.0
+ },
+ {
   "titulo": "Navio graneleiro e petroleiro são atingidos por projéteis no Estreito de Ormuz",
   "fonte": "O Tempo",
   "ts": 1797865103.0
@@ -30,14 +40,14 @@
   "ts": 1797853200.0
  },
  {
+  "titulo": "Navio de carga atingido no Estreito de Ormuz",
+  "fonte": "Expresso das Ilhas",
+  "ts": 1797845520.0
+ },
+ {
   "titulo": "Estreito de Ormuz: Por quanto tempo poderá durar o fluxo de petróleo?",
   "fonte": "Vietnam.vn",
   "ts": 1797838953.0
- },
- {
-  "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
-  "fonte": "Data Portuaria",
-  "ts": 1797838520.0
  },
  {
   "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "O Irã alerta para o aumento das represálias, enquanto as tensões no Estreito de Ormuz crescem.",
   "fonte": "Vietnam.vn",
   "ts": 1797821620.0
- },
- {
-  "titulo": "Ataque para bombeamento de petróleo; explosões em Ormuz",
-  "fonte": "Misto Brasil",
-  "ts": 1797813382.0
- },
- {
-  "titulo": "Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz",
-  "fonte": "Euronews.com",
-  "ts": 1797791477.0
  }
 ]

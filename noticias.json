@@ -25,7 +25,7 @@
   "ts": 1797856292.0
  },
  {
-  "titulo": "Barril de Brent abre em alta a valer 58,17 dólares",
+  "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
   "fonte": "RTP",
   "ts": 1797851123.0
  },
@@ -33,6 +33,11 @@
   "titulo": "Goldman Sachs prevê petróleo Brent abaixo de US$ 80 até o final de 2027",
   "fonte": "ADVFN",
   "ts": 1797851051.0
+ },
+ {
+  "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo",
+  "fonte": "RTP",
+  "ts": 1797849202.0
  },
  {
   "titulo": "Preço do petróleo hoje: Brent recua abaixo de US$ 90 com alta dos riscos marítimos",
@@ -53,6 +58,11 @@
   "titulo": "Petróleo: Brent cai abaixo dos 90 dólares mesmo com ataques no Médio Oriente, o que pesa mais nos preços?",
   "fonte": "Executive Digest",
   "ts": 1797847080.0
+ },
+ {
+  "titulo": "O petróleo Brent cai em meio à persistente pressão vendedora de curto prazo e a indicadores técnicos que confirmam sobrevenda",
+  "fonte": "Traders Union",
+  "ts": 1797844779.0
  },
  {
   "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
@@ -111,16 +121,6 @@
  },
  {
   "titulo": "Preço do petróleo Brent cai 1,72% devido a receio de regresso da oferta da Líbia",
-  "fonte": "RTP",
-  "ts": 1797802752.0
- },
- {
-  "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
-  "fonte": "RTP",
-  "ts": 1797802752.0
- },
- {
-  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
   "fonte": "RTP",
   "ts": 1797802752.0
  }
