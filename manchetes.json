@@ -12,39 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ataque a tiros em festa tipo 'paredão' deixa oito mortos e três feridos em Salvador",
+  "titulo": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
   "fonte": "G1",
-  "ts": 1797851646.0,
+  "ts": 1797822000.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Familiares alemães de Trump foram membros do partido nazista",
+  "titulo": "Como o estudante sul-coreano que virou referência em provas e foi alvo de suspeitas de fraude com IA acabou encontrado morto",
   "fonte": "G1",
-  "ts": 1797847371.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Manchas de óleo avançam pelo litoral do nordeste e sujam banhistas em praia da Paraíba",
-  "fonte": "G1",
-  "ts": 1797855585.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em desafio ao governo, Hezbollah leva quase 200 mil às ruas no Líbano; atirador mata duas pessoas em Beirute",
-  "fonte": "O GLOBO",
-  "ts": 1797794595.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Câmara tem sessão nesta segunda e concentra esforços para aprovar marco legal da IA",
-  "fonte": "R7",
-  "ts": 1797829200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Sul: estudante e guru dos estudos foi encontrado morto após suspeitas de fraude com inteligência artificial",
-  "fonte": "BBC",
-  "ts": 1797801725.0,
+  "ts": 1797809277.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Fora do cargo, Netanyahu leva às ruas a campanha contra o novo governo de Eisenkot",
-  "fonte": "CNN Brasil",
-  "ts": 1797776305.0,
+  "titulo": "Familiares alemães de Trump foram membros do partido nazista",
+  "fonte": "G1",
+  "ts": 1797847371.0,
   "secao": "Mundo"
  },
  {
@@ -66,15 +42,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Fora do cargo, Netanyahu leva às ruas a campanha contra o novo governo de Eisenkot",
+  "fonte": "CNN Brasil",
+  "ts": 1797776305.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "STF homologa acordo e reforma tributária é adiada para março de 2027",
+  "fonte": "CNN Brasil",
+  "ts": 1797872816.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Peru presta solidariedade ao Equador após mortes ligadas ao El Niño",
   "fonte": "UOL Notícias",
   "ts": 1797738161.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Adiar reforma tributária pode ter impacto de até R$ 11,3 bi, segundo governo",
+  "titulo": "Após acordo com líderes, Câmara adia análise do projeto sobre IA",
   "fonte": "CNN Brasil",
-  "ts": 1797857378.0,
+  "ts": 1797869649.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil enfrentará calor excessivo a extremo acima de 40ºC em vários estados no começo do verão",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1797863941.0,
+  "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027 e muda pagamentos do INSS, BPC, PIS/Pasep e seguro-desemprego",
+  "fonte": "ND Mais",
+  "ts": 1797786054.0,
   "secao": "Brasil"
  },
  {
   "titulo": "'Meu marido me drogou e permitiu que outros homens me estuprassem. É algo que pode acontecer com qualquer pessoa'",
   "fonte": "BBC",
   "ts": 1797345224.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ataque a tiros em festa tipo 'paredão' deixa oito mortos e três feridos em Salvador",
+  "fonte": "G1",
+  "ts": 1797851646.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Gato surdo bate recorde mundial com miado de 82,7 decibéis. Veja vídeo",
+  "fonte": "O Tempo",
+  "ts": 1797703414.0,
   "secao": "Mundo"
  }
 ]
