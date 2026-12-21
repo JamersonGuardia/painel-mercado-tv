@@ -60,11 +60,6 @@
   "ts": 1797847080.0
  },
  {
-  "titulo": "O petróleo Brent cai em meio à persistente pressão vendedora de curto prazo e a indicadores técnicos que confirmam sobrevenda",
-  "fonte": "Traders Union",
-  "ts": 1797844779.0
- },
- {
   "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
   "fonte": "RTP",
   "ts": 1797837732.0
@@ -121,6 +116,11 @@
  },
  {
   "titulo": "Preço do petróleo Brent cai 1,72% devido a receio de regresso da oferta da Líbia",
+  "fonte": "RTP",
+  "ts": 1797802752.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
   "fonte": "RTP",
   "ts": 1797802752.0
  }
