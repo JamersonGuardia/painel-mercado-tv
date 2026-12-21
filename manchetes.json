@@ -1,8 +1,32 @@
 [
  {
-  "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
-  "fonte": "G1",
-  "ts": 1797779964.0,
+  "titulo": "Adiamento da Reforma Tributária pode ter impacto fiscal de até R$ 11,3 bilhões, estima governo",
+  "fonte": "O GLOBO",
+  "ts": 1797812212.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1797797904.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Notícias",
+  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
+  "ts": 1797811225.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após onze mortos em novo ataque a Gaza, Hamas acusa novo primeiro-ministro Eisenkot de “desrespeito flagrante” pela trégua",
+  "fonte": "O GLOBO",
+  "ts": 1797734343.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+  "fonte": "Agência Brasil",
+  "ts": 1797784560.0,
   "secao": "Brasil"
  },
  {
@@ -12,63 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
-  "fonte": "Estadão",
-  "ts": 1797787680.0,
+  "titulo": "Verão deve ser mais quente que o normal em quase todo o país; veja o que esperar onde você mora",
+  "fonte": "G1",
+  "ts": 1797822060.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz ter concluído relatório sobre fraude eleitoral",
+  "titulo": "Ex-ministro de Israel é derrubado por jato de água da polícia em protesto",
   "fonte": "Poder360",
-  "ts": 1797796175.0,
+  "ts": 1797723661.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula diz que salário mínimo de R$ 1.743 é pouco e promete aumento real",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797779594.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O mistério dos esqueletos de mais de 600 anos achados na Torre de Londres",
-  "fonte": "BBC",
-  "ts": 1797797935.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Elmano de Freitas anuncia novo secretário da Casa Civil do Ceará",
+  "titulo": "Carro em que estava a prefeita de Aracaju é alvo de tiros",
   "fonte": "G1",
-  "ts": 1797789881.0,
+  "ts": 1797817122.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA emitem alertas de perigo para voos em zona que inclui espaço aéreo de Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1797791972.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Novo temporal atinge Belo Horizonte neste domingo",
-  "fonte": "G1",
-  "ts": 1797798474.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
-  "fonte": "G1",
-  "ts": 1797774640.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Notícias",
-  "fonte": "CGE - Centro de Gerenciamento de Emergências Climáticas",
-  "ts": 1797803112.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "'Não cederemos', diz primeiro-ministro de Israel após manifestações convocadas por Netanyahu terminarem em caos",
+  "titulo": "Explosão em veículo mata 'especialista' ligado ao setor nuclear do Irã; incidente é tratado como 'assassinato seletivo'",
   "fonte": "O GLOBO",
-  "ts": 1797799950.0,
+  "ts": 1797789729.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Faixa de Gaza tem 11 mortos, e Hamas acusa novo primeiro-ministro de Israel de ignorar trégua",
-  "fonte": "Terra",
-  "ts": 1797767160.0,
+  "titulo": "Equador busca ajuda internacional após El Niño deixar 74 mortos",
+  "fonte": "UOL Notícias",
+  "ts": 1797727755.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão em veículo mata 'especialista' ligado ao setor nuclear do Irã; incidente é tratado como 'assassinato seletivo'",
-  "fonte": "O GLOBO",
-  "ts": 1797789729.0,
+  "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+  "fonte": "G1",
+  "ts": 1797774640.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Nikolas ironiza protestos em supermercados: \"Vou na Cacau Show\"",
+  "fonte": "Poder360",
+  "ts": 1797821455.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O Papa: o bem-estar, devemos usá-lo em benefício daqueles que estão à margem",
+  "fonte": "Vatican News",
+  "ts": 1797783835.0,
   "secao": "Mundo"
  }
 ]

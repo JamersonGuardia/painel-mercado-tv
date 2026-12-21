@@ -1,18 +1,63 @@
 [
  {
-  "titulo": "00h Mais um navio de carga atingido no Estreito de Ormuz.",
+  "titulo": "Estreito de Ormuz: Por quanto tempo poderá durar o fluxo de petróleo?",
+  "fonte": "Vietnam.vn",
+  "ts": 1797838953.0
+ },
+ {
+  "titulo": "Novos ataques com projéteis atingem um graneleiro e um petroleiro no Estreito de Ormuz",
+  "fonte": "Data Portuaria",
+  "ts": 1797838520.0
+ },
+ {
+  "titulo": "Dois navios em chamas após serem atingidos por projéteis em Ormuz",
   "fonte": "RTP",
-  "ts": 1797812342.0
+  "ts": 1797838463.0
+ },
+ {
+  "titulo": "Dois navios incendiados após serem atingidos por projéteis no estreito de Ormuz",
+  "fonte": "24 Notícias",
+  "ts": 1797838187.0
+ },
+ {
+  "titulo": "Dois navios em chamas após serem atingidos em Ormuz",
+  "fonte": "Observador",
+  "ts": 1797835314.0
+ },
+ {
+  "titulo": "Estreito de Ormuz: Irã busca novo ponto de conexão no fluxo de petróleo.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797833517.0
+ },
+ {
+  "titulo": "UKMTO: Dois navios em chamas após serem atingidos por projéteis em Ormuz",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797828180.0
+ },
+ {
+  "titulo": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
+  "fonte": "TV Sim Brasil",
+  "ts": 1797823888.0
+ },
+ {
+  "titulo": "O Irã alerta para o aumento das represálias, enquanto as tensões no Estreito de Ormuz crescem.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797821620.0
+ },
+ {
+  "titulo": "Navio de carga atingido no Estreito de Ormuz",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797814320.0
+ },
+ {
+  "titulo": "Ataque para bombeamento de petróleo; explosões em Ormuz",
+  "fonte": "Misto Brasil",
+  "ts": 1797813382.0
  },
  {
   "titulo": "Ataque de drone trava fluxo de petróleo no Iraque. Guardas da Revolução do Irão relatam explosões em Hormuz",
-  "fonte": "Euronews",
+  "fonte": "Euronews.com",
   "ts": 1797791477.0
- },
- {
-  "titulo": "Guerra no Golfo, bloqueio de Ormuz e morte de Khamenei: o que mudou no Médio Oriente em 2026 na análise de Nuno Rogeiro",
-  "fonte": "Expresso",
-  "ts": 1797782400.0
  },
  {
   "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
@@ -20,58 +65,13 @@
   "ts": 1797778907.0
  },
  {
-  "titulo": "UE condena ataques do Irão a navios comerciais no Estreito de Ormuz",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797772200.0
+  "titulo": "Dow Jones 49.575: Futuros Reabrem Após Incêndios em Petroleiros no Hormuz",
+  "fonte": "FinanceFeeds",
+  "ts": 1797776805.0
  },
  {
   "titulo": "EUA: O fluxo de energia pelo Estreito de Ormuz foi restaurado a 80%.",
   "fonte": "Vietnam.vn",
   "ts": 1797754662.0
- },
- {
-  "titulo": "Hormuz, Sanaa e Mar Negro: navios e caminhões sob fogo, autoria em disputa",
-  "fonte": "Painel Político",
-  "ts": 1797720844.0
- },
- {
-  "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
-  "fonte": "CNN Brasil",
-  "ts": 1797707554.0
- },
- {
-  "titulo": "Quatro petroleiros pegaram fogo no Estreito de Ormuz após explosões, segundo mídia estatal iraniana",
-  "fonte": "UOL Notícias",
-  "ts": 1797706980.0
- },
- {
-  "titulo": "Irã amplia ataques a navios ancorados fora do Estreito de Ormuz",
-  "fonte": "UOL Notícias",
-  "ts": 1797701747.0
- },
- {
-  "titulo": "Crise no Estreito de Ormuz pressiona preço do gás e reforça aposta do Brasil",
-  "fonte": "JM Online",
-  "ts": 1797691920.0
- },
- {
-  "titulo": "União Europeia demanda fim de ataques iranianos contra navios no estreito de Ormuz",
-  "fonte": "Fato Paulista",
-  "ts": 1797671654.0
- },
- {
-  "titulo": "UE exige ao Irã cessação de ataques a navios no estreito de Ormuz",
-  "fonte": "Notícias ao Minuto Brasil",
-  "ts": 1797671156.0
- },
- {
-  "titulo": "Guarda Revolucionária diz que 2 petroleiros pegaram fogo ao bater em minas em Ormuz; Irã acusa Europa",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797669900.0
- },
- {
-  "titulo": "Irã volta a espalhar minas navais no estreito de Ormuz e ameaça rota do petróleo",
-  "fonte": "R7",
-  "ts": 1797638950.0
  }
 ]
