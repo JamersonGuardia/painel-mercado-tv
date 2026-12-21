@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Guarda do Irã diz que romperá bloqueio em Hormuz e ameaça bases dos EUA",
+  "fonte": "UOL Notícias",
+  "ts": 1797863606.0
+ },
+ {
   "titulo": "Agencia británica reporta tres ataques contra buques en Omán y el estrecho de Ormuz",
   "fonte": "Jornal Portuário",
   "ts": 1797859829.0
@@ -68,10 +73,5 @@
   "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
   "fonte": "CNN Brasil",
   "ts": 1797778907.0
- },
- {
-  "titulo": "Dow Jones 49.575: Futuros Reabrem Após Incêndios em Petroleiros no Hormuz",
-  "fonte": "FinanceFeeds",
-  "ts": 1797776805.0
  }
 ]

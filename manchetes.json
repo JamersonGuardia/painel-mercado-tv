@@ -24,6 +24,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Ataque a tiros deixa oito mortos e três feridos em Salvador",
+  "fonte": "G1",
+  "ts": 1797851646.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Familiares alemães de Trump foram membros do partido nazista",
+  "fonte": "G1",
+  "ts": 1797847371.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Câmara deve analisar Marco da IA nesta 2ª feira; leia o que pode mudar",
   "fonte": "Poder360",
   "ts": 1797843736.0,
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Boletim UOL em 8: fraudes em compras de livros e ameaças dos EUA a Cuba",
-  "fonte": "UOL Notícias",
-  "ts": 1797853676.0,
+  "titulo": "Manchas de óleo avançam pelo litoral do nordeste e sujam banhistas em praia da Paraíba",
+  "fonte": "G1",
+  "ts": 1797855585.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Greve de ônibus em BH: veja a situação das estações nesta segunda, dia de nova assembleia",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797846032.0,
+  "titulo": "Boletim UOL em 8: fraudes em compras de livros e ameaças dos EUA a Cuba",
+  "fonte": "UOL Notícias",
+  "ts": 1797853676.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Verão sob o efeito do El Niño terá calor excessivo e chuvas extremas",
-  "fonte": "Agência Brasil",
-  "ts": 1797850920.0,
+  "titulo": "Greve de ônibus em BH: veja a situação das estações nesta segunda, dia de nova assembleia",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797846032.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Guerra de liminares: STF começa a discutir nesta segunda regras que evitem decisões individuais conflitantes",
-  "fonte": "G1",
-  "ts": 1797857088.0,
+  "titulo": "Verão sob o efeito do El Niño terá calor excessivo e chuvas extremas",
+  "fonte": "Agência Brasil",
+  "ts": 1797850920.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Gato surdo bate recorde mundial com miado de 82,7 decibéis. Veja vídeo",
   "fonte": "O Tempo",
   "ts": 1797703414.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Draco mira braço armado da milícia de Juninho Varão em operação na Baixada Fluminense",
-  "fonte": "G1",
-  "ts": 1797846085.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
-  "fonte": "BBC",
-  "ts": 1797726130.0,
   "secao": "Mundo"
  }
 ]
