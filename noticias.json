@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços do petróleo subiram, uma vez que os ataques no Oriente Médio superaram as preocupações com o excesso de oferta.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797902640.0
+ },
+ {
   "titulo": "Conflitos no Oriente Médio pressionam mercado e elevam preço do petróleo",
   "fonte": "Plantão Brasil",
   "ts": 1797900805.0
@@ -13,6 +18,11 @@
   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
   "fonte": "ADVFN",
   "ts": 1797895883.0
+ },
+ {
+  "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
+  "fonte": "RTP",
+  "ts": 1797890355.0
  },
  {
   "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",
@@ -43,6 +53,11 @@
   "titulo": "Brent sobe 0,66% e fecha a US$ 90,61 com tensão no Oriente Médio",
   "fonte": "Gazeta do Povo",
   "ts": 1797885300.0
+ },
+ {
+  "titulo": "Barril de petróleo Brent afundou-se 26% até 33,36 dólares",
+  "fonte": "RTP",
+  "ts": 1797884367.0
  },
  {
   "titulo": "Ibovespa avança com alta da Petrobras, petróleo e atenção ao Relatório Focus",
@@ -108,20 +123,5 @@
   "titulo": "Petróleo dispara acima de US$ 90 o barril com yield dos Treasuries de 10 anos perto de 5% em meio a temores no Oriente Médio",
   "fonte": "CEO Economy",
   "ts": 1797859529.0
- },
- {
-  "titulo": "Demanda mundial de petróleo cai 2,7 milhões de barris por dia em 2026 e sobe 2,2 milhões em 2027, prevê a AIE",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1797859500.0
- },
- {
-  "titulo": "Leilão da ANP arrecada R$ 3,54 bi; Petrobras leva 19 blocos",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797858180.0
- },
- {
-  "titulo": "Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
-  "fonte": "InfoMoney",
-  "ts": 1797856292.0
  }
 ]
