@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo em 2027: barril recua, mas conflito pesa",
+  "fonte": "SpaceMoney",
+  "ts": 1797931200.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797930229.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio",
+  "fonte": "Bahia Na Política",
+  "ts": 1797927300.0
+ },
+ {
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
   "fonte": "O.Económico",
   "ts": 1797917400.0
@@ -106,21 +121,6 @@
  },
  {
   "titulo": "Barril de petróleo Brent afundou-se 26% até 33,36 dólares",
-  "fonte": "RTP",
-  "ts": 1797884367.0
- },
- {
-  "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano",
-  "fonte": "RTP",
-  "ts": 1797884367.0
- },
- {
-  "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares",
-  "fonte": "RTP",
-  "ts": 1797884367.0
- },
- {
-  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
   "fonte": "RTP",
   "ts": 1797884367.0
  }
