@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Goldman Sachs: Custos de Frete Mantêm Diferencial entre Brent e WTI em 2027",
+  "fonte": "IDNFinancials",
+  "ts": 1797906000.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje (22 de dezembro): o preço do petróleo bruto Brent ultrapassa US$ 90 por barril.",
   "fonte": "Vietnam.vn",
   "ts": 1797904126.0
@@ -23,6 +28,11 @@
   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
   "fonte": "ADVFN",
   "ts": 1797895883.0
+ },
+ {
+  "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
+  "fonte": "RTP",
+  "ts": 1797893939.0
  },
  {
   "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
@@ -113,15 +123,5 @@
   "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
   "fonte": "Traders Union",
   "ts": 1797863813.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares",
-  "fonte": "RTP",
-  "ts": 1797860934.0
- },
- {
-  "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
-  "fonte": "RTP",
-  "ts": 1797860934.0
  }
 ]
