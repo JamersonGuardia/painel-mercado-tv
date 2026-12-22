@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+  "fonte": "Canal Rural",
+  "ts": 1797970611.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta com prêmio de risco elevado por tensões no Oriente Médio",
+  "fonte": "UOL Economia",
+  "ts": 1797970140.0
+ },
+ {
+  "titulo": "Petróleo sobe pela quarta sessão seguida, com tensões no Oriente Médio",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1797970140.0
+ },
+ {
   "titulo": "China já tem mais poder sobre o preço do petróleo que a Opep, diz Bremmer",
   "fonte": "VEJA",
   "ts": 1797962442.0
@@ -90,11 +105,6 @@
   "ts": 1797931248.0
  },
  {
-  "titulo": "Petróleo em 2027: barril recua, mas conflito pesa",
-  "fonte": "SpaceMoney",
-  "ts": 1797931200.0
- },
- {
   "titulo": "Brent deve cair em 2027 e pressionar dividendos da Petrobras",
   "fonte": "Traders Union",
   "ts": 1797930757.0
@@ -113,15 +123,5 @@
   "titulo": "Petrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões",
   "fonte": "Movimento Econômico",
   "ts": 1797924180.0
- },
- {
-  "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
-  "fonte": "O.Económico",
-  "ts": 1797917400.0
- },
- {
-  "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
-  "fonte": "IDNFinancials",
-  "ts": 1797911400.0
  }
 ]

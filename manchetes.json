@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "PF encontra cofre com R$ 110 mil em hangar ligado a Willer Tomaz",
-  "fonte": "O GLOBO",
-  "ts": 1797949395.0,
+  "titulo": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
+  "fonte": "Estadão",
+  "ts": 1797960720.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
-  "fonte": "CNN Brasil",
-  "ts": 1797958400.0,
+  "titulo": "Rio entra no nível 4 de calor e tem previsão de temperaturas em torno dos 40°C até sábado",
+  "fonte": "G1",
+  "ts": 1797957442.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
-  "fonte": "Estadão",
-  "ts": 1797942540.0,
+  "titulo": "Trabuco convida Samuel Pessôa para Secretaria de Política Econômica, diz jornal",
+  "fonte": "InfoMoney",
+  "ts": 1797966545.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
+  "fonte": "UOL",
+  "ts": 1797966163.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Papa aceita renúncia de Dom Odilo Scherer da Arquidiocese de São Paulo; Dom Sergio da Rocha assume",
+  "fonte": "CNN Brasil",
+  "ts": 1797958982.0,
   "secao": "Brasil"
  },
  {
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
+  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
   "fonte": "G1",
-  "ts": 1797887379.0,
+  "ts": 1797963607.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
-  "fonte": "CNN Brasil",
-  "ts": 1797947153.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabuco convida Samuel Pessôa para Secretaria de Política Econômica, diz jornal",
-  "fonte": "InfoMoney",
-  "ts": 1797966545.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
+  "titulo": "Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
   "fonte": "G1",
-  "ts": 1797897823.0,
+  "ts": 1797887379.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Arqueólogos encontram mosaico em local onde Aristóteles ensinou Alexandre, o Grande",
-  "fonte": "O GLOBO",
-  "ts": 1797948980.0,
+  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
+  "fonte": "CNN Brasil",
+  "ts": 1797947153.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Em mensagem a ministros do STF, Fachin diz que terá “coragem para decidir”",
-  "fonte": "Metrópoles",
-  "ts": 1797946320.0,
+  "titulo": "Quatro PMs do Bope viram réus acusados de impedir gravações de câmeras corporais na Operação Contenção",
+  "fonte": "G1",
+  "ts": 1797953254.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
-  "fonte": "Vatican News",
-  "ts": 1797848474.0,
+  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
+  "fonte": "G1",
+  "ts": 1797897823.0,
   "secao": "Mundo"
  }
 ]
