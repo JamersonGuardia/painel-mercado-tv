@@ -10,6 +10,11 @@
   "ts": 1797904126.0
  },
  {
+  "titulo": "Preços dos combustíveis hoje, 22 de dezembro: Os preços mundiais do petróleo sobem, os preços internos vão subir novamente?",
+  "fonte": "Vietnam.vn",
+  "ts": 1797903353.0
+ },
+ {
   "titulo": "Os preços do petróleo subiram, uma vez que os ataques no Oriente Médio superaram as preocupações com o excesso de oferta.",
   "fonte": "Vietnam.vn",
   "ts": 1797902640.0
@@ -18,11 +23,6 @@
   "titulo": "Conflitos no Oriente Médio pressionam mercado e elevam preço do petróleo",
   "fonte": "Plantão Brasil",
   "ts": 1797900805.0
- },
- {
-  "titulo": "O petróleo Brent consegue manter os ganhos enquanto as tensões geopolíticas colocam em risco o abastecimento global de petróleo?",
-  "fonte": "Traders Union",
-  "ts": 1797895955.0
  },
  {
   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
@@ -80,6 +80,11 @@
   "ts": 1797884367.0
  },
  {
+  "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares",
+  "fonte": "RTP",
+  "ts": 1797884367.0
+ },
+ {
   "titulo": "Ibovespa avança com alta da Petrobras, petróleo e atenção ao Relatório Focus",
   "fonte": "BH 24 Horas",
   "ts": 1797882034.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras (PETR4): dividendos de 2027 dependem do Brent",
   "fonte": "Guia do Investidor",
   "ts": 1797868537.0
- },
- {
-  "titulo": "Choque do petróleo pressiona juros em ano de alta em Seul e queda do bitcoin",
-  "fonte": "Traders Union",
-  "ts": 1797863813.0
  }
 ]

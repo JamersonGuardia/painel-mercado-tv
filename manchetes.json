@@ -1,12 +1,12 @@
 [
  {
-  "titulo": "Dino pede destaque e leva ao plenário físico julgamento sobre acordo que adia reforma tributária",
-  "fonte": "CNN Brasil",
-  "ts": 1797888655.0,
+  "titulo": "Após Fachin convocar sessão extraordinária, Dino pede destaque em julgamento sobre reforma tributária",
+  "fonte": "Migalhas",
+  "ts": 1797905438.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
+  "titulo": "Catherine Pollard: conheça a 1ª mulher a chefiar a ONU",
   "fonte": "G1",
   "ts": 1797897823.0,
   "secao": "Mundo"
@@ -18,21 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Em meio à pressão dos EUA, presidente do México pede para que não haja intervenção militar em Cuba",
+  "titulo": "Filho de cubanos, Rubio busca realizar objetivo de vida com possível operação dos EUA: Derrubar regime em Havana",
   "fonte": "CNN Brasil",
-  "ts": 1797884389.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula dá 3 ministérios e liderança do governo no Congresso para o MDB",
-  "fonte": "Metrópoles",
-  "ts": 1797872040.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
-  "fonte": "G1",
-  "ts": 1797897759.0,
+  "ts": 1797894364.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +30,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é sentenciado à prisão perpétua",
-  "fonte": "BBC",
-  "ts": 1797874048.0,
+  "titulo": "EUA anunciam sanções para combater influência chinesa no Caribe e na América Central",
+  "fonte": "G1",
+  "ts": 1797897759.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
-  "fonte": "G1",
-  "ts": 1797893811.0,
+  "titulo": "Lula dá 3 ministérios e liderança do governo no Congresso para o MDB",
+  "fonte": "Metrópoles",
+  "ts": 1797872040.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 13 anos é atingido por raio em pleno jogo de futebol e sobrevive; veja o vídeo",
-  "fonte": "R7",
-  "ts": 1797889259.0,
+  "titulo": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é sentenciado à prisão perpétua",
+  "fonte": "BBC",
+  "ts": 1797874048.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-  "fonte": "BBC",
-  "ts": 1797870350.0,
+  "titulo": "Menino de 13 anos é atingido por raio em pleno jogo de futebol e sobrevive; veja o vídeo",
+  "fonte": "R7",
+  "ts": 1797889259.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
+  "fonte": "G1",
+  "ts": 1797893811.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Chuvas intensas causam grandes enchentes no Equador",
+  "fonte": "JW.ORG",
+  "ts": 1797494400.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Chuvas intensas causam grandes enchentes no Equador",
-  "fonte": "JW.ORG",
-  "ts": 1797494400.0,
+  "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
+  "fonte": "G1",
+  "ts": 1797763171.0,
   "secao": "Mundo"
  }
 ]
