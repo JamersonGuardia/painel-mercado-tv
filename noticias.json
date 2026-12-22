@@ -1,13 +1,13 @@
 [
  {
+  "titulo": "Petróleo salta 3% com novos ataques a petroleiros próximos ao Estreito de Ormuz",
+  "fonte": "BPMoney",
+  "ts": 1797959205.0
+ },
+ {
   "titulo": "Plot Twist: Brent Jumped Over 6% on Mideast Shipping Attacks. Exxon’s War Premium Isn’t Gone After All",
   "fonte": "TIKR.com",
   "ts": 1797956376.0
- },
- {
-  "titulo": "Lucros da Petrobras sobem 55,3% no 1º semestre e atingem mais de 14.000 milhões de euros",
-  "fonte": "RTP",
-  "ts": 1797952320.0
  },
  {
   "titulo": "Ibovespa recua 1,3% com pressão de Vale e bancos; petróleo sobe mais de 3% e dólar avança",
@@ -80,11 +80,6 @@
   "ts": 1797929788.0
  },
  {
-  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797928705.0
- },
- {
   "titulo": "Petrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões",
   "fonte": "Movimento Econômico",
   "ts": 1797924180.0
@@ -93,6 +88,16 @@
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
   "fonte": "O.Económico",
   "ts": 1797917400.0
+ },
+ {
+  "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
+  "fonte": "IDNFinancials",
+  "ts": 1797911400.0
+ },
+ {
+  "titulo": "O índice VN-Index cai para 1.618 pontos, o ouro na SJC permanece estável em 135,5 milhões de VND e o petróleo Brent sobe para 90,61 USD | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1797908438.0
  },
  {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
@@ -118,10 +123,5 @@
   "titulo": "Preços dos combustíveis hoje, 22 de dezembro: Os preços mundiais do petróleo sobem, os preços internos vão subir novamente?",
   "fonte": "Vietnam.vn",
   "ts": 1797903353.0
- },
- {
-  "titulo": "Os preços do petróleo subiram, uma vez que os ataques no Oriente Médio superaram as preocupações com o excesso de oferta.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797902640.0
  }
 ]

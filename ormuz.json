@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Irão aumenta número de ataques na zona do estreito de Ormuz",
+  "fonte": "Público",
+  "ts": 1797960189.0
+ },
+ {
+  "titulo": "Petróleo salta 3% com novos ataques a petroleiros próximos ao Estreito de Ormuz",
+  "fonte": "BPMoney",
+  "ts": 1797959205.0
+ },
+ {
+  "titulo": "Petróleo sobe 3% com aumento de ataques a petroleiros perto do Estreito de Ormuz",
+  "fonte": "InfoMoney",
+  "ts": 1797958643.0
+ },
+ {
   "titulo": "Marinha do Irã relata explosão de mais 4 navios irregulares no Estreito de Ormuz",
   "fonte": "Jornal de Brasília",
   "ts": 1797951860.0
@@ -10,9 +25,9 @@
   "ts": 1797951290.0
  },
  {
-  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797928705.0
+  "titulo": "Irã informa explosão e incêndio em quatro petroleiros no Estreito de Ormuz",
+  "fonte": "Tribuna do Agreste",
+  "ts": 1797950040.0
  },
  {
   "titulo": "A Dominância Energética do Trump e crise do Estreito de Ormuz",
@@ -58,20 +73,5 @@
   "titulo": "UKMTO confirma ataques a dois navios no Estreito de Ormuz em meio a nova alta do petróleo",
   "fonte": "CEO Economy",
   "ts": 1797870996.0
- },
- {
-  "titulo": "Ataques do Irã a navios em Hormuz se intensificam e levam juros do Treasury de 10 anos acima de 5% e petróleo perto de US$ 91",
-  "fonte": "CEO Economy",
-  "ts": 1797869593.0
- },
- {
-  "titulo": "Estreito de Hormuz: Dois Navios Atingidos com Brent Perto de US$90",
-  "fonte": "FinanceFeeds",
-  "ts": 1797868283.0
- },
- {
-  "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
-  "fonte": "Portal NN1",
-  "ts": 1797867600.0
  }
 ]
