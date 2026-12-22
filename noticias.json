@@ -15,6 +15,11 @@
   "ts": 1797900805.0
  },
  {
+  "titulo": "O petróleo Brent consegue manter os ganhos enquanto as tensões geopolíticas colocam em risco o abastecimento global de petróleo?",
+  "fonte": "Traders Union",
+  "ts": 1797895955.0
+ },
+ {
   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
   "fonte": "ADVFN",
   "ts": 1797895883.0
@@ -118,10 +123,5 @@
   "titulo": "Brent abre a subir 116,8 dólares, novo máximo desde 2013",
   "fonte": "RTP",
   "ts": 1797860934.0
- },
- {
-  "titulo": "Mercados nesta segunda-feira, minério, petróleo e notícias de empresas",
-  "fonte": "Finance News",
-  "ts": 1797859593.0
  }
 ]

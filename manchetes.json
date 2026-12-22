@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Dino pede destaque e leva ao plenário físico julgamento sobre acordo que adia reforma tributária",
-  "fonte": "CNN Brasil",
-  "ts": 1797888655.0,
+  "titulo": "Dino suspende julgamento que adia reforma tributária; acordo continua válido",
+  "fonte": "Estadão",
+  "ts": 1797899714.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
-  "fonte": "G1",
-  "ts": 1797897823.0,
+  "titulo": "Filho de cubanos, Rubio busca realizar objetivo de vida com possível operação dos EUA: Derrubar regime em Havana",
+  "fonte": "CNN Brasil",
+  "ts": 1797894364.0,
   "secao": "Mundo"
  },
  {
@@ -18,15 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Em meio à pressão dos EUA, presidente do México pede para que não haja intervenção militar em Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1797884389.0,
+  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
+  "fonte": "G1",
+  "ts": 1797897823.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
-  "fonte": "G1",
-  "ts": 1797878339.0,
+  "titulo": "Nikolas Ferreira passa mal no último dia de sessão da Câmara de 2026",
+  "fonte": "Poder360",
+  "ts": 1797897894.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nikolas Ferreira passa mal no último dia de sessão da Câmara de 2026",
-  "fonte": "Poder360",
-  "ts": 1797897894.0,
+  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
+  "fonte": "G1",
+  "ts": 1797878339.0,
   "secao": "Brasil"
  },
  {
@@ -66,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-  "fonte": "BBC",
-  "ts": 1797870350.0,
+  "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+  "fonte": "G1",
+  "ts": 1797869479.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
+  "fonte": "G1",
+  "ts": 1797893811.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Chuvas intensas causam grandes enchentes no Equador",
+  "fonte": "JW.ORG",
+  "ts": 1797494400.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
+  "titulo": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
   "fonte": "G1",
-  "ts": 1797869479.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula convida vice-presidente da Argentina, Victoria Villarruel, para cerimônia de posse",
-  "fonte": "Brasil 247",
-  "ts": 1797888893.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Chuvas intensas causam grandes enchentes no Equador",
-  "fonte": "JW.ORG",
-  "ts": 1797494400.0,
+  "ts": 1797763171.0,
   "secao": "Mundo"
  }
 ]
