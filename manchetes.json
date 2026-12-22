@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
-  "fonte": "Estadão",
-  "ts": 1797942540.0,
+  "titulo": "Após seis anos em Salvador, Dom Sérgio da Rocha é transferido pelo Papa e assume nova arquidiocese",
+  "fonte": "Jornal Correio",
+  "ts": 1797939576.0,
   "secao": "Brasil"
  },
  {
@@ -42,27 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
-  "fonte": "O GLOBO",
-  "ts": 1797908400.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Noite violenta em BH termina com quatro mortos, incluindo vítimas de duplo homicídio",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1797939392.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "VÍDEO: Militares chineses treinam sem camisa em temperatura negativa na Mongólia",
   "fonte": "G1",
   "ts": 1797939530.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
+  "titulo": "Vídeo mostra briga entre corretores de imóveis durante confraternização de empresa em SP; um deles morreu após as agressões",
   "fonte": "G1",
-  "ts": 1797931801.0,
+  "ts": 1797935739.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Carlos Juliano Barros: Desarmar bomba fiscal e fraude trabalhista criadas pelo MEI é urgente",
-  "fonte": "UOL Economia",
-  "ts": 1797928200.0,
+  "titulo": "Noite violenta em BH termina com quatro mortos, incluindo vítimas de duplo homicídio",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797939392.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
+  "fonte": "O GLOBO",
+  "ts": 1797908400.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
+  "fonte": "G1",
+  "ts": 1797931801.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Nikolas Ferreira passa mal no último dia de sessão da Câmara de 2026",
-  "fonte": "Poder360",
-  "ts": 1797897894.0,
+  "titulo": "Evandro Leitão fica em 13º lugar no ranking de prefeitos das capitais",
+  "fonte": "O POVO",
+  "ts": 1797879960.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "China tem primeiros casos de coronavírus MERS desde 2015",
-  "fonte": "Portal iG",
-  "ts": 1797870840.0,
+  "titulo": "Vance, vice de Trump, é vaiado em evento conservador enquanto campanha informal pela Presidência ganha força",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797771840.0,
   "secao": "Mundo"
  }
 ]
