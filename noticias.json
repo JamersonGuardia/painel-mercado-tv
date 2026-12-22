@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
+  "fonte": "ADVFN",
+  "ts": 1797895883.0
+ },
+ {
   "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",
   "fonte": "SpaceMoney",
   "ts": 1797889020.0
@@ -80,6 +85,11 @@
   "ts": 1797863813.0
  },
  {
+  "titulo": "Do petróleo a US$ 102 ao bitcoin a US$ 41 mil: as viradas do mercado em 2026",
+  "fonte": "Exame",
+  "ts": 1797862953.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares",
   "fonte": "RTP",
   "ts": 1797860934.0
@@ -113,15 +123,5 @@
   "titulo": "Opep enfraqueceu em 2026, mas o mundo não deveria querer seu fim",
   "fonte": "InfoMoney",
   "ts": 1797856292.0
- },
- {
-  "titulo": "Os preços do petróleo bruto dispararam sem que se vislumbre um fim para a guerra.",
-  "fonte": "EBC Financial Group",
-  "ts": 1797852720.0
- },
- {
-  "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares",
-  "fonte": "RTP",
-  "ts": 1797851123.0
  }
 ]
