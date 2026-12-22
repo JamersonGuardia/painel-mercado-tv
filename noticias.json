@@ -5,9 +5,19 @@
   "ts": 1797945965.0
  },
  {
+  "titulo": "Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50%",
+  "fonte": "Estadão",
+  "ts": 1797945902.0
+ },
+ {
   "titulo": "Agenda 2027: ICL aponta desafios e prioridades do mercado de combustíveis e lubrificantes para o próximo ano",
   "fonte": "Instituto Combustível Legal",
   "ts": 1797941957.0
+ },
+ {
+  "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
+  "fonte": "RTP",
+  "ts": 1797940715.0
  },
  {
   "titulo": "Mercados nesta terça, minério, petróleo, notícia da Cemig, Isa Energia, JCP da Multiplan, Vamos, Schulz e da Localiza",
@@ -113,15 +123,5 @@
   "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
   "fonte": "RTP",
   "ts": 1797890355.0
- },
- {
-  "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",
-  "fonte": "SpaceMoney",
-  "ts": 1797889020.0
- },
- {
-  "titulo": "Wall Street estende rali para a quarta sessão apesar de disparada do petróleo em Ormuz e juros próximos de 5%",
-  "fonte": "CEO Economy",
-  "ts": 1797888546.0
  }
 ]

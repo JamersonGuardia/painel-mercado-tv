@@ -12,7 +12,7 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mendonça pede vista e suspende julgamento para restringir decisões individuais; placar está 1x1",
+  "titulo": "Mendonça pede vista em julgamento para restringir decisões individuais; placar está 1x1",
   "fonte": "G1",
   "ts": 1797934748.0,
   "secao": "Brasil"
@@ -30,39 +30,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
-  "fonte": "O GLOBO",
-  "ts": 1797908400.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "1º dia do verão bate 33°C na capital; até quando vai calorão em São Paulo?",
-  "fonte": "UOL Notícias",
-  "ts": 1797890160.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Irã afirma ter atacado sistema antimísseis Patriot dos EUA em base aérea no Kuwait",
   "fonte": "CNN Brasil",
   "ts": 1797919073.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
-  "fonte": "G1",
-  "ts": 1797931801.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
-  "fonte": "G1",
-  "ts": 1797926165.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Nikolas Ferreira passa mal no último dia de sessão da Câmara de 2026",
-  "fonte": "Poder360",
-  "ts": 1797897894.0,
+  "titulo": "Notícias",
+  "fonte": "CGE-SP",
+  "ts": 1797896289.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +48,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Motoristas de ônibus de BH aceitam acordo salarial com empresas, e TRT encerra impasse que motivou paralisações",
-  "fonte": "G1",
-  "ts": 1797881602.0,
+  "titulo": "Nikolas Ferreira passa mal no último dia de sessão da Câmara de 2026",
+  "fonte": "Poder360",
+  "ts": 1797897894.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "China tem primeiros casos de coronavírus MERS desde 2015",
-  "fonte": "Portal iG",
-  "ts": 1797870840.0,
+  "titulo": "China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
+  "fonte": "G1",
+  "ts": 1797926165.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
+  "fonte": "G1",
+  "ts": 1797931801.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
+  "fonte": "O GLOBO",
+  "ts": 1797908400.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem manda em Cuba hoje? Conheça Díaz-Canel, a família Castro e os militares que controlam o poder",
-  "fonte": "CNN Brasil",
-  "ts": 1797845101.0,
+  "titulo": "Vance, vice de Trump, é vaiado em evento conservador enquanto campanha informal pela Presidência ganha força",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797771840.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Vídeo mostra briga entre corretores de imóveis durante confraternização de empresa em SP; um deles morreu após as agressões",
+  "fonte": "G1",
+  "ts": 1797935739.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
+  "fonte": "Vatican News",
+  "ts": 1797848474.0,
   "secao": "Mundo"
  }
 ]
