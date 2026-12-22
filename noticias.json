@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
+  "fonte": "Valor Econômico",
+  "ts": 1797971875.0
+ },
+ {
   "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
   "fonte": "Canal Rural",
   "ts": 1797970611.0
@@ -10,8 +15,8 @@
   "ts": 1797970140.0
  },
  {
-  "titulo": "Petróleo sobe pela quarta sessão seguida, com tensões no Oriente Médio",
-  "fonte": "Tribuna do Sertão",
+  "titulo": "Brent ultrapassa US$ 90 com retomada do prêmio de risco",
+  "fonte": "Tribuna do Agreste",
   "ts": 1797970140.0
  },
  {
@@ -118,10 +123,5 @@
   "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797928705.0
- },
- {
-  "titulo": "Petrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões",
-  "fonte": "Movimento Econômico",
-  "ts": 1797924180.0
  }
 ]
