@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
+  "fonte": "O.Económico",
+  "ts": 1797917400.0
+ },
+ {
   "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
   "fonte": "IDNFinancials",
   "ts": 1797911400.0
@@ -118,10 +123,5 @@
   "titulo": "Ibovespa avança com alta da Petrobras, petróleo e atenção ao Relatório Focus",
   "fonte": "BH 24 Horas",
   "ts": 1797882034.0
- },
- {
-  "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União",
-  "fonte": "Portal do Zacarias",
-  "ts": 1797878940.0
  }
 ]
