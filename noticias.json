@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo amplia ganhos após Brent disparar quase 9% em quatro pregões",
+  "fonte": "ADVFN",
+  "ts": 1797936051.0
+ },
+ {
   "titulo": "Petróleo em 2027: barril recua, mas conflito pesa",
   "fonte": "SpaceMoney",
   "ts": 1797931200.0
@@ -8,11 +13,6 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1797930546.0
- },
- {
-  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio",
-  "fonte": "Bahia Na Política",
-  "ts": 1797927300.0
  },
  {
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
@@ -65,11 +65,6 @@
   "ts": 1797900805.0
  },
  {
-  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio se sobrepondo a preocupações com excesso de oferta",
-  "fonte": "CNN Brasil",
-  "ts": 1797895967.0
- },
- {
   "titulo": "O petróleo Brent consegue manter os ganhos enquanto as tensões geopolíticas colocam em risco o abastecimento global de petróleo?",
   "fonte": "Traders Union",
   "ts": 1797895955.0
@@ -98,6 +93,11 @@
   "titulo": "Brent fecha a US$ 90,61 com ataques no Oriente Médio",
   "fonte": "SpaceMoney",
   "ts": 1797888000.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio",
+  "fonte": "InfoMoney",
+  "ts": 1797887263.0
  },
  {
   "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",

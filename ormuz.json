@@ -5,11 +5,6 @@
   "ts": 1797926031.0
  },
  {
-  "titulo": "O Irã intensifica os ataques no Golfo, aumentando as tensões em Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797909272.0
- },
- {
   "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
   "fonte": "Tribuna do Sertão",
   "ts": 1797908580.0
@@ -53,6 +48,11 @@
   "titulo": "Estreito de Hormuz: Dois Navios Atingidos com Brent Perto de US$90",
   "fonte": "FinanceFeeds",
   "ts": 1797868283.0
+ },
+ {
+  "titulo": "Ataques no Estreito de Ormuz: três navios são atingidos por projéteis perto de Omã em menos de 24 horas",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797868260.0
  },
  {
   "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
