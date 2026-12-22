@@ -12,18 +12,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Papa aceita renúncia de Dom Odilo Scherer da Arquidiocese de São Paulo; Dom Sergio da Rocha assume",
-  "fonte": "CNN Brasil",
-  "ts": 1797958982.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã culpa EUA por ataque com drone que mata quatro no Iraque",
-  "fonte": "UOL Notícias",
-  "ts": 1797940003.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
   "fonte": "CNN Brasil",
   "ts": 1797958400.0,
@@ -36,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
-  "fonte": "CartaCapital",
-  "ts": 1797937560.0,
+  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
+  "fonte": "Estadão",
+  "ts": 1797942540.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã culpa EUA por ataque com drone que mata quatro no Iraque",
+  "fonte": "UOL Notícias",
+  "ts": 1797940003.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Dono de loja de veículos de luxo é preso em operação contra esquema de tráfico de drogas e lavagem de dinheiro do PCC em SP",
+  "fonte": "G1",
+  "ts": 1797940935.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor atinge todas as regiões e temperaturas podem ficar até 7°C acima da média nos últimos dias de 2026",
-  "fonte": "G1",
-  "ts": 1797936271.0,
+  "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
+  "fonte": "CartaCapital",
+  "ts": 1797937560.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "A ‘mensagem de Natal’ de Fachin aos colegas do STF",
-  "fonte": "O Antagonista",
-  "ts": 1797944820.0,
+  "titulo": "Trabuco convida Samuel Pessôa para Secretaria de Política Econômica, diz jornal",
+  "fonte": "InfoMoney",
+  "ts": 1797966545.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Dono de loja de veículos de luxo é preso em operação contra esquema de tráfico de drogas e lavagem de dinheiro do PCC em SP",
-  "fonte": "G1",
-  "ts": 1797940935.0,
+  "titulo": "Em mensagem a ministros do STF, Fachin diz que terá “coragem para decidir”",
+  "fonte": "Metrópoles",
+  "ts": 1797946320.0,
   "secao": "Brasil"
  },
  {
