@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Mercados nesta terça, minério, petróleo, notícia da Cemig, Isa Energia, JCP da Multiplan, Vamos, Schulz e da Localiza",
+  "fonte": "Finance News",
+  "ts": 1797936809.0
+ },
+ {
   "titulo": "Petróleo amplia ganhos após Brent disparar quase 9% em quatro pregões",
   "fonte": "ADVFN",
   "ts": 1797936051.0
@@ -118,10 +123,5 @@
   "titulo": "Brent sobe 0,66% e fecha a US$ 90,61 com tensão no Oriente Médio",
   "fonte": "Gazeta do Povo",
   "ts": 1797885300.0
- },
- {
-  "titulo": "Barril de petróleo Brent afundou-se 26% até 33,36 dólares",
-  "fonte": "RTP",
-  "ts": 1797884367.0
  }
 ]

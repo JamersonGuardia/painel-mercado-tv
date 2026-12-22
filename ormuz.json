@@ -50,11 +50,6 @@
   "ts": 1797868283.0
  },
  {
-  "titulo": "Ataques no Estreito de Ormuz: três navios são atingidos por projéteis perto de Omã em menos de 24 horas",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1797868260.0
- },
- {
   "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
   "fonte": "Portal NN1",
   "ts": 1797867600.0
@@ -73,5 +68,10 @@
   "titulo": "Guarda do Irã diz que romperá bloqueio em Hormuz e ameaça bases dos EUA",
   "fonte": "UOL Notícias",
   "ts": 1797863606.0
+ },
+ {
+  "titulo": "Agencia británica reporta tres ataques contra buques en Omán y el estrecho de Ormuz",
+  "fonte": "Jornal Portuário",
+  "ts": 1797859829.0
  }
 ]
