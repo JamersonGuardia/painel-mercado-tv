@@ -25,11 +25,6 @@
   "ts": 1797911400.0
  },
  {
-  "titulo": "O índice VN-Index cai para 1.618 pontos, o ouro na SJC permanece estável em 135,5 milhões de VND e o petróleo Brent sobe para 90,61 USD | NewZMoney",
-  "fonte": "Vietnam.vn",
-  "ts": 1797908438.0
- },
- {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
   "fonte": "Diário Causa Operária",
   "ts": 1797908400.0
@@ -83,6 +78,11 @@
   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
   "fonte": "RTP",
   "ts": 1797893939.0
+ },
+ {
+  "titulo": "Cotação do Brent para entrega em outubro sobe 1,02% para 86,21 dólares",
+  "fonte": "RTP",
+  "ts": 1797891594.0
  },
  {
   "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",

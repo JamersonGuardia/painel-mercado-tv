@@ -5,6 +5,11 @@
   "ts": 1797926031.0
  },
  {
+  "titulo": "O Irã intensifica os ataques no Golfo, aumentando as tensões em Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797909272.0
+ },
+ {
   "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
   "fonte": "Tribuna do Sertão",
   "ts": 1797908580.0
@@ -68,10 +73,5 @@
   "titulo": "Guarda do Irã diz que romperá bloqueio em Hormuz e ameaça bases dos EUA",
   "fonte": "UOL Notícias",
   "ts": 1797863606.0
- },
- {
-  "titulo": "Agencia británica reporta tres ataques contra buques en Omán y el estrecho de Ormuz",
-  "fonte": "Jornal Portuário",
-  "ts": 1797859829.0
  }
 ]
