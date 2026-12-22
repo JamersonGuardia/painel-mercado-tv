@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Cotação do Brent para entrega em fevereiro sobe 3,63% para 93,90 dólares",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1797974280.0
+ },
+ {
+  "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
+  "fonte": "TV Sim Brasil",
+  "ts": 1797973952.0
+ },
+ {
+  "titulo": "Petróleo sobe mais de 3% com aumento do prêmio de risco por tensões no Oriente Médio",
+  "fonte": "Money Times",
+  "ts": 1797973260.0
+ },
+ {
+  "titulo": "Petróleo sobe pela 4ª sessão seguida e Brent ultrapassa US$ 90 com tensão no Golfo Pérsico",
+  "fonte": "BPMoney",
+  "ts": 1797973192.0
+ },
+ {
   "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797971875.0
@@ -10,24 +30,19 @@
   "ts": 1797970611.0
  },
  {
-  "titulo": "Petróleo fecha em alta com prêmio de risco elevado por tensões no Oriente Médio",
-  "fonte": "UOL Economia",
-  "ts": 1797970140.0
- },
- {
   "titulo": "Brent ultrapassa US$ 90 com retomada do prêmio de risco",
   "fonte": "Tribuna do Agreste",
   "ts": 1797970140.0
  },
  {
+  "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
+  "fonte": "RTP",
+  "ts": 1797969697.0
+ },
+ {
   "titulo": "China já tem mais poder sobre o preço do petróleo que a Opep, diz Bremmer",
   "fonte": "VEJA",
   "ts": 1797962442.0
- },
- {
-  "titulo": "Alta do petróleo leva Brent a US$ 93 com ataques em Ormuz; veja a semana em números",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1797961876.0
  },
  {
   "titulo": "Petrobras tem nova concorrência pelo dinheiro dos investidores: as distribuidoras de combustíveis",
@@ -70,11 +85,6 @@
   "ts": 1797946846.0
  },
  {
-  "titulo": "Petróleo pode recuar em 2027 e afetar Petrobras e preços dos combustíveis",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1797945965.0
- },
- {
   "titulo": "Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50%",
   "fonte": "Estadão",
   "ts": 1797945902.0
@@ -107,21 +117,11 @@
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1797931248.0
+  "ts": 1797934641.0
  },
  {
   "titulo": "Brent deve cair em 2027 e pressionar dividendos da Petrobras",
   "fonte": "Traders Union",
   "ts": 1797930757.0
- },
- {
-  "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
-  "fonte": "RTP",
-  "ts": 1797929788.0
- },
- {
-  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797928705.0
  }
 ]

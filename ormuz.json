@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
+  "fonte": "TV Sim Brasil",
+  "ts": 1797973952.0
+ },
+ {
   "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797971875.0
@@ -68,10 +73,5 @@
   "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
   "fonte": "Tribuna do Sertão",
   "ts": 1797908580.0
- },
- {
-  "titulo": "Terceiro ataque com mina contra petroleiro perto do Estreito de Ormuz em uma semana mantém petróleo perto de US$ 91 e empurra juro de 10 anos acima de 5%",
-  "fonte": "CEO Economy",
-  "ts": 1797900860.0
  }
 ]
