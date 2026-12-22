@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
+  "fonte": "IDNFinancials",
+  "ts": 1797911400.0
+ },
+ {
+  "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
+  "fonte": "Diário Causa Operária",
+  "ts": 1797908400.0
+ },
+ {
   "titulo": "Goldman Sachs: Custos de Frete Mantêm Diferencial entre Brent e WTI em 2027",
   "fonte": "IDNFinancials",
   "ts": 1797906000.0
@@ -25,6 +35,11 @@
   "ts": 1797900805.0
  },
  {
+  "titulo": "O petróleo Brent consegue manter os ganhos enquanto as tensões geopolíticas colocam em risco o abastecimento global de petróleo?",
+  "fonte": "Traders Union",
+  "ts": 1797895955.0
+ },
+ {
   "titulo": "Petrobras caiu mais que o petróleo: o que mais está pesando na ação",
   "fonte": "ADVFN",
   "ts": 1797895883.0
@@ -43,6 +58,11 @@
   "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",
   "fonte": "SpaceMoney",
   "ts": 1797889020.0
+ },
+ {
+  "titulo": "Wall Street estende rali para a quarta sessão apesar de disparada do petróleo em Ormuz e juros próximos de 5%",
+  "fonte": "CEO Economy",
+  "ts": 1797888546.0
  },
  {
   "titulo": "Brent fecha a US$ 90,61 com ataques no Oriente Médio",
@@ -103,25 +123,5 @@
   "titulo": "Previsão do preço do petróleo em 2027: Brent e WTI",
   "fonte": "XTB.com",
   "ts": 1797873915.0
- },
- {
-  "titulo": "Tensões no Oriente Médio acendem alerta no mercado de petróleo e repercutem nas commodities agrícolas",
-  "fonte": "Portal Debate",
-  "ts": 1797871721.0
- },
- {
-  "titulo": "UKMTO confirma ataques a dois navios no Estreito de Ormuz em meio a nova alta do petróleo",
-  "fonte": "CEO Economy",
-  "ts": 1797870996.0
- },
- {
-  "titulo": "Ataques do Irã a navios em Hormuz se intensificam e levam juros do Treasury de 10 anos acima de 5% e petróleo perto de US$ 91",
-  "fonte": "CEO Economy",
-  "ts": 1797869593.0
- },
- {
-  "titulo": "Petrobras (PETR4): dividendos de 2027 dependem do Brent",
-  "fonte": "Guia do Investidor",
-  "ts": 1797868537.0
  }
 ]
