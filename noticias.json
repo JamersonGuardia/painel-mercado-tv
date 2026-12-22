@@ -1,7 +1,12 @@
 [
  {
+  "titulo": "Ibovespa recua 1,3% com pressão de Vale e bancos; petróleo sobe mais de 3% e dólar avança",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1797950220.0
+ },
+ {
   "titulo": "Rápidas: Petrobras, Prio, Vale, Vamos, C&A, Pague Menos, Copasa, Banco Mercantil, Renner, Marcopolo",
-  "fonte": "financenews.com.br",
+  "fonte": "Finance News",
   "ts": 1797948781.0
  },
  {
@@ -50,6 +55,11 @@
   "ts": 1797929788.0
  },
  {
+  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797928705.0
+ },
+ {
   "titulo": "Petrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões",
   "fonte": "Movimento Econômico",
   "ts": 1797924180.0
@@ -58,11 +68,6 @@
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
   "fonte": "O.Económico",
   "ts": 1797917400.0
- },
- {
-  "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
-  "fonte": "IDNFinancials",
-  "ts": 1797911400.0
  },
  {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
@@ -105,6 +110,11 @@
   "ts": 1797900805.0
  },
  {
+  "titulo": "Petrobras recupera plataformas em Albacora, investe US$ 400 milhões e busca ampliar produção na Bacia de Campos",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1797896340.0
+ },
+ {
   "titulo": "O petróleo Brent consegue manter os ganhos enquanto as tensões geopolíticas colocam em risco o abastecimento global de petróleo?",
   "fonte": "Traders Union",
   "ts": 1797895955.0
@@ -113,15 +123,5 @@
   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
   "fonte": "RTP",
   "ts": 1797893939.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em outubro sobe 1,02% para 86,21 dólares",
-  "fonte": "RTP",
-  "ts": 1797891594.0
- },
- {
-  "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
-  "fonte": "RTP",
-  "ts": 1797890355.0
  }
 ]
