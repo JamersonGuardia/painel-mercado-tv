@@ -10,6 +10,11 @@
   "ts": 1797908400.0
  },
  {
+  "titulo": "O preço do petróleo entregue no Japão permanece acima de US$ 120/b, enquanto o Brent está em torno de US$ 90 e o WTI, de US$ 81, observa Anas Alhajji",
+  "fonte": "Traders Union",
+  "ts": 1797908124.0
+ },
+ {
   "titulo": "Goldman Sachs: Custos de Frete Mantêm Diferencial entre Brent e WTI em 2027",
   "fonte": "IDNFinancials",
   "ts": 1797906000.0
@@ -118,10 +123,5 @@
   "titulo": "Prio, PetroChina, TotalEnergies e ExxonMobil vencem leilão de petróleo da União",
   "fonte": "Portal do Zacarias",
   "ts": 1797878940.0
- },
- {
-  "titulo": "Petrobras ou PRIO: quem ganha com o petróleo?",
-  "fonte": "Acionista.com.br",
-  "ts": 1797876880.0
  }
 ]
