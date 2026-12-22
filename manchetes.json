@@ -1,14 +1,26 @@
 [
  {
-  "titulo": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
-  "fonte": "G1",
-  "ts": 1797936306.0,
+  "titulo": "PF encontra cofre com R$ 110 mil em hangar ligado a Willer Tomaz",
+  "fonte": "O GLOBO",
+  "ts": 1797949395.0,
   "secao": "Brasil"
  },
  {
   "titulo": "EUA anunciam mais exercícios militares perto de Cuba",
   "fonte": "G1",
   "ts": 1797958473.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Papa aceita renúncia de Dom Odilo Scherer da Arquidiocese de São Paulo; Dom Sergio da Rocha assume",
+  "fonte": "CNN Brasil",
+  "ts": 1797958982.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã culpa EUA por ataque com drone que mata quatro no Iraque",
+  "fonte": "UOL Notícias",
+  "ts": 1797940003.0,
   "secao": "Mundo"
  },
  {
@@ -24,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
-  "fonte": "Estadão",
-  "ts": 1797942540.0,
+  "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
+  "fonte": "CartaCapital",
+  "ts": 1797937560.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
-  "fonte": "CartaCapital",
-  "ts": 1797937560.0,
+  "titulo": "Onda de calor atinge todas as regiões e temperaturas podem ficar até 7°C acima da média nos últimos dias de 2026",
+  "fonte": "G1",
+  "ts": 1797936271.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Homem que dopava esposa diz usar app de encontros para atrair estupradores",
-  "fonte": "UOL Notícias",
-  "ts": 1797939431.0,
+  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
+  "fonte": "CNN Brasil",
+  "ts": 1797947153.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho convida vereador do PL para ser secretário de Comunicação",
-  "fonte": "Estado de Minas",
-  "ts": 1797961080.0,
+  "titulo": "A ‘mensagem de Natal’ de Fachin aos colegas do STF",
+  "fonte": "O Antagonista",
+  "ts": 1797944820.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +72,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Cleitinho convida vereador do PL para ser secretário de Comunicação",
+  "fonte": "Estado de Minas",
+  "ts": 1797961080.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Arqueólogos encontram mosaico em local onde Aristóteles ensinou Alexandre, o Grande",
+  "fonte": "O GLOBO",
+  "ts": 1797948980.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Dono de loja de veículos de luxo é preso em operação contra esquema de tráfico de drogas e lavagem de dinheiro do PCC em SP",
   "fonte": "G1",
   "ts": 1797940935.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã confirma envolvimento em ataque a base militar dos EUA no Kuwait",
-  "fonte": "Jovem Pan",
-  "ts": 1797935638.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Evandro anuncia novos secretários de Educação, Meio Ambiente e Coordenadoria de regionais",
-  "fonte": "O POVO",
-  "ts": 1797948540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Arqueólogos encontram mosaico de 2,3 mil anos em local ligado a Aristóteles e Alexandre, o Grande, na Grécia",
-  "fonte": "G1",
-  "ts": 1797938747.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Policiais são denunciados por tortura em megaoperação no Rio",
-  "fonte": "R7",
-  "ts": 1797937782.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
-  "fonte": "O GLOBO",
-  "ts": 1797908400.0,
+  "titulo": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
+  "fonte": "Vatican News",
+  "ts": 1797848474.0,
   "secao": "Mundo"
  }
 ]

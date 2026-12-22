@@ -35,11 +35,6 @@
   "ts": 1797950040.0
  },
  {
-  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797928705.0
- },
- {
   "titulo": "A Dominância Energética do Trump e crise do Estreito de Ormuz",
   "fonte": "OPEB",
   "ts": 1797926031.0
@@ -73,5 +68,10 @@
   "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
   "fonte": "Tribuna do Paraná",
   "ts": 1797887220.0
+ },
+ {
+  "titulo": "Ataques no Levante e no Estreito de Ormuz mantêm o risco no espaço aéreo elevado, enquanto o El Niño atinge o pico e muda o clima do inverno",
+  "fonte": "Avi-Go",
+  "ts": 1797877114.0
  }
 ]
