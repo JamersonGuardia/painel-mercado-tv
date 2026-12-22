@@ -6,63 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-  "fonte": "BBC",
-  "ts": 1797932573.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Dono de loja de veículos de luxo é preso em operação contra esquema de tráfico de drogas e lavagem de dinheiro do PCC em SP",
+  "titulo": "EUA anunciam mais exercícios militares perto de Cuba",
   "fonte": "G1",
-  "ts": 1797940935.0,
-  "secao": "Brasil"
+  "ts": 1797958473.0,
+  "secao": "Mundo"
  },
  {
-  "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
+  "titulo": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
   "fonte": "CNN Brasil",
-  "ts": 1797952864.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Zanin vota para impedir ministros do STF de derrubar decisões de colegas; placar é de 2x1",
-  "fonte": "CNN Brasil",
-  "ts": 1797949002.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã confirma envolvimento em ataque a base militar dos EUA no Kuwait",
-  "fonte": "Jovem Pan",
-  "ts": 1797935638.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
-  "fonte": "Estadão",
-  "ts": 1797942540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
-  "fonte": "O GLOBO",
-  "ts": 1797908400.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Evandro Leitão promove troca em secretariado e anuncia nomes para comandar três áreas",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797954180.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "VÍDEO: Militares chineses treinam sem camisa em temperatura negativa na Mongólia",
-  "fonte": "G1",
-  "ts": 1797939530.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Policiais são denunciados por tortura em megaoperação no Rio",
-  "fonte": "R7",
-  "ts": 1797937782.0,
+  "ts": 1797958400.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +24,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Eduardo Cavaliere é o 5º prefeito de capital mais bem avaliado do Brasil, aponta pesquisa",
-  "fonte": "Diário do Rio",
-  "ts": 1797898740.0,
+  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
+  "fonte": "Estadão",
+  "ts": 1797942540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Homem que dopava esposa diz usar app de encontros para atrair estupradores",
-  "fonte": "UOL Notícias",
-  "ts": 1797939431.0,
+  "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
+  "fonte": "CNN Brasil",
+  "ts": 1797952864.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
+  "fonte": "CartaCapital",
+  "ts": 1797937560.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
+  "fonte": "G1",
+  "ts": 1797887379.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Dono de loja de veículos de luxo é preso em operação contra esquema de tráfico de drogas e lavagem de dinheiro do PCC em SP",
+  "fonte": "G1",
+  "ts": 1797940935.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã confirma envolvimento em ataque a base militar dos EUA no Kuwait",
+  "fonte": "Jovem Pan",
+  "ts": 1797935638.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Trump e Eisenkot podem transformar ganhos militares em acordos diplomáticos?",
-  "fonte": "CNN Brasil",
-  "ts": 1797882259.0,
+  "titulo": "Homem que dopava esposa diz usar app de encontros para atrair estupradores",
+  "fonte": "UOL Notícias",
+  "ts": 1797939431.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Noite violenta em BH termina com quatro mortos, incluindo vítimas de duplo homicídio",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1797939392.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Perspectivas 2027: Novo governo de Israel aposta em resgate de 'diplomacia pragmática' para reverter isolamento sob Netanyahu",
+  "fonte": "O GLOBO",
+  "ts": 1797908400.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Sem Secom: Cleitinho prevê mudanças na Comunicação do governo de Minas",
+  "fonte": "Estado de Minas",
+  "ts": 1797871860.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Arqueólogos encontram mosaico de 2,3 mil anos em local ligado a Aristóteles e Alexandre, o Grande, na Grécia",
+  "fonte": "G1",
+  "ts": 1797938747.0,
   "secao": "Mundo"
  }
 ]
