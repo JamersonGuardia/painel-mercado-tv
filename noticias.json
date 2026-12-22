@@ -20,6 +20,11 @@
   "ts": 1797945902.0
  },
  {
+  "titulo": "O preço do petróleo Brent sobe mais de 3% enquanto a alta se aproxima de uma resistência técnica importante",
+  "fonte": "Traders Union",
+  "ts": 1797945850.0
+ },
+ {
   "titulo": "Agenda 2027: ICL aponta desafios e prioridades do mercado de combustíveis e lubrificantes para o próximo ano",
   "fonte": "Instituto Combustível Legal",
   "ts": 1797941957.0
@@ -50,6 +55,11 @@
   "ts": 1797931200.0
  },
  {
+  "titulo": "Brent deve cair em 2027 e pressionar dividendos da Petrobras",
+  "fonte": "Traders Union",
+  "ts": 1797930757.0
+ },
+ {
   "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
   "fonte": "RTP",
   "ts": 1797929788.0
@@ -63,11 +73,6 @@
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
   "fonte": "O.Económico",
   "ts": 1797917400.0
- },
- {
-  "titulo": "O índice VN-Index cai para 1.618 pontos, o ouro na SJC permanece estável em 135,5 milhões de VND e o petróleo Brent sobe para 90,61 USD | NewZMoney",
-  "fonte": "Vietnam.vn",
-  "ts": 1797908438.0
  },
  {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
@@ -118,10 +123,5 @@
   "titulo": "O petróleo Brent consegue manter os ganhos enquanto as tensões geopolíticas colocam em risco o abastecimento global de petróleo?",
   "fonte": "Traders Union",
   "ts": 1797895955.0
- },
- {
-  "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
-  "fonte": "RTP",
-  "ts": 1797893939.0
  }
 ]
