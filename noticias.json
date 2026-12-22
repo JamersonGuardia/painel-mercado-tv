@@ -20,6 +20,11 @@
   "ts": 1797930546.0
  },
  {
+  "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
+  "fonte": "RTP",
+  "ts": 1797929788.0
+ },
+ {
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
   "fonte": "O.Económico",
   "ts": 1797917400.0
@@ -28,6 +33,11 @@
   "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
   "fonte": "IDNFinancials",
   "ts": 1797911400.0
+ },
+ {
+  "titulo": "O índice VN-Index cai para 1.618 pontos, o ouro na SJC permanece estável em 135,5 milhões de VND e o petróleo Brent sobe para 90,61 USD | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1797908438.0
  },
  {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
   "fonte": "G1",
   "ts": 1797887056.0
- },
- {
-  "titulo": "Combustíveis na Argentina: como evoluiu o preço da gasolina em relação ao petróleo",
-  "fonte": "Data Portuaria",
-  "ts": 1797886359.0
- },
- {
-  "titulo": "Brent sobe 0,66% e fecha a US$ 90,61 com tensão no Oriente Médio",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797885300.0
  }
 ]
