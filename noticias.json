@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Agenda 2027: ICL aponta desafios e prioridades do mercado de combustíveis e lubrificantes para o próximo ano",
+  "fonte": "Instituto Combustível Legal",
+  "ts": 1797941957.0
+ },
+ {
   "titulo": "Mercados nesta terça, minério, petróleo, notícia da Cemig, Isa Energia, JCP da Multiplan, Vamos, Schulz e da Localiza",
   "fonte": "Finance News",
   "ts": 1797936809.0
@@ -33,11 +38,6 @@
   "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
   "fonte": "IDNFinancials",
   "ts": 1797911400.0
- },
- {
-  "titulo": "O índice VN-Index cai para 1.618 pontos, o ouro na SJC permanece estável em 135,5 milhões de VND e o petróleo Brent sobe para 90,61 USD | NewZMoney",
-  "fonte": "Vietnam.vn",
-  "ts": 1797908438.0
  },
  {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
@@ -95,6 +95,11 @@
   "ts": 1797891594.0
  },
  {
+  "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
+  "fonte": "RTP",
+  "ts": 1797890355.0
+ },
+ {
   "titulo": "Petróleo sobe com frete caro e dúvidas sobre oferta futura",
   "fonte": "SpaceMoney",
   "ts": 1797889020.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
   "fonte": "Tribuna do Paraná",
   "ts": 1797887220.0
- },
- {
-  "titulo": "Petróleo fecha em alta, com mercado dividido entre excesso de oferta e tensões no Oriente Médio",
-  "fonte": "G1",
-  "ts": 1797887056.0
  }
 ]
