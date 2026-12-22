@@ -1,12 +1,12 @@
 [
  {
-  "titulo": "Após Fachin convocar sessão extraordinária, Dino pede destaque em julgamento sobre reforma tributária",
-  "fonte": "Migalhas",
-  "ts": 1797905438.0,
+  "titulo": "Dino pede destaque e leva ao plenário físico julgamento sobre acordo que adia reforma tributária",
+  "fonte": "CNN Brasil",
+  "ts": 1797888655.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Catherine Pollard: conheça a 1ª mulher a chefiar a ONU",
+  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
   "fonte": "G1",
   "ts": 1797897823.0,
   "secao": "Mundo"
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula dá 3 ministérios e liderança do governo no Congresso para o MDB",
-  "fonte": "Metrópoles",
-  "ts": 1797872040.0,
+  "titulo": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
+  "fonte": "G1",
+  "ts": 1797893811.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Motoristas de ônibus de BH aceitam acordo salarial com empresas, e TRT encerra impasse que motivou paralisações",
-  "fonte": "G1",
-  "ts": 1797881602.0,
+  "titulo": "‘Causa perplexidade’: os recados de Gilmar Mendes a Luiz Fux em julgamento no STF",
+  "fonte": "CartaCapital",
+  "ts": 1797874200.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "‘Causa perplexidade’: os recados de Gilmar Mendes a Luiz Fux em julgamento no STF",
-  "fonte": "CartaCapital",
-  "ts": 1797874200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Menino de 13 anos é atingido por raio em pleno jogo de futebol e sobrevive; veja o vídeo",
-  "fonte": "R7",
-  "ts": 1797889259.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Foguete da SpaceX é visto no céu de estados do Nordeste durante missão para lançar satélites; veja VÍDEOS",
-  "fonte": "G1",
-  "ts": 1797893811.0,
+  "titulo": "Terça-feira com risco de vendavais abre sequência de dias de tempestades",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1797896364.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula convida vice-presidente da Argentina, Victoria Villarruel, para cerimônia de posse",
-  "fonte": "Brasil 247",
-  "ts": 1797888893.0,
+  "titulo": "Motoristas de ônibus de BH aceitam acordo salarial com empresas, e TRT encerra impasse que motivou paralisações",
+  "fonte": "G1",
+  "ts": 1797881602.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Protesto pró-Netanyahu deixa mais de 60 feridos; premiê condena violência",
+  "fonte": "UOL Notícias",
+  "ts": 1797799621.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mendonça autoriza inquérito contra Hugo Motta no caso Master",
+  "fonte": "CNN Brasil",
+  "ts": 1797898402.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Terça-feira com risco de vendavais abre sequência de dias de tempestades",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1797896364.0,
+  "titulo": "Lula dá 3 ministérios e liderança do governo no Congresso para o MDB",
+  "fonte": "Metrópoles",
+  "ts": 1797872040.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Protesto pró-Netanyahu deixa mais de 60 feridos; premiê condena violência",
-  "fonte": "UOL Notícias",
-  "ts": 1797799621.0,
+  "titulo": "Primeiro caiu a estrada, agora a ferrovia: como a Ucrânia voltou a atacar a estratégica ponte de Kerch com mísseis de cruzeiro Flamingo",
+  "fonte": "CNN Portugal",
+  "ts": 1797851422.0,
   "secao": "Mundo"
  }
 ]
