@@ -35,11 +35,6 @@
   "ts": 1797959205.0
  },
  {
-  "titulo": "Petróleo sobe 3% com aumento de ataques a petroleiros perto do Estreito de Ormuz",
-  "fonte": "InfoMoney",
-  "ts": 1797958643.0
- },
- {
   "titulo": "Marinha do Irã relata explosão de mais 4 navios irregulares no Estreito de Ormuz",
   "fonte": "Jornal de Brasília",
   "ts": 1797951860.0
@@ -73,5 +68,10 @@
   "titulo": "O Irã intensifica os ataques no Golfo, aumentando as tensões em Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797909272.0
+ },
+ {
+  "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1797908580.0
  }
 ]

@@ -6,27 +6,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA anunciam mais exercícios militares perto de Cuba",
-  "fonte": "G1",
-  "ts": 1797958473.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabuco levará nomes de George Santoro e Samuel Pessôa para Lula e pretende anunciar equipe nesta semana",
-  "fonte": "O GLOBO",
-  "ts": 1797970052.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
+  "titulo": "Trump pode atacar Cuba sem autorização do Congresso? Entenda o que diz a lei dos EUA",
   "fonte": "CNN Brasil",
-  "ts": 1797952864.0,
+  "ts": 1797958124.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Escolhido pelo Papa Leão XIV: Quem é o Cardeal Sérgio da Rocha, novo arcebispo da maior arquidiocese do Brasil",
-  "fonte": "O GLOBO",
-  "ts": 1797941302.0,
+  "titulo": "Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes | Brasil",
+  "fonte": "Valor Econômico",
+  "ts": 1797973009.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito ao eleitor de centro-direita'",
-  "fonte": "G1",
-  "ts": 1797956576.0,
+  "titulo": "Quem é o novo arcebispo de São Paulo que sucede Dom Odilo Scherer",
+  "fonte": "Estadão",
+  "ts": 1797946500.0,
   "secao": "Brasil"
  },
  {
@@ -66,21 +54,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
+  "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
   "fonte": "CNN Brasil",
-  "ts": 1797947153.0,
+  "ts": 1797952864.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Carlos Madeiro: Wagner e Jerônimo criticam Haddad por fala de sumiço do NE em 2018: 'Ciúme'",
-  "fonte": "UOL Notícias",
-  "ts": 1797959740.0,
+  "titulo": "Governador da Bahia rebate Haddad após fala sobre petistas do Nordeste: ‘Se pretende concorrer à Presidência, vai precisar da gente’",
+  "fonte": "Terra",
+  "ts": 1797971340.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Merz rejeita proibição da AfD na Alemanha",
-  "fonte": "Crusoé",
-  "ts": 1797954260.0,
+  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+  "fonte": "G1",
+  "ts": 1797963607.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito ao eleitor de centro-direita'",
+  "fonte": "G1",
+  "ts": 1797956576.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
+  "fonte": "CNN Brasil",
+  "ts": 1797947153.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
-  "fonte": "G1",
-  "ts": 1797897823.0,
+  "titulo": "Merz rejeita proibição da AfD na Alemanha",
+  "fonte": "Crusoé",
+  "ts": 1797954260.0,
   "secao": "Mundo"
  }
 ]

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo fecha em alta com prêmio de risco elevado por tensões no Oriente Médio",
+  "fonte": "eixos",
+  "ts": 1797979160.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe 3,63% para 93,90 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1797974280.0
@@ -10,11 +15,6 @@
   "ts": 1797973952.0
  },
  {
-  "titulo": "Petróleo sobe mais de 3% com aumento do prêmio de risco por tensões no Oriente Médio",
-  "fonte": "Money Times",
-  "ts": 1797973260.0
- },
- {
   "titulo": "Petróleo sobe pela 4ª sessão seguida e Brent ultrapassa US$ 90 com tensão no Golfo Pérsico",
   "fonte": "BPMoney",
   "ts": 1797973192.0
@@ -23,6 +23,11 @@
   "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz | Finanças",
   "fonte": "Valor Econômico",
   "ts": 1797971875.0
+ },
+ {
+  "titulo": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
+  "fonte": "InfoMoney",
+  "ts": 1797970894.0
  },
  {
   "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1797934641.0
- },
- {
-  "titulo": "Brent deve cair em 2027 e pressionar dividendos da Petrobras",
-  "fonte": "Traders Union",
-  "ts": 1797930757.0
  }
 ]
