@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro",
-  "fonte": "CartaCapital",
-  "ts": 1797938880.0,
+  "titulo": "PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro",
+  "fonte": "G1",
+  "ts": 1797946391.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-  "fonte": "G1",
-  "ts": 1797932693.0,
+  "fonte": "BBC",
+  "ts": 1797932573.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Zanin vota para impedir ministros do STF de derrubar decisões de colegas; placar é de 2x1",
-  "fonte": "CNN Brasil",
-  "ts": 1797949002.0,
+  "titulo": "Papa nomeia cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1797940320.0,
   "secao": "Brasil"
  },
  {
@@ -24,15 +24,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
-  "fonte": "Estadão",
-  "ts": 1797942540.0,
+  "titulo": "Zanin vota para impedir ministros do STF de derrubar decisões de colegas; placar é de 2x1",
+  "fonte": "CNN Brasil",
+  "ts": 1797949002.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Irã afirma ter atacado sistema antimísseis Patriot dos EUA em base aérea no Kuwait",
   "fonte": "CNN Brasil",
   "ts": 1797919073.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "A ‘mensagem de Natal’ de Fachin aos colegas do STF",
+  "fonte": "O Antagonista",
+  "ts": 1797944820.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
+  "fonte": "G1",
+  "ts": 1797926165.0,
   "secao": "Mundo"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo do DF publica edital de concurso público da Educação; inscrições começam em janeiro",
-  "fonte": "G1",
-  "ts": 1797942966.0,
+  "titulo": "Policiais são denunciados por tortura em megaoperação no Rio",
+  "fonte": "R7",
+  "ts": 1797937782.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Vídeo mostra briga entre corretores de imóveis durante confraternização de empresa em SP; um deles morreu após as agressões",
+  "titulo": "Justiça dá liberdade provisória a corretor preso após briga com morte",
   "fonte": "G1",
-  "ts": 1797935739.0,
+  "ts": 1797953746.0,
   "secao": "Brasil"
  },
  {
@@ -75,18 +87,6 @@
   "titulo": "Noite violenta em BH termina com quatro mortos, incluindo vítimas de duplo homicídio",
   "fonte": "Rádio Itatiaia",
   "ts": 1797939392.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China adverte os EUA para que parem de prejudicar seus laços com a América Latina após revogação de vistos",
-  "fonte": "G1",
-  "ts": 1797926165.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
-  "fonte": "G1",
-  "ts": 1797931801.0,
   "secao": "Brasil"
  },
  {

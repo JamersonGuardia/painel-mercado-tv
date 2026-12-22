@@ -10,6 +10,11 @@
   "ts": 1797951290.0
  },
  {
+  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797928705.0
+ },
+ {
   "titulo": "A Dominância Energética do Trump e crise do Estreito de Ormuz",
   "fonte": "OPEB",
   "ts": 1797926031.0
@@ -68,10 +73,5 @@
   "titulo": "Irã promete romper bloqueio naval dos Estados Unidos no Estreito de Hormuz",
   "fonte": "Portal NN1",
   "ts": 1797867600.0
- },
- {
-  "titulo": "Petroleiro que navegava por Ormuz é atingido nas proximidades de Omã",
-  "fonte": "Monitor Mercantil",
-  "ts": 1797867375.0
  }
 ]
