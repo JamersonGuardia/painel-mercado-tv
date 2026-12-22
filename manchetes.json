@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
-  "fonte": "BBC",
-  "ts": 1797951863.0,
+  "titulo": "Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro",
+  "fonte": "G1",
+  "ts": 1797954805.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Papa aceita renúncia de Dom Odilo Scherer da Arquidiocese de São Paulo; Dom Sergio da Rocha assume",
-  "fonte": "CNN Brasil",
-  "ts": 1797958982.0,
+  "titulo": "Papa nomeia cardeal Sergio da Rocha como Arcebispo de SP após renúncia de Dom Odilo Scherer",
+  "fonte": "Terra",
+  "ts": 1797943140.0,
   "secao": "Brasil"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
-  "fonte": "G1",
-  "ts": 1797963607.0,
+  "titulo": "Irã culpa EUA por ataque com drone que mata quatro no Iraque",
+  "fonte": "UOL Notícias",
+  "ts": 1797940003.0,
   "secao": "Mundo"
  },
  {
@@ -54,27 +54,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã culpa EUA por ataque com drone que mata quatro no Iraque",
-  "fonte": "UOL Notícias",
-  "ts": 1797940003.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho convida vereador do PL para ser secretário de Comunicação",
-  "fonte": "Estado de Minas",
-  "ts": 1797961080.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
   "fonte": "G1",
   "ts": 1797887379.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Mendonça pede vista e suspende julgamento sobre guerra de liminares no STF",
-  "fonte": "CartaCapital",
-  "ts": 1797937560.0,
+  "titulo": "Quatro PMs do Bope viram réus acusados de impedir gravações de câmeras corporais na Operação Contenção",
+  "fonte": "G1",
+  "ts": 1797953254.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "PMs são atacados com explosivos em comunidade de Jacarepaguá",
-  "fonte": "O Dia",
-  "ts": 1797944520.0,
+  "titulo": "Cleitinho convida vereador do PL para ser secretário de Comunicação",
+  "fonte": "Estado de Minas",
+  "ts": 1797961080.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
   "fonte": "G1",
   "ts": 1797897823.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Zanin vota para impedir ministros do STF de derrubar decisões de colegas; placar é de 2x1",
+  "fonte": "CNN Brasil",
+  "ts": 1797949002.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Arqueólogos encontram mosaico em local onde Aristóteles ensinou Alexandre, o Grande",
+  "fonte": "O GLOBO",
+  "ts": 1797948980.0,
   "secao": "Mundo"
  }
 ]
