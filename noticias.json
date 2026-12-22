@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo pode recuar em 2027 e afetar Petrobras e preços dos combustíveis",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1797945965.0
+ },
+ {
   "titulo": "Agenda 2027: ICL aponta desafios e prioridades do mercado de combustíveis e lubrificantes para o próximo ano",
   "fonte": "Instituto Combustível Legal",
   "ts": 1797941957.0
@@ -15,14 +20,14 @@
   "ts": 1797936051.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1797931248.0
+ },
+ {
   "titulo": "Petróleo em 2027: barril recua, mas conflito pesa",
   "fonte": "SpaceMoney",
   "ts": 1797931200.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1797930546.0
  },
  {
   "titulo": "Barril Brent sobe 1,02% e fecha sessão nos 79,22 dólares, com níveis de 2014",
@@ -118,10 +123,5 @@
   "titulo": "Wall Street estende rali para a quarta sessão apesar de disparada do petróleo em Ormuz e juros próximos de 5%",
   "fonte": "CEO Economy",
   "ts": 1797888546.0
- },
- {
-  "titulo": "Brent fecha a US$ 90,61 com ataques no Oriente Médio",
-  "fonte": "SpaceMoney",
-  "ts": 1797888000.0
  }
 ]
