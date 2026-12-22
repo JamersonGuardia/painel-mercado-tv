@@ -30,6 +30,11 @@
   "ts": 1797929788.0
  },
  {
+  "titulo": "Petrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões",
+  "fonte": "Movimento Econômico",
+  "ts": 1797924180.0
+ },
+ {
   "titulo": "Petróleo Mantém-se Acima de US$90 com Novas Ameaças à Circulação Marítima no Estreito de Ormuz",
   "fonte": "O.Económico",
   "ts": 1797917400.0
@@ -38,6 +43,11 @@
   "titulo": "Tensões no Médio Oriente agravam-se e o petróleo Brent sobe quase 50%",
   "fonte": "IDNFinancials",
   "ts": 1797911400.0
+ },
+ {
+  "titulo": "O índice VN-Index cai para 1.618 pontos, o ouro na SJC permanece estável em 135,5 milhões de VND e o petróleo Brent sobe para 90,61 USD | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1797908438.0
  },
  {
   "titulo": "Crime organizado: nova desculpa contra a exploração do petróleo",
@@ -113,15 +123,5 @@
   "titulo": "Brent fecha a US$ 90,61 com ataques no Oriente Médio",
   "fonte": "SpaceMoney",
   "ts": 1797888000.0
- },
- {
-  "titulo": "Petróleo fecha em alta, com ataques no Oriente Médio",
-  "fonte": "InfoMoney",
-  "ts": 1797887263.0
- },
- {
-  "titulo": "Petróleo Brent sobe com ataques no Estreito de Ormuz",
-  "fonte": "Tribuna do Paraná",
-  "ts": 1797887220.0
  }
 ]
