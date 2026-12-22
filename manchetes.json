@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master",
+  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
   "fonte": "G1",
-  "ts": 1797895516.0,
+  "ts": 1797878339.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Elmano divulga secretários da Educação, Saúde e Proteção Social e presidente da Etice para novo mandato",
-  "fonte": "G1",
-  "ts": 1797878339.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é sentenciado à prisão perpétua",
-  "fonte": "BBC",
-  "ts": 1797874048.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Nikolas ironiza protestos em supermercados: \"Vou na Cacau Show\"",
   "fonte": "Poder360",
   "ts": 1797821455.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Homem enterrado até o pescoço é salvo de ser engolido por ‘areia movediça’ em silo industrial",
-  "fonte": "R7",
-  "ts": 1797879680.0,
+  "titulo": "EUA anunciam sanções a políticos e empresários para conter influência da China no Caribe e na América Central",
+  "fonte": "O GLOBO",
+  "ts": 1797884281.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Premiê da Groenlândia diz que achava que seria capturado por militares dos EUA e traçou plano em caso de invasão",
-  "fonte": "G1",
-  "ts": 1797879888.0,
+  "titulo": "Philip Young, empresário e ex-vereador britânico que dopava e abusava da esposa, é sentenciado à prisão perpétua",
+  "fonte": "BBC",
+  "ts": 1797874048.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-  "fonte": "BBC",
-  "ts": 1797870350.0,
+  "titulo": "Premiê da Groenlândia diz que achava que seria capturado por militares dos EUA e traçou plano em caso de invasão",
+  "fonte": "G1",
+  "ts": 1797879888.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Motorista perde controle, bate em casa e capota o carro nos EUA; veja o vídeo",
+  "titulo": "Homem enterrado até o pescoço é salvo de ser engolido por ‘areia movediça’ em silo industrial",
   "fonte": "R7",
-  "ts": 1797878848.0,
+  "ts": 1797879680.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Jornalista morre pisoteado enquanto filmava elefante",
-  "fonte": "Portal iG",
-  "ts": 1797872400.0,
+  "titulo": "Motorista perde controle, bate em casa e capota o carro nos EUA; veja o vídeo",
+  "fonte": "R7",
+  "ts": 1797878848.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula ignora Milei e convida vice-presidente da Argentina para posse",
+  "fonte": "Diário do Centro do Mundo",
+  "ts": 1797880620.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
+  "fonte": "BBC",
+  "ts": 1797870350.0,
   "secao": "Mundo"
  }
 ]
