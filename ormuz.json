@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irão diz que cinco petroleiros sofreram explosões no estreito de Ormuz",
+  "fonte": "Jornal de Negócios",
+  "ts": 1797978113.0
+ },
+ {
   "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
   "fonte": "TV Sim Brasil",
   "ts": 1797973952.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã intensifica os ataques no Golfo, aumentando as tensões em Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1797909272.0
- },
- {
-  "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1797908580.0
  }
 ]
