@@ -5,6 +5,11 @@
   "ts": 1797979160.0
  },
  {
+  "titulo": "Petrobras amplia prazo de avaliação da estratégia de preços dos combustíveis",
+  "fonte": "Traders Union",
+  "ts": 1797976479.0
+ },
+ {
   "titulo": "Cotação do Brent para entrega em fevereiro sobe 3,63% para 93,90 dólares",
   "fonte": "Notícias ao Minuto",
   "ts": 1797974280.0
@@ -38,11 +43,6 @@
   "titulo": "Petróleo sobe pela quarta sessão seguida, com tensões no Oriente Médio",
   "fonte": "Tribuna do Sertão",
   "ts": 1797970140.0
- },
- {
-  "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra",
-  "fonte": "RTP",
-  "ts": 1797969697.0
  },
  {
   "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
