@@ -1,7 +1,12 @@
 [
  {
+  "titulo": "Irã confirma explosão de mais dois navios petroleiros no estreito de Hormuz",
+  "fonte": "UOL Notícias",
+  "ts": 1798038386.0
+ },
+ {
   "titulo": "Irão: Guarda Revolucionária diz que três petroleiros explodiram em Ormuz após atingirem minas",
-  "fonte": "Euronews",
+  "fonte": "Euronews.com",
   "ts": 1798028893.0
  },
  {
@@ -68,10 +73,5 @@
   "titulo": "Marinha do Irã relata explosão de mais quatro navios irregulares no Estreito de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1797950040.0
- },
- {
-  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797928705.0
  }
 ]
