@@ -1,26 +1,26 @@
 [
  {
-  "titulo": "Desabamento de sobrado deixa duas mulheres mortas e homem soterrado",
+  "titulo": "Chuva, peso de piscina e obra podem ter causado deslizamento que derrubou sobrado e matou duas mulheres, dizem bombeiros",
   "fonte": "G1",
-  "ts": 1798017604.0,
+  "ts": 1798040002.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem",
+  "titulo": "Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
   "fonte": "G1",
   "ts": 1798031755.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+  "titulo": "Trabuco confirma Samuel Pessôa, George Santoro e Laura Carvalho na Fazenda",
   "fonte": "CNN Brasil",
-  "ts": 1798008306.0,
+  "ts": 1798041835.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797987060.0,
+  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
+  "fonte": "Jovem Pan",
+  "ts": 1798025073.0,
   "secao": "Mundo"
  },
  {
@@ -36,21 +36,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja dados por estado",
-  "fonte": "Jovem Pan",
-  "ts": 1798022436.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
-  "fonte": "Jovem Pan",
-  "ts": 1798025073.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135, em Buenópolis",
   "fonte": "G1",
   "ts": 1798026507.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+  "fonte": "G1",
+  "ts": 1798041233.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula é mais aprovado que desaprovado em 13 Estados, diz Quaest",
+  "fonte": "Poder360",
+  "ts": 1798026729.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+  "fonte": "BBC",
+  "ts": 1797932573.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Operação da PF não inclui entre os alvos ex-ministro de Dilma, sócio de Willer Tomaz por 9 anos",
+  "fonte": "Diário do Poder",
+  "ts": 1797994860.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
-  "fonte": "Climatempo",
-  "ts": 1798021512.0,
+  "titulo": "Evandro define João Vicente no Planejamento e Carolina Monteiro no Ipplan",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798025896.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Evandro define João Vicente no Planejamento e Carolina Monteiro no Ipplan",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798025896.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Acabou a paciência do Brasil com o Trump 2.0",
-  "fonte": "O GLOBO",
-  "ts": 1797994800.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Meteorologista Estael Sias: período de risco de temporais vai longe",
   "fonte": "MetSul Meteorologia",
   "ts": 1798021623.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Por que a tomada hostil do prédio da Cruz Vermelha por Trump deveria acender alertas de corrupção?",
-  "fonte": "CNN Brasil",
-  "ts": 1797979027.0,
+  "titulo": "Acabou a paciência do Brasil com o Trump 2.0",
+  "fonte": "O GLOBO",
+  "ts": 1797994800.0,
   "secao": "Mundo"
  }
 ]
