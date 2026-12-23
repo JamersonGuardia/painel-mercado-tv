@@ -10,11 +10,6 @@
   "ts": 1798036388.0
  },
  {
-  "titulo": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda",
-  "fonte": "Exame",
-  "ts": 1798034679.0
- },
- {
   "titulo": "O Projeto Rally One anuncia uma parceria com a fabricante holandesa de lubrificantes Eurol.",
   "fonte": "AutoHebdo",
   "ts": 1798033689.0
@@ -115,13 +110,18 @@
   "ts": 1797995148.0
  },
  {
+  "titulo": "A Motul reforça a proteção do usuário com um sistema de autenticação de lubrificantes genuínos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797991888.0
+ },
+ {
   "titulo": "Brent ultrapassa US$93 por barril, conflito no Médio Oriente impulsiona preços",
   "fonte": "IDNFinancials",
   "ts": 1797991200.0
  },
  {
-  "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
-  "fonte": "Estadão",
-  "ts": 1797983865.0
+  "titulo": "Os preços do petróleo bruto dispararam com o aumento das tensões no Oriente Médio.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797989137.0
  }
 ]
