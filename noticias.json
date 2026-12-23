@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo hoje: declarações de Trump sobre o Irã levam Brent para perto de US$ 90",
+  "fonte": "Invezz",
+  "ts": 1798033479.0
+ },
+ {
   "titulo": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
   "fonte": "InfoMoney",
   "ts": 1798032092.0
@@ -8,6 +13,11 @@
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
+ },
+ {
+  "titulo": "Negociação de CFDs de Brent Crude Oil",
+  "fonte": "ThinkMarkets",
+  "ts": 1798026575.0
  },
  {
   "titulo": "Mercados nesta quarta, minério, petróleo, JCP do Banrisul, Wiz e do Banco ABC Brasil, notícia da Axia, Petrobras e de outras companhias",
@@ -75,6 +85,11 @@
   "ts": 1797995148.0
  },
  {
+  "titulo": "A Motul reforça a proteção do usuário com um sistema de autenticação de lubrificantes genuínos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797991888.0
+ },
+ {
   "titulo": "Brent ultrapassa US$93 por barril, conflito no Médio Oriente impulsiona preços",
   "fonte": "IDNFinancials",
   "ts": 1797991200.0
@@ -108,20 +123,5 @@
   "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
   "fonte": "TV Sim Brasil",
   "ts": 1797973952.0
- },
- {
-  "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
-  "fonte": "RTP",
-  "ts": 1797973267.0
- },
- {
-  "titulo": "Petróleo sobe pela 4ª sessão seguida e Brent ultrapassa US$ 90 com tensão no Golfo Pérsico",
-  "fonte": "BPMoney",
-  "ts": 1797973192.0
- },
- {
-  "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
-  "fonte": "RTP",
-  "ts": 1797973011.0
  }
 ]

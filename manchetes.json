@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
-  "fonte": "CNN Brasil",
-  "ts": 1798008306.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump e Eisenkot iniciam negociações e abrem novo capítulo nas relações entre EUA e Israel",
-  "fonte": "CNN Brasil",
-  "ts": 1797980400.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Deslizamento de terra derruba muro e causa desabamento de sobrado com família de 4 pessoas na Grande SP; 3 seguem soterradas",
   "fonte": "G1",
   "ts": 1798017604.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+  "fonte": "G1",
+  "ts": 1798024517.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+  "fonte": "CNN Brasil",
+  "ts": 1798008306.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja dados por estado",
-  "fonte": "Jovem Pan",
-  "ts": 1798022436.0,
+  "titulo": "Polícia desmonta plano de ataques terroristas em Brasília às vésperas da posse",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798023960.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ônibus de turismo capota na MGC-135 e motorista morre preso às ferragens",
-  "fonte": "Estado de Minas",
-  "ts": 1798027860.0,
+  "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja dados por estado",
+  "fonte": "Jovem Pan",
+  "ts": 1798022436.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Jéssica Sant'Ana: Novo PAC supera previsão e busca ajudar a elevar investimento a 20% do PIB",
-  "fonte": "UOL Economia",
-  "ts": 1798014600.0,
+  "titulo": "Ônibus de turismo capota na MGC-135 e motorista morre preso às ferragens",
+  "fonte": "Estado de Minas",
+  "ts": 1798027860.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia faz operação contra suspeitos de planejar ataques em Brasília",
-  "fonte": "Poder360",
-  "ts": 1798023587.0,
+  "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+  "fonte": "Climatempo",
+  "ts": 1798032425.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
-  "fonte": "Climatempo",
-  "ts": 1798032425.0,
+  "titulo": "BR-381: incêndio em caminhão bloqueia trânsito na Grande BH",
+  "fonte": "Estado de Minas",
+  "ts": 1798023900.0,
   "secao": "Brasil"
  },
  {
