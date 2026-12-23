@@ -6,7 +6,7 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem",
+  "titulo": "Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
   "fonte": "G1",
   "ts": 1798031755.0,
   "secao": "Mundo"
@@ -30,9 +30,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
+  "fonte": "Jovem Pan",
+  "ts": 1798025073.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula é mais aprovado que desaprovado em 13 Estados, diz Quaest",
+  "fonte": "Poder360",
+  "ts": 1798026729.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "El Niño na América do Sul: Paraguai declara catástrofe climática, e 34 morrem em deslizamentos de terra no Peru",
   "fonte": "G1",
   "ts": 1798034384.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
+  "fonte": "SCC10",
+  "ts": 1797990477.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797987060.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
-  "fonte": "Jovem Pan",
-  "ts": 1798025073.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Evandro define João Vicente no Planejamento e Carolina Monteiro no Ipplan",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798025896.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-  "fonte": "BBC",
-  "ts": 1797932573.0,
+  "titulo": "Arqueólogos encontram mosaico em local onde Aristóteles ensinou Alexandre, o Grande",
+  "fonte": "O GLOBO",
+  "ts": 1797948980.0,
   "secao": "Mundo"
  },
  {
@@ -66,27 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Arqueólogos encontram mosaico em local onde Aristóteles ensinou Alexandre, o Grande",
-  "fonte": "O GLOBO",
-  "ts": 1797948980.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Precatórios do Fundef: Elmano anuncia antecipação da 6ª parcela; Ceará receberá R$ 346 milhões",
-  "fonte": "O POVO",
-  "ts": 1798032900.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
   "fonte": "UOL",
   "ts": 1797966163.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Carro despenca de ponte na BR-040 e família fica ferida",
-  "fonte": "Estado de Minas",
-  "ts": 1798040280.0,
+  "titulo": "Precatórios do Fundef: Elmano anuncia antecipação da 6ª parcela; Ceará receberá R$ 346 milhões",
+  "fonte": "O POVO",
+  "ts": 1798032900.0,
   "secao": "Brasil"
  },
  {

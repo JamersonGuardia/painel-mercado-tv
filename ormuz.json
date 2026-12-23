@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preço do Brent sobe 14% com risco em Ormuz",
+  "fonte": "Acionista.com.br",
+  "ts": 1798047832.0
+ },
+ {
   "titulo": "Irão vai tentar manter controlo do estreito de Ormuz por muito tempo, diz ex-diplomata dos EUA",
   "fonte": "Euronews.com",
   "ts": 1798040871.0
@@ -35,6 +40,11 @@
   "ts": 1798006319.0
  },
  {
+  "titulo": "As Nações Unidas observam progressos nas negociações com o Irã a respeito do Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797998084.0
+ },
+ {
   "titulo": "Irã diz que petroleiros atingiram minas em Ormuz e afirma ter abatido drone dos EUA em Qeshm",
   "fonte": "Portal do Holanda",
   "ts": 1797996300.0
@@ -63,15 +73,5 @@
   "titulo": "Irão aumenta número de ataques na zona do estreito de Ormuz",
   "fonte": "Público",
   "ts": 1797960189.0
- },
- {
-  "titulo": "Petróleo salta 3% com novos ataques a petroleiros próximos ao Estreito de Ormuz",
-  "fonte": "BPMoney",
-  "ts": 1797959205.0
- },
- {
-  "titulo": "Ações do setor de energia dos EUA sobem com o petróleo atingindo a máxima de três semanas devido aos ataques no Estreito de Ormuz",
-  "fonte": "TradingView",
-  "ts": 1797951290.0
  }
 ]
