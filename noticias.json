@@ -30,6 +30,11 @@
   "ts": 1798045037.0
  },
  {
+  "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
+  "fonte": "Agência iNFRA",
+  "ts": 1798043208.0
+ },
+ {
   "titulo": "PETR4: petróleo subiu, mas outro detalhe ganhou força no radar",
   "fonte": "Acionista.com.br",
   "ts": 1798042701.0
@@ -40,19 +45,14 @@
   "ts": 1798039440.0
  },
  {
-  "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
-  "fonte": "Agência iNFRA",
-  "ts": 1798036388.0
- },
- {
   "titulo": "O Projeto Rally One anuncia uma parceria com a fabricante holandesa de lubrificantes Eurol.",
   "fonte": "AutoHebdo",
   "ts": 1798033689.0
  },
  {
   "titulo": "Petróleo hoje: declarações de Trump sobre o Irã levam Brent para perto de US$ 90",
-  "fonte": "TradingView",
-  "ts": 1798032819.0
+  "fonte": "Invezz",
+  "ts": 1798033479.0
  },
  {
   "titulo": "Petrobras, PRIO e Brava recuam na Bolsa com queda do petróleo",
@@ -63,11 +63,6 @@
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
- },
- {
-  "titulo": "Negociação de CFDs de Brent Crude Oil",
-  "fonte": "ThinkMarkets",
-  "ts": 1798026575.0
  },
  {
   "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
@@ -98,6 +93,11 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1798021258.0
+ },
+ {
+  "titulo": "Os preços do petróleo inverteram a tendência e caíram após novos sinais do presidente dos EUA.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798019360.0
  },
  {
   "titulo": "Petrobras (PETR4) amplia prazo para cumprir política de preços de combustíveis",

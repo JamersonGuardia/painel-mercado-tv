@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia faz operação contra suspeitos de planejar ataques em Brasília",
+  "titulo": "Flávio diz que ficará ao lado de Eduardo em disputas com Nikolas",
   "fonte": "Poder360",
-  "ts": 1798023587.0,
+  "ts": 1798050700.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
+  "fonte": "G1",
+  "ts": 1798049433.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
+  "fonte": "G1",
+  "ts": 1798042475.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Flávio diz que ficará ao lado de Eduardo em disputas com Nikolas",
-  "fonte": "Poder360",
-  "ts": 1798050700.0,
+  "titulo": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
+  "fonte": "SCC10",
+  "ts": 1797990477.0,
   "secao": "Brasil"
  },
  {
@@ -48,39 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
-  "fonte": "SCC10",
-  "ts": 1797990477.0,
+  "titulo": "Grupo suspeito de planejar ataques na posse de Lula ameaçava matar ministros e destruir o STF, relata Fachin a colegas",
+  "fonte": "O GLOBO",
+  "ts": 1798040008.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
-  "fonte": "G1",
-  "ts": 1797963607.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabuco confirma Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho na Fazenda",
-  "fonte": "Estadão",
-  "ts": 1798051206.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Diferença para os EUA em poder militar gera temor em Cuba",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797987060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ceará antecipa pagamento de parcela de precatórios do Fundef",
-  "fonte": "G1",
-  "ts": 1798035919.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "ONU forçada a nomear secretária-geral interina após Reino Unido bloquear eleição de Lana Nusseibeh",
-  "fonte": "Público",
-  "ts": 1797947579.0,
+  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+  "fonte": "BBC",
+  "ts": 1797932573.0,
   "secao": "Mundo"
  },
  {
@@ -93,6 +81,18 @@
   "titulo": "Em 4 pontos, o que se sabe sobre os misteriosos novos casos de coronavírus na China",
   "fonte": "O GLOBO",
   "ts": 1798031303.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Evandro define João Vicente no Planejamento e Carolina Monteiro no Ipplan",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798025896.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "ONU forçada a nomear secretária-geral interina após Reino Unido bloquear eleição de Lana Nusseibeh",
+  "fonte": "Público",
+  "ts": 1797947579.0,
   "secao": "Mundo"
  }
 ]
