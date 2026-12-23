@@ -1,8 +1,23 @@
 [
  {
-  "titulo": "Petrobras (PETR4) amplia prazo para cumprir política de preços de combustíveis",
-  "fonte": "Money Times",
-  "ts": 1798017900.0
+  "titulo": "Data centers: o próximo cliente da JV de lubrificantes da Ipiranga e Chevron?",
+  "fonte": "Brazil Journal",
+  "ts": 1798024320.0
+ },
+ {
+  "titulo": "Mercados nesta quarta, minério, petróleo, JCP do Banrisul, Wiz e do Banco ABC Brasil, notícia da Axia, Petrobras e de outras companhias",
+  "fonte": "Finance News",
+  "ts": 1798022446.0
+ },
+ {
+  "titulo": "Recuo da Opep festejado por Trump pode ameaçar a indústria dos EUA",
+  "fonte": "O Cafezinho",
+  "ts": 1798021800.0
+ },
+ {
+  "titulo": "Petrobras amplia prazo para cumprir política de preços de combustíveis",
+  "fonte": "InfoMoney",
+  "ts": 1798020124.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -45,24 +60,9 @@
   "ts": 1797995148.0
  },
  {
-  "titulo": "A Motul reforça a proteção do usuário com um sistema de autenticação de lubrificantes genuínos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797991888.0
- },
- {
   "titulo": "Brent ultrapassa US$93 por barril, conflito no Médio Oriente impulsiona preços",
   "fonte": "IDNFinancials",
   "ts": 1797991200.0
- },
- {
-  "titulo": "Os preços do petróleo bruto dispararam com o aumento das tensões no Oriente Médio.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797989137.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (23 de dezembro de 2026): O petróleo bruto WTI e o Brent aumentaram mais de 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797988531.0
  },
  {
   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
@@ -105,6 +105,11 @@
   "ts": 1797973192.0
  },
  {
+  "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
+  "fonte": "RTP",
+  "ts": 1797973011.0
+ },
+ {
   "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797971875.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
   "fonte": "Canal Rural",
   "ts": 1797970611.0
- },
- {
-  "titulo": "Petróleo sobe pela quarta sessão seguida, com tensões no Oriente Médio",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1797970140.0
  }
 ]

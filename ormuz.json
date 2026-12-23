@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã afirma que petroleiros atingiram minas em Ormuz e que abateu drone dos EUA",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1798025100.0
+ },
+ {
   "titulo": "Restrições no estreito de Ormuz devem afetar mercado energético por 25 anos, diz diretor da AIE",
   "fonte": "Tribuna do Sertão",
   "ts": 1798013773.0
@@ -11,8 +16,13 @@
  },
  {
   "titulo": "Estados Unidos alertam para rápida escalada das hostilidades com o Irão no Estreito de Ormuz",
-  "fonte": "Euronews.com",
+  "fonte": "Euronews",
   "ts": 1798006319.0
+ },
+ {
+  "titulo": "Irã diz que petroleiros atingiram minas em Ormuz e afirma ter abatido drone dos EUA em Qeshm",
+  "fonte": "Portal do Holanda",
+  "ts": 1797996300.0
  },
  {
   "titulo": "Irão diz que cinco petroleiros sofreram explosões no estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "A Dominância Energética do Trump e crise do Estreito de Ormuz",
   "fonte": "OPEB",
   "ts": 1797926031.0
- },
- {
-  "titulo": "Marinha do Irã relata explosão de mais 4 navios irregulares no Estreito de Ormuz",
-  "fonte": "Portal do Holanda",
-  "ts": 1797921240.0
- },
- {
-  "titulo": "O Irã intensifica os ataques no Golfo, aumentando as tensões em Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797909272.0
  }
 ]
