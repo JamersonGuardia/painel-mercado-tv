@@ -18,18 +18,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
-  "fonte": "G1",
-  "ts": 1798031755.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Deslizamento de terra na Grande SP deixa 2 mortos e 1 soterrado; adolescente é resgatada com vida",
-  "fonte": "Estadão",
-  "ts": 1798025771.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
   "fonte": "Gazeta do Povo",
   "ts": 1797987060.0,
@@ -42,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
+  "titulo": "Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
   "fonte": "G1",
-  "ts": 1798049433.0,
+  "ts": 1798031755.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+  "titulo": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
   "fonte": "G1",
-  "ts": 1798041233.0,
+  "ts": 1798049433.0,
   "secao": "Mundo"
  },
  {
@@ -87,6 +75,18 @@
   "titulo": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
   "fonte": "CNN Brasil",
   "ts": 1798045238.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+  "fonte": "G1",
+  "ts": 1798041233.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PSB declara apoio a Alcolumbre e é o quinto partido a endossar sua reeleição à presidência do Senado",
+  "fonte": "O GLOBO",
+  "ts": 1798040262.0,
   "secao": "Brasil"
  },
  {

@@ -5,6 +5,11 @@
   "ts": 1798062533.0
  },
  {
+  "titulo": "Petróleo recua mais de 3% após Trump descartar ação militar imediata contra o Irã",
+  "fonte": "Paraíba Business",
+  "ts": 1798062000.0
+ },
+ {
   "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
   "fonte": "eixos",
   "ts": 1798061547.0
@@ -75,6 +80,11 @@
   "ts": 1798046980.0
  },
  {
+  "titulo": "Preços do Petróleo caem após declaração de Trump sobre o Irã",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798045200.0
+ },
+ {
   "titulo": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta",
   "fonte": "InfoMoney",
   "ts": 1798045037.0
@@ -113,15 +123,5 @@
   "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
   "fonte": "RTP",
   "ts": 1798026573.0
- },
- {
-  "titulo": "Mercados nesta quarta, minério, petróleo, JCP do Banrisul, Wiz e do Banco ABC Brasil, notícia da Axia, Petrobras e de outras companhias",
-  "fonte": "Finance News",
-  "ts": 1798026358.0
- },
- {
-  "titulo": "Petróleo despenca com alívio geopolítico e aumento dos estoques nos EUA",
-  "fonte": "ADVFN",
-  "ts": 1798025095.0
  }
 ]
