@@ -1,6 +1,6 @@
 [
  {
-  "titulo": "Lula anuncia senador Camilo Santana como novo ministro da Casa Civil e outros ministros do governo",
+  "titulo": "Lula anuncia Camilo Santana como novo chefe da Casa Civil e outros oito ministros do governo",
   "fonte": "G1",
   "ts": 1798053715.0,
   "secao": "Brasil"
@@ -12,15 +12,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história",
+  "fonte": "CNN Brasil",
+  "ts": 1798059290.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Assembleia Geral da ONU confirma Catherine Pollard como chefe interina",
+  "fonte": "G1",
+  "ts": 1798057649.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Deslizamento de terra na Grande SP deixa 2 mortos e 1 soterrado; adolescente é resgatada com vida",
   "fonte": "Estadão",
   "ts": 1798025771.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
-  "fonte": "G1",
-  "ts": 1798041233.0,
+  "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797987060.0,
   "secao": "Mundo"
  },
  {
@@ -30,33 +42,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Caças finlandeses abatem possível drone. Finlândia não abria fogo contra um alvo hostil no seu espaço aéreo desde 1940",
+  "fonte": "CNN Portugal",
+  "ts": 1798040578.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PF apreende cerca de R$ 2 milhões em espécie escondidos em bagagem no Aeroporto Santos Dumont",
+  "fonte": "O GLOBO",
+  "ts": 1798035528.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
   "fonte": "G1",
   "ts": 1798049433.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
+  "titulo": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
   "fonte": "G1",
-  "ts": 1798042475.0,
+  "ts": 1798042716.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Enchentes associadas ao El Niño deixam 35 trabalhadores presos em mina na Bolívia e 6 mortos",
+  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
   "fonte": "G1",
-  "ts": 1798024903.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
-  "fonte": "SCC10",
-  "ts": 1797990477.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
-  "fonte": "Jovem Pan",
-  "ts": 1798025073.0,
+  "ts": 1798041233.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-  "fonte": "BBC",
-  "ts": 1797932573.0,
+  "titulo": "Enchentes associadas ao El Niño deixam 35 trabalhadores presos em mina na Bolívia e 6 mortos",
+  "fonte": "G1",
+  "ts": 1798024903.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Em 4 pontos, o que se sabe sobre os misteriosos novos casos de coronavírus na China",
-  "fonte": "O GLOBO",
-  "ts": 1798031303.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Evandro define João Vicente no Planejamento e Carolina Monteiro no Ipplan",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798025896.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "ONU forçada a nomear secretária-geral interina após Reino Unido bloquear eleição de Lana Nusseibeh",
-  "fonte": "Público",
-  "ts": 1797947579.0,
+  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
+  "fonte": "Jovem Pan",
+  "ts": 1798025073.0,
   "secao": "Mundo"
  }
 ]

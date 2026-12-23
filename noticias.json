@@ -1,5 +1,50 @@
 [
  {
+  "titulo": "Petróleo cai 3% após Trump recuar sobre o Irã, e Petrobras ganha fôlego",
+  "fonte": "TV Sim Brasil",
+  "ts": 1798062533.0
+ },
+ {
+  "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
+  "fonte": "eixos",
+  "ts": 1798061547.0
+ },
+ {
+  "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
+  "fonte": "Money Times",
+  "ts": 1798061100.0
+ },
+ {
+  "titulo": "Petróleo recua 3% após Trump descartar ação militar imediata contra o Irã",
+  "fonte": "BPMoney",
+  "ts": 1798060418.0
+ },
+ {
+  "titulo": "Petrobras pode pagar R$ 6,35 por ação em 2027? Veja o cenário para PETR3 e PETR4",
+  "fonte": "O Petróleo",
+  "ts": 1798059096.0
+ },
+ {
+  "titulo": "Preços do petróleo fecham em queda de 3% após Trump descartar ação militar imediata contra Irã",
+  "fonte": "Terra",
+  "ts": 1798059052.0
+ },
+ {
+  "titulo": "Guarda Revolucionária diz que quatro petroleiros bateram em minas em Ormuz; petróleo Brent cai a US$ 90,65",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798058700.0
+ },
+ {
+  "titulo": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
+  "fonte": "InfoMoney",
+  "ts": 1798057241.0
+ },
+ {
+  "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
+  "fonte": "Agência iNFRA",
+  "ts": 1798055014.0
+ },
+ {
   "titulo": "Petrobras (PETR4) fecha fatia da Petronas na Bacia de Campos",
   "fonte": "Safra",
   "ts": 1798054819.0
@@ -30,11 +75,6 @@
   "ts": 1798045037.0
  },
  {
-  "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
-  "fonte": "Agência iNFRA",
-  "ts": 1798043208.0
- },
- {
   "titulo": "PETR4: petróleo subiu, mas outro detalhe ganhou força no radar",
   "fonte": "Acionista.com.br",
   "ts": 1798042701.0
@@ -51,8 +91,8 @@
  },
  {
   "titulo": "Petróleo hoje: declarações de Trump sobre o Irã levam Brent para perto de US$ 90",
-  "fonte": "Invezz",
-  "ts": 1798033479.0
+  "fonte": "TradingView",
+  "ts": 1798032819.0
  },
  {
   "titulo": "Petrobras, PRIO e Brava recuam na Bolsa com queda do petróleo",
@@ -63,6 +103,11 @@
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
+ },
+ {
+  "titulo": "Negociação de CFDs de Brent Crude Oil",
+  "fonte": "ThinkMarkets",
+  "ts": 1798026575.0
  },
  {
   "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
@@ -78,50 +123,5 @@
   "titulo": "Petróleo despenca com alívio geopolítico e aumento dos estoques nos EUA",
   "fonte": "ADVFN",
   "ts": 1798025095.0
- },
- {
-  "titulo": "Data centers: o próximo cliente da JV de lubrificantes da Ipiranga e Chevron?",
-  "fonte": "Brazil Journal",
-  "ts": 1798024320.0
- },
- {
-  "titulo": "Recuo da Opep festejado por Trump pode ameaçar a indústria dos EUA",
-  "fonte": "O Cafezinho",
-  "ts": 1798021800.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798021258.0
- },
- {
-  "titulo": "Os preços do petróleo inverteram a tendência e caíram após novos sinais do presidente dos EUA.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798019360.0
- },
- {
-  "titulo": "Petrobras (PETR4) amplia prazo para cumprir política de preços de combustíveis",
-  "fonte": "Money Times",
-  "ts": 1798017900.0
- },
- {
-  "titulo": "Petróleo Brent cai em meio à predominância dos vendedores no intraday e a sinais mistos de momentum",
-  "fonte": "Traders Union",
-  "ts": 1798017585.0
- },
- {
-  "titulo": "Petróleo sobe mais de 3% com aumento do prêmio de risco por tensões no Oriente Médio",
-  "fonte": "Bahia Na Política",
-  "ts": 1798014300.0
- },
- {
-  "titulo": "O Ibex 35 supera os 19.400 pontos ao abrir com uma alta de 0,65% e o petróleo em queda",
-  "fonte": "Demócrata",
-  "ts": 1798013815.0
- },
- {
-  "titulo": "Petróleo Brent recua de US$ 94 com riscos de oferta no Oriente Médio em alta",
-  "fonte": "EBC Financial Group",
-  "ts": 1798006560.0
  }
 ]
