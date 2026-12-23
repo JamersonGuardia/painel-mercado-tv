@@ -91,8 +91,8 @@
  },
  {
   "titulo": "Petróleo hoje: declarações de Trump sobre o Irã levam Brent para perto de US$ 90",
-  "fonte": "TradingView",
-  "ts": 1798032819.0
+  "fonte": "Invezz",
+  "ts": 1798033479.0
  },
  {
   "titulo": "Petrobras, PRIO e Brava recuam na Bolsa com queda do petróleo",
@@ -103,11 +103,6 @@
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
- },
- {
-  "titulo": "Negociação de CFDs de Brent Crude Oil",
-  "fonte": "ThinkMarkets",
-  "ts": 1798026575.0
  },
  {
   "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
@@ -123,5 +118,10 @@
   "titulo": "Petróleo despenca com alívio geopolítico e aumento dos estoques nos EUA",
   "fonte": "ADVFN",
   "ts": 1798025095.0
+ },
+ {
+  "titulo": "Data centers: o próximo cliente da JV de lubrificantes da Ipiranga e Chevron?",
+  "fonte": "Brazil Journal",
+  "ts": 1798024320.0
  }
 ]
