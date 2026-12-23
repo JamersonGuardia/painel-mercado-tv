@@ -45,6 +45,11 @@
   "ts": 1797970140.0
  },
  {
+  "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra",
+  "fonte": "RTP",
+  "ts": 1797969697.0
+ },
+ {
   "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
   "fonte": "RTP",
   "ts": 1797969697.0
@@ -118,10 +123,5 @@
   "titulo": "Mercados nesta terça, minério, petróleo, notícia da Cemig, Isa Energia, JCP da Multiplan, Vamos, Schulz e da Localiza",
   "fonte": "Finance News",
   "ts": 1797936809.0
- },
- {
-  "titulo": "Petróleo amplia ganhos após Brent disparar quase 9% em quatro pregões",
-  "fonte": "ADVFN",
-  "ts": 1797936051.0
  }
 ]
