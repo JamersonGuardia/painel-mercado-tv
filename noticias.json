@@ -55,6 +55,11 @@
   "ts": 1797969697.0
  },
  {
+  "titulo": "OPEP vai propor corte da produção de 1,5 milhões de barris por dia",
+  "fonte": "RTP",
+  "ts": 1797969697.0
+ },
+ {
   "titulo": "China já tem mais poder sobre o preço do petróleo que a Opep, diz Bremmer",
   "fonte": "VEJA",
   "ts": 1797962442.0
@@ -118,10 +123,5 @@
   "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
   "fonte": "RTP",
   "ts": 1797940715.0
- },
- {
-  "titulo": "Mercados nesta terça, minério, petróleo, notícia da Cemig, Isa Energia, JCP da Multiplan, Vamos, Schulz e da Localiza",
-  "fonte": "Finance News",
-  "ts": 1797936809.0
  }
 ]

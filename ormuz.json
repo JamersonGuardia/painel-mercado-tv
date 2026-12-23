@@ -60,11 +60,6 @@
   "ts": 1797926031.0
  },
  {
-  "titulo": "O Irã intensifica os ataques no Golfo, aumentando as tensões em Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797909272.0
- },
- {
   "titulo": "Conflito no Estreito de Ormuz: Rota Vital para Petróleo em Crise e Aumenta Tensão Militar entre Irã e EUA",
   "fonte": "Repórter Maceió",
   "ts": 1797908820.0
@@ -73,5 +68,10 @@
   "titulo": "Marinha Iraniana Confirma Atingimento de Navio-Tanque por Mina em Ormuz Enquanto Teerã Realiza Ataques no Kuwait",
   "fonte": "Repórter Maceió",
   "ts": 1797908760.0
+ },
+ {
+  "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1797908580.0
  }
 ]
