@@ -90,6 +90,11 @@
   "ts": 1798021258.0
  },
  {
+  "titulo": "Os preços do petróleo inverteram a tendência e caíram após novos sinais do presidente dos EUA.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798019360.0
+ },
+ {
   "titulo": "Petrobras (PETR4) amplia prazo para cumprir política de preços de combustíveis",
   "fonte": "Money Times",
   "ts": 1798017900.0
@@ -118,10 +123,5 @@
   "titulo": "Brent sobe quase 14% em uma semana: petróleo a US$ 100 volta ao radar?",
   "fonte": "Invezz",
   "ts": 1798005484.0
- },
- {
-  "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
-  "fonte": "Estadão",
-  "ts": 1798002624.0
  }
 ]

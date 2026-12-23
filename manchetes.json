@@ -12,21 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Desabamento de sobrado deixa duas mulheres mortas e homem soterrado",
+  "titulo": "Planalto anuncia Rui Costa como ministro de Minas e Energia no próximo mandato",
   "fonte": "G1",
-  "ts": 1798017604.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
-  "fonte": "G1",
-  "ts": 1798034384.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula confirma Rui Costa no comando do Ministério de Minas e Energia",
-  "fonte": "CNN Brasil",
-  "ts": 1798045238.0,
+  "ts": 1798045362.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Caos no cartão-postal: guerra entre facções no Leme tem invasão por área militar na Urca, tiroteio e medo",
-  "fonte": "O GLOBO",
-  "ts": 1798032862.0,
+  "titulo": "Polícia faz operação contra suspeitos de planejar ataques em Brasília",
+  "fonte": "Poder360",
+  "ts": 1798023587.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
-  "fonte": "SCC10",
-  "ts": 1797990477.0,
+  "titulo": "Sobrado desaba em Franco da Rocha após deslizamento de terra, e bombeiros buscam vítimas nos escombros",
+  "fonte": "R7",
+  "ts": 1798021507.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +48,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja dados por estado",
-  "fonte": "Jovem Pan",
-  "ts": 1798022436.0,
+  "titulo": "Flávio diz que ficará ao lado de Eduardo em disputas com Nikolas",
+  "fonte": "Poder360",
+  "ts": 1798050700.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-  "fonte": "BBC",
-  "ts": 1797932573.0,
+  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+  "fonte": "G1",
+  "ts": 1797963607.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Flávio diz que ficará ao lado de Eduardo em meio a disputas com Nikolas",
-  "fonte": "Poder360",
-  "ts": 1798050700.0,
+  "titulo": "MEIs terão dívidas previdenciárias perdoadas automaticamente a partir de janeiro de 2027",
+  "fonte": "SCC10",
+  "ts": 1797990477.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
+  "fonte": "Gazeta do Povo",
+  "ts": 1797987060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135, em Buenópolis",
+  "fonte": "G1",
+  "ts": 1798026507.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia Civil encontra material explosivo com suspeito de planejar ataques na posse de Lula",
-  "fonte": "O GLOBO",
-  "ts": 1798026135.0,
+  "titulo": "Precatórios do Fundef: Elmano anuncia antecipação da 6ª parcela; Ceará receberá R$ 346 milhões",
+  "fonte": "O POVO",
+  "ts": 1798032900.0,
   "secao": "Brasil"
  },
  {
