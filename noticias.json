@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
+  "fonte": "Agência iNFRA",
+  "ts": 1798036388.0
+ },
+ {
   "titulo": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda",
   "fonte": "Exame",
   "ts": 1798034679.0
@@ -23,6 +28,11 @@
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
+ },
+ {
+  "titulo": "Negociação de CFDs de Brent Crude Oil",
+  "fonte": "ThinkMarkets",
+  "ts": 1798026575.0
  },
  {
   "titulo": "Mercados nesta quarta, minério, petróleo, JCP do Banrisul, Wiz e do Banco ABC Brasil, notícia da Axia, Petrobras e de outras companhias",
@@ -113,15 +123,5 @@
   "titulo": "Petrobras amplia prazo de avaliação da estratégia de preços dos combustíveis",
   "fonte": "Traders Union",
   "ts": 1797976479.0
- },
- {
-  "titulo": "Cotação do Brent para entrega em fevereiro sobe 3,63% para 93,90 dólares",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1797974280.0
- },
- {
-  "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
-  "fonte": "TV Sim Brasil",
-  "ts": 1797973952.0
  }
 ]

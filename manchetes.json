@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
-  "fonte": "CNN Brasil",
-  "ts": 1798008306.0,
+  "titulo": "Polícia faz operação contra suspeitos de planejar ataques em Brasília",
+  "fonte": "Poder360",
+  "ts": 1798023587.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia faz operação contra suspeitos de planejar ataques em Brasília",
-  "fonte": "Poder360",
-  "ts": 1798023587.0,
+  "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+  "fonte": "CNN Brasil",
+  "ts": 1798008306.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+  "fonte": "G1",
+  "ts": 1797963607.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Operação da PF não inclui entre os alvos ex-ministro de Dilma, sócio de Willer Tomaz por 9 anos",
+  "fonte": "Diário do Poder",
+  "ts": 1797994860.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Operação da PF não inclui entre os alvos ex-ministro de Dilma, sócio de Willer Tomaz por 9 anos",
-  "fonte": "Diário do Poder",
-  "ts": 1797994860.0,
+  "titulo": "Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135, em Buenópolis",
+  "fonte": "G1",
+  "ts": 1798026507.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ônibus de turismo capota na MGC-135 e motorista morre preso às ferragens",
-  "fonte": "Estado de Minas",
-  "ts": 1798027860.0,
+  "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+  "fonte": "Climatempo",
+  "ts": 1798032425.0,
   "secao": "Brasil"
  },
  {
@@ -72,21 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
-  "fonte": "Climatempo",
-  "ts": 1798032425.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
-  "fonte": "CNN Brasil",
-  "ts": 1797947153.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "BR-381: incêndio em caminhão bloqueia trânsito na Grande BH",
-  "fonte": "Estado de Minas",
-  "ts": 1798023900.0,
+  "titulo": "BR-381: caminhão pega fogo e fecha os dois sentidos da rodovia em Caeté, na Grande BH",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1798024647.0,
   "secao": "Brasil"
  },
  {
