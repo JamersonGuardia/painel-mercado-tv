@@ -18,57 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA anunciam mais exercícios militares perto de Cuba",
-  "fonte": "G1",
-  "ts": 1797958473.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alece aprova Orçamento recorde de R$ 52,4 bilhões do novo Governo Elmano, com 48% para salários - PontoPoder",
-  "fonte": "Diário do Nordeste",
-  "ts": 1797966210.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
   "fonte": "UOL",
   "ts": 1797966163.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Onda de calor atinge todas as regiões e temperaturas podem ficar até 7°C acima da média nos últimos dias de 2026",
-  "fonte": "G1",
-  "ts": 1797936271.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
-  "fonte": "CNN Brasil",
-  "ts": 1797952864.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho convida vereador do PL para ser secretário de Comunicação",
-  "fonte": "Estado de Minas",
-  "ts": 1797961080.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
-  "fonte": "G1",
-  "ts": 1797963607.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Falha de energia interrompe circulação na Linha 8-Diamante e deixa plataformas lotadas; passageiros relatam espera de 45 minutos",
-  "fonte": "G1",
-  "ts": 1797976170.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
-  "fonte": "CNN Brasil",
-  "ts": 1797947153.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +30,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Poço funerário de filho do faraó Ramsés II é descoberto e sarcófago de granito rosa tem nome do príncipe e os títulos reais da Rainha Isetnofret",
+  "titulo": "Forças dos Estados Unidos fazem treinamentos militares perto de Cuba e aumentam pressão sobre governo da ilha",
+  "fonte": "G1",
+  "ts": 1797987889.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Natal de fornalha: onda de calor chega ao ES e deve durar até o ano-novo",
+  "fonte": "A Gazeta",
+  "ts": 1797951540.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã culpa EUA por ataque com drone que mata quatro no Iraque",
+  "fonte": "UOL Notícias",
+  "ts": 1797940003.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cleitinho convida vereador do PL para ser secretário de Comunicação",
+  "fonte": "Estado de Minas",
+  "ts": 1797961080.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Após revogação de vistos, China alerta EUA para não interferirem mais em suas relações na América Latina",
   "fonte": "CNN Brasil",
-  "ts": 1797896961.0,
+  "ts": 1797952864.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Falha de energia interrompe circulação na Linha 8-Diamante e deixa plataformas lotadas; passageiros relatam espera de 45 minutos",
+  "fonte": "G1",
+  "ts": 1797976170.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+  "fonte": "G1",
+  "ts": 1797963607.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Merz rejeita proibição da AfD na Alemanha",
-  "fonte": "Crusoé",
-  "ts": 1797954260.0,
+  "titulo": "Homem que dopou e estuprou esposa é condenado à prisão perpétua no Reino Unido",
+  "fonte": "CNN Brasil",
+  "ts": 1797947153.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "STF toma decisão inédita e nega redução de pena de empresário de SC que agrediu policiais em bloqueio de rodovia",
+  "fonte": "NSC Total",
+  "ts": 1797972915.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Poço funerário de filho do faraó Ramsés II é descoberto e sarcófago de granito rosa tem nome do príncipe e os títulos reais da Rainha Isetnofret",
+  "fonte": "CNN Brasil",
+  "ts": 1797896961.0,
   "secao": "Mundo"
  }
 ]

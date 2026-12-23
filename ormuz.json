@@ -50,6 +50,11 @@
   "ts": 1797950040.0
  },
  {
+  "titulo": "Os preços do petróleo oscilaram em meio ao incidente com um navio cargueiro no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797928705.0
+ },
+ {
   "titulo": "A Dominância Energética do Trump e crise do Estreito de Ormuz",
   "fonte": "OPEB",
   "ts": 1797926031.0
@@ -60,18 +65,13 @@
   "ts": 1797909272.0
  },
  {
-  "titulo": "Conflito no Estreito de Ormuz: Rota Vital para Petróleo em Crise e Aumenta Tensão Militar entre Irã e EUA",
-  "fonte": "Repórter Maceió",
-  "ts": 1797908820.0
- },
- {
-  "titulo": "Marinha Iraniana Confirma Atingimento de Navio-Tanque por Mina em Ormuz Enquanto Teerã Realiza Ataques no Kuwait",
-  "fonte": "Repórter Maceió",
-  "ts": 1797908760.0
- },
- {
   "titulo": "Marinha iraniana diz que navio-tanque atingiu mina em Ormuz; Teerã relata ataque a Patriot no Kuwait",
   "fonte": "Tribuna do Sertão",
   "ts": 1797908580.0
+ },
+ {
+  "titulo": "Terceiro ataque com mina contra petroleiro perto do Estreito de Ormuz em uma semana mantém petróleo perto de US$ 91 e empurra juro de 10 anos acima de 5%",
+  "fonte": "CEO Economy",
+  "ts": 1797900860.0
  }
 ]

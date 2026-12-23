@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Brent ultrapassa US$93 por barril, conflito no Médio Oriente impulsiona preços",
+  "fonte": "IDNFinancials",
+  "ts": 1797991200.0
+ },
+ {
   "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
   "fonte": "Estadão",
   "ts": 1797983865.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras cai 19% desde outubro, mas Itaú BBA ainda vê espaço para alta de quase 50%",
   "fonte": "Estadão",
   "ts": 1797945902.0
- },
- {
-  "titulo": "O preço do petróleo Brent sobe mais de 3% enquanto a alta se aproxima de uma resistência técnica importante",
-  "fonte": "Traders Union",
-  "ts": 1797945850.0
  }
 ]
