@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Desmoronamento de terra atinge residência com ao menos quatro pessoas em Franco da Rocha (SP); adolescente é resgatada com vida",
-  "fonte": "CNN Brasil",
-  "ts": 1798018100.0,
+  "titulo": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de 4 pessoas dormia no imóvel",
+  "fonte": "G1",
+  "ts": 1798017604.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Samuel Pessôa e George Santoro devem fazer parte da equipe de Trabuco, dizem fontes",
-  "fonte": "Valor Econômico",
-  "ts": 1797970277.0,
+  "titulo": "Lula encerra 2026 com 47% de aprovação e 45% de desaprovação, aponta Quaest",
+  "fonte": "Brasil 247",
+  "ts": 1798020734.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula encerra 2026 com 47% de aprovação e 45% de desaprovação, aponta Quaest",
-  "fonte": "Brasil 247",
-  "ts": 1798020734.0,
+  "titulo": "Trabuco aguarda aval de Lula para anunciar equipe da Fazenda",
+  "fonte": "CNN Brasil",
+  "ts": 1798008306.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Jéssica Sant'Ana: Novo PAC supera previsão e busca ajudar a elevar investimento a 20% do PIB",
-  "fonte": "UOL Economia",
-  "ts": 1798026581.0,
+  "titulo": "Com Robinho na lista de beneficiados na região de Piracicaba, saidinha de presos começa nesta quarta",
+  "fonte": "G1",
+  "ts": 1797994800.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa",
-  "fonte": "CNN Brasil",
-  "ts": 1798007599.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
-  "fonte": "UOL",
-  "ts": 1797966163.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Novo embaixador dos EUA comemora aval do governo: \"Mal podemos esperar para ir ao Brasil\"",
-  "fonte": "CNN Brasil",
-  "ts": 1798002034.0,
+  "titulo": "Jéssica Sant'Ana: Novo PAC supera previsão e busca ajudar a elevar investimento a 20% do PIB",
+  "fonte": "UOL Economia",
+  "ts": 1798014600.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Posse de Lula: extremista é preso em flagrante em casa com bombas em SP",
-  "fonte": "Metrópoles",
-  "ts": 1798021980.0,
+  "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+  "fonte": "Climatempo",
+  "ts": 1798021512.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Por que a tomada hostil do prédio da Cruz Vermelha por Trump deveria acender alertas de corrupção?",
-  "fonte": "CNN Brasil",
-  "ts": 1797979027.0,
+  "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
+  "fonte": "UOL",
+  "ts": 1797966163.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Brasil dá aval a embaixador dos EUA, que devolvem visto a Maria Luiza Viotti",
+  "fonte": "Poder360",
+  "ts": 1797983599.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa: melhorar este mundo começando por nós e pelos ambientes em que vivemos",
+  "fonte": "Vatican News",
+  "ts": 1797848474.0,
   "secao": "Mundo"
  }
 ]

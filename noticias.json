@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798028700.0
+ },
+ {
   "titulo": "Mercados nesta quarta, minério, petróleo, JCP do Banrisul, Wiz e do Banco ABC Brasil, notícia da Axia, Petrobras e de outras companhias",
   "fonte": "Finance News",
   "ts": 1798026358.0
+ },
+ {
+  "titulo": "Petróleo despenca com alívio geopolítico e aumento dos estoques nos EUA",
+  "fonte": "ADVFN",
+  "ts": 1798025095.0
  },
  {
   "titulo": "Data centers: o próximo cliente da JV de lubrificantes da Ipiranga e Chevron?",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1797971875.0
- },
- {
-  "titulo": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
-  "fonte": "InfoMoney",
-  "ts": 1797970894.0
- },
- {
-  "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
-  "fonte": "Canal Rural",
-  "ts": 1797970611.0
  }
 ]
