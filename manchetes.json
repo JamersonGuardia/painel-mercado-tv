@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
+  "titulo": "El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
   "fonte": "G1",
-  "ts": 1798041233.0,
+  "ts": 1798034384.0,
   "secao": "Mundo"
  },
  {
@@ -30,21 +30,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "El Niño na América do Sul: Paraguai declara catástrofe climática e coloca Exército nas ruas; 34 morrem no Peru",
+  "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
   "fonte": "G1",
-  "ts": 1798034384.0,
+  "ts": 1798041233.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja dados por estado",
-  "fonte": "Jovem Pan",
-  "ts": 1798022436.0,
+  "titulo": "Caos no cartão-postal: guerra entre facções no Leme tem invasão por área militar na Urca, tiroteio e medo",
+  "fonte": "O GLOBO",
+  "ts": 1798032862.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
-  "fonte": "Jovem Pan",
-  "ts": 1798025073.0,
+  "titulo": "Enchentes associadas ao El Niño deixam 35 trabalhadores presos em mina na Bolívia e 6 mortos",
+  "fonte": "G1",
+  "ts": 1798024903.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +54,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797987060.0,
+  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
+  "fonte": "Jovem Pan",
+  "ts": 1798025073.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja dados por estado",
+  "fonte": "Jovem Pan",
+  "ts": 1798022436.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
+  "fonte": "BBC",
+  "ts": 1797932573.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Flávio diz que ficará ao lado de Eduardo em meio a disputas com Nikolas",
   "fonte": "Poder360",
-  "ts": 1798038471.0,
+  "ts": 1798050700.0,
   "secao": "Brasil"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
-  "fonte": "UOL",
-  "ts": 1797966163.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135, em Buenópolis",
-  "fonte": "G1",
-  "ts": 1798026507.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "ONU forçada a nomear secretária-geral interina após Reino Unido bloquear eleição de Lana Nusseibeh",
-  "fonte": "Público",
-  "ts": 1797947579.0,
+  "titulo": "Em 4 pontos, o que se sabe sobre os misteriosos novos casos de coronavírus na China",
+  "fonte": "O GLOBO",
+  "ts": 1798031303.0,
   "secao": "Mundo"
  }
 ]

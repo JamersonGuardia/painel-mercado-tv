@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "PETR3: Petrobras assina contrato para FPSO de Albacora",
+  "fonte": "Suno - Investimentos Inteligentes",
+  "ts": 1798051811.0
+ },
+ {
+  "titulo": "O petróleo Brent é cotado a US$ 84,78 por barril em dezembro",
+  "fonte": "Data Portuaria",
+  "ts": 1798050144.0
+ },
+ {
+  "titulo": "Excedente de petróleo em 2027: por que o Brent resiste?",
+  "fonte": "EBC Financial Group",
+  "ts": 1798048200.0
+ },
+ {
   "titulo": "Petróleo recua quase 3% após Trump descartar ação militar imediata contra o Irã",
   "fonte": "n3news.com.br",
   "ts": 1798047420.0
@@ -75,9 +90,9 @@
   "ts": 1798021258.0
  },
  {
-  "titulo": "Petrobras amplia prazo para cumprir política de preços de combustíveis",
-  "fonte": "InfoMoney",
-  "ts": 1798020124.0
+  "titulo": "Petrobras (PETR4) amplia prazo para cumprir política de preços de combustíveis",
+  "fonte": "Money Times",
+  "ts": 1798017900.0
  },
  {
   "titulo": "Petróleo Brent cai em meio à predominância dos vendedores no intraday e a sinais mistos de momentum",
@@ -108,20 +123,5 @@
   "titulo": "Ibovespa recupera terreno com alta do petróleo e força da Petrobras; dólar fecha em queda",
   "fonte": "Estadão",
   "ts": 1798002624.0
- },
- {
-  "titulo": "Preços do petróleo sobem com guerra no Irã, 23 dez. 2026",
-  "fonte": "CMB News",
-  "ts": 1797998703.0
- },
- {
-  "titulo": "Preços do petróleo saltam mais de 3% com escalada de ataques no Oriente Médio",
-  "fonte": "TradingKey",
-  "ts": 1797995148.0
- },
- {
-  "titulo": "A Motul reforça a proteção do usuário com um sistema de autenticação de lubrificantes genuínos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797991888.0
  }
 ]
