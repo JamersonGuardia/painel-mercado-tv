@@ -80,11 +80,6 @@
   "ts": 1798020124.0
  },
  {
-  "titulo": "Os preços do petróleo inverteram a tendência e caíram após novos sinais do presidente dos EUA.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798019360.0
- },
- {
   "titulo": "Petróleo Brent cai em meio à predominância dos vendedores no intraday e a sinais mistos de momentum",
   "fonte": "Traders Union",
   "ts": 1798017585.0
@@ -123,5 +118,10 @@
   "titulo": "Preços do petróleo saltam mais de 3% com escalada de ataques no Oriente Médio",
   "fonte": "TradingKey",
   "ts": 1797995148.0
+ },
+ {
+  "titulo": "A Motul reforça a proteção do usuário com um sistema de autenticação de lubrificantes genuínos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797991888.0
  }
 ]
