@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
+  "fonte": "InfoMoney",
+  "ts": 1798032092.0
+ },
+ {
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
@@ -118,10 +123,5 @@
   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares",
   "fonte": "RTP",
   "ts": 1797973011.0
- },
- {
-  "titulo": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz",
-  "fonte": "Valor Econômico",
-  "ts": 1797971875.0
  }
 ]
