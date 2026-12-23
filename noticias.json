@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
+  "fonte": "Estadão",
+  "ts": 1797983865.0
+ },
+ {
   "titulo": "Petróleo fecha em alta com prêmio de risco elevado por tensões no Oriente Médio",
   "fonte": "eixos",
   "ts": 1797979160.0
@@ -18,6 +23,11 @@
   "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
   "fonte": "TV Sim Brasil",
   "ts": 1797973952.0
+ },
+ {
+  "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
+  "fonte": "RTP",
+  "ts": 1797973267.0
  },
  {
   "titulo": "Petróleo sobe pela 4ª sessão seguida e Brent ultrapassa US$ 90 com tensão no Golfo Pérsico",
@@ -113,15 +123,5 @@
   "titulo": "O preço do petróleo Brent sobe mais de 3% enquanto a alta se aproxima de uma resistência técnica importante",
   "fonte": "Traders Union",
   "ts": 1797945850.0
- },
- {
-  "titulo": "Agenda 2027: ICL aponta desafios e prioridades do mercado de combustíveis e lubrificantes para o próximo ano",
-  "fonte": "Instituto Combustível Legal",
-  "ts": 1797941957.0
- },
- {
-  "titulo": "Barril de petróleo da OPEP sobe 16,77% para 21,44 dólares",
-  "fonte": "RTP",
-  "ts": 1797940715.0
  }
 ]
