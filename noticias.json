@@ -75,6 +75,11 @@
   "ts": 1798020124.0
  },
  {
+  "titulo": "Petróleo Brent cai em meio à predominância dos vendedores no intraday e a sinais mistos de momentum",
+  "fonte": "Traders Union",
+  "ts": 1798017585.0
+ },
+ {
   "titulo": "Petróleo sobe mais de 3% com aumento do prêmio de risco por tensões no Oriente Médio",
   "fonte": "Bahia Na Política",
   "ts": 1798014300.0
@@ -118,10 +123,5 @@
   "titulo": "Brent ultrapassa US$93 por barril, conflito no Médio Oriente impulsiona preços",
   "fonte": "IDNFinancials",
   "ts": 1797991200.0
- },
- {
-  "titulo": "Os preços do petróleo bruto dispararam com o aumento das tensões no Oriente Médio.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797989137.0
  }
 ]
