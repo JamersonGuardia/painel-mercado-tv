@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras anuncia compra de campos de petróleo e parceria com empresa da Malásia para construção de plataforma",
+  "fonte": "Repórter PB",
+  "ts": 1798039440.0
+ },
+ {
   "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
   "fonte": "Agência iNFRA",
   "ts": 1798036388.0
@@ -18,6 +23,11 @@
   "titulo": "Petróleo hoje: declarações de Trump sobre o Irã levam Brent para perto de US$ 90",
   "fonte": "Invezz",
   "ts": 1798033479.0
+ },
+ {
+  "titulo": "Petrobras, PRIO e Brava recuam na Bolsa com queda do petróleo",
+  "fonte": "Traders Union",
+  "ts": 1798032350.0
  },
  {
   "titulo": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
@@ -113,15 +123,5 @@
   "titulo": "Os preços do petróleo bruto dispararam com o aumento das tensões no Oriente Médio.",
   "fonte": "Vietnam.vn",
   "ts": 1797989137.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (23 de dezembro de 2026): O petróleo bruto WTI e o Brent aumentaram mais de 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797988531.0
- },
- {
-  "titulo": "Petrobras estende prazo para avaliar defasagem de preços do diesel e da gasolina",
-  "fonte": "Estadão",
-  "ts": 1797983865.0
  }
 ]

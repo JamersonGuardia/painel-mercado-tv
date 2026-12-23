@@ -1,32 +1,20 @@
 [
  {
-  "titulo": "Deslizamento de terra derruba muro e causa desabamento de sobrado com família de 4 pessoas na Grande SP; 3 seguem soterradas",
+  "titulo": "Desabamento de sobrado deixa duas mulheres mortas e homem soterrado",
   "fonte": "G1",
   "ts": 1798017604.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
+  "titulo": "Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem",
   "fonte": "G1",
-  "ts": 1798024517.0,
+  "ts": 1798031755.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Polícia faz operação contra suspeitos de planejar ataques em Brasília",
-  "fonte": "Poder360",
-  "ts": 1798023587.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia ataca Ucrânia e mata ao menos 14 às vésperas de trégua de Natal",
-  "fonte": "UOL Notícias",
-  "ts": 1798024868.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabuco avança na escolha de equipe da Fazenda",
+  "titulo": "Análise: Confirmação de Samuel Pessôa será teste da autonomia de Trabuco",
   "fonte": "Valor Econômico",
-  "ts": 1798012801.0,
+  "ts": 1798029864.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula encerra 2026 com 47% de aprovação e 45% de desaprovação, aponta Quaest",
-  "fonte": "Brasil 247",
-  "ts": 1798020734.0,
+  "titulo": "Grupos extremistas alvos de operação miravam ministros do STF, diz Polícia Civil",
+  "fonte": "CNN Brasil",
+  "ts": 1798026979.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
+  "fonte": "Jovem Pan",
+  "ts": 1798025073.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula é mais aprovado que desaprovado em 13 Estados, diz Quaest",
+  "fonte": "Poder360",
+  "ts": 1798026729.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Análise: Por que a tomada hostil do prédio da Cruz Vermelha por Trump deveria acender alertas de corrupção?",
+  "fonte": "CNN Brasil",
+  "ts": 1797979027.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135, em Buenópolis",
+  "fonte": "G1",
+  "ts": 1798026507.0,
   "secao": "Brasil"
  },
  {
@@ -54,18 +66,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Acabou a paciência do Brasil com o Trump 2.0",
-  "fonte": "O GLOBO",
-  "ts": 1797994800.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ônibus cai em ribanceira e deixa uma pessoa morta e feridos na BR-135, em Buenópolis",
-  "fonte": "G1",
-  "ts": 1798026507.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "ONU forçada a nomear secretária-geral interina após Reino Unido bloquear eleição de Lana Nusseibeh",
   "fonte": "Público",
   "ts": 1797947579.0,
@@ -78,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Por que a tomada hostil do prédio da Cruz Vermelha por Trump deveria acender alertas de corrupção?",
-  "fonte": "CNN Brasil",
-  "ts": 1797979027.0,
+  "titulo": "Acabou a paciência do Brasil com o Trump 2.0",
+  "fonte": "O GLOBO",
+  "ts": 1797994800.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "China tem primeiros casos de coronavírus Mers em uma década e comunica OMS",
-  "fonte": "UOL",
-  "ts": 1797966163.0,
+  "titulo": "Chips da Nvidia foram usados em drones do Irã que atacaram militares dos EUA no Oriente Médio",
+  "fonte": "O GLOBO",
+  "ts": 1797984584.0,
   "secao": "Mundo"
  }
 ]
