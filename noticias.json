@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras na eólica: a conta ainda é do petróleo",
+  "fonte": "www.ativovirtual.com.br",
+  "ts": 1798115003.0
+ },
+ {
   "titulo": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
   "fonte": "Money Times",
   "ts": 1798110000.0
@@ -118,10 +123,5 @@
   "titulo": "O petróleo Brent é cotado a US$ 84,78 por barril em dezembro",
   "fonte": "Data Portuaria",
   "ts": 1798050144.0
- },
- {
-  "titulo": "Excedente de petróleo em 2027: por que o Brent resiste?",
-  "fonte": "EBC Financial Group",
-  "ts": 1798048200.0
  }
 ]
