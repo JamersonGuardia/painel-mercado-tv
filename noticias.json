@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços dos combustíveis hoje, 24 de dezembro: Os preços mundiais do petróleo despencam antes do reajuste de preços.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798072111.0
+ },
+ {
   "titulo": "Trump acalma tensões com o Irão e preço do petróleo mundial cai 3%",
   "fonte": "IDNFinancials",
   "ts": 1798070700.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras, PRIO e Brava recuam na Bolsa com queda do petróleo",
   "fonte": "Traders Union",
   "ts": 1798032350.0
- },
- {
-  "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1798028700.0
  }
 ]
