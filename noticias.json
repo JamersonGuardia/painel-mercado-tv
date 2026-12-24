@@ -1,7 +1,22 @@
 [
  {
+  "titulo": "Taxação do petróleo brasileiro avança sobre 2027; entenda a medida",
+  "fonte": "cenarium",
+  "ts": 1798133107.0
+ },
+ {
+  "titulo": "Brent se mantém acima de US$ 90 em meio a tensões no Oriente Médio",
+  "fonte": "Traders Union",
+  "ts": 1798117846.0
+ },
+ {
+  "titulo": "Petrobras antecipa meta de produção em Búzios e já estuda ampliar capacidade da P-79",
+  "fonte": "Brasil 247",
+  "ts": 1798117022.0
+ },
+ {
   "titulo": "Petrobras na eólica: a conta ainda é do petróleo",
-  "fonte": "www.ativovirtual.com.br",
+  "fonte": "ativovirtual.com.br",
   "ts": 1798115003.0
  },
  {
@@ -20,19 +35,24 @@
   "ts": 1798108300.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798106537.0
+ },
+ {
   "titulo": "Project Rally One escolhe lubrificantes Eurol para estreia no WRC",
   "fonte": "Revista Pós-Venda",
   "ts": 1798106445.0
  },
  {
+  "titulo": "Previsão do preço do petróleo Brent: expectativa de movimento lateral entre o suporte de $88,97 e a resistência de $90,94",
+  "fonte": "Traders Union",
+  "ts": 1798103994.0
+ },
+ {
   "titulo": "Previsão do petróleo Brent: Goldman Sachs e Morgan Stanley veem preços menores em 2027",
   "fonte": "Invezz",
   "ts": 1798103649.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798102892.0
  },
  {
   "titulo": "Os preços mundiais do petróleo permaneceram estáveis ​​em meio a preocupações com o aumento dos custos.",
@@ -45,14 +65,14 @@
   "ts": 1798076769.0
  },
  {
+  "titulo": "Os preços mundiais do petróleo caíram mais de 3% após a declaração do presidente dos EUA sobre o Irã.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798076721.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje, 24 de dezembro: Os preços mundiais do petróleo despencam antes do reajuste de preços.",
   "fonte": "Vietnam.vn",
   "ts": 1798072111.0
- },
- {
-  "titulo": "Os preços do petróleo podem cair drasticamente em 2027, à medida que o Oriente Médio aumenta sua oferta.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798071603.0
  },
  {
   "titulo": "Trump acalma tensões com o Irão e preço do petróleo mundial cai 3%",
@@ -103,25 +123,5 @@
   "titulo": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
   "fonte": "InfoMoney",
   "ts": 1798057241.0
- },
- {
-  "titulo": "Petrobras contrata construção de FPSO para revitalizar Albacora",
-  "fonte": "Agência iNFRA",
-  "ts": 1798055014.0
- },
- {
-  "titulo": "Petrobras (PETR4) conclui compra de fatia da Petronas na Bacia de Campos",
-  "fonte": "Safra",
-  "ts": 1798054819.0
- },
- {
-  "titulo": "PETR3: Petrobras assina contrato para FPSO de Albacora",
-  "fonte": "Suno - Investimentos Inteligentes",
-  "ts": 1798051811.0
- },
- {
-  "titulo": "O petróleo Brent é cotado a US$ 84,78 por barril em dezembro",
-  "fonte": "Data Portuaria",
-  "ts": 1798050144.0
  }
 ]

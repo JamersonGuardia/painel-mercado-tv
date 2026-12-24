@@ -1,32 +1,56 @@
 [
  {
-  "titulo": "Trabuco confirma nova equipe econômica: veja os 5 desafios do time do novo ministro",
-  "fonte": "O GLOBO",
-  "ts": 1798111883.0,
+  "titulo": "Ajustes fiscais ou gastos como solução? Como se divide a equipe de Trabuco",
+  "fonte": "BBC",
+  "ts": 1798106169.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
+  "titulo": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
   "fonte": "G1",
-  "ts": 1798067327.0,
+  "ts": 1798119688.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha, na Grande SP",
-  "fonte": "CNN Brasil",
-  "ts": 1798096485.0,
+  "titulo": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou e matou três pessoas em Franco da Rocha",
+  "fonte": "G1",
+  "ts": 1798131033.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques de drones ucranianos deixam dois mortos na Rússia durante início de cessar-fogo",
+  "titulo": "EUA e China estendem trégua comercial por seis meses até julho de 2027",
   "fonte": "CNN Brasil",
-  "ts": 1798094270.0,
+  "ts": 1798099700.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho anuncia acordo para pagamento de quase R$ 19 bilhões da União a Minas Gerais",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1798073883.0,
+  "titulo": "Explosão de gás causa incêndio em restaurante de Fortaleza e mata uma mulher",
+  "fonte": "O POVO",
+  "ts": 1798133856.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Guantánamo: por que os EUA controlam base militar em Cuba há mais de 120 anos",
+  "fonte": "R7",
+  "ts": 1798088401.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "'Vou usar o SUS': Cleitinho faz promessa para mandato como governador",
+  "fonte": "Estado de Minas",
+  "ts": 1798122300.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
+  "fonte": "G1",
+  "ts": 1798125518.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cancelamento de voos em Guarulhos deixa aeroporto lotado, revolta passageiros e tem presença da PF em SP",
+  "fonte": "G1",
+  "ts": 1798126328.0,
   "secao": "Brasil"
  },
  {
@@ -36,45 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Grupo suspeito de planejar ataques em Brasília tinha “banco de talentos”",
-  "fonte": "Poder360",
-  "ts": 1798071910.0,
+  "titulo": "Temporais avançam no Rio Grande do Sul com vendavais e chuva intensa",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798124227.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avalanche de lama no Peru já deixa 61 mortos após chuvas intensas",
-  "fonte": "O GLOBO",
-  "ts": 1798087445.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula anuncia Camilo na Casa Civil; Gleisi e Benedita também ganham ministérios",
-  "fonte": "CartaCapital",
-  "ts": 1798055580.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA e China prorrogam trégua comercial até julho de 2027",
-  "fonte": "UOL Economia",
-  "ts": 1798064061.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula encerra 2026 com 47% de aprovação e 45% de desaprovação, aponta Quaest",
-  "fonte": "Brasil 247",
-  "ts": 1798020734.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Todos a Bordo: Militares irão rastrear 'voo' do Papai Noel; chegada já teve sequestro",
-  "fonte": "UOL Economia",
-  "ts": 1798101000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rio entra no nível de calor 5, o mais alto da escala, pela primeira vez",
+  "titulo": "Atentado a bomba deixa ao menos 27 mortos no Paquistão",
   "fonte": "G1",
-  "ts": 1798058356.0,
+  "ts": 1798099358.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Maioria dos brasileiros acredita que presidente cumprirá suas promessas no Lula 4",
+  "fonte": "Brasil 247",
+  "ts": 1798100571.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Saiba quem é Reginaldo Lopes, escolhido por Lula para comandar a Secretaria de Comunicação da Presidência",
-  "fonte": "Brasil 247",
-  "ts": 1798056306.0,
+  "titulo": "Posse de Lula: com diárias chegando a R$ 20 mil, hotéis estão 75% ocupados",
+  "fonte": "Metrópoles",
+  "ts": 1798003320.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
-  "fonte": "Jovem Pan",
-  "ts": 1798025073.0,
+  "titulo": "Avalanche de lama no Peru já deixa 61 mortos após chuvas intensas",
+  "fonte": "O GLOBO",
+  "ts": 1798087445.0,
   "secao": "Mundo"
  }
 ]
