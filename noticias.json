@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
+  "fonte": "Money Times",
+  "ts": 1798110000.0
+ },
+ {
   "titulo": "Os preços do petróleo bruto Brent caíram abaixo de US$ 90 por barril.",
   "fonte": "Vietnam.vn",
   "ts": 1798108300.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo recua quase 3% após Trump descartar ação militar imediata contra o Irã",
   "fonte": "n3news.com.br",
   "ts": 1798047420.0
- },
- {
-  "titulo": "Petrobras aprova adesão ao programa do governo para baratear diesel",
-  "fonte": "maringaatual.com.br",
-  "ts": 1798047253.0
  }
 ]

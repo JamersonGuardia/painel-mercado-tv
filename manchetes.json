@@ -6,9 +6,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
+  "titulo": "Brasil repudia ameaças dos EUA a Cuba e alerta para \"tragédia humanitária\" em caso de ação militar",
+  "fonte": "CNN Brasil",
+  "ts": 1798100143.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha, na Grande SP",
+  "fonte": "CNN Brasil",
+  "ts": 1798096485.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cessar-fogo entre Ucrânia e Rússia começa e Trump diz: 'Espero que honrem'",
   "fonte": "G1",
-  "ts": 1798067327.0,
+  "ts": 1798071041.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Bombardeios russos à Ucrânia matam 14 pessoas horas antes do começo da pausa no conflito acordada pelos dois países",
-  "fonte": "G1",
-  "ts": 1798071704.0,
+  "titulo": "EUA e China prorrogam trégua comercial até julho de 2027",
+  "fonte": "UOL Economia",
+  "ts": 1798064061.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA e China prorrogam trégua comercial até julho de 2027",
-  "fonte": "UOL Economia",
-  "ts": 1798064061.0,
+  "titulo": "ONU nomeia Catherine Pollard como secretária-geral interina após impasse na escolha do substituto de António Guterres",
+  "fonte": "CNN Brasil",
+  "ts": 1798060153.0,
   "secao": "Mundo"
  },
  {
@@ -54,27 +66,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "ONU nomeia Catherine Pollard como secretária-geral interina após impasse na escolha do substituto de António Guterres",
-  "fonte": "CNN Brasil",
-  "ts": 1798060153.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Flávio diz que ficará ao lado de Eduardo em disputas com Nikolas",
-  "fonte": "Poder360",
-  "ts": 1798050700.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Trabalhadores presos em mina inundada são resgatados na Bolívia",
   "fonte": "G1",
   "ts": 1798083089.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Sobe para três o número de mortos em desmoronamento de casa em Franco da Rocha, na Grande SP",
-  "fonte": "CNN Brasil",
-  "ts": 1798096485.0,
+  "titulo": "Lula encerra 2026 com 47% de aprovação e 45% de desaprovação, aponta Quaest",
+  "fonte": "Brasil 247",
+  "ts": 1798020734.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio entra no nível de calor 5, o mais alto da escala, pela primeira vez",
-  "fonte": "G1",
-  "ts": 1798058356.0,
+  "titulo": "Flávio diz que ficará ao lado de Eduardo em disputas com Nikolas",
+  "fonte": "Poder360",
+  "ts": 1798050700.0,
   "secao": "Brasil"
  },
  {
