@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Com cerveja e picanha em linha com IPCA, Lula 3 tem menor inflação do real",
-  "fonte": "UOL Economia",
-  "ts": 1798101000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Avalanche de lama no Peru já deixa 61 mortos após chuvas intensas",
-  "fonte": "O GLOBO",
-  "ts": 1798087445.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Cleitinho anuncia acordo para pagamento de quase R$ 19 bilhões da União a Minas Gerais",
   "fonte": "Rádio Itatiaia",
   "ts": 1798073883.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA e China prorrogam trégua comercial até julho de 2027",
-  "fonte": "UOL Economia",
-  "ts": 1798064061.0,
+  "titulo": "Avalanche de lama no Peru já deixa 61 mortos após chuvas intensas",
+  "fonte": "O GLOBO",
+  "ts": 1798087445.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trabalhadores presos em mina inundada são resgatados na Bolívia",
-  "fonte": "G1",
-  "ts": 1798083089.0,
+  "titulo": "EUA e China prorrogam trégua comercial até julho de 2027",
+  "fonte": "UOL Economia",
+  "ts": 1798064061.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Trabalhadores presos em mina inundada são resgatados na Bolívia",
+  "fonte": "G1",
+  "ts": 1798083089.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Calor sufocante: com 36°C, São Paulo bate recorde pelo segundo dia seguido em meio à onda de El Niño",
+  "fonte": "CNN Brasil",
+  "ts": 1798057109.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
   "fonte": "Jovem Pan",
   "ts": 1798025073.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Flávio diz que ficará ao lado de Eduardo em disputas com Nikolas",
-  "fonte": "Poder360",
-  "ts": 1798050700.0,
+  "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história; estado emite alerta",
+  "fonte": "CNN Brasil",
+  "ts": 1798059290.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Você esteve atento às notícias de 2026? Responda ao quiz e teste seus conhecimentos sobre o que aconteceu no Brasil e fora dele",
-  "fonte": "O GLOBO",
-  "ts": 1797994800.0,
+  "titulo": "Todos a Bordo: Militares irão rastrear 'voo' do Papai Noel; chegada já teve sequestro",
+  "fonte": "UOL Economia",
+  "ts": 1798101000.0,
   "secao": "Mundo"
  }
 ]
