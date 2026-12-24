@@ -6,45 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
-  "fonte": "G1",
-  "ts": 1798119688.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Justiça decreta prisão de responsável por obra irregular ao lado de imóvel que desabou e matou três pessoas em Franco da Rocha",
-  "fonte": "G1",
-  "ts": 1798131033.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA e China estendem trégua comercial por seis meses até julho de 2027",
-  "fonte": "CNN Brasil",
-  "ts": 1798099700.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Explosão de gás causa incêndio em restaurante de Fortaleza e mata uma mulher",
-  "fonte": "O POVO",
-  "ts": 1798133856.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Guantánamo: por que os EUA controlam base militar em Cuba há mais de 120 anos",
-  "fonte": "R7",
-  "ts": 1798088401.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "'Vou usar o SUS': Cleitinho faz promessa para mandato como governador",
-  "fonte": "Estado de Minas",
-  "ts": 1798122300.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
-  "fonte": "G1",
-  "ts": 1798125518.0,
+  "titulo": "China pede diálogo com EUA sobre chips e confirma extensão da trégua comercial até julho/2027",
+  "fonte": "UOL Economia",
+  "ts": 1798135080.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +18,51 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "ONU nomeia Catherine Pollard como secretária-geral interina após impasse na escolha do substituto de António Guterres",
-  "fonte": "CNN Brasil",
-  "ts": 1798060153.0,
+  "titulo": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
+  "fonte": "G1",
+  "ts": 1798119688.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Temporais avançam no Rio Grande do Sul com vendavais e chuva intensa",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798124227.0,
+  "titulo": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
+  "fonte": "G1",
+  "ts": 1798147679.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
+  "fonte": "CNN Brasil",
+  "ts": 1798141704.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mulher morre em incêndio enquanto preparava ceia de natal em restaurante de Fortaleza",
+  "fonte": "G1",
+  "ts": 1798138372.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump responde “vamos ver” ao ser questionado se assinará projeto de lei sobre controle de exportações de chips de IA Por Reuters",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798025400.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cleitinho promete usar o SUS enquanto for governador de Minas Gerais: 'quero dar bom exemplo",
+  "fonte": "O Tempo",
+  "ts": 1798115370.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
+  "fonte": "G1",
+  "ts": 1798125518.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Onda de calor predomina em grande parte do país neste Natal",
+  "fonte": "Agência Brasil",
+  "ts": 1798122120.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Maioria dos brasileiros acredita que presidente cumprirá suas promessas no Lula 4",
-  "fonte": "Brasil 247",
-  "ts": 1798100571.0,
+  "titulo": "Notícias",
+  "fonte": "CGE-SP",
+  "ts": 1798145325.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
-  "fonte": "G1",
-  "ts": 1798095600.0,
+  "titulo": "Clima severo interrompe viagens de Natal e afeta 9 mil voos nos EUA",
+  "fonte": "UOL Notícias",
+  "ts": 1798111292.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Posse de Lula: com diárias chegando a R$ 20 mil, hotéis estão 75% ocupados",
-  "fonte": "Metrópoles",
-  "ts": 1798003320.0,
+  "titulo": "Rui Costa promete dedicação e compromisso com brasileiros após ser anunciado como ministro de Minas e Energia",
+  "fonte": "G1",
+  "ts": 1798050699.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avalanche de lama no Peru já deixa 61 mortos após chuvas intensas",
-  "fonte": "O GLOBO",
-  "ts": 1798087445.0,
+  "titulo": "Catherine Pollard é a 1ª mulher da história a assumir o comando da ONU",
+  "fonte": "R7",
+  "ts": 1798112721.0,
   "secao": "Mundo"
  }
 ]

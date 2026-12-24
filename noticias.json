@@ -1,8 +1,28 @@
 [
  {
+  "titulo": "Petrobras atinge produção de 180 mil barris de petróleo por dia na plataforma P-79",
+  "fonte": "Vero Notícias",
+  "ts": 1798151400.0
+ },
+ {
+  "titulo": "Plataforma da Petrobras alcança capacidade de 180 mil barris por dia",
+  "fonte": "TV Guararapes",
+  "ts": 1798144320.0
+ },
+ {
+  "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
+  "fonte": "InfoMoney",
+  "ts": 1798139826.0
+ },
+ {
   "titulo": "Taxação do petróleo brasileiro avança sobre 2027; entenda a medida",
   "fonte": "cenarium",
   "ts": 1798133107.0
+ },
+ {
+  "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
+  "fonte": "RTP",
+  "ts": 1798118694.0
  },
  {
   "titulo": "Brent se mantém acima de US$ 90 em meio a tensões no Oriente Médio",
@@ -33,11 +53,6 @@
   "titulo": "Os preços do petróleo bruto Brent caíram abaixo de US$ 90 por barril.",
   "fonte": "Vietnam.vn",
   "ts": 1798108300.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798106537.0
  },
  {
   "titulo": "Project Rally One escolhe lubrificantes Eurol para estreia no WRC",
@@ -90,6 +105,11 @@
   "ts": 1798062000.0
  },
  {
+  "titulo": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
+  "fonte": "InfoMoney",
+  "ts": 1798061575.0
+ },
+ {
   "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
   "fonte": "eixos",
   "ts": 1798061547.0
@@ -103,25 +123,5 @@
   "titulo": "Petróleo recua 3% após Trump descartar ação militar imediata contra o Irã",
   "fonte": "BPMoney",
   "ts": 1798060418.0
- },
- {
-  "titulo": "Petrobras pode pagar R$ 6,35 por ação em 2027? Veja o cenário para PETR3 e PETR4",
-  "fonte": "O Petróleo",
-  "ts": 1798059096.0
- },
- {
-  "titulo": "Preços do petróleo fecham em queda de 3% após Trump descartar ação militar imediata contra Irã",
-  "fonte": "Terra",
-  "ts": 1798059052.0
- },
- {
-  "titulo": "Guarda Revolucionária diz que quatro petroleiros bateram em minas em Ormuz; petróleo Brent cai a US$ 90,65",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798058700.0
- },
- {
-  "titulo": "Petróleo cai 3% em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-  "fonte": "InfoMoney",
-  "ts": 1798057241.0
  }
 ]

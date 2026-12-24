@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Alemanha rejeita participar de missão militar dos EUA no Estreito de Ormuz",
+  "fonte": "www.portalviu.com.br",
+  "ts": 1798144938.0
+ },
+ {
+  "titulo": "Trump dá ultimato ao Irã e eleva tensão no Estreito de Ormuz",
+  "fonte": "www.portalviu.com.br",
+  "ts": 1798144910.0
+ },
+ {
+  "titulo": "Estreito de Ormuz vira foco de crise após ameaça militar dos EUA",
+  "fonte": "www.portalviu.com.br",
+  "ts": 1798144844.0
+ },
+ {
+  "titulo": "Petróleo fecha sem direção única com fluxo relevante por Ormuz apesar de ataques do Irã",
+  "fonte": "Valor Econômico",
+  "ts": 1798138918.0
+ },
+ {
   "titulo": "O Irã afirma ter destruído um drone americano no Estreito de Ormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1798113330.0
@@ -30,11 +50,6 @@
   "ts": 1798101391.0
  },
  {
-  "titulo": "Mais dois petroleiros atingem minas no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798097051.0
- },
- {
   "titulo": "Fluxos pelo Estreito de Ormuz sustentam queda do petróleo",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1798077720.0
@@ -58,20 +73,5 @@
   "titulo": "Irã confirma explosão de mais dois navios petroleiros no estreito de Hormuz",
   "fonte": "UOL Notícias",
   "ts": 1798038386.0
- },
- {
-  "titulo": "Irão: Guarda Revolucionária diz que três petroleiros explodiram em Ormuz após atingirem minas",
-  "fonte": "Euronews.com",
-  "ts": 1798028893.0
- },
- {
-  "titulo": "Irã afirma que petroleiros atingiram minas em Ormuz e que abateu drone dos EUA",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1798025100.0
- },
- {
-  "titulo": "Novak, da Rússia: Há escassez global de petróleo devido a problemas no Estreito de Ormuz",
-  "fonte": "www.tmgm.com",
-  "ts": 1798021229.0
  }
 ]
