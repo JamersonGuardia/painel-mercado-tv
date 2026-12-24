@@ -1,8 +1,43 @@
 [
  {
+  "titulo": "Os preços do petróleo bruto Brent caíram abaixo de US$ 90 por barril.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798108101.0
+ },
+ {
+  "titulo": "Project Rally One escolhe lubrificantes Eurol para estreia no WRC",
+  "fonte": "Revista Pós-Venda",
+  "ts": 1798106445.0
+ },
+ {
+  "titulo": "Previsão do petróleo Brent: Goldman Sachs e Morgan Stanley veem preços menores em 2027",
+  "fonte": "Invezz",
+  "ts": 1798103649.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798102892.0
+ },
+ {
+  "titulo": "Os preços mundiais do petróleo permaneceram estáveis ​​em meio a preocupações com o aumento dos custos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798081891.0
+ },
+ {
+  "titulo": "Petróleo cai mais de 3% com arrefecimento do conflito entre EUA e Irã e cessar-fogo entre Rússia e Ucrânia",
+  "fonte": "TradingKey",
+  "ts": 1798076769.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje, 24 de dezembro: Os preços mundiais do petróleo despencam antes do reajuste de preços.",
   "fonte": "Vietnam.vn",
   "ts": 1798072111.0
+ },
+ {
+  "titulo": "Os preços do petróleo podem cair drasticamente em 2027, à medida que o Oriente Médio aumenta sua oferta.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798071603.0
  },
  {
   "titulo": "Trump acalma tensões com o Irão e preço do petróleo mundial cai 3%",
@@ -85,43 +120,8 @@
   "ts": 1798047420.0
  },
  {
-  "titulo": "Contenção entre EUA e Irã alivia preocupações com o petróleo no Oriente Médio para traders de Brent",
-  "fonte": "Traders Union",
-  "ts": 1798046980.0
- },
- {
-  "titulo": "Preços do Petróleo caem após declaração de Trump sobre o Irã",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1798045200.0
- },
- {
-  "titulo": "Ações de PRIO e Brava caem com baixa do petróleo; Petrobras vira para alta",
-  "fonte": "InfoMoney",
-  "ts": 1798045037.0
- },
- {
-  "titulo": "PETR4: petróleo subiu, mas outro detalhe ganhou força no radar",
-  "fonte": "Acionista.com.br",
-  "ts": 1798042701.0
- },
- {
-  "titulo": "Petrobras anuncia compra de campos de petróleo e parceria com empresa da Malásia para construção de plataforma",
-  "fonte": "Repórter PB",
-  "ts": 1798039440.0
- },
- {
-  "titulo": "O Projeto Rally One anuncia uma parceria com a fabricante holandesa de lubrificantes Eurol.",
-  "fonte": "AutoHebdo",
-  "ts": 1798033689.0
- },
- {
-  "titulo": "Petróleo hoje: declarações de Trump sobre o Irã levam Brent para perto de US$ 90",
-  "fonte": "Invezz",
-  "ts": 1798033479.0
- },
- {
-  "titulo": "Petrobras, PRIO e Brava recuam na Bolsa com queda do petróleo",
-  "fonte": "Traders Union",
-  "ts": 1798032350.0
+  "titulo": "Petrobras aprova adesão ao programa do governo para baratear diesel",
+  "fonte": "maringaatual.com.br",
+  "ts": 1798047253.0
  }
 ]

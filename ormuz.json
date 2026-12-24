@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Irã diz ter abatido drone dos EUA e destruído embarcação em Hormuz",
+  "fonte": "UOL Notícias",
+  "ts": 1798103812.0
+ },
+ {
+  "titulo": "Quatro petroleiros atingidos por minas no estreito de Ormuz",
+  "fonte": "Euronews.com",
+  "ts": 1798102195.0
+ },
+ {
+  "titulo": "O Irã cifra em onze os navios que chocaram com minas em Ormuz em dois dias",
+  "fonte": "Demócrata",
+  "ts": 1798101391.0
+ },
+ {
   "titulo": "Guarda Revolucionária diz que quatro petroleiros bateram em minas em Ormuz; petróleo Brent cai a US$ 90,65",
   "fonte": "Gazeta do Povo",
   "ts": 1798058700.0
@@ -23,11 +38,6 @@
   "titulo": "Irão: Guarda Revolucionária diz que três petroleiros explodiram em Ormuz após atingirem minas",
   "fonte": "Euronews.com",
   "ts": 1798028893.0
- },
- {
-  "titulo": "Irã diz que petroleiros atingiram minas em Ormuz e afirma ter abatido drone dos EUA em Qeshm",
-  "fonte": "O Liberal",
-  "ts": 1798025862.0
  },
  {
   "titulo": "Irã afirma que petroleiros atingiram minas em Ormuz e que abateu drone dos EUA",
@@ -60,18 +70,8 @@
   "ts": 1798006319.0
  },
  {
-  "titulo": "As Nações Unidas observam progressos nas negociações com o Irã a respeito do Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1797998084.0
- },
- {
   "titulo": "Irão diz que cinco petroleiros sofreram explosões no estreito de Ormuz",
   "fonte": "Notícias ao Minuto",
   "ts": 1797977520.0
- },
- {
-  "titulo": "Brent sobe a US$ 93 após Irã relatar navios em chamas no Estreito de Ormuz",
-  "fonte": "TV Sim Brasil",
-  "ts": 1797973952.0
  }
 ]
