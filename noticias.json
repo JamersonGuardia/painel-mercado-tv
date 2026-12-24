@@ -5,6 +5,11 @@
   "ts": 1798110000.0
  },
  {
+  "titulo": "Petróleo opera sem direção única com alta dos estoques nos EUA e tensões no Oriente Médio",
+  "fonte": "ADVFN",
+  "ts": 1798109256.0
+ },
+ {
   "titulo": "Os preços do petróleo bruto Brent caíram abaixo de US$ 90 por barril.",
   "fonte": "Vietnam.vn",
   "ts": 1798108300.0
@@ -118,10 +123,5 @@
   "titulo": "Excedente de petróleo em 2027: por que o Brent resiste?",
   "fonte": "EBC Financial Group",
   "ts": 1798048200.0
- },
- {
-  "titulo": "Petróleo recua quase 3% após Trump descartar ação militar imediata contra o Irã",
-  "fonte": "n3news.com.br",
-  "ts": 1798047420.0
  }
 ]

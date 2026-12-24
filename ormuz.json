@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Perturbação no Estreito de Ormuz ameaça abastecimento mundial de petróleo e GNL",
-  "fonte": "IDNFinancials",
-  "ts": 1798104600.0
+  "titulo": "O Irã afirma ter destruído um drone americano no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798113330.0
  },
  {
   "titulo": "Irã diz ter abatido drone dos EUA e destruído embarcação em Hormuz",
@@ -55,11 +55,6 @@
   "ts": 1798021229.0
  },
  {
-  "titulo": "O Irã garante que outros dois petroleiros colidiram com minas ao atravessar Ormuz escoltados pelos EUA",
-  "fonte": "Demócrata",
-  "ts": 1798016348.0
- },
- {
   "titulo": "Restrições no estreito de Ormuz devem afetar mercado energético por 25 anos, diz diretor da AIE",
   "fonte": "Tribuna do Sertão",
   "ts": 1798013760.0
@@ -73,5 +68,10 @@
   "titulo": "Estados Unidos alertam para rápida escalada das hostilidades com o Irão no Estreito de Ormuz",
   "fonte": "Euronews.com",
   "ts": 1798006319.0
+ },
+ {
+  "titulo": "As Nações Unidas observam progressos nas negociações com o Irã a respeito do Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1797998084.0
  }
 ]
