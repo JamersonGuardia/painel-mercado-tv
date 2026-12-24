@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Trump acalma tensões com o Irão e preço do petróleo mundial cai 3%",
+  "fonte": "IDNFinancials",
+  "ts": 1798070700.0
+ },
+ {
   "titulo": "Petróleo cai 3% após Trump recuar sobre o Irã, e Petrobras ganha fôlego",
   "fonte": "TV Sim Brasil",
   "ts": 1798062533.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo recua após Trump afirmar que não há planos de atacar o Irã",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798028700.0
- },
- {
-  "titulo": "Petróleo da OPEP atinge novo máximo desde julho de 2014 ao subir para 103,89 dólares",
-  "fonte": "RTP",
-  "ts": 1798026573.0
  }
 ]
