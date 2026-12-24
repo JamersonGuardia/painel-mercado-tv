@@ -12,15 +12,39 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Trabuco terá na equipe economista ligada à Open Society",
+  "fonte": "Poder360",
+  "ts": 1798057617.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Brasil diz que exercícios militares dos EUA perto de Cuba é 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
+  "fonte": "G1",
+  "ts": 1798067327.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história",
   "fonte": "CNN Brasil",
   "ts": 1798059290.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Guerra à vista? Diferença para os EUA em poder militar gera temor no regime de Cuba",
-  "fonte": "Gazeta do Povo",
-  "ts": 1797987060.0,
+  "titulo": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
+  "fonte": "G1",
+  "ts": 1798049433.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Deslizamento de terra na Grande SP deixa 2 mortos e 1 soterrado; adolescente é resgatada com vida",
+  "fonte": "Estadão",
+  "ts": 1798025771.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Finlândia afirma que artefato não tripulado derrubado em seu território cruzou a fronteira com a Rússia",
+  "fonte": "O GLOBO",
+  "ts": 1798050841.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
-  "fonte": "G1",
-  "ts": 1798049433.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
-  "fonte": "G1",
-  "ts": 1798042716.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Finlândia afirma que artefato não tripulado derrubado em seu território cruzou a fronteira com a Rússia",
-  "fonte": "O GLOBO",
-  "ts": 1798050841.0,
+  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
+  "fonte": "Jovem Pan",
+  "ts": 1798025073.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
   "fonte": "G1",
   "ts": 1798041233.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "PSB declara apoio a Alcolumbre e é o quinto partido a endossar sua reeleição à presidência do Senado",
-  "fonte": "O GLOBO",
-  "ts": 1798040262.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump sinaliza fim da ajuda financeira dos EUA a Israel e critica Netanyahu",
-  "fonte": "Jovem Pan",
-  "ts": 1798025073.0,
   "secao": "Mundo"
  }
 ]
