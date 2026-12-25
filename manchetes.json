@@ -1,32 +1,32 @@
 [
  {
-  "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-  "fonte": "Agência Brasil",
-  "ts": 1798158300.0,
+  "titulo": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país",
+  "fonte": "G1",
+  "ts": 1798208119.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa Leão XIV faz apelo de Natal sobre riscos da IA e sofrimento causado por guerras",
-  "fonte": "Valor Econômico",
-  "ts": 1798198347.0,
+  "titulo": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
+  "fonte": "G1",
+  "ts": 1798200113.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Alinhada ao governo, Laura Carvalho defende ajuste com aumento de arrecadação",
+  "titulo": "Temporal provoca estragos e transtornos no RS; mais de 50 mil pontos estão sem energia elétrica",
+  "fonte": "GZH",
+  "ts": 1798203562.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
   "fonte": "Poder360",
-  "ts": 1798155120.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Da quase guerra nuclear à ameaça de invasão: A cronologia da relação tensa entre Cuba e EUA",
-  "fonte": "CNN Brasil",
-  "ts": 1798134508.0,
+  "ts": 1798197626.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Desabamento de casa deixa pai e filho adolescente feridos em São Paulo",
-  "fonte": "UOL Notícias",
-  "ts": 1798193798.0,
+  "titulo": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
+  "fonte": "O GLOBO",
+  "ts": 1798208664.0,
   "secao": "Brasil"
  },
  {
@@ -36,45 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Natal tem onda de calor sufocante em vários estados do Brasil que deixa a temperatura até 5ºC acima da média; veja até quando vai",
+  "titulo": "Cleitinho faz chamada com Flávio Bolsonaro e passa Natal com cotados para futuro governo de Minas",
+  "fonte": "O Tempo",
+  "ts": 1798206515.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Finlândia diz que objeto abatido pelo país seria um míssil de cruzeiro russo",
   "fonte": "CNN Brasil",
-  "ts": 1798180384.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
-  "fonte": "G1",
-  "ts": 1798180241.0,
+  "ts": 1798202893.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula deve iniciar novo governo com recorde de ministérios desde a redemocratização, mas menos mulheres que atual mandato",
-  "fonte": "O GLOBO",
-  "ts": 1798180200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA e China estendem trégua comercial por seis meses até julho de 2027",
-  "fonte": "CNN Brasil",
-  "ts": 1798099700.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Entenda por que comemoramos o Natal em 25 de dezembro; veja vídeo",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798189200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Crusoé: Merz rejeita proibição da AfD na Alemanha",
-  "fonte": "O Antagonista",
-  "ts": 1797954480.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+  "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
   "fonte": "Agência Brasil",
-  "ts": 1798139760.0,
+  "ts": 1798158300.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
-  "fonte": "Estadão",
-  "ts": 1798131760.0,
+  "titulo": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger",
+  "fonte": "O GLOBO",
+  "ts": 1798221748.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
+  "titulo": "Forte tempestade atinge EUA no Natal, provoca inundações, cortes de energia e impacta voos",
+  "fonte": "CNN Brasil",
+  "ts": 1798195608.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Chuvas alagam ruas de cidade do Sul de Minas",
+  "fonte": "Estado de Minas",
+  "ts": 1798203900.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO",
   "fonte": "G1",
-  "ts": 1798158430.0,
+  "ts": 1798206989.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Frente fria que vai aliviar onda de calor no Sul tem data para chegar",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798209643.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Japão aumentará em 50% gastos com presença militar dos EUA no país",
+  "fonte": "CNN Brasil",
+  "ts": 1798164397.0,
   "secao": "Mundo"
  }
 ]

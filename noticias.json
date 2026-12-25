@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "Petrobras (PETR4): dividendos em 2027 podem seguir elevados",
+  "fonte": "Guia do Investidor",
+  "ts": 1798222715.0
+ },
+ {
+  "titulo": "Conheça a plataforma gigante que produz 180 mil barris de petróleo por dia",
+  "fonte": "Banda B",
+  "ts": 1798219260.0
+ },
+ {
+  "titulo": "Motociclista troca óleo e pneus antes de uma semana de entregas e a moto do motofrete ainda tem uma inspeção com prazo próprio",
+  "fonte": "Crusoé",
+  "ts": 1798219140.0
+ },
+ {
+  "titulo": "P-79 da Petrobras atinge 180 mil barris por dia",
+  "fonte": "Portal Terra da Luz",
+  "ts": 1798210413.0
+ },
+ {
+  "titulo": "Imposto de exportação de petróleo é prorrogado: como afeta Petrobras, Brava e PRIO?",
+  "fonte": "InfoMoney",
+  "ts": 1798204456.0
+ },
+ {
   "titulo": "Imposto sobre exportação de petróleo vira permanente disfarçado",
   "fonte": "BlockTrends",
   "ts": 1798202159.0
@@ -15,6 +40,11 @@
   "ts": 1798192328.0
  },
  {
+  "titulo": "Perspectiva para o petróleo Brent: expectativa de consolidação com suporte dos compradores",
+  "fonte": "Traders Union",
+  "ts": 1798190379.0
+ },
+ {
   "titulo": "Ofensiva russa na Ucrânia eleva barril de petróleo a US$ 105",
   "fonte": "www.portalviu.com.br",
   "ts": 1798158987.0
@@ -28,6 +58,11 @@
   "titulo": "Preços dos combustíveis hoje (25 de dezembro): Os preços do petróleo permanecem inalterados.",
   "fonte": "Vietnam.vn",
   "ts": 1798157415.0
+ },
+ {
+  "titulo": "Petróleo Brent recua 2,68% enquanto cobre salta 1,89% em pregão cruzado de quinta-feira",
+  "fonte": "CEO Economy",
+  "ts": 1798152300.0
  },
  {
   "titulo": "Petrobras atinge produção de 180 mil barris de petróleo por dia na plataforma P-79",
@@ -53,11 +88,6 @@
   "titulo": "Taxação do petróleo brasileiro avança sobre 2027; entenda a medida",
   "fonte": "cenarium",
   "ts": 1798133107.0
- },
- {
-  "titulo": "Queda do petróleo leva Brent a US$ 90,65 após Trump descartar ataque ao Irã; veja o preço em reais",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1798131774.0
  },
  {
   "titulo": "Petróleo Brent cai 3,5% para US$ 90,65 após Trump descartar ataque imediato ao Irã",
@@ -93,35 +123,5 @@
   "titulo": "Petróleo opera sem direção única com alta dos estoques nos EUA e tensões no Oriente Médio",
   "fonte": "ADVFN",
   "ts": 1798109256.0
- },
- {
-  "titulo": "Os preços do petróleo bruto Brent caíram abaixo de US$ 90 por barril.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798108300.0
- },
- {
-  "titulo": "Project Rally One escolhe lubrificantes Eurol para estreia no WRC",
-  "fonte": "Revista Pós-Venda",
-  "ts": 1798106445.0
- },
- {
-  "titulo": "Previsão do preço do petróleo Brent: expectativa de movimento lateral entre o suporte de $88,97 e a resistência de $90,94",
-  "fonte": "Traders Union",
-  "ts": 1798103994.0
- },
- {
-  "titulo": "Previsão do petróleo Brent: Goldman Sachs e Morgan Stanley veem preços menores em 2027",
-  "fonte": "TradingView",
-  "ts": 1798102578.0
- },
- {
-  "titulo": "Os preços mundiais do petróleo permaneceram estáveis ​​em meio a preocupações com o aumento dos custos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798081891.0
- },
- {
-  "titulo": "Petróleo cai mais de 3% com arrefecimento do conflito entre EUA e Irã e cessar-fogo entre Rússia e Ucrânia",
-  "fonte": "TradingKey",
-  "ts": 1798076769.0
  }
 ]
