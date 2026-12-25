@@ -1,8 +1,28 @@
 [
  {
+  "titulo": "Imposto sobre exportação de petróleo vira permanente disfarçado",
+  "fonte": "BlockTrends",
+  "ts": 1798202159.0
+ },
+ {
+  "titulo": "Irã ameaça parar petróleo e gás do Oriente Médio por até 3 anos",
+  "fonte": "TV Sim Brasil",
+  "ts": 1798193372.0
+ },
+ {
+  "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
+  "fonte": "RTP",
+  "ts": 1798192328.0
+ },
+ {
   "titulo": "Ofensiva russa na Ucrânia eleva barril de petróleo a US$ 105",
   "fonte": "www.portalviu.com.br",
   "ts": 1798158987.0
+ },
+ {
+  "titulo": "Plataforma na Bacia de Santos atinge 180 mil barris de petróleo por dia",
+  "fonte": "Portal do Marcos Santos",
+  "ts": 1798158651.0
  },
  {
   "titulo": "Preços dos combustíveis hoje (25 de dezembro): Os preços do petróleo permanecem inalterados.",
@@ -91,8 +111,8 @@
  },
  {
   "titulo": "Previsão do petróleo Brent: Goldman Sachs e Morgan Stanley veem preços menores em 2027",
-  "fonte": "Invezz",
-  "ts": 1798103649.0
+  "fonte": "TradingView",
+  "ts": 1798102578.0
  },
  {
   "titulo": "Os preços mundiais do petróleo permaneceram estáveis ​​em meio a preocupações com o aumento dos custos.",
@@ -103,25 +123,5 @@
   "titulo": "Petróleo cai mais de 3% com arrefecimento do conflito entre EUA e Irã e cessar-fogo entre Rússia e Ucrânia",
   "fonte": "TradingKey",
   "ts": 1798076769.0
- },
- {
-  "titulo": "Os preços mundiais do petróleo caíram mais de 3% após a declaração do presidente dos EUA sobre o Irã.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798076721.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje, 24 de dezembro: Os preços mundiais do petróleo despencam antes do reajuste de preços.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798072111.0
- },
- {
-  "titulo": "Os preços do petróleo podem cair drasticamente em 2027, à medida que o Oriente Médio aumenta sua oferta.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798071603.0
- },
- {
-  "titulo": "Trump acalma tensões com o Irão e preço do petróleo mundial cai 3%",
-  "fonte": "IDNFinancials",
-  "ts": 1798070700.0
  }
 ]

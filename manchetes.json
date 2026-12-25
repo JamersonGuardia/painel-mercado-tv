@@ -1,62 +1,14 @@
 [
  {
-  "titulo": "Em pronunciamento, Lula admite custo de vida \"alto\" e reconhece desafios na segurança, saúde e qualidade do emprego",
-  "fonte": "CNN Brasil",
-  "ts": 1798155477.0,
+  "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+  "fonte": "Agência Brasil",
+  "ts": 1798158300.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "“Cuba não tem petróleo”, diz Trump, que vê menos ganho na ilha, mas avalia ação militar",
-  "fonte": "CNN Brasil",
-  "ts": 1798141704.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
-  "fonte": "G1",
-  "ts": 1798146882.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia e Rússia iniciam trégua de Natal, e Zelensky propõe extensão da pausa nos combates até 7 de janeiro",
-  "fonte": "O GLOBO",
-  "ts": 1798119452.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
-  "fonte": "Estadão",
-  "ts": 1798131760.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA e China estendem trégua comercial por seis meses até julho de 2027",
-  "fonte": "CNN Brasil",
-  "ts": 1798099700.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Sem luz na véspera de Natal: moradores da Região Metropolitana do Rio relatam falta de energia elétrica e prejuízos na ceia",
-  "fonte": "O GLOBO",
-  "ts": 1798157661.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Catherine Pollard é a 1ª mulher da história a assumir o comando da ONU",
-  "fonte": "R7",
-  "ts": 1798112721.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "BH registra a 3ª maior temperatura de dezembro desde 1960 nesta véspera de Natal",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1798141710.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Chuva extrema pelo El Niño provoca gigantesco deslizamento no Peru",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798111927.0,
+  "titulo": "Papa Leão XIV faz apelo de Natal sobre riscos da IA e sofrimento causado por guerras",
+  "fonte": "Valor Econômico",
+  "ts": 1798198347.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +18,81 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
-  "fonte": "G1",
-  "ts": 1798095600.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Novo recorde de calor: São Paulo registra 36,9°C na estação de Interlagos na véspera de Natal",
+  "titulo": "Da quase guerra nuclear à ameaça de invasão: A cronologia da relação tensa entre Cuba e EUA",
   "fonte": "CNN Brasil",
-  "ts": 1798139163.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Opinião - Martin Wolf: 2026 foi um ano de extremos",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798068000.0,
+  "ts": 1798134508.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
-  "fonte": "G1",
-  "ts": 1798147679.0,
+  "titulo": "Desabamento de casa deixa pai e filho adolescente feridos em São Paulo",
+  "fonte": "UOL Notícias",
+  "ts": 1798193798.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Atentado a bomba deixa ao menos 27 mortos no Paquistão",
+  "titulo": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos",
   "fonte": "G1",
-  "ts": 1798099358.0,
+  "ts": 1798195468.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Natal tem onda de calor sufocante em vários estados do Brasil que deixa a temperatura até 5ºC acima da média; veja até quando vai",
+  "fonte": "CNN Brasil",
+  "ts": 1798180384.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+  "fonte": "G1",
+  "ts": 1798180241.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula deve iniciar novo governo com recorde de ministérios desde a redemocratização, mas menos mulheres que atual mandato",
+  "fonte": "O GLOBO",
+  "ts": 1798180200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA e China estendem trégua comercial por seis meses até julho de 2027",
+  "fonte": "CNN Brasil",
+  "ts": 1798099700.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Entenda por que comemoramos o Natal em 25 de dezembro; veja vídeo",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798189200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Crusoé: Merz rejeita proibição da AfD na Alemanha",
+  "fonte": "O Antagonista",
+  "ts": 1797954480.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
+  "fonte": "Agência Brasil",
+  "ts": 1798139760.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Nùmero de mortos em deslizamento no Peru chega a 64; buscas continuam",
+  "fonte": "UOL Notícias",
+  "ts": 1798183231.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
+  "fonte": "Estadão",
+  "ts": 1798131760.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Natal em Nova York atrai 8 milhões de turistas com luzes, atrações e tradições",
+  "fonte": "G1",
+  "ts": 1798158430.0,
   "secao": "Mundo"
  }
 ]
