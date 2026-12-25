@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Ofensiva russa na Ucrânia eleva barril de petróleo a US$ 105",
+  "fonte": "www.portalviu.com.br",
+  "ts": 1798158987.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje (25 de dezembro): Os preços do petróleo permanecem inalterados.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798157415.0
+ },
+ {
   "titulo": "Petrobras atinge produção de 180 mil barris de petróleo por dia na plataforma P-79",
   "fonte": "Vero Notícias",
   "ts": 1798151400.0
@@ -15,9 +25,24 @@
   "ts": 1798139826.0
  },
  {
+  "titulo": "Barril de petróleo Brent cai 5,64%, um mínimo desde março de 2004",
+  "fonte": "RTP",
+  "ts": 1798136883.0
+ },
+ {
   "titulo": "Taxação do petróleo brasileiro avança sobre 2027; entenda a medida",
   "fonte": "cenarium",
   "ts": 1798133107.0
+ },
+ {
+  "titulo": "Queda do petróleo leva Brent a US$ 90,65 após Trump descartar ataque ao Irã; veja o preço em reais",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1798131774.0
+ },
+ {
+  "titulo": "Petróleo Brent cai 3,5% para US$ 90,65 após Trump descartar ataque imediato ao Irã",
+  "fonte": "FinanceFeeds",
+  "ts": 1798119611.0
  },
  {
   "titulo": "Preço do Brent cai quase 5% para 67,96 dólares",
@@ -90,38 +115,13 @@
   "ts": 1798072111.0
  },
  {
+  "titulo": "Os preços do petróleo podem cair drasticamente em 2027, à medida que o Oriente Médio aumenta sua oferta.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798071603.0
+ },
+ {
   "titulo": "Trump acalma tensões com o Irão e preço do petróleo mundial cai 3%",
   "fonte": "IDNFinancials",
   "ts": 1798070700.0
- },
- {
-  "titulo": "Petróleo cai 3% após Trump recuar sobre o Irã, e Petrobras ganha fôlego",
-  "fonte": "TV Sim Brasil",
-  "ts": 1798062533.0
- },
- {
-  "titulo": "Petróleo recua mais de 3% após Trump descartar ação militar imediata contra o Irã",
-  "fonte": "Paraíba Business",
-  "ts": 1798062000.0
- },
- {
-  "titulo": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe",
-  "fonte": "InfoMoney",
-  "ts": 1798061575.0
- },
- {
-  "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-  "fonte": "eixos",
-  "ts": 1798061547.0
- },
- {
-  "titulo": "Petróleo cai 3% após Trump descartar ação militar imediata contra Irã",
-  "fonte": "Money Times",
-  "ts": 1798061100.0
- },
- {
-  "titulo": "Petróleo recua 3% após Trump descartar ação militar imediata contra o Irã",
-  "fonte": "BPMoney",
-  "ts": 1798060418.0
  }
 ]

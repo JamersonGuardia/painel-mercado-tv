@@ -1,32 +1,8 @@
 [
  {
-  "titulo": "Ajustes fiscais ou gastos como solução? Como se divide a equipe de Trabuco",
-  "fonte": "BBC",
-  "ts": 1798106169.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "China pede diálogo com EUA sobre chips e confirma extensão da trégua comercial até julho/2027",
-  "fonte": "UOL Economia",
-  "ts": 1798135080.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cancelamento de voos em Guarulhos deixa aeroporto lotado, revolta passageiros e tem presença da PF em SP",
-  "fonte": "G1",
-  "ts": 1798126328.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia denuncia mais de 100 violações da Rússia do cessar-fogo; Putin minimiza",
-  "fonte": "G1",
-  "ts": 1798119688.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
-  "fonte": "G1",
-  "ts": 1798147679.0,
+  "titulo": "Em pronunciamento, Lula admite custo de vida \"alto\" e reconhece desafios na segurança, saúde e qualidade do emprego",
+  "fonte": "CNN Brasil",
+  "ts": 1798155477.0,
   "secao": "Brasil"
  },
  {
@@ -36,63 +12,87 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mulher morre em incêndio enquanto preparava ceia de natal em restaurante de Fortaleza",
+  "titulo": "Papa Leão XIV celebra Missa do Galo no Vaticano e pede que 'paz do Natal' chegue a todo o mundo",
   "fonte": "G1",
-  "ts": 1798138372.0,
+  "ts": 1798146882.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump responde “vamos ver” ao ser questionado se assinará projeto de lei sobre controle de exportações de chips de IA Por Reuters",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1798025400.0,
+  "titulo": "Ucrânia e Rússia iniciam trégua de Natal, e Zelensky propõe extensão da pausa nos combates até 7 de janeiro",
+  "fonte": "O GLOBO",
+  "ts": 1798119452.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho promete usar o SUS enquanto for governador de Minas Gerais: 'quero dar bom exemplo",
-  "fonte": "O Tempo",
-  "ts": 1798115370.0,
+  "titulo": "Cancelamentos e atrasos de voos provocam tumulto no Aeroporto de Guarulhos na véspera de Natal",
+  "fonte": "Estadão",
+  "ts": 1798131760.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "França reforça segurança no Natal e Ano-Novo diante de ameaça terrorista",
-  "fonte": "G1",
-  "ts": 1798125518.0,
+  "titulo": "EUA e China estendem trégua comercial por seis meses até julho de 2027",
+  "fonte": "CNN Brasil",
+  "ts": 1798099700.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor predomina em grande parte do país neste Natal",
-  "fonte": "Agência Brasil",
-  "ts": 1798122120.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Atentado a bomba deixa ao menos 27 mortos no Paquistão",
-  "fonte": "G1",
-  "ts": 1798099358.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Notícias",
-  "fonte": "CGE-SP",
-  "ts": 1798145325.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Clima severo interrompe viagens de Natal e afeta 9 mil voos nos EUA",
-  "fonte": "UOL Notícias",
-  "ts": 1798111292.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rui Costa promete dedicação e compromisso com brasileiros após ser anunciado como ministro de Minas e Energia",
-  "fonte": "G1",
-  "ts": 1798050699.0,
+  "titulo": "Sem luz na véspera de Natal: moradores da Região Metropolitana do Rio relatam falta de energia elétrica e prejuízos na ceia",
+  "fonte": "O GLOBO",
+  "ts": 1798157661.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Catherine Pollard é a 1ª mulher da história a assumir o comando da ONU",
   "fonte": "R7",
   "ts": 1798112721.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "BH registra a 3ª maior temperatura de dezembro desde 1960 nesta véspera de Natal",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1798141710.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Chuva extrema pelo El Niño provoca gigantesco deslizamento no Peru",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798111927.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Alinhada ao governo, Laura Carvalho defende ajuste com aumento de arrecadação",
+  "fonte": "Poder360",
+  "ts": 1798155120.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
+  "fonte": "G1",
+  "ts": 1798095600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Novo recorde de calor: São Paulo registra 36,9°C na estação de Interlagos na véspera de Natal",
+  "fonte": "CNN Brasil",
+  "ts": 1798139163.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Opinião - Martin Wolf: 2026 foi um ano de extremos",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798068000.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Na véspera de Natal, queda de estrutura metálica interrompe linha de trem que liga SP ao Aeroporto de Guarulhos",
+  "fonte": "G1",
+  "ts": 1798147679.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Atentado a bomba deixa ao menos 27 mortos no Paquistão",
+  "fonte": "G1",
+  "ts": 1798099358.0,
   "secao": "Mundo"
  }
 ]
