@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "A diretoria da Petrobras aprovou na terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no Irã. A empresa informou que terá até 3",
+  "fonte": "Instagram",
+  "ts": 1798229825.0
+ },
+ {
   "titulo": "Petrobras (PETR4): dividendos em 2027 podem seguir elevados",
   "fonte": "Guia do Investidor",
   "ts": 1798222715.0
@@ -70,9 +75,19 @@
   "ts": 1798151400.0
  },
  {
+  "titulo": "Barril de petróleo Brent cai 5,64%, um mínimo desde março de 2004",
+  "fonte": "RTP",
+  "ts": 1798145120.0
+ },
+ {
   "titulo": "Plataforma da Petrobras alcança capacidade de 180 mil barris por dia",
   "fonte": "TV Guararapes",
   "ts": 1798144320.0
+ },
+ {
+  "titulo": "Petróleo: WTI cai a US$ 80,93 e Brent, a US$ 88,22",
+  "fonte": "SpaceMoney",
+  "ts": 1798140000.0
  },
  {
   "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
@@ -80,14 +95,14 @@
   "ts": 1798139826.0
  },
  {
-  "titulo": "Barril de petróleo Brent cai 5,64%, um mínimo desde março de 2004",
-  "fonte": "RTP",
-  "ts": 1798136883.0
- },
- {
   "titulo": "Taxação do petróleo brasileiro avança sobre 2027; entenda a medida",
   "fonte": "cenarium",
   "ts": 1798133107.0
+ },
+ {
+  "titulo": "Queda do petróleo leva Brent a US$ 90,65 após Trump descartar ataque ao Irã; veja o preço em reais",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1798131774.0
  },
  {
   "titulo": "Petróleo Brent cai 3,5% para US$ 90,65 após Trump descartar ataque imediato ao Irã",
@@ -108,20 +123,5 @@
   "titulo": "Petrobras antecipa meta de produção em Búzios e já estuda ampliar capacidade da P-79",
   "fonte": "Brasil 247",
   "ts": 1798117022.0
- },
- {
-  "titulo": "Petrobras na eólica: a conta ainda é do petróleo",
-  "fonte": "ativovirtual.com.br",
-  "ts": 1798115003.0
- },
- {
-  "titulo": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
-  "fonte": "Money Times",
-  "ts": 1798110000.0
- },
- {
-  "titulo": "Petróleo opera sem direção única com alta dos estoques nos EUA e tensões no Oriente Médio",
-  "fonte": "ADVFN",
-  "ts": 1798109256.0
  }
 ]

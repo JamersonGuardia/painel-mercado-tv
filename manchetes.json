@@ -1,32 +1,8 @@
 [
  {
-  "titulo": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país",
-  "fonte": "G1",
-  "ts": 1798208119.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em mensagem de Natal, papa Leão XIV pede que mundo 'desperte' para riscos da IA",
-  "fonte": "G1",
-  "ts": 1798200113.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Temporal provoca estragos e transtornos no RS; mais de 50 mil pontos estão sem energia elétrica",
-  "fonte": "GZH",
-  "ts": 1798203562.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
-  "fonte": "Poder360",
-  "ts": 1798197626.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
-  "fonte": "O GLOBO",
-  "ts": 1798208664.0,
+  "titulo": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
+  "fonte": "CNN Brasil",
+  "ts": 1798227219.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +12,45 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Cleitinho faz chamada com Flávio Bolsonaro e passa Natal com cotados para futuro governo de Minas",
-  "fonte": "O Tempo",
-  "ts": 1798206515.0,
+  "titulo": "'Não teve Natal': moradores relatam prejuízos e improvisos após temporais e falta de luz no RS",
+  "fonte": "G1",
+  "ts": 1798212610.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
+  "fonte": "BBC",
+  "ts": 1798225403.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Defesa Civil emite alerta severo de onda de calor para o Ceará até domingo (28)",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798215012.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+  "fonte": "Vatican News",
+  "ts": 1798239129.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
+  "fonte": "O GLOBO",
+  "ts": 1798231546.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
+  "fonte": "G1",
+  "ts": 1798224656.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cleitinho passa natal com aliados e participa de chamada de vídeo com Flávio Bolsonaro",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1798210702.0,
   "secao": "Brasil"
  },
  {
@@ -48,15 +60,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-  "fonte": "Agência Brasil",
-  "ts": 1798158300.0,
+  "titulo": "Inmet emite aviso de onda de calor com 'grande perigo' em 820 cidades de MG",
+  "fonte": "G1",
+  "ts": 1798215192.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Nùmero de mortos em deslizamento no Peru chega a 64; buscas continuam",
-  "fonte": "UOL Notícias",
-  "ts": 1798183231.0,
+  "titulo": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
+  "fonte": "Poder360",
+  "ts": 1798197626.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Concessionária libera tráfego de veículos em toda extensão da BR-163",
+  "fonte": "Dourados News",
+  "ts": 1798225380.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Japão aumentará em 50% gastos com presença militar dos EUA no país",
+  "fonte": "CNN Brasil",
+  "ts": 1798164397.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Forte tempestade atinge EUA no Natal, provoca inundações, cortes de energia e impacta voos",
-  "fonte": "CNN Brasil",
-  "ts": 1798195608.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Chuvas alagam ruas de cidade do Sul de Minas",
-  "fonte": "Estado de Minas",
-  "ts": 1798203900.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Europeus encaram banho gelado em mergulho tradicional de Natal; veja FOTOS e VÍDEO",
+  "titulo": "Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
   "fonte": "G1",
-  "ts": 1798206989.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Frente fria que vai aliviar onda de calor no Sul tem data para chegar",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798209643.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Japão aumentará em 50% gastos com presença militar dos EUA no país",
-  "fonte": "CNN Brasil",
-  "ts": 1798164397.0,
+  "ts": 1798210372.0,
   "secao": "Mundo"
  }
 ]
