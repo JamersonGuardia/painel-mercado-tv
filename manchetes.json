@@ -1,56 +1,20 @@
 [
  {
-  "titulo": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
+  "titulo": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
   "fonte": "CNN Brasil",
-  "ts": 1798227219.0,
+  "ts": 1798245789.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Rússia e Ucrânia trocam acusações de violação do cessar-fogo de Natal; ataques deixam mortos e feridos",
+  "titulo": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
   "fonte": "G1",
-  "ts": 1798195468.0,
+  "ts": 1798238156.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "'Não teve Natal': moradores relatam prejuízos e improvisos após temporais e falta de luz no RS",
+  "titulo": "Onda de calor que atinge 15 estados e o DF deve persistir até o começo de 2027, diz meteorologista",
   "fonte": "G1",
-  "ts": 1798212610.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O alerta vindo da China sobre caos econômico global por causa de lei dos EUA sobre chips",
-  "fonte": "BBC",
-  "ts": 1798225403.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Defesa Civil emite alerta severo de onda de calor para o Ceará até domingo (28)",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798215012.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
-  "fonte": "Vatican News",
-  "ts": 1798239129.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alerta de calor: Rio registra mais de 4 mil atendimentos em seis dias; saiba quais foram os sintomas mais comuns",
-  "fonte": "O GLOBO",
-  "ts": 1798231546.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
-  "fonte": "G1",
-  "ts": 1798224656.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cleitinho passa natal com aliados e participa de chamada de vídeo com Flávio Bolsonaro",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1798210702.0,
+  "ts": 1798254001.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Inmet emite aviso de onda de calor com 'grande perigo' em 820 cidades de MG",
-  "fonte": "G1",
-  "ts": 1798215192.0,
+  "titulo": "Após temporal, moradores de Capão da Canoa passam Natal sem energia elétrica e reconstroem casas atingidas",
+  "fonte": "Correio do Povo",
+  "ts": 1798210196.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Concessionária libera tráfego de veículos em toda extensão da BR-163",
-  "fonte": "Dourados News",
-  "ts": 1798225380.0,
+  "titulo": "Polícia Federal apreende R$ 1,2 milhão após mulher sacar quantia em agência no interior do Ceará",
+  "fonte": "G1",
+  "ts": 1798237726.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Japão aumentará em 50% gastos com presença militar dos EUA no país",
-  "fonte": "CNN Brasil",
-  "ts": 1798164397.0,
+  "titulo": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+  "fonte": "Vatican News",
+  "ts": 1798250160.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger",
-  "fonte": "O GLOBO",
-  "ts": 1798221748.0,
+  "titulo": "BH tem Natal mais quente dos últimos 11 anos em 2026, com temperatura de 34,9 °C",
+  "fonte": "G1",
+  "ts": 1798233859.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Tumulto mata 19 pessoas na Nigéria após notícia falsa sobre distribuição de arroz no Natal",
+  "titulo": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
   "fonte": "G1",
-  "ts": 1798210372.0,
+  "ts": 1798224656.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Professora morre após ser levada pela força da água em Rosário do Sul",
+  "fonte": "GZH",
+  "ts": 1798247687.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Chuvas matam ao menos 115 na capital da República Democrática do Congo",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798223340.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Notícias",
+  "fonte": "CGE-SP",
+  "ts": 1798231317.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Conheça a praia cearense incluída em lista de 27 melhores lugares para visitar em 2027",
+  "fonte": "G1",
+  "ts": 1798182000.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Eduardo Bolsonaro associa indicação de ministros de Lula a escândalos",
+  "fonte": "Poder360",
+  "ts": 1798138089.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Natal pelo mundo: veja as árvores que viraram atrações turísticas em grandes cidades",
+  "fonte": "Estadão",
+  "ts": 1798227959.0,
   "secao": "Mundo"
  }
 ]
