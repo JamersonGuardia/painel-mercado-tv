@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
+  "fonte": "Público",
+  "ts": 1798314075.0
+ },
+ {
+  "titulo": "Irão: Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
+  "fonte": "Jornal Económico",
+  "ts": 1798290840.0
+ },
+ {
   "titulo": "Irã diz que seis petroleiros atingiram minas no estreito de Hormuz",
   "fonte": "Diário da Manhã",
   "ts": 1798282800.0
@@ -28,11 +38,6 @@
   "titulo": "Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
   "fonte": "Notícias ao Minuto",
   "ts": 1798242660.0
- },
- {
-  "titulo": "Quatro petroleiros atingidos por explosões no Estreito de Ormuz",
-  "fonte": "SIC Notícias",
-  "ts": 1798242485.0
  },
  {
   "titulo": "Os números do petróleo parecem perfeitos, mas falham: Ormuz poderá virar o risco global",
@@ -68,10 +73,5 @@
   "titulo": "Irã condiciona reabertura do Estreito de Ormuz ao fim das ações dos EUA",
   "fonte": "Rádio Metrópole",
   "ts": 1798224240.0
- },
- {
-  "titulo": "Irã estabelece condição para liberar Estreito de Ormuz",
-  "fonte": "A TARDE",
-  "ts": 1798217776.0
  }
 ]
