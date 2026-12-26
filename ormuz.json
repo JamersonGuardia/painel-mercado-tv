@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "Irã diz que seis petroleiros atingiram minas no estreito de Hormuz",
+  "fonte": "Diário da Manhã",
+  "ts": 1798282800.0
+ },
+ {
+  "titulo": "Um terceiro petroleiro se incendeia ao colidir com uma mina no estreito de Ormuz",
+  "fonte": "Demócrata",
+  "ts": 1798280064.0
+ },
+ {
+  "titulo": "O Irã alega que quatro petroleiros atingiram minas no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798278735.0
+ },
+ {
+  "titulo": "Seis petroleiros atingem minas no estreito de Hormuz, afirma Irã",
+  "fonte": "Brasil 247",
+  "ts": 1798277337.0
+ },
+ {
+  "titulo": "Irã diz que 6 petroleiros atingiram minas no estreito de Hormuz",
+  "fonte": "UOL Notícias",
+  "ts": 1798274598.0
+ },
+ {
   "titulo": "Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
   "fonte": "Notícias ao Minuto",
   "ts": 1798242660.0
@@ -40,11 +65,6 @@
   "ts": 1798231500.0
  },
  {
-  "titulo": "Irã diz que só reabre o estreito de Ormuz se os EUA encerrarem a guerra",
-  "fonte": "Ultima Hora Online",
-  "ts": 1798225400.0
- },
- {
   "titulo": "Irã condiciona reabertura do Estreito de Ormuz ao fim das ações dos EUA",
   "fonte": "Rádio Metrópole",
   "ts": 1798224240.0
@@ -53,25 +73,5 @@
   "titulo": "Irã estabelece condição para liberar Estreito de Ormuz",
   "fonte": "A TARDE",
   "ts": 1798217776.0
- },
- {
-  "titulo": "Irã só reabre Estreito de Ormuz com fim da guerra dos EUA",
-  "fonte": "TV Sim Brasil",
-  "ts": 1798211823.0
- },
- {
-  "titulo": "Irã autoriza navios com bens essenciais pelo Estreito de Ormuz",
-  "fonte": "Jornal O Sul",
-  "ts": 1798206211.0
- },
- {
-  "titulo": "Navio cruza Estreito de Ormuz apesar de bloqueio dos EUA e eleva tensão na região",
-  "fonte": "www.portalviu.com.br",
-  "ts": 1798203115.0
- },
- {
-  "titulo": "Presidentes do Irã e da França conversam por telefone; 12 petroleiros explodem no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798160231.0
  }
 ]

@@ -1,44 +1,20 @@
 [
  {
-  "titulo": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
+  "titulo": "Após seis horas de operação, bombeiros encerram trabalhos em incêndio que matou 14 pessoas em SC",
   "fonte": "CNN Brasil",
-  "ts": 1798245789.0,
+  "ts": 1798288122.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
-  "fonte": "G1",
-  "ts": 1798238156.0,
+  "titulo": "Vídeo mostra navio de guerra dos EUA perto de Cuba em meio a ameaças de Trump sobre ação militar na ilha",
+  "fonte": "O GLOBO",
+  "ts": 1798277715.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor que atinge 15 estados e o DF deve persistir até o começo de 2027, diz meteorologista",
-  "fonte": "G1",
-  "ts": 1798254001.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Finlândia diz que objeto abatido pelo país seria um míssil de cruzeiro russo",
-  "fonte": "CNN Brasil",
-  "ts": 1798202893.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após temporal, moradores de Capão da Canoa passam Natal sem energia elétrica e reconstroem casas atingidas",
-  "fonte": "Correio do Povo",
-  "ts": 1798210196.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba não tem petróleo, diz Trump ao comparar ilha com Venezuela",
-  "fonte": "Poder360",
-  "ts": 1798197626.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Polícia Federal apreende R$ 1,2 milhão após mulher sacar quantia em agência no interior do Ceará",
-  "fonte": "G1",
-  "ts": 1798237726.0,
+  "titulo": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência",
+  "fonte": "UOL Economia",
+  "ts": 1798273800.0,
   "secao": "Brasil"
  },
  {
@@ -54,45 +30,69 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Sobe para 73 número de mortos em avalanche de lama após fortes chuvas no Peru",
+  "titulo": "Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos",
   "fonte": "G1",
-  "ts": 1798224656.0,
+  "ts": 1798274852.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Professora morre após ser levada pela força da água em Rosário do Sul",
-  "fonte": "GZH",
-  "ts": 1798247687.0,
+  "titulo": "SP com Natal mais quente da história, litoral com sensação térmica de 40 ºC: o que explica o calor?",
+  "fonte": "Estadão",
+  "ts": 1798232580.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Chuvas matam ao menos 115 na capital da República Democrática do Congo",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798223340.0,
+  "titulo": "Israel investiga policiais por selfie com idosa palestina desacordada",
+  "fonte": "Poder360",
+  "ts": 1798233554.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Notícias",
-  "fonte": "CGE-SP",
-  "ts": 1798231317.0,
+  "titulo": "Tiago Mali: Quais ministros tiveram mais e menos espaço na agenda de Lula no 3º mandato",
+  "fonte": "UOL Notícias",
+  "ts": 1798273800.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Otan diz que reforçará defesas após Finlândia abater objeto aéreo",
+  "fonte": "Poder360",
+  "ts": 1798245754.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "BR-365: carro invade a contramão e bate em caminhonete que levava crianças",
+  "fonte": "Estado de Minas",
+  "ts": 1798283280.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Surto de ebola deixa mais de 7 mil mortos no Congo",
+  "fonte": "G1",
+  "ts": 1798280720.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Sob previsão de um dos dias mais quentes do ano, Rio registra 36,2°C às 8h30 deste sábado",
+  "fonte": "O GLOBO",
+  "ts": 1798287265.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mamdani começa transformação de Nova York em 1º ano como prefeito - 25/12/2026 - Mundo",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798250400.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem é Laura Carvalho, a economista indicada por Lula que rivaliza com indicado de Trabuco",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798234860.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Conheça a praia cearense incluída em lista de 27 melhores lugares para visitar em 2027",
   "fonte": "G1",
   "ts": 1798182000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Eduardo Bolsonaro associa indicação de ministros de Lula a escândalos",
-  "fonte": "Poder360",
-  "ts": 1798138089.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Natal pelo mundo: veja as árvores que viraram atrações turísticas em grandes cidades",
-  "fonte": "Estadão",
-  "ts": 1798227959.0,
   "secao": "Mundo"
  }
 ]

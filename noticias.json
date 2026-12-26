@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "Petróleo em 2027 deve cair, mas gasolina do Brasil não deve seguir",
+  "fonte": "TV Sim Brasil",
+  "ts": 1798288440.0
+ },
+ {
+  "titulo": "Petrobras fecha contratos de US$ 3,6 bilhões com grupo da Malásia para nova plataforma",
+  "fonte": "Exame",
+  "ts": 1798286774.0
+ },
+ {
+  "titulo": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+  "fonte": "Valor Econômico",
+  "ts": 1798286389.0
+ },
+ {
+  "titulo": "O mercado de petróleo encerrou a semana de negociações em estado de impasse.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798261619.0
+ },
+ {
+  "titulo": "Petrobras detalha Plano de Negócios no Rio e coloca a capital fluminense no centro da estratégia do petróleo brasileiro",
+  "fonte": "Rio Carta",
+  "ts": 1798256462.0
+ },
+ {
   "titulo": "O ouro na SJC permanece inalterado em 135,5 milhões de VND, a gasolina E5RON92 sobe para 17.903 VND e o petróleo Brent permanece em 90,8 USD | NewZMoney",
   "fonte": "Vietnam.vn",
   "ts": 1798252911.0
@@ -40,6 +65,11 @@
   "ts": 1798219140.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798218028.0
+ },
+ {
   "titulo": "P-79 da Petrobras atinge 180 mil barris por dia",
   "fonte": "Portal Terra da Luz",
   "ts": 1798210413.0
@@ -58,11 +88,6 @@
   "titulo": "Irã ameaça parar petróleo e gás do Oriente Médio por até 3 anos",
   "fonte": "TV Sim Brasil",
   "ts": 1798193372.0
- },
- {
-  "titulo": "Brent sobe 3,6% após acordo entre EUA e China",
-  "fonte": "RTP",
-  "ts": 1798192328.0
  },
  {
   "titulo": "Perspectiva para o petróleo Brent: expectativa de consolidação com suporte dos compradores",
@@ -98,30 +123,5 @@
   "titulo": "Barril de petróleo Brent cai 5,64%, um mínimo desde março de 2004",
   "fonte": "RTP",
   "ts": 1798145120.0
- },
- {
-  "titulo": "Plataforma da Petrobras alcança capacidade de 180 mil barris por dia",
-  "fonte": "TV Guararapes",
-  "ts": 1798144320.0
- },
- {
-  "titulo": "Petróleo: WTI cai a US$ 80,93 e Brent, a US$ 88,22",
-  "fonte": "SpaceMoney",
-  "ts": 1798140000.0
- },
- {
-  "titulo": "Petróleo cai com redução das tensões EUA-Irã e pregão reduzido por recesso de Natal",
-  "fonte": "InfoMoney",
-  "ts": 1798139826.0
- },
- {
-  "titulo": "Taxação do petróleo brasileiro avança sobre 2027; entenda a medida",
-  "fonte": "cenarium",
-  "ts": 1798133107.0
- },
- {
-  "titulo": "Queda do petróleo leva Brent a US$ 90,65 após Trump descartar ataque ao Irã; veja o preço em reais",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1798131774.0
  }
 ]
