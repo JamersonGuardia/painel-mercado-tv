@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petrobras (PETR4) surpreende com R$ 15,6 bilhões em dividendos e acende alerta para 2027",
+  "fonte": "O Petróleo",
+  "ts": 1798378737.0
+ },
+ {
+  "titulo": "Da Fórmula 1 às ruas: PETRONAS fornece lubrificantes originais Mercedes-Benz no Brasil",
+  "fonte": "Terra",
+  "ts": 1798363860.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje, 27 de dezembro: Os preços mundiais do petróleo permanecem estáveis, aguardando os ajustes de preços de fim de ano.",
   "fonte": "Vietnam.vn",
   "ts": 1798330156.0
@@ -8,6 +18,11 @@
   "titulo": "Plataforma P-79 chega a 180 mil barris por dia, ou R$ 92,7 milhões em petróleo; veja o peso para a Petrobras",
   "fonte": "melhorinvestimento.net",
   "ts": 1798311833.0
+ },
+ {
+  "titulo": "Plataforma P-79 da Petrobras atinge produção de 180 mil barris de petróleo por dia",
+  "fonte": "A Crítica de Campo Grande",
+  "ts": 1798299000.0
  },
  {
   "titulo": "Petrobras pagará R$ 1,18732774 por ação em fevereiro",
@@ -38,11 +53,6 @@
   "titulo": "Prevê-se que o mercado de petróleo apresente excesso de oferta em 2027.",
   "fonte": "Vietnam.vn",
   "ts": 1798281634.0
- },
- {
-  "titulo": "Plataforma P-79 da Petrobras atinge produção de 180 mil barris de petróleo por dia",
-  "fonte": "Vitória News",
-  "ts": 1798278103.0
  },
  {
   "titulo": "O mercado de petróleo encerrou a semana de negociações em estado de impasse.",
@@ -105,23 +115,13 @@
   "ts": 1798210413.0
  },
  {
+  "titulo": "Petrobras paga US$ 450 milhões para ampliar controle de campos na Bacia de Campos",
+  "fonte": "Rio Carta",
+  "ts": 1798206064.0
+ },
+ {
   "titulo": "Imposto de exportação de petróleo é prorrogado: como afeta Petrobras, Brava e PRIO?",
   "fonte": "InfoMoney",
   "ts": 1798204456.0
- },
- {
-  "titulo": "Imposto sobre exportação de petróleo vira permanente disfarçado",
-  "fonte": "BlockTrends",
-  "ts": 1798202159.0
- },
- {
-  "titulo": "Irã ameaça parar petróleo e gás do Oriente Médio por até 3 anos",
-  "fonte": "TV Sim Brasil",
-  "ts": 1798193372.0
- },
- {
-  "titulo": "Perspectiva para o petróleo Brent: expectativa de consolidação com suporte dos compradores",
-  "fonte": "Traders Union",
-  "ts": 1798190379.0
  }
 ]
