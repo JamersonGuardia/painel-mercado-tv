@@ -1,32 +1,32 @@
 [
  {
-  "titulo": "Quem eram as vítimas de incêndio em lar de idosos em Porto Belo, SC",
+  "titulo": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
   "fonte": "G1",
-  "ts": 1798298628.0,
+  "ts": 1798325231.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Exército dos EUA reposiciona aviões-tanque na Flórida, perto de Cuba",
-  "fonte": "G1",
-  "ts": 1798317368.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Número de cidades em nível de calor extremo deve cair de 30 para 4 neste sábado (26), prevê painel do Ministério da Saúde",
+  "titulo": "EUA exibem poderio militar enquanto Trump avalia possível ataque a Cuba",
   "fonte": "CNN Brasil",
-  "ts": 1798285144.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos",
-  "fonte": "G1",
-  "ts": 1798274852.0,
+  "ts": 1798320283.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Em meio ao calor extremo, Justiça dá prazo de 24 horas para Light restabelecer energia no Rio, sob pena de multa diária de R$ 500 mil",
+  "titulo": "Com 37,2°C, cidade de SP bate novo recorde de calor neste sábado",
+  "fonte": "Estadão",
+  "ts": 1798310520.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "República Dominicana apreende combustível destinado a Cuba com apoio dos EUA",
   "fonte": "G1",
-  "ts": 1798296940.0,
+  "ts": 1798322091.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+  "fonte": "BBC",
+  "ts": 1798300729.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
-  "fonte": "Poder360",
-  "ts": 1798316775.0,
+  "titulo": "Fortaleza atinge nível de emergência ao registrar calor acima de 41°C neste sábado (26)",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798306959.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança",
+  "titulo": "Uma hora após fim da trégua de Natal, Rússia ataca Kiev e deixa 1 morto e 13 feridos",
   "fonte": "G1",
-  "ts": 1798299781.0,
+  "ts": 1798274852.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +54,45 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
+  "fonte": "Vatican News",
+  "ts": 1798330373.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
+  "fonte": "Poder360",
+  "ts": 1798316977.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Israel bombardeia Gaza após o Natal, e ataques matam 8, incluindo uma criança",
+  "fonte": "G1",
+  "ts": 1798299781.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Em meio ao calor extremo, Justiça dá prazo de 24 horas para Light restabelecer energia no Rio, sob pena de multa diária de R$ 500 mil",
+  "fonte": "G1",
+  "ts": 1798296940.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Otan diz que reforçará defesas após Finlândia abater objeto aéreo",
   "fonte": "Poder360",
   "ts": 1798245754.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fortaleza atinge nível de emergência ao registrar calor acima de 41°C neste sábado (26)",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798306959.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Equador busca sobreviventes após deslizamentos com ao menos 17 mortos",
-  "fonte": "UOL Notícias",
-  "ts": 1798263079.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula anuncia retorno a Davos e critica falta de lideranças para promover a paz",
-  "fonte": "Brasil 247",
-  "ts": 1798297637.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano",
-  "fonte": "Vatican News",
-  "ts": 1798198113.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Incêndio atinge loja de motos elétricas no bairro Padre Eustáquio, em BH; VÍDEO",
+  "titulo": "BH tem alerta de onda de calor extremo até terça-feira, com temperaturas de 35 °C ou mais",
   "fonte": "G1",
-  "ts": 1798297734.0,
+  "ts": 1798304213.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Surto de ebola deixa mais de 7 mil mortos no Congo",
-  "fonte": "G1",
-  "ts": 1798280720.0,
+  "titulo": "Apoiadores de Netanyahu voltam às ruas contra novo governo; Eisenkot fala em \"ameaça\"",
+  "fonte": "CNN Brasil",
+  "ts": 1798322762.0,
   "secao": "Mundo"
  }
 ]

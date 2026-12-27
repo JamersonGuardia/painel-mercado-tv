@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã diz que seis petroleiros atingiram minas no estreito de Ormuz",
+  "fonte": "O Cafezinho",
+  "ts": 1798326900.0
+ },
+ {
   "titulo": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
   "fonte": "Público",
   "ts": 1798314075.0
@@ -68,10 +73,5 @@
   "titulo": "Marinha iraniana relata incêndios em dois navios-tanque no estreito de Ormuz",
   "fonte": "Tribuna do Agreste",
   "ts": 1798231500.0
- },
- {
-  "titulo": "Irã condiciona reabertura do Estreito de Ormuz ao fim das ações dos EUA",
-  "fonte": "Rádio Metrópole",
-  "ts": 1798224240.0
  }
 ]
