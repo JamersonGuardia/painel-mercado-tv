@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Morre segunda idosa vítima de incêndio em casa de repouso na Zona Leste de SP",
+  "titulo": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
   "fonte": "G1",
-  "ts": 1798456476.0,
+  "ts": 1798466116.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
-  "fonte": "G1",
-  "ts": 1798466116.0,
+  "titulo": "'Sacrificaram a vida para salvar criminoso com mais de 40 passagens', diz porta-voz dos bombeiros sobre mortes em incêndio",
+  "fonte": "O GLOBO",
+  "ts": 1798458135.0,
   "secao": "Brasil"
  },
  {
@@ -24,45 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "'Sacrificaram a vida para salvar criminoso com mais de 40 passagens', diz porta-voz dos bombeiros sobre mortes em incêndio",
-  "fonte": "O GLOBO",
-  "ts": 1798458135.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Raúl Castro, Díaz-Canel, 'Raulito': quem é quem na cúpula do regime cubano",
+  "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
   "fonte": "G1",
-  "ts": 1798447852.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
-  "fonte": "G1",
-  "ts": 1798472469.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Explosões atingem o sul de Beirute; Hezbollah fala em acidente industrial",
-  "fonte": "O GLOBO",
-  "ts": 1798436237.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Padrasto é suspeito de matar enteado após jovem defender a mãe em SP",
-  "fonte": "UOL Notícias",
-  "ts": 1798408424.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia bombardeia Rússia com míssil balístico de fabricação nacional pela primeira vez desde o início da guerra",
-  "fonte": "O GLOBO",
-  "ts": 1798419819.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Começa novo período de muita chuva e temporais no Rio Grande do Sul",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798450079.0,
+  "ts": 1798469863.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
-  "fonte": "Estadão",
-  "ts": 1798403048.0,
+  "titulo": "Homem morre após ser arrastado por enxurrada e ficar preso sob carro na Zona Norte de SP",
+  "fonte": "G1",
+  "ts": 1798451360.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
-  "fonte": "G1",
-  "ts": 1798396396.0,
+  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
+  "fonte": "CartaCapital",
+  "ts": 1798467060.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Aeroporto Campo de Marte, na Zona Norte de SP, volta a receber voos comerciais após 90 anos",
+  "titulo": "Prefeitura de SP deu licença a casa de repouso menos de dois meses antes de incêndio que matou idosa",
   "fonte": "G1",
-  "ts": 1798323759.0,
+  "ts": 1798398351.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Condenada à morte, ex-premiê de Bangladesh promete voltar ao país após dois anos de exílio",
+  "titulo": "Como os EUA usaram caças F-35 e 32 bombas de precisão no ataque a Cuba",
+  "fonte": "InfoMoney",
+  "ts": 1798471727.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é preso após manter ex-companheira adolescente e bebê reféns na Grande SP",
+  "fonte": "Terra",
+  "ts": 1798396920.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
   "fonte": "G1",
-  "ts": 1798438140.0,
+  "ts": 1798471652.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+  "fonte": "G1",
+  "ts": 1798472469.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Como está a economia de Cuba atualmente? PIB do país deve despencar mais de 10% em 2026",
+  "fonte": "CNN Brasil",
+  "ts": 1798464854.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Padrasto é suspeito de matar enteado após jovem defender a mãe em SP",
+  "fonte": "UOL Notícias",
+  "ts": 1798408424.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
+  "fonte": "UOL Notícias",
+  "ts": 1798477371.0,
   "secao": "Mundo"
  }
 ]
