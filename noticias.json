@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
+  "fonte": "Imprensa 24h",
+  "ts": 1798494427.0
+ },
+ {
   "titulo": "Brent cai 0,72% para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
   "fonte": "Notícias ao Minuto",
   "ts": 1798492800.0
@@ -28,11 +33,6 @@
   "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798467720.0
- },
- {
-  "titulo": "Ataque a Cuba: a reação de dólar, petróleo, ouro e bolsa",
-  "fonte": "EBC Financial Group",
-  "ts": 1798466520.0
  },
  {
   "titulo": "Preços do Petróleo Se Estabilizam após Alta Repentina Causada por Ataque dos EUA a Cuba",
@@ -115,13 +115,13 @@
   "ts": 1798415930.0
  },
  {
-  "titulo": "Preços dos combustíveis hoje (28 de dezembro): É provável que os preços mundiais do petróleo caiam.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798413961.0
- },
- {
   "titulo": "Petrobras (PETR4) surpreende com R$ 15,6 bilhões em dividendos e acende alerta para 2027",
   "fonte": "O Petróleo",
   "ts": 1798378737.0
+ },
+ {
+  "titulo": "Da Fórmula 1 às ruas: PETRONAS fornece lubrificantes originais Mercedes-Benz no Brasil",
+  "fonte": "Terra",
+  "ts": 1798363860.0
  }
 ]

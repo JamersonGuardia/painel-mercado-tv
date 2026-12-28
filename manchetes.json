@@ -6,7 +6,7 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Após ataque dos EUA, presidente de Cuba participa de manifestação em frente à embaixada americana em Havana",
+  "titulo": "Presidente de Cuba participa de ato em Havana e nega negociação com os EUA: 'Não dialogamos sob pressão'",
   "fonte": "G1",
   "ts": 1798485861.0,
   "secao": "Mundo"
@@ -30,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Radomir Saicic é eleito presidente da Sérvia em meio a boicote da oposição",
-  "fonte": "CNN Brasil",
-  "ts": 1798414576.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Ceará tem novo aviso de onda de calor para 20 cidades nesta semana; veja locais",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798473380.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
+  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
   "fonte": "G1",
-  "ts": 1798471652.0,
+  "ts": 1798487045.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+  "titulo": "Papa Leão XIV quebra protocolo no Vaticano ao adotar um cão",
   "fonte": "G1",
-  "ts": 1798396215.0,
+  "ts": 1798491897.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Otan promete fortalecer defesas após Finlândia abater míssil russo",
-  "fonte": "O Antagonista",
-  "ts": 1798207500.0,
+  "titulo": "Radomir Saicic é eleito presidente da Sérvia em meio a boicote da oposição",
+  "fonte": "CNN Brasil",
+  "ts": 1798414576.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
-  "fonte": "UOL Notícias",
-  "ts": 1798477371.0,
+  "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+  "fonte": "G1",
+  "ts": 1798396215.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-  "fonte": "Agência Brasil",
-  "ts": 1798458120.0,
+  "titulo": "Loja que pegou fogo no Méier não tinha certificado de aprovação do Corpo de Bombeiros",
+  "fonte": "G1",
+  "ts": 1798463736.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Como está a economia de Cuba atualmente? PIB do país deve despencar mais de 10% em 2026",
-  "fonte": "CNN Brasil",
-  "ts": 1798464854.0,
+  "titulo": "Quem é Miguel Díaz-Canel, presidente de Cuba que enfrenta ofensiva de Trump",
+  "fonte": "Jovem Pan",
+  "ts": 1798450200.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cidades do Ceará têm grande perigo de onda de calor, avisa Inmet; veja quais",
+  "fonte": "G1",
+  "ts": 1798486210.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
+  "fonte": "UOL Notícias",
+  "ts": 1798477371.0,
   "secao": "Mundo"
  }
 ]
