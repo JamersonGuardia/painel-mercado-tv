@@ -1,50 +1,26 @@
 [
  {
-  "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
-  "fonte": "G1",
-  "ts": 1798393681.0,
+  "titulo": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
+  "fonte": "Estadão",
+  "ts": 1798403048.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "“Não queremos guerra, mas não temos medo dela”, diz presidente cubano em meio à pressão dos EUA",
+  "titulo": "Trump anuncia ataque militar dos EUA contra Cuba e diz ter destruído instalações militares em Havana",
+  "fonte": "G1",
+  "ts": 1798441878.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem eram os bombeiros que morreram em incêndio em loja no Méier, na Zona Norte do Rio",
+  "fonte": "G1",
+  "ts": 1798411228.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Eleições presidenciais: Radomir Saicic deve vencer disputa na Sérvia, aponta pesquisa",
   "fonte": "CNN Brasil",
-  "ts": 1798409623.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "“Sai fora”, diz Nikolas a recado de Jair Renan",
-  "fonte": "Poder360",
-  "ts": 1798395781.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sérvia realiza eleição presidencial após explosões mortais em fábrica",
-  "fonte": "G1",
-  "ts": 1798353205.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Congresso fortalecido e crise fiscal desafiam governo Lula 4, dizem especialistas",
-  "fonte": "Terra",
-  "ts": 1798358400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
-  "fonte": "G1",
-  "ts": 1798396396.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Bombeiros morrem em combate a incêndio em loja na zona Norte do Rio de Janeiro",
-  "fonte": "CNN Brasil",
-  "ts": 1798386576.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador; país sofre com chuvas extremas",
-  "fonte": "G1",
-  "ts": 1798389501.0,
+  "ts": 1798404376.0,
   "secao": "Mundo"
  },
  {
@@ -54,33 +30,45 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "China alerta para 'caos' global se Trump sancionar lei sobre chips",
-  "fonte": "UOL Notícias",
-  "ts": 1798263212.0,
+  "titulo": "Ucrânia bombardeia Rússia com míssil balístico de fabricação nacional pela primeira vez desde o início da guerra",
+  "fonte": "O GLOBO",
+  "ts": 1798419819.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
-  "fonte": "BBC",
-  "ts": 1798368375.0,
+  "titulo": "Lula 4 deve chegar a 41 ministérios e caminha para bater recorde da gestão Dilma Rousseff",
+  "fonte": "Estadão",
+  "ts": 1798390800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente do BC de Israel anuncia que deixará cargo no início de março",
-  "fonte": "UOL Notícias",
-  "ts": 1798387351.0,
+  "titulo": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
+  "fonte": "G1",
+  "ts": 1798396396.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Presidente do Paraguai agradece ajuda humanitária de Lula",
-  "fonte": "Poder360",
-  "ts": 1798383175.0,
+  "titulo": "Após perder o Planalto, oposição a Lula mira comando do Congresso em 2027",
+  "fonte": "Metrópoles",
+  "ts": 1798356600.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia faz ataque contra Rússia apenas com mísseis de fabricação nacional pela 1ª vez, diz Zelensky",
-  "fonte": "CNN Brasil",
-  "ts": 1798393304.0,
+  "titulo": "Explosões atingem o sul de Beirute; Hezbollah fala em acidente industrial",
+  "fonte": "O GLOBO",
+  "ts": 1798436237.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem são as vítimas do incêndio em lar de idosos em SC",
+  "fonte": "Terra",
+  "ts": 1798381380.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ex-premiê promete voltar a Bangladesh: 'Ordem de execução não me assusta'",
+  "fonte": "UOL Notícias",
+  "ts": 1798316388.0,
   "secao": "Mundo"
  },
  {
@@ -93,6 +81,18 @@
   "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
   "fonte": "G1",
   "ts": 1798379277.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Presidente do Paraguai agradece ajuda humanitária de Lula",
+  "fonte": "Poder360",
+  "ts": 1798383175.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump indica que pode proibir remessas de dinheiro dos EUA para a Somália",
+  "fonte": "CartaCapital",
+  "ts": 1798398300.0,
   "secao": "Mundo"
  }
 ]

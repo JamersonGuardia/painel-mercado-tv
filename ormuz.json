@@ -1,6 +1,16 @@
 [
  {
-  "titulo": "Safra 2026/2027: a guerra entre Estados Unidos, Israel e Irã, com fechamento do Estreito de Ormuz, levou a uma alta de adubos, diesel e fretes",
+  "titulo": "Irã diz que três petroleiros atingiram minas no estreito de Hormuz",
+  "fonte": "UOL Notícias",
+  "ts": 1798438595.0
+ },
+ {
+  "titulo": "Por que os preços do petróleo não vão disparar em 2026, apesar das tensões em Ormuz, e como será 2027?",
+  "fonte": "Vietnam.vn",
+  "ts": 1798415930.0
+ },
+ {
+  "titulo": "Safra 2026/2027: a guerra entre EUA, Israel e Irã, com fechamento do Estreito de Ormuz, levou a uma alta de adubos, diesel e fretes",
   "fonte": "Jornal O Sul",
   "ts": 1798412738.0
  },
@@ -13,6 +23,11 @@
   "titulo": "Mais de 112 navios sofrem avarias após violar normas em Ormuz, diz Marinha iraniana",
   "fonte": "Brasil 247",
   "ts": 1798396663.0
+ },
+ {
+  "titulo": "Dois petroleiros pegam fogo no Estreito de Ormuz após bater em minas navais",
+  "fonte": "MT HOJE",
+  "ts": 1798396303.0
  },
  {
   "titulo": "Dois navios-tanque pegam fogo após choque com minas no Estreito de Ormuz",
@@ -58,20 +73,5 @@
   "titulo": "Um terceiro petroleiro se incendeia ao colidir com uma mina no estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798280064.0
- },
- {
-  "titulo": "O Irã alega que quatro petroleiros atingiram minas no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798278735.0
- },
- {
-  "titulo": "Seis petroleiros atingem minas no estreito de Hormuz, afirma Irã",
-  "fonte": "Brasil 247",
-  "ts": 1798277337.0
- },
- {
-  "titulo": "Irã diz que 6 petroleiros atingiram minas no estreito de Hormuz",
-  "fonte": "UOL Notícias",
-  "ts": 1798274598.0
  }
 ]
