@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
-  "fonte": "CNN Brasil",
-  "ts": 1798478862.0,
+  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+  "fonte": "G1",
+  "ts": 1798472469.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
-  "fonte": "G1",
-  "ts": 1798469863.0,
+  "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
+  "fonte": "CNN Brasil",
+  "ts": 1798478862.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-  "fonte": "Agência Brasil",
-  "ts": 1798458120.0,
+  "titulo": "Evandro anuncia novos secretários de Proteção Animal e das Licitações, com mudança na Etufor",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798477440.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Homem morre após ser arrastado por enxurrada e ficar preso sob carro na Zona Norte de SP",
+  "titulo": "Ceará tem novo aviso de onda de calor para 20 cidades nesta semana; veja locais",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798473380.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
+  "fonte": "UOL Notícias",
+  "ts": 1798477371.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
   "fonte": "G1",
-  "ts": 1798451360.0,
+  "ts": 1798469863.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Otan promete fortalecer defesas após Finlândia abater míssil russo",
+  "fonte": "O Antagonista",
+  "ts": 1798207500.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
+  "fonte": "Agência Brasil",
+  "ts": 1798458120.0,
   "secao": "Brasil"
  },
  {
@@ -48,51 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+  "titulo": "Capixabas terão menos feriadões em 2027; veja calendário de folgas",
   "fonte": "G1",
-  "ts": 1798472469.0,
+  "ts": 1798441201.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
-  "fonte": "CartaCapital",
-  "ts": 1798467060.0,
+  "titulo": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+  "fonte": "BBC",
+  "ts": 1798404543.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fim de ano com enchente no Rio Grande do Sul; veja a situação por cidades",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798474690.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
-  "fonte": "UOL Notícias",
-  "ts": 1798482897.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Homem é preso após manter ex-companheira adolescente e bebê reféns na Grande SP",
-  "fonte": "Terra",
-  "ts": 1798396920.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "\"Risco de escalada real\". Presidente da Finlândia diz que objeto abatido será míssil de cruzeiro russo",
-  "fonte": "Observador",
-  "ts": 1798215900.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
+  "titulo": "Homem morre após ser arrastado por enxurrada e ficar preso sob carro na Zona Norte de SP",
   "fonte": "G1",
-  "ts": 1798463548.0,
+  "ts": 1798451360.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Autor de massacre e ladrão: quem são os condenados que foram enforcados no Japão",
-  "fonte": "R7",
-  "ts": 1798472029.0,
+  "titulo": "Como está a economia de Cuba atualmente? PIB do país deve despencar mais de 10% em 2026",
+  "fonte": "CNN Brasil",
+  "ts": 1798464854.0,
   "secao": "Mundo"
  }
 ]
