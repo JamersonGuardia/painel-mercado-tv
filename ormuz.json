@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "O Irã afirma que mais três petroleiros colidiram com minas navais no Estreito de Ormuz",
+  "fonte": "Demócrata",
+  "ts": 1798453706.0
+ },
+ {
   "titulo": "Irã diz que três petroleiros atingiram minas no estreito de Hormuz",
   "fonte": "UOL Notícias",
   "ts": 1798438595.0
@@ -68,10 +73,5 @@
   "titulo": "Irã diz que seis petroleiros atingiram minas no estreito de Hormuz",
   "fonte": "Diário da Manhã",
   "ts": 1798282800.0
- },
- {
-  "titulo": "Um terceiro petroleiro se incendeia ao colidir com uma mina no estreito de Ormuz",
-  "fonte": "Demócrata",
-  "ts": 1798280064.0
  }
 ]
