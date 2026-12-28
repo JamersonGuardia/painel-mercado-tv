@@ -5,8 +5,13 @@
   "ts": 1798378737.0
  },
  {
+  "titulo": "Ataque dos EUA a Cuba e o impacto no petróleo",
+  "fonte": "SpaceMoney",
+  "ts": 1798378620.0
+ },
+ {
   "titulo": "Da Fórmula 1 às ruas: PETRONAS fornece lubrificantes originais Mercedes-Benz no Brasil",
-  "fonte": "Terra",
+  "fonte": "Mecânica Online",
   "ts": 1798363860.0
  },
  {
@@ -20,9 +25,19 @@
   "ts": 1798330156.0
  },
  {
+  "titulo": "Mercado de petróleo bruto em Angola: Tamanho, Tendências e Previsão até 2035",
+  "fonte": "IndexBox",
+  "ts": 1798329152.0
+ },
+ {
   "titulo": "Plataforma P-79 chega a 180 mil barris por dia, ou R$ 92,7 milhões em petróleo; veja o peso para a Petrobras",
   "fonte": "melhorinvestimento.net",
   "ts": 1798311833.0
+ },
+ {
+  "titulo": "Parque eólico da Petrobras na Bahia custará R$ 1,2 bilhão com a EDF; veja quanto pesa para quem tem PETR4",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1798308232.0
  },
  {
   "titulo": "Plataforma P-79 da Petrobras atinge produção de 180 mil barris de petróleo por dia",
@@ -108,20 +123,5 @@
   "titulo": "Conheça a plataforma gigante que produz 180 mil barris de petróleo por dia",
   "fonte": "Banda B",
   "ts": 1798219260.0
- },
- {
-  "titulo": "Motociclista troca óleo e pneus antes de uma semana de entregas e a moto do motofrete ainda tem uma inspeção com prazo próprio",
-  "fonte": "Crusoé",
-  "ts": 1798219140.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798218028.0
- },
- {
-  "titulo": "Choque nos preços do petróleo custa US$ 680B aos importadores, enquanto exportadores se beneficiam",
-  "fonte": "Traders Union",
-  "ts": 1798210843.0
  }
 ]

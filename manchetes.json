@@ -6,45 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Bloco caribenho propõe mediação entre Cuba e EUA após deslocamento de aviões-tanque americanos à Flórida",
-  "fonte": "O GLOBO",
-  "ts": 1798386472.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Incêndio em casa de repouso deixa uma idosa morta e quatro feridos na Zona Leste de SP",
-  "fonte": "G1",
-  "ts": 1798376481.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Forças de Defesa de Israel matam chefe do Hezbollah no Líbano",
+  "titulo": "“Não queremos guerra, mas não temos medo dela”, diz presidente cubano em meio à pressão dos EUA",
   "fonte": "CNN Brasil",
-  "ts": 1798345901.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
-  "fonte": "Jovem Pan",
-  "ts": 1798372011.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador; país sofre com chuvas extremas",
-  "fonte": "G1",
-  "ts": 1798389501.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
-  "fonte": "G1",
-  "ts": 1798385802.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Sérvia realiza eleição presidencial após explosões mortais em fábrica",
-  "fonte": "G1",
-  "ts": 1798353205.0,
+  "ts": 1798409623.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
+  "titulo": "Sérvia realiza eleição presidencial após explosões mortais em fábrica",
   "fonte": "G1",
-  "ts": 1798379277.0,
+  "ts": 1798353205.0,
   "secao": "Mundo"
  },
  {
@@ -72,27 +36,63 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Queda de balão provoca incêndio em terminal de ônibus em SP, forma enorme coluna de fumaça e mobiliza bombeiros",
-  "fonte": "ND Mais",
-  "ts": 1798374871.0,
+  "titulo": "Bombeiros morrem em combate a incêndio em loja na zona Norte do Rio de Janeiro",
+  "fonte": "CNN Brasil",
+  "ts": 1798386576.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Moscovo \"volta a provocar\". Caças polacos intercetam avião militar russo sobre o Báltico",
-  "fonte": "CNN Portugal",
-  "ts": 1798226760.0,
+  "titulo": "Naufrágio deixa 6 mortos e 3 desaparecidos no Equador; país sofre com chuvas extremas",
+  "fonte": "G1",
+  "ts": 1798389501.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Sabesp tenta reestabelecer fornecimento de água no litoral de SP após acidente em represa",
-  "fonte": "Estadão",
-  "ts": 1798383900.0,
+  "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
+  "fonte": "Jovem Pan",
+  "ts": 1798372011.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "China alerta para 'caos' global se Trump sancionar lei sobre chips",
+  "fonte": "UOL Notícias",
+  "ts": 1798263212.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+  "fonte": "BBC",
+  "ts": 1798368375.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Presidente do BC de Israel anuncia que deixará cargo no início de março",
+  "fonte": "UOL Notícias",
+  "ts": 1798387351.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Presidente do Paraguai agradece ajuda humanitária de Lula",
+  "fonte": "Poder360",
+  "ts": 1798383175.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Ucrânia faz ataque contra Rússia apenas com mísseis de fabricação nacional pela 1ª vez, diz Zelensky",
   "fonte": "CNN Brasil",
   "ts": 1798393304.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "PF prende advogado em MG por incitar violência contra Lula",
+  "fonte": "Poder360",
+  "ts": 1798331142.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
+  "fonte": "G1",
+  "ts": 1798379277.0,
   "secao": "Mundo"
  }
 ]
