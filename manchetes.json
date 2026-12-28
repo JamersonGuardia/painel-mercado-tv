@@ -6,21 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula faz reunião de emergência depois de ataque dos EUA a Cuba",
-  "fonte": "Poder360",
-  "ts": 1798463925.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Janaína Figueiredo: É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
-  "fonte": "UOL Notícias",
-  "ts": 1798456530.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Eleições presidenciais: Radomir Saicic deve vencer disputa na Sérvia, aponta pesquisa",
-  "fonte": "CNN Brasil",
-  "ts": 1798404376.0,
+  "titulo": "O que pode acontecer após 'ataque de precisão' do governo Trump contra Havana",
+  "fonte": "BBC",
+  "ts": 1798472700.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque dos EUA a Cuba provoca cancelamento de voos e restrições no espaço aéreo da ilha",
-  "fonte": "G1",
-  "ts": 1798460013.0,
+  "titulo": "Eleições presidenciais: Radomir Saicic deve vencer disputa na Sérvia, aponta pesquisa",
+  "fonte": "CNN Brasil",
+  "ts": 1798404376.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +30,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump reconhece Taiwan como parte da China",
-  "fonte": "Brasil 247",
-  "ts": 1798453294.0,
+  "titulo": "Ataque dos EUA a Cuba provoca cancelamento de voos e restrições no espaço aéreo da ilha",
+  "fonte": "G1",
+  "ts": 1798460013.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Banco Central abre concurso com salários de até R$ 20 mil e provas em Teresina",
+  "fonte": "CidadeVerde.com",
+  "ts": 1798464720.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Quem é Miguel Díaz-Canel, presidente de Cuba que enfrenta ofensiva de Trump",
+  "fonte": "Jovem Pan",
+  "ts": 1798450200.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +54,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Netos de Fidel Castro e membros do Partido Comunista: Entenda a estrutura de poder de Cuba em meio a uma de suas maiores crises",
+  "titulo": "Análise: Trump testa a paciência dos americanos ao atacar mais um país",
   "fonte": "CNN Brasil",
-  "ts": 1798462148.0,
+  "ts": 1798467228.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Concurso Bacen: sai edital com 150 vagas para técnico e auditor",
-  "fonte": "Qconcursos Folha Dirigida",
-  "ts": 1798453089.0,
+  "titulo": "Aeroporto Campo de Marte, na Zona Norte de SP, volta a receber voos comerciais após 90 anos",
+  "fonte": "G1",
+  "ts": 1798323759.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Aeroporto Campo de Marte, na Zona Norte de SP, volta a receber voos comerciais após 90 anos",
-  "fonte": "G1",
-  "ts": 1798323759.0,
+  "titulo": "Lula 4 deve chegar a 41 ministérios e caminha para bater recorde da gestão Dilma Rousseff",
+  "fonte": "Estadão",
+  "ts": 1798390800.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
-  "fonte": "G1",
-  "ts": 1798379277.0,
+  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
+  "fonte": "CartaCapital",
+  "ts": 1798467060.0,
   "secao": "Mundo"
  }
 ]
