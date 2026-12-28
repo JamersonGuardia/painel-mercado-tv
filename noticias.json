@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1798467720.0
+ },
+ {
   "titulo": "Ataque a Cuba: a reação de dólar, petróleo, ouro e bolsa",
   "fonte": "EBC Financial Group",
   "ts": 1798466520.0
@@ -25,6 +30,11 @@
   "ts": 1798459320.0
  },
  {
+  "titulo": "Bolsas europeias operam sem direção única com alta do petróleo e recuo da tecnologia",
+  "fonte": "Traders Union",
+  "ts": 1798455273.0
+ },
+ {
   "titulo": "As expectativas em relação às negociações entre os EUA e o Irã estão pressionando os preços do petróleo bruto Brent.",
   "fonte": "Vietnam.vn",
   "ts": 1798453618.0
@@ -48,11 +58,6 @@
   "titulo": "Os preços do petróleo esfriaram em meio a novos acontecimentos no Oriente Médio.",
   "fonte": "Vietnam.vn",
   "ts": 1798432004.0
- },
- {
-  "titulo": "Posto Econômico: Troca de Óleo Especializada a partir de R$ 80,00 reais",
-  "fonte": "Patrocínio Online",
-  "ts": 1798429506.0
  },
  {
   "titulo": "Preços globais do petróleo sob pressão pós-feriado com petróleo WTI caindo novamente abaixo da marca de US$ 80",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras (PETR4) fecha contratos de US$ 3,6 bi para P-88",
   "fonte": "Guia do Investidor",
   "ts": 1798287877.0
- },
- {
-  "titulo": "Petrobras fecha contratos de US$ 3,6 bilhões com grupo da Malásia para nova plataforma",
-  "fonte": "Exame",
-  "ts": 1798286774.0
  }
 ]
