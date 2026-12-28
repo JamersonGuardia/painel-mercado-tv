@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
-  "fonte": "G1",
-  "ts": 1798466116.0,
+  "titulo": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
+  "fonte": "CNN Brasil",
+  "ts": 1798478862.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "O que pode acontecer após 'ataque de precisão' do governo Trump contra Havana",
-  "fonte": "BBC",
-  "ts": 1798472700.0,
+  "titulo": "Após ataque dos EUA, chanceler de Cuba anuncia rompimento de relações diplomáticas e pede ação da ONU",
+  "fonte": "G1",
+  "ts": 1798466751.0,
   "secao": "Mundo"
  },
  {
@@ -24,15 +24,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Morre segunda idosa vítima de incêndio em casa de repouso na Zona Leste de SP",
+  "fonte": "G1",
+  "ts": 1798456476.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rússia não vai concordar com um cessar-fogo permanente com a Ucrânia, diz chanceler",
+  "fonte": "CNN Brasil",
+  "ts": 1798438643.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
   "fonte": "Agência Brasil",
   "ts": 1798458120.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
-  "fonte": "G1",
-  "ts": 1798379277.0,
+  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
+  "fonte": "UOL Notícias",
+  "ts": 1798482897.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
-  "fonte": "G1",
-  "ts": 1798396215.0,
+  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
+  "fonte": "CartaCapital",
+  "ts": 1798467060.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
-  "fonte": "UOL Notícias",
-  "ts": 1798477371.0,
+  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
+  "fonte": "G1",
+  "ts": 1798471652.0,
   "secao": "Mundo"
  },
  {
@@ -66,27 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
+  "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
   "fonte": "G1",
-  "ts": 1798471652.0,
+  "ts": 1798396215.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Padrasto é suspeito de matar enteado após jovem defender a mãe em SP",
-  "fonte": "UOL Notícias",
-  "ts": 1798408424.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
-  "fonte": "CartaCapital",
-  "ts": 1798467060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
-  "fonte": "Agência Brasil",
-  "ts": 1798399260.0,
+  "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
+  "fonte": "G1",
+  "ts": 1798463548.0,
   "secao": "Brasil"
  },
  {
