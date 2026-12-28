@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-  "fonte": "Agência Brasil",
-  "ts": 1798458120.0,
+  "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
+  "fonte": "G1",
+  "ts": 1798469863.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Voo inaugural da Azul no Campo de Marte é desviado para Jundiaí por causa do mau tempo",
-  "fonte": "G1",
-  "ts": 1798469863.0,
+  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
+  "fonte": "Agência Brasil",
+  "ts": 1798458120.0,
   "secao": "Brasil"
  },
  {
@@ -36,27 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula 3 termina com 49% de aprovação e 40% esperam 4º mandato ainda melhor, aponta pesquisa Nexus",
-  "fonte": "Brasil 247",
-  "ts": 1798465667.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
-  "fonte": "G1",
-  "ts": 1798471652.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Homem morre após ser arrastado por enxurrada e ficar preso sob carro na Zona Norte de SP",
   "fonte": "G1",
   "ts": 1798451360.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Como está a economia de Cuba atualmente? PIB do país deve despencar mais de 10% em 2026",
-  "fonte": "CNN Brasil",
-  "ts": 1798464854.0,
+  "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+  "fonte": "G1",
+  "ts": 1798396215.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
+  "fonte": "G1",
+  "ts": 1798471652.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Padrasto é suspeito de matar enteado após jovem defender a mãe em SP",
+  "fonte": "UOL Notícias",
+  "ts": 1798408424.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
   "fonte": "CartaCapital",
   "ts": 1798467060.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Prefeitura de SP deu licença a casa de repouso menos de dois meses antes de incêndio que matou idosa",
-  "fonte": "G1",
-  "ts": 1798398351.0,
+  "titulo": "Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+  "fonte": "Agência Brasil",
+  "ts": 1798399260.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosões atingem o sul de Beirute; Hezbollah fala em acidente industrial",
-  "fonte": "O GLOBO",
-  "ts": 1798436237.0,
+  "titulo": "\"Risco de escalada real\". Presidente da Finlândia diz que objeto abatido será míssil de cruzeiro russo",
+  "fonte": "Observador",
+  "ts": 1798215900.0,
   "secao": "Mundo"
  }
 ]
