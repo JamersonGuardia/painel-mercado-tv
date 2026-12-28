@@ -1,13 +1,18 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798449085.0
+ },
+ {
+  "titulo": "Preço do Brent recua à espera da resposta do Irão",
+  "fonte": "IDNFinancials",
+  "ts": 1798444800.0
+ },
+ {
   "titulo": "Os preços do petróleo esfriaram em meio a novos acontecimentos no Oriente Médio.",
   "fonte": "Vietnam.vn",
   "ts": 1798432004.0
- },
- {
-  "titulo": "Posto Econômico: Troca de Óleo Especializada a partir de R$ 80,00 reais",
-  "fonte": "Patrocínio Online",
-  "ts": 1798429506.0
  },
  {
   "titulo": "Preços globais do petróleo sob pressão pós-feriado com petróleo WTI caindo novamente abaixo da marca de US$ 80",
@@ -118,10 +123,5 @@
   "titulo": "As receitas russas com petróleo e gás caem para o nível mais baixo em seis anos, apesar dos fortes aumentos nos preços do petróleo.",
   "fonte": "Vietnam.vn",
   "ts": 1798248285.0
- },
- {
-  "titulo": "Sinal dos EUA sobre o Irã favorece a estabilidade do petróleo Brent enquanto traders acompanham riscos às rotas de abastecimento",
-  "fonte": "Traders Union",
-  "ts": 1798234953.0
  }
 ]
