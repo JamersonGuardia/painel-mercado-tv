@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "'Sacrificaram a vida para salvar criminoso com mais de 40 passagens', diz porta-voz dos bombeiros sobre mortes em incêndio",
-  "fonte": "O GLOBO",
-  "ts": 1798458135.0,
+  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
+  "fonte": "Agência Brasil",
+  "ts": 1798458120.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Começa novo período de muita chuva e temporais no Rio Grande do Sul",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798450079.0,
+  "titulo": "Janaína Figueiredo: É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
+  "fonte": "UOL Notícias",
+  "ts": 1798456530.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Banco Central abre concurso com salários de até R$ 20 mil e provas em Teresina",
-  "fonte": "CidadeVerde.com",
-  "ts": 1798464720.0,
+  "titulo": "Lula 3 termina com 49% de aprovação e 40% esperam 4º mandato ainda melhor, aponta pesquisa Nexus",
+  "fonte": "Brasil 247",
+  "ts": 1798465667.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem é Miguel Díaz-Canel, presidente de Cuba que enfrenta ofensiva de Trump",
-  "fonte": "Jovem Pan",
-  "ts": 1798450200.0,
+  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
+  "fonte": "CartaCapital",
+  "ts": 1798467060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Começa novo período de muita chuva e temporais no Rio Grande do Sul",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798450079.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Como os EUA usaram caças F-35 e 32 bombas de precisão no ataque a Cuba",
+  "fonte": "InfoMoney",
+  "ts": 1798471727.0,
   "secao": "Mundo"
  },
  {
@@ -54,15 +66,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Trump testa a paciência dos americanos ao atacar mais um país",
+  "titulo": "O emissário secreto de Cuba: o papel oculto do neto de Raúl Castro na crise com os EUA e por que ele virou o alvo preferido do exílio cubano",
   "fonte": "CNN Brasil",
-  "ts": 1798467228.0,
+  "ts": 1798471156.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Aeroporto Campo de Marte, na Zona Norte de SP, volta a receber voos comerciais após 90 anos",
-  "fonte": "G1",
-  "ts": 1798323759.0,
+  "titulo": "Banco Central abre concurso com salários de até R$ 20 mil e provas em Teresina",
+  "fonte": "CidadeVerde.com",
+  "ts": 1798464720.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "‘Situação muito humilhante’, diz travesti que sofreu transfobia durante discussão em vestiário de academia",
+  "titulo": "Aeroporto Campo de Marte, na Zona Norte de SP, volta a receber voos comerciais após 90 anos",
   "fonte": "G1",
-  "ts": 1798426800.0,
+  "ts": 1798323759.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia bombardeia Rússia com míssil balístico de fabricação nacional pela primeira vez desde o início da guerra",
-  "fonte": "O GLOBO",
-  "ts": 1798419819.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula 4 deve chegar a 41 ministérios e caminha para bater recorde da gestão Dilma Rousseff",
-  "fonte": "Estadão",
-  "ts": 1798390800.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
-  "fonte": "CartaCapital",
-  "ts": 1798467060.0,
+  "titulo": "Análise: Trump testa a paciência dos americanos ao atacar mais um país",
+  "fonte": "CNN Brasil",
+  "ts": 1798467228.0,
   "secao": "Mundo"
  }
 ]
