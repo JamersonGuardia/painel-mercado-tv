@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "As expectativas em relação às negociações entre os EUA e o Irã estão pressionando os preços do petróleo bruto Brent.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798453618.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1798449085.0
@@ -118,10 +123,5 @@
   "titulo": "Preços da gasolina e do diesel hoje, 26 de dezembro de 2026: Os preços caem em geral, o petróleo Brent cai abaixo de US$ 90 por barril.",
   "fonte": "Vietnam.vn",
   "ts": 1798251831.0
- },
- {
-  "titulo": "As receitas russas com petróleo e gás caem para o nível mais baixo em seis anos, apesar dos fortes aumentos nos preços do petróleo.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798248285.0
  }
 ]
