@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Morre segunda idosa vítima de incêndio em casa de repouso na Zona Leste de SP",
-  "fonte": "G1",
-  "ts": 1798456476.0,
+  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
+  "fonte": "Agência Brasil",
+  "ts": 1798458120.0,
   "secao": "Brasil"
  },
  {
@@ -36,45 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-  "fonte": "Agência Brasil",
-  "ts": 1798458120.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
-  "fonte": "UOL Notícias",
-  "ts": 1798482897.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Homem morre após ser arrastado por enxurrada e ficar preso sob carro na Zona Norte de SP",
   "fonte": "G1",
   "ts": 1798451360.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
-  "fonte": "CartaCapital",
-  "ts": 1798467060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
-  "fonte": "G1",
-  "ts": 1798472469.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O que é Doutrina Monroe, citada pelos EUA após ataque militar contra Cuba",
-  "fonte": "G1",
-  "ts": 1798471652.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Homem é preso após manter ex-companheira adolescente e bebê reféns na Grande SP",
-  "fonte": "Terra",
-  "ts": 1798396920.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +48,51 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
+  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
   "fonte": "G1",
-  "ts": 1798463548.0,
+  "ts": 1798472469.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
+  "fonte": "CartaCapital",
+  "ts": 1798467060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fim de ano com enchente no Rio Grande do Sul; veja a situação por cidades",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798474690.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
+  "fonte": "UOL Notícias",
+  "ts": 1798482897.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Homem é preso após manter ex-companheira adolescente e bebê reféns na Grande SP",
+  "fonte": "Terra",
+  "ts": 1798396920.0,
   "secao": "Brasil"
  },
  {
   "titulo": "\"Risco de escalada real\". Presidente da Finlândia diz que objeto abatido será míssil de cruzeiro russo",
   "fonte": "Observador",
   "ts": 1798215900.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Guerra de liminares no STF: Fachin propõe regra para impedir que ministros derrubem ou suspendam decisões de colegas",
+  "fonte": "G1",
+  "ts": 1798463548.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Autor de massacre e ladrão: quem são os condenados que foram enforcados no Japão",
+  "fonte": "R7",
+  "ts": 1798472029.0,
   "secao": "Mundo"
  }
 ]

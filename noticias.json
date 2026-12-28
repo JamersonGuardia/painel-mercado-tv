@@ -5,6 +5,11 @@
   "ts": 1798475410.0
  },
  {
+  "titulo": "Brent se mantém acima de US$ 88, enquanto mercado de petróleo minimiza ataque dos EUA a Cuba",
+  "fonte": "Traders Union",
+  "ts": 1798472220.0
+ },
+ {
   "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798467720.0
@@ -23,11 +28,6 @@
   "titulo": "'Cuba não é o Irã': por que o ataque dos EUA à ilha pouco mexeu no petróleo",
   "fonte": "BPMoney",
   "ts": 1798463386.0
- },
- {
-  "titulo": "Ataque a Cuba eleva o petróleo, mas o risco real está no Ormuz",
-  "fonte": "BlockTrends",
-  "ts": 1798461343.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -105,6 +105,11 @@
   "ts": 1798415930.0
  },
  {
+  "titulo": "Preços dos combustíveis hoje (28 de dezembro): É provável que os preços mundiais do petróleo caiam.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798413961.0
+ },
+ {
   "titulo": "Petrobras (PETR4) surpreende com R$ 15,6 bilhões em dividendos e acende alerta para 2027",
   "fonte": "O Petróleo",
   "ts": 1798378737.0
@@ -118,10 +123,5 @@
   "titulo": "Atualização do mercado em 27 de dezembro: o ouro SJC permanece inalterado em 135,5 milhões de VND/onça, o petróleo bruto Brent mantém-se em 90,8 USD/barril | NewZMoney",
   "fonte": "Vietnam.vn",
   "ts": 1798343341.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje, 27 de dezembro: Os preços mundiais do petróleo permanecem estáveis, aguardando os ajustes de preços de fim de ano.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798330156.0
  }
 ]
