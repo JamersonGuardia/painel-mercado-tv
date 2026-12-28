@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Dois navios-tanque foram atingidos por projéteis perto de Omã enquanto atravessavam o Estreito de Ormuz, diz UKMTO",
+  "fonte": "UOL Notícias",
+  "ts": 1798495061.0
+ },
+ {
   "titulo": "Irã afirma que seis petroleiros atingiram minas no estreito de Hormuz",
   "fonte": "AmazoniaPress",
   "ts": 1798487484.0
@@ -68,10 +73,5 @@
   "titulo": "Dois navios-tanque pegam fogo após choque com minas no Estreito de Ormuz",
   "fonte": "noticiasdoplanalto.com.br",
   "ts": 1798390887.0
- },
- {
-  "titulo": "Petroleiros pegam fogo após colidirem com minas no Estreito de Ormuz",
-  "fonte": "Jovem Pan",
-  "ts": 1798388726.0
  }
 ]

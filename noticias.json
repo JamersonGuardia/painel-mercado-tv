@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo recua com Brent a US$90,15 e WTI a US$79,89",
+  "fonte": "SpaceMoney",
+  "ts": 1798496340.0
+ },
+ {
   "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
   "fonte": "Imprensa 24h",
   "ts": 1798494427.0
@@ -11,7 +16,7 @@
  },
  {
   "titulo": "Petróleo fecha em queda, apesar de ataque dos EUA a Cuba e tensão persistente no Oriente Médio",
-  "fonte": "TNOnline",
+  "fonte": "UOL Economia",
   "ts": 1798488480.0
  },
  {
@@ -40,29 +45,14 @@
   "ts": 1798464538.0
  },
  {
-  "titulo": "'Cuba não é o Irã': por que o ataque dos EUA à ilha pouco mexeu no petróleo",
-  "fonte": "BPMoney",
-  "ts": 1798463386.0
- },
- {
   "titulo": "Brent Crude Inicia Última Semana de 2026 Perto de US$ 91 com Negociações com Irã no Horizonte",
   "fonte": "FinanceFeeds",
   "ts": 1798459829.0
  },
  {
-  "titulo": "Ações hoje (28/12): Ibovespa reabre após o Natal com futuros de Nova York em queda e petróleo estável",
-  "fonte": "Portal Canaã",
-  "ts": 1798459320.0
- },
- {
   "titulo": "Como o ataque dos EUA a Cuba afeta dólar, bolsa e petróleo na última semana do ano",
   "fonte": "Exame",
   "ts": 1798456003.0
- },
- {
-  "titulo": "Bolsas europeias operam sem direção única com alta do petróleo e recuo da tecnologia",
-  "fonte": "Traders Union",
-  "ts": 1798455273.0
  },
  {
   "titulo": "As expectativas em relação às negociações entre os EUA e o Irã estão pressionando os preços do petróleo bruto Brent.",
@@ -115,6 +105,11 @@
   "ts": 1798415930.0
  },
  {
+  "titulo": "Preços dos combustíveis hoje (28 de dezembro): É provável que os preços mundiais do petróleo caiam.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798413961.0
+ },
+ {
   "titulo": "Petrobras (PETR4) surpreende com R$ 15,6 bilhões em dividendos e acende alerta para 2027",
   "fonte": "O Petróleo",
   "ts": 1798378737.0
@@ -123,5 +118,10 @@
   "titulo": "Da Fórmula 1 às ruas: PETRONAS fornece lubrificantes originais Mercedes-Benz no Brasil",
   "fonte": "Terra",
   "ts": 1798363860.0
+ },
+ {
+  "titulo": "Atualização do mercado em 27 de dezembro: o ouro SJC permanece inalterado em 135,5 milhões de VND/onça, o petróleo bruto Brent mantém-se em 90,8 USD/barril | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1798343341.0
  }
 ]
