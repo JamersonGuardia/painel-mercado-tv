@@ -10,6 +10,11 @@
   "ts": 1798461343.0
  },
  {
+  "titulo": "A tensão no Estreito de Ormuz aumenta, e o Irã intensifica seus gastos com defesa.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798455335.0
+ },
+ {
   "titulo": "O Irã afirma que mais três petroleiros colidiram com minas navais no Estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798453706.0
@@ -68,10 +73,5 @@
   "titulo": "Irã diz que seis petroleiros atingiram minas no estreito de Ormuz",
   "fonte": "O Cafezinho",
   "ts": 1798326900.0
- },
- {
-  "titulo": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
-  "fonte": "Público",
-  "ts": 1798314075.0
  }
 ]

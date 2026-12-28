@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
+  "titulo": "Morre segunda idosa vítima de incêndio em casa de repouso na Zona Leste de SP",
   "fonte": "G1",
-  "ts": 1798466116.0,
+  "ts": 1798456476.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Filmagens indicam que incêndio em loja no Rio foi criminoso",
-  "fonte": "Agência Brasil",
-  "ts": 1798458120.0,
+  "titulo": "Onda de calor: Inmet emite novo aviso vermelho de grande perigo para 15 estados e o DF",
+  "fonte": "G1",
+  "ts": 1798466116.0,
   "secao": "Brasil"
  },
  {
@@ -24,57 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Janaína Figueiredo: É difícil que a América Latina se posicione contra Trump, diz Celso Amorim",
-  "fonte": "UOL Notícias",
-  "ts": 1798456530.0,
+  "titulo": "'Sacrificaram a vida para salvar criminoso com mais de 40 passagens', diz porta-voz dos bombeiros sobre mortes em incêndio",
+  "fonte": "O GLOBO",
+  "ts": 1798458135.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque dos EUA a Cuba provoca cancelamento de voos e restrições no espaço aéreo da ilha",
+  "titulo": "Raúl Castro, Díaz-Canel, 'Raulito': quem é quem na cúpula do regime cubano",
   "fonte": "G1",
-  "ts": 1798460013.0,
+  "ts": 1798447852.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula 3 termina com 49% de aprovação e 40% esperam 4º mandato ainda melhor, aponta pesquisa Nexus",
-  "fonte": "Brasil 247",
-  "ts": 1798465667.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
-  "fonte": "CartaCapital",
-  "ts": 1798467060.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Começa novo período de muita chuva e temporais no Rio Grande do Sul",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798450079.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Como os EUA usaram caças F-35 e 32 bombas de precisão no ataque a Cuba",
-  "fonte": "InfoMoney",
-  "ts": 1798471727.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
-  "fonte": "Estadão",
-  "ts": 1798403048.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "O emissário secreto de Cuba: o papel oculto do neto de Raúl Castro na crise com os EUA e por que ele virou o alvo preferido do exílio cubano",
-  "fonte": "CNN Brasil",
-  "ts": 1798471156.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Banco Central abre concurso com salários de até R$ 20 mil e provas em Teresina",
-  "fonte": "CidadeVerde.com",
-  "ts": 1798464720.0,
+  "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+  "fonte": "G1",
+  "ts": 1798472469.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +48,51 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Padrasto é suspeito de matar enteado após jovem defender a mãe em SP",
+  "fonte": "UOL Notícias",
+  "ts": 1798408424.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia bombardeia Rússia com míssil balístico de fabricação nacional pela primeira vez desde o início da guerra",
+  "fonte": "O GLOBO",
+  "ts": 1798419819.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Começa novo período de muita chuva e temporais no Rio Grande do Sul",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798450079.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones",
+  "fonte": "G1",
+  "ts": 1798379277.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
+  "fonte": "Estadão",
+  "ts": 1798403048.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
+  "fonte": "G1",
+  "ts": 1798396396.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Aeroporto Campo de Marte, na Zona Norte de SP, volta a receber voos comerciais após 90 anos",
   "fonte": "G1",
   "ts": 1798323759.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Trump testa a paciência dos americanos ao atacar mais um país",
-  "fonte": "CNN Brasil",
-  "ts": 1798467228.0,
+  "titulo": "Condenada à morte, ex-premiê de Bangladesh promete voltar ao país após dois anos de exílio",
+  "fonte": "G1",
+  "ts": 1798438140.0,
   "secao": "Mundo"
  }
 ]
