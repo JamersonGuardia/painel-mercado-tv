@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ataque a Cuba eleva o petróleo, mas o risco real está no Ormuz",
+  "fonte": "BlockTrends",
+  "ts": 1798461343.0
+ },
+ {
   "titulo": "O Irã afirma que mais três petroleiros colidiram com minas navais no Estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798453706.0
@@ -68,10 +73,5 @@
   "titulo": "Irão: Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
   "fonte": "Jornal Económico",
   "ts": 1798290840.0
- },
- {
-  "titulo": "Irã diz que seis petroleiros atingiram minas no estreito de Hormuz",
-  "fonte": "Diário da Manhã",
-  "ts": 1798282800.0
  }
 ]
