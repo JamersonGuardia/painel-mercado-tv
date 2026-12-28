@@ -6,15 +6,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA lançam ataque militar contra Cuba",
-  "fonte": "G1",
-  "ts": 1798452343.0,
+  "titulo": "Trump anuncia ataque dos EUA a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798457175.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem eram os bombeiros que morreram em incêndio em loja no Méier, na Zona Norte do Rio",
+  "titulo": "Combate a incêndio no Méier passa de 24 horas; 2 bombeiros morreram",
   "fonte": "G1",
-  "ts": 1798411228.0,
+  "ts": 1798451090.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA proíbem companhias aéreas americanas de entrar no espaço aéreo de Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798456023.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Brasil deve ter nova onda de calor já na primeira quinzena de janeiro; entenda por que elas estão mais frequentes",
+  "fonte": "G1",
+  "ts": 1798426860.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +36,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Inmet emite alerta vermelho de onda de calor para 11 estados; veja as cidades",
-  "fonte": "Jovem Pan",
-  "ts": 1798372011.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ucrânia faz ataque contra Rússia apenas com mísseis de fabricação nacional pela 1ª vez, diz Zelensky",
-  "fonte": "CNN Brasil",
-  "ts": 1798393304.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Mãe dorme na casa do filho após o Natal e escapa de incêndio que matou 14 idosos em Porto Belo: “Nasceu de novo”",
   "fonte": "NSC Total",
   "ts": 1798405257.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA proíbem companhias aéreas americanas de entrar no espaço aéreo de Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798456023.0,
+  "titulo": "Ucrânia bombardeia Rússia com míssil balístico de fabricação nacional pela primeira vez desde o início da guerra",
+  "fonte": "O GLOBO",
+  "ts": 1798419819.0,
   "secao": "Mundo"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Incêndio em casa de repouso deixa uma idosa morta e quatro feridos na Zona Leste de SP",
-  "fonte": "G1",
-  "ts": 1798376481.0,
+  "titulo": "Após perder o Planalto, oposição a Lula mira comando do Congresso em 2027",
+  "fonte": "Metrópoles",
+  "ts": 1798356600.0,
   "secao": "Brasil"
  },
  {
