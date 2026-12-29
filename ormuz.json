@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
+  "fonte": "Terra",
+  "ts": 1798549140.0
+ },
+ {
   "titulo": "Irã afirma que três petroleiros atingiram minas no Estreito de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1798546500.0
@@ -68,10 +73,5 @@
   "titulo": "Petróleo Volta a Subir com Ataques no Estreito de Ormuz e Aproxima-se de uma Valorização Anual de 50%",
   "fonte": "O.Económico",
   "ts": 1798528495.0
- },
- {
-  "titulo": "Trump afirma controle de Ormuz; Irã exige fim de bloqueio",
-  "fonte": "SpaceMoney",
-  "ts": 1798519740.0
  }
 ]

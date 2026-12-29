@@ -1,38 +1,62 @@
 [
  {
-  "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
-  "fonte": "CNN Brasil",
-  "ts": 1798542826.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Saiba quais países apoiam ou condenam os ataques dos EUA a Cuba",
-  "fonte": "Poder360",
-  "ts": 1798535041.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba",
   "fonte": "CNN Brasil",
   "ts": 1798539479.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Vaticano diz que papa Leão XIV ganhou cão de presente e divulga FOTOS",
+  "titulo": "Bloqueio de combustível, aumento das sanções, indiciamento: como Trump asfixiou Cuba antes de atacar a ilha",
   "fonte": "G1",
-  "ts": 1798539085.0,
+  "ts": 1798547674.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
+  "fonte": "Agência Brasil",
+  "ts": 1798540200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Max, um filhote de Chow Chow acolhido na família pontifícia",
+  "fonte": "Vatican News",
+  "ts": 1798534838.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rio de Janeiro retorna ao Calor 4 após quase uma semana no nível máximo",
+  "fonte": "G1",
+  "ts": 1798539845.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+  "fonte": "G1",
+  "ts": 1798487045.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Com previsão de calor de quase 40ºC, Rio ainda tem 38 mil cientes da Light sem luz",
+  "fonte": "O GLOBO",
+  "ts": 1798545172.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Prédio desaba na Alemanha e deixa ao menos dois mortos e 10 desaparecidos",
+  "fonte": "UOL Notícias",
+  "ts": 1798529840.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Meteorologista Luiz Nachtigall: quarta-feira de grande perigo por temporais",
   "fonte": "MetSul Meteorologia",
-  "ts": 1798538353.0,
+  "ts": 1798538598.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia; VÍDEO",
-  "fonte": "G1",
-  "ts": 1798533028.0,
+  "titulo": "O emissário secreto de Cuba: o papel oculto do neto de Raúl Castro na crise com os EUA e por que ele virou o alvo preferido do exílio cubano",
+  "fonte": "CNN Brasil",
+  "ts": 1798471156.0,
   "secao": "Mundo"
  },
  {
@@ -42,7 +66,7 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Líder opositor é detido em Cuba após ataques dos EUA, diz organização",
+  "titulo": "Líder opositor é detido em Cuba após ataque dos EUA, diz organização",
   "fonte": "G1",
   "ts": 1798546402.0,
   "secao": "Mundo"
@@ -54,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
+  "titulo": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia; VÍDEO",
   "fonte": "G1",
-  "ts": 1798524663.0,
+  "ts": 1798533028.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ditador de Cuba repete Maduro diante de ameaça dos EUA",
-  "fonte": "O Antagonista",
-  "ts": 1798365420.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Malafaia rebate críticas após veto de Moraes a visita a Bolsonaro",
-  "fonte": "Poder360",
-  "ts": 1798495279.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+  "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
   "fonte": "G1",
-  "ts": 1798487045.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Em meio ao calor extremo, 42 mil clientes da Light estão sem luz no Rio, 21 mil deles em Copacabana e Ipanema",
-  "fonte": "G1",
-  "ts": 1798475352.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Número de mortos em Gaza desde o início da guerra chega a 75 mil",
-  "fonte": "G1",
-  "ts": 1798516636.0,
+  "ts": 1798524663.0,
   "secao": "Mundo"
  }
 ]

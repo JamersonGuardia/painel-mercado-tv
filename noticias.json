@@ -40,11 +40,6 @@
   "ts": 1798537973.0
  },
  {
-  "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio",
-  "fonte": "Bahia Na Política",
-  "ts": 1798532700.0
- },
- {
   "titulo": "É improvável que os preços do petróleo bruto Brent caiam significativamente em 2027 e podem ultrapassar os 110 dólares por barril se os conflitos se intensificarem.",
   "fonte": "Vietnam.vn",
   "ts": 1798517712.0
@@ -123,5 +118,10 @@
   "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798467720.0
+ },
+ {
+  "titulo": "Brent Crude Inicia Última Semana de 2026 Perto de US$ 91 com Negociações com Irã no Horizonte",
+  "fonte": "FinanceFeeds",
+  "ts": 1798459829.0
  }
 ]
