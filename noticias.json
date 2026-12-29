@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
+  "fonte": "InfoMoney",
+  "ts": 1798577055.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda de 1% com tensões no Oriente Médio",
+  "fonte": "Money Times",
+  "ts": 1798576200.0
+ },
+ {
+  "titulo": "WTI perde 1,2% e Brent cai 0,92% com risco geopolítico",
+  "fonte": "SpaceMoney",
+  "ts": 1798576080.0
+ },
+ {
   "titulo": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
   "fonte": "NeoFeed",
   "ts": 1798575180.0
@@ -8,11 +23,6 @@
   "titulo": "Campo de Mero supera 804 mil barris diários de petróleo, informa Petrobras",
   "fonte": "Tribuna do Sertão",
   "ts": 1798575060.0
- },
- {
-  "titulo": "Petróleo fecha em queda com mercado ponderando ataque em Cuba e conflitos no Oriente Médio",
-  "fonte": "TNOnline",
-  "ts": 1798573620.0
  },
  {
   "titulo": "Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada",
@@ -25,19 +35,9 @@
   "ts": 1798571109.0
  },
  {
-  "titulo": "Plataforma P-82 da Petrobras sai de Singapura, viaja cerca de 72 dias e chega ao campo de Búzios hoje",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1798564680.0
- },
- {
   "titulo": "Fundo de petróleo Brent dos EUA divulga extrato de novembro",
   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
   "ts": 1798564500.0
- },
- {
-  "titulo": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
-  "fonte": "Portal do Holanda",
-  "ts": 1798561440.0
  },
  {
   "titulo": "Razão ouro/petróleo cai 44% em 2026: o ouro está barato?",
@@ -48,11 +48,6 @@
   "titulo": "Brent sobe após novos ataques a petroleiros no Estreito de Ormuz",
   "fonte": "Traders Union",
   "ts": 1798558695.0
- },
- {
-  "titulo": "Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras",
-  "fonte": "eixos",
-  "ts": 1798558088.0
  },
  {
   "titulo": "Petrobras informa que plataforma P-82 chegou ao campo de Búzios",
@@ -83,11 +78,6 @@
   "titulo": "Mercados nesta terça, minério, petróleo, notícia da Axia, B3 e de outras companhias",
   "fonte": "Finance News",
   "ts": 1798549556.0
- },
- {
-  "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com os riscos marítimos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798547499.0
  },
  {
   "titulo": "Ações hoje (29/12): Ibovespa tenta manter os 167 mil pontos com Ásia em alta, petróleo subindo e minério em queda",
@@ -123,5 +113,15 @@
   "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador",
   "fonte": "Traders Union",
   "ts": 1798538040.0
+ },
+ {
+  "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798537973.0
+ },
+ {
+  "titulo": "É improvável que os preços do petróleo bruto Brent caiam significativamente em 2027 e podem ultrapassar os 110 dólares por barril se os conflitos se intensificarem.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798517712.0
  }
 ]

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Dois petroleiros são atingidos por projéteis no estreito de Ormuz, perto de Omã",
+  "fonte": "Portal NN1",
+  "ts": 1798576800.0
+ },
+ {
   "titulo": "Petróleo cai com dólar forte e apesar de ataques a petroleiros em Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1798575083.0
@@ -20,6 +25,11 @@
   "ts": 1798557538.0
  },
  {
+  "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798554600.0
+ },
+ {
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
   "fonte": "TV Sim Brasil",
   "ts": 1798552581.0
@@ -28,11 +38,6 @@
   "titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
   "fonte": "Notícias Agrícolas",
   "ts": 1798549141.0
- },
- {
-  "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
-  "fonte": "diariodenoticias.com.br",
-  "ts": 1798547268.0
  },
  {
   "titulo": "Mídia iraniana relata explosões em três petroleiros no Estreito de Ormuz",
@@ -68,10 +73,5 @@
   "titulo": "Petróleo Soma Ligeiro Avanço Com Situação Frágil em Ormuz a Deixar Mercados em Alerta",
   "fonte": "Diario Economico",
   "ts": 1798537836.0
- },
- {
-  "titulo": "WTI sobe para perto de US$ 80,50 com ataques no Estreito de Ormuz e impasse nas negociações entre EUA e Irã",
-  "fonte": "www.tmgm.com",
-  "ts": 1798537142.0
  }
 ]
