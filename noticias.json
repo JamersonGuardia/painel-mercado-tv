@@ -5,6 +5,11 @@
   "ts": 1798564680.0
  },
  {
+  "titulo": "Fundo de petróleo Brent dos EUA divulga extrato de novembro",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798564500.0
+ },
+ {
   "titulo": "Razão ouro/petróleo cai 44% em 2026: o ouro está barato?",
   "fonte": "EBC Financial Group",
   "ts": 1798560600.0
@@ -18,6 +23,11 @@
   "titulo": "Petrobras informa que plataforma P-82 chegou ao campo de Búzios",
   "fonte": "CNN Brasil",
   "ts": 1798557979.0
+ },
+ {
+  "titulo": "Moeve lança nova marca de lubrificantes em Portugal",
+  "fonte": "Jornal das Oficinas",
+  "ts": 1798556781.0
  },
  {
   "titulo": "Petrobras leva mais uma gigante do petróleo ao campo de Búzios no pré-sal",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo fecha em baixa após alta breve com ataque a Cuba",
   "fonte": "Traders Union",
   "ts": 1798496676.0
- },
- {
-  "titulo": "Petróleo recua com Brent a US$90,15 e WTI a US$79,89",
-  "fonte": "SpaceMoney",
-  "ts": 1798496340.0
- },
- {
-  "titulo": "Preços do petróleo sobem com risco em Ormuz, 28 dez 2026",
-  "fonte": "CMB News",
-  "ts": 1798495470.0
  }
 ]
