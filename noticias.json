@@ -1,5 +1,40 @@
 [
  {
+  "titulo": "Preços do petróleo sobem com negociações EUA-Irão novamente bloqueadas",
+  "fonte": "IDNFinancials",
+  "ts": 1798540800.0
+ },
+ {
+  "titulo": "Por que o petróleo sobe apesar das previsões de queda em 2027",
+  "fonte": "Invezz",
+  "ts": 1798539225.0
+ },
+ {
+  "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798537973.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798534898.0
+ },
+ {
+  "titulo": "É improvável que os preços do petróleo bruto Brent caiam significativamente em 2027 e podem ultrapassar os 110 dólares por barril se os conflitos se intensificarem.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798517712.0
+ },
+ {
+  "titulo": "Petróleo misto: Brent se recupera acima de US$ 91 com preocupações de excesso de oferta",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798506000.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje, 29 de dezembro de 2026: o petróleo WTI cai, o petróleo Brent sobe ligeiramente.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798505778.0
+ },
+ {
   "titulo": "Petróleo fecha em baixa após alta breve com ataque a Cuba",
   "fonte": "Traders Union",
   "ts": 1798496676.0
@@ -8,6 +43,11 @@
   "titulo": "Petróleo recua com Brent a US$90,15 e WTI a US$79,89",
   "fonte": "SpaceMoney",
   "ts": 1798496340.0
+ },
+ {
+  "titulo": "Preços do petróleo sobem com risco em Ormuz, 28 dez 2026",
+  "fonte": "CMB News",
+  "ts": 1798495470.0
  },
  {
   "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
@@ -25,9 +65,19 @@
   "ts": 1798493816.0
  },
  {
+  "titulo": "Ibovespa cai 0,07%; Petrobras (PETR4) limita perdas",
+  "fonte": "Guia do Investidor",
+  "ts": 1798493396.0
+ },
+ {
   "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
   "fonte": "Money Times",
   "ts": 1798491120.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda, apesar de ataque dos EUA a Cuba e tensão persistente no Oriente Médio",
+  "fonte": "O POVO",
+  "ts": 1798488960.0
  },
  {
   "titulo": "O petróleo bruto Brent conseguirá manter a estabilidade diante das negociações entre EUA e Irã e dos riscos à segurança regional?",
@@ -43,11 +93,6 @@
   "titulo": "Brent se mantém acima de US$ 88, enquanto mercado de petróleo minimiza ataque dos EUA a Cuba",
   "fonte": "Traders Union",
   "ts": 1798472220.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798469814.0
  },
  {
   "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
@@ -78,50 +123,5 @@
   "titulo": "As expectativas de negociações entre os EUA e o Irã estão pressionando os preços do petróleo bruto Brent.",
   "fonte": "Vietnam.vn",
   "ts": 1798450913.0
- },
- {
-  "titulo": "Perspectiva para o petróleo Brent: expectativa de negociação lateral, com níveis-chave em foco",
-  "fonte": "Traders Union",
-  "ts": 1798449532.0
- },
- {
-  "titulo": "Preço do Brent recua à espera da resposta do Irão",
-  "fonte": "IDNFinancials",
-  "ts": 1798444800.0
- },
- {
-  "titulo": "Os preços do petróleo esfriaram em meio a novos acontecimentos no Oriente Médio.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798432004.0
- },
- {
-  "titulo": "Preços globais do petróleo sob pressão pós-feriado com petróleo WTI caindo novamente abaixo da marca de US$ 80",
-  "fonte": "TradingKey",
-  "ts": 1798422804.0
- },
- {
-  "titulo": "Wall Street prevê uma queda nos preços do petróleo em 2027.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798421914.0
- },
- {
-  "titulo": "Por que os preços do petróleo não vão disparar em 2026, apesar das tensões em Ormuz, e como será 2027?",
-  "fonte": "Vietnam.vn",
-  "ts": 1798415930.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (28 de dezembro): É provável que os preços mundiais do petróleo caiam.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798413961.0
- },
- {
-  "titulo": "Petrobras (PETR4) surpreende com R$ 15,6 bilhões em dividendos e acende alerta para 2027",
-  "fonte": "O Petróleo",
-  "ts": 1798378737.0
- },
- {
-  "titulo": "Da Fórmula 1 às ruas: PETRONAS fornece lubrificantes originais Mercedes-Benz no Brasil",
-  "fonte": "Terra",
-  "ts": 1798363860.0
  }
 ]
