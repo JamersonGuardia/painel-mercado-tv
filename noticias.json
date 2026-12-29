@@ -1,10 +1,5 @@
 [
  {
-  "titulo": "Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1798581420.0
- },
- {
   "titulo": "Ouro e petróleo caem, soja e milho sobem em 29/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798579856.0
@@ -13,6 +8,11 @@
   "titulo": "Petróleo fecha em queda mesmo após novos ataques a petroleiros no Golfo",
   "fonte": "BPMoney",
   "ts": 1798578959.0
+ },
+ {
+  "titulo": "Cotação do Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta",
+  "fonte": "Observador",
+  "ts": 1798578720.0
  },
  {
   "titulo": "Petróleo recua: Brent cai 0,87% a US$89,37 mesmo com ataques no Golfo",
@@ -90,19 +90,9 @@
   "ts": 1798552581.0
  },
  {
-  "titulo": "Mercados nesta terça, minério, petróleo, notícia da Axia, B3 e de outras companhias",
-  "fonte": "Finance News",
-  "ts": 1798549556.0
- },
- {
   "titulo": "Ações hoje (29/12): Ibovespa tenta manter os 167 mil pontos com Ásia em alta, petróleo subindo e minério em queda",
   "fonte": "Portal Canaã",
   "ts": 1798545900.0
- },
- {
-  "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
-  "fonte": "Valor Econômico",
-  "ts": 1798544765.0
  },
  {
   "titulo": "Petróleo sobe com novos incidentes envolvendo petroleiros no Estreito de Ormuz e risco de abastecimento",
@@ -123,5 +113,15 @@
   "titulo": "Brent cai para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
   "fonte": "Jornal de Angola",
   "ts": 1798538304.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador",
+  "fonte": "Traders Union",
+  "ts": 1798538040.0
+ },
+ {
+  "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798537973.0
  }
 ]
