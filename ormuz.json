@@ -60,6 +60,11 @@
   "ts": 1798544664.0
  },
  {
+  "titulo": "Fechamento do Estreito de Ormuz provoca escassez e disparada do preço do querosene de aviação e obriga companhias aéreas a cortar voos",
+  "fonte": "Avi-Go",
+  "ts": 1798541970.0
+ },
+ {
   "titulo": "Por que a calma do petróleo após os ataques em Ormuz preocupa menos do que parece",
   "fonte": "Invezz",
   "ts": 1798541909.0
@@ -68,10 +73,5 @@
   "titulo": "A Nakilat denuncia danos em um metaneiro atingido por objetos no estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798539996.0
- },
- {
-  "titulo": "O Irão atribui a minas navais explosões e incêndios em três navios-tanque em Ormuz",
-  "fonte": "Demócrata",
-  "ts": 1798537968.0
  }
 ]
