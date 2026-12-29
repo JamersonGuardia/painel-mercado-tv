@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Moraes reduz pena de mais 47 condenados pelos ataques de 8 de janeiro",
-  "fonte": "Agência Brasil",
-  "ts": 1798473660.0,
+  "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
+  "fonte": "CNN Brasil",
+  "ts": 1798542826.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Inmet emite novo alerta de grande perigo para onda de calor em todo o RJ",
-  "fonte": "G1",
-  "ts": 1798487589.0,
+  "titulo": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798539479.0,
   "secao": "Brasil"
  },
  {
@@ -30,15 +30,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia",
+  "titulo": "Menino de 11 anos é escolhido como novo líder espiritual da Mongólia; VÍDEO",
   "fonte": "G1",
   "ts": 1798533028.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula terá “tranquilidade maior para governar”, diz Kassab",
-  "fonte": "Poder360",
-  "ts": 1798505393.0,
+  "titulo": "Onda de calor: Inmet emite alerta de 'grande perigo' para mais de 100 cidades do Norte de MG",
+  "fonte": "G1",
+  "ts": 1798498657.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Líder opositor é detido em Cuba após ataques dos EUA, diz organização",
+  "fonte": "G1",
+  "ts": 1798546402.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes reduz pena de mais 47 condenados pelo 8 de Janeiro",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798474020.0,
   "secao": "Brasil"
  },
  {
@@ -48,27 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798539479.0,
+  "titulo": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+  "fonte": "Poder360",
+  "ts": 1798505393.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ditadura cubana prende líder da oposição após ofensiva dos EUA em Havana",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798471860.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Inmet emite novo alerta vermelho de onda de calor para 2 mil cidades; veja estados afetados",
-  "fonte": "Terra",
-  "ts": 1798491480.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
-  "fonte": "G1",
-  "ts": 1798487045.0,
+  "titulo": "Ditador de Cuba repete Maduro diante de ameaça dos EUA",
+  "fonte": "O Antagonista",
+  "ts": 1798365420.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Número de mortos em Gaza desde o início da guerra chega a 75 mil",
+  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
   "fonte": "G1",
-  "ts": 1798516636.0,
+  "ts": 1798487045.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
-  "fonte": "CartaCapital",
-  "ts": 1798467060.0,
+  "titulo": "Número de mortos em Gaza desde o início da guerra chega a 75 mil",
+  "fonte": "G1",
+  "ts": 1798516636.0,
   "secao": "Mundo"
  }
 ]
