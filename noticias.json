@@ -65,11 +65,6 @@
   "ts": 1798496340.0
  },
  {
-  "titulo": "Preços do petróleo sobem com risco em Ormuz, 28 dez 2026",
-  "fonte": "CMB News",
-  "ts": 1798495470.0
- },
- {
   "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
   "fonte": "Imprensa 24h",
   "ts": 1798494427.0
@@ -90,9 +85,9 @@
   "ts": 1798493396.0
  },
  {
-  "titulo": "Petróleo fecha em queda, apesar de ataque dos EUA a Cuba e tensão persistente no Oriente Médio",
-  "fonte": "BOL",
-  "ts": 1798488480.0
+  "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
+  "fonte": "Money Times",
+  "ts": 1798491120.0
  },
  {
   "titulo": "O petróleo bruto Brent conseguirá manter a estabilidade diante das negociações entre EUA e Irã e dos riscos à segurança regional?",
@@ -120,8 +115,13 @@
   "ts": 1798459829.0
  },
  {
-  "titulo": "Ações hoje (28/12): Ibovespa reabre após o Natal com futuros de Nova York em queda e petróleo estável",
-  "fonte": "Portal Canaã",
-  "ts": 1798459320.0
+  "titulo": "Como o ataque dos EUA a Cuba afeta dólar, bolsa e petróleo na última semana do ano",
+  "fonte": "Exame",
+  "ts": 1798456003.0
+ },
+ {
+  "titulo": "As expectativas em relação às negociações entre os EUA e o Irã estão pressionando os preços do petróleo bruto Brent.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798453618.0
  }
 ]
