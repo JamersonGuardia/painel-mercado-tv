@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo fecha em queda mesmo após novos ataques a petroleiros no Golfo",
+  "fonte": "BPMoney",
+  "ts": 1798578959.0
+ },
+ {
   "titulo": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
   "fonte": "InfoMoney",
   "ts": 1798577055.0
@@ -28,11 +33,6 @@
   "titulo": "Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada",
   "fonte": "CNN Brasil",
   "ts": 1798572127.0
- },
- {
-  "titulo": "Petrobras (PETR4): Mero supera capacidade e chega a 804,6 mil bpd",
-  "fonte": "Guia do Investidor",
-  "ts": 1798571109.0
  },
  {
   "titulo": "Fundo de petróleo Brent dos EUA divulga extrato de novembro",

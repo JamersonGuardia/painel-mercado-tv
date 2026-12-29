@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Estados Unidos destroem drone marítimo do Irã no estreito de Ormuz",
+  "fonte": "R7",
+  "ts": 1798578390.0
+ },
+ {
   "titulo": "Dois petroleiros são atingidos por projéteis no estreito de Ormuz, perto de Omã",
   "fonte": "Portal NN1",
   "ts": 1798576800.0
@@ -68,10 +73,5 @@
   "titulo": "O Irão atribui a minas navais explosões e incêndios em três navios-tanque em Ormuz",
   "fonte": "Demócrata",
   "ts": 1798537968.0
- },
- {
-  "titulo": "Petróleo Soma Ligeiro Avanço Com Situação Frágil em Ormuz a Deixar Mercados em Alerta",
-  "fonte": "Diario Economico",
-  "ts": 1798537836.0
  }
 ]

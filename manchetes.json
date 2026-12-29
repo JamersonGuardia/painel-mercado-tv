@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Janaína Figueiredo: Governo Lula endurece com a UE e inicia processo de reciprocidade",
-  "fonte": "UOL Notícias",
-  "ts": 1798563581.0,
+  "titulo": "Camilo Santana anuncia Chagas Vieira como secretário executivo da Casa Civil",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798563202.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Camilo anuncia nº 2 da Casa Civil e aliado de Lula como chefe de gabinete",
-  "fonte": "UOL Notícias",
-  "ts": 1798563275.0,
+  "titulo": "Light admite que não preparou rede para calor extremo no Rio; pedido para economizar energia gera vaias",
+  "fonte": "G1",
+  "ts": 1798574968.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
+  "fonte": "G1",
+  "ts": 1798569054.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
+  "fonte": "G1",
+  "ts": 1798556749.0,
   "secao": "Brasil"
  },
  {
@@ -30,27 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Conheça Max, o novo filhote de Chow Chow presenteado para a casa do papa Leão",
-  "fonte": "CNN Brasil",
-  "ts": 1798549357.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores e uso de cota parlamentar para pagar serviços de IA",
-  "fonte": "O GLOBO",
-  "ts": 1798553377.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
   "fonte": "Poder360",
   "ts": 1798558412.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Deputado do PL sobre ataque de Trump a Cuba: ‘Lula é o próximo’",
-  "fonte": "Estado de Minas",
-  "ts": 1798547520.0,
+  "titulo": "Debate europeu sobre fim de gaiolas amplia risco de barreiras não-tarifárias ao frango",
+  "fonte": "Agrimidia",
+  "ts": 1798456556.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
-  "fonte": "G1",
-  "ts": 1798556749.0,
+  "titulo": "Potente rio atmosférico reforça risco de chuva forte e tempestades",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798557826.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Justiça dá 4 horas para Light restabelecer energia em Copacabana, Leme e Ipanema, sob pena de multa de R$ 5 mil por hora",
+  "titulo": "Acidente entre carro, caminhão e carreta de combustível interdita BR-381 e mata motorista em MG",
   "fonte": "G1",
-  "ts": 1798563417.0,
+  "ts": 1798542557.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Potente rio atmosférico reforça risco de chuva forte e tempestades",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798557826.0,
+  "titulo": "Vorcaro é internado em hospital em Brasília após sentir dores abdominais",
+  "fonte": "CNN Brasil",
+  "ts": 1798572427.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
+  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
   "fonte": "G1",
-  "ts": 1798524663.0,
+  "ts": 1798487045.0,
   "secao": "Mundo"
  }
 ]
