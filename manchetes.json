@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba chama ataque dos EUA de 'agressão covarde' e diz que ele põe toda a América Latina em perigo",
+  "titulo": "Brasil diz na ONU que justificativa dos EUA para ataque a Cuba é 'ficção'",
   "fonte": "G1",
-  "ts": 1798563587.0,
+  "ts": 1798565880.0,
   "secao": "Mundo"
  },
  {
@@ -36,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas",
-  "fonte": "G1",
-  "ts": 1798556749.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Com muitas ausências, Trump recebe aliados da América Latina na Flórida após ataque a Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798559057.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Apagão no Rio: transtornos vão de prédios sem água, a noite em claro pelo calor e canetas emagrecedoras em risco na Zona Sul",
+  "titulo": "Com previsão de calor de quase 40ºC, Rio ainda tem 38 mil clientes da Light sem luz",
   "fonte": "O GLOBO",
-  "ts": 1798561202.0,
+  "ts": 1798560567.0,
   "secao": "Brasil"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
-  "fonte": "G1",
-  "ts": 1798487045.0,
+  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+  "fonte": "Agência Brasil",
+  "ts": 1798539600.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-  "fonte": "Agência Brasil",
-  "ts": 1798539600.0,
+  "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
+  "fonte": "Poder360",
+  "ts": 1798558412.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
-  "fonte": "Poder360",
-  "ts": 1798558412.0,
+  "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
+  "fonte": "G1",
+  "ts": 1798524663.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
+  "fonte": "CNN Brasil",
+  "ts": 1798542826.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Argentina aumenta para US$ 500 mil valor do 'passaporte dourado' e passa a exigir residência",
+  "fonte": "G1",
+  "ts": 1798564174.0,
   "secao": "Mundo"
  }
 ]
