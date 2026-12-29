@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Lula se reúne com Tarciana Medeiros em meio a rumores sobre troca na presidência do BB | Finanças",
-  "fonte": "Valor Econômico",
-  "ts": 1798491229.0,
+  "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
+  "fonte": "CNN Brasil",
+  "ts": 1798542826.0,
   "secao": "Brasil"
  },
  {
@@ -20,19 +20,7 @@
  {
   "titulo": "Max, um filhote de Chow Chow acolhido na família pontifícia",
   "fonte": "Vatican News",
-  "ts": 1798534838.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Justiça mantém prisão de homem que cobrou R$ 79 mil por pacote de amendoim",
-  "fonte": "Metrópoles",
-  "ts": 1798545300.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
-  "fonte": "G1",
-  "ts": 1798487045.0,
+  "ts": 1798558432.0,
   "secao": "Mundo"
  },
  {
@@ -48,15 +36,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
+  "fonte": "Agência Brasil",
+  "ts": 1798540200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Equipes de resgate alemãs correm contra o tempo para encontrar seis pessoas nos escombros de prédio desabado",
+  "fonte": "Terra",
+  "ts": 1798540680.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Meteorologista Luiz Nachtigall: quarta-feira de grande perigo por temporais",
   "fonte": "MetSul Meteorologia",
   "ts": 1798538598.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 11 anos se torna novo líder espiritual da Mongólia",
-  "fonte": "CNN Brasil",
-  "ts": 1798548384.0,
+  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+  "fonte": "G1",
+  "ts": 1798487045.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Líder opositor de Cuba é preso após ataque dos EUA, diz organização",
-  "fonte": "Jovem Pan",
-  "ts": 1798549054.0,
+  "titulo": "Trump busca apoio de países latino-americanos após ataque a Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798548351.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
-  "fonte": "CNN Brasil",
-  "ts": 1798542826.0,
+  "titulo": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+  "fonte": "Poder360",
+  "ts": 1798505393.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Análise: Ataques de Trump a Cuba, Irã e Venezuela mostram que a guerra econômica tem seus limites",
-  "fonte": "CNN Brasil",
-  "ts": 1798531257.0,
+  "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
+  "fonte": "G1",
+  "ts": 1798408575.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "'Vai e vem da Esplanada': Veja os 20 ministros anunciados por Lula e quais são as últimas dúvidas do presidente",
+  "titulo": "Prazos, monocráticas e pedidos de vistas: a proposta de Fachin para ministros não derrubarem decisões de colegas no STF",
   "fonte": "O GLOBO",
-  "ts": 1798526032.0,
+  "ts": 1798526259.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Milícia pró-Irã ameaça premiê do Iraque e segurança é reforçada",
-  "fonte": "UOL Notícias",
-  "ts": 1798319694.0,
+  "titulo": "Menino de 11 anos se torna novo líder espiritual da Mongólia",
+  "fonte": "CNN Brasil",
+  "ts": 1798548384.0,
   "secao": "Mundo"
  }
 ]

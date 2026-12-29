@@ -1,12 +1,17 @@
 [
  {
+  "titulo": "Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras",
+  "fonte": "eixos",
+  "ts": 1798558088.0
+ },
+ {
   "titulo": "Petrobras informa que plataforma P-82 chegou ao campo de Búzios",
   "fonte": "CNN Brasil",
   "ts": 1798557979.0
  },
  {
   "titulo": "Petrobras leva mais uma gigante do petróleo ao campo de Búzios no pré-sal",
-  "fonte": "www.bra1.com.br",
+  "fonte": "MT HOJE",
   "ts": 1798553406.0
  },
  {
@@ -60,11 +65,6 @@
   "ts": 1798538304.0
  },
  {
-  "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador",
-  "fonte": "Traders Union",
-  "ts": 1798538040.0
- },
- {
   "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
   "fonte": "Vietnam.vn",
   "ts": 1798537973.0
@@ -105,6 +105,11 @@
   "ts": 1798496340.0
  },
  {
+  "titulo": "Preços do petróleo sobem com risco em Ormuz, 28 dez 2026",
+  "fonte": "CMB News",
+  "ts": 1798495470.0
+ },
+ {
   "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
   "fonte": "Imprensa 24h",
   "ts": 1798494427.0
@@ -118,10 +123,5 @@
   "titulo": "Cotação do Brent cai 0,72% para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
   "fonte": "Jornal Económico",
   "ts": 1798493816.0
- },
- {
-  "titulo": "Ibovespa cai 0,07%; Petrobras (PETR4) limita perdas",
-  "fonte": "Guia do Investidor",
-  "ts": 1798493396.0
  }
 ]
