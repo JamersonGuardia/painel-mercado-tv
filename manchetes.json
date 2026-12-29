@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Metrô vende 80% dos bilhetes de Réveillon e esgota dois horários",
-  "fonte": "O Dia",
-  "ts": 1798557196.0,
+  "titulo": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes",
+  "fonte": "G1",
+  "ts": 1798572567.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes",
-  "fonte": "G1",
-  "ts": 1798572567.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
-  "fonte": "BBC",
-  "ts": 1798568234.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Light admite que não preparou rede para calor extremo no Rio; pedido para economizar energia gera vaias",
   "fonte": "G1",
   "ts": 1798574968.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
-  "fonte": "Poder360",
-  "ts": 1798558412.0,
+  "titulo": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
+  "fonte": "G1",
+  "ts": 1798581693.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-  "fonte": "Agência Brasil",
-  "ts": 1798539600.0,
+  "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
+  "fonte": "BBC",
+  "ts": 1798568234.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataque a igreja em Moçambique deixa ao menos 34 cristãos decapitados às vésperas do Natal",
-  "fonte": "O GLOBO",
-  "ts": 1798558103.0,
+  "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
+  "fonte": "Poder360",
+  "ts": 1798558412.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Argentina aumenta para US$ 500 mil valor do 'passaporte dourado' e passa a exigir residência",
-  "fonte": "G1",
-  "ts": 1798564174.0,
+  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+  "fonte": "Agência Brasil",
+  "ts": 1798539600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+  "fonte": "Poder360",
+  "ts": 1798576061.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque a igreja em Moçambique deixa ao menos 34 cristãos decapitados às vésperas do Natal",
+  "fonte": "O GLOBO",
+  "ts": 1798558103.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 11 anos se torna novo líder espiritual da Mongólia",
-  "fonte": "CNN Brasil",
-  "ts": 1798548384.0,
+  "titulo": "Argentina aumenta para US$ 500 mil valor do 'passaporte dourado' e passa a exigir residência",
+  "fonte": "G1",
+  "ts": 1798564174.0,
   "secao": "Mundo"
  }
 ]
