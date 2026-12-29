@@ -45,11 +45,6 @@
   "ts": 1798544664.0
  },
  {
-  "titulo": "Preços do petróleo sobem com negociações EUA-Irão novamente bloqueadas",
-  "fonte": "IDNFinancials",
-  "ts": 1798540800.0
- },
- {
   "titulo": "Por que o petróleo sobe apesar das previsões de queda em 2027",
   "fonte": "Invezz",
   "ts": 1798539225.0
@@ -63,6 +58,11 @@
   "titulo": "Brent cai para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
   "fonte": "Jornal de Angola",
   "ts": 1798538304.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador",
+  "fonte": "Traders Union",
+  "ts": 1798538040.0
  },
  {
   "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
