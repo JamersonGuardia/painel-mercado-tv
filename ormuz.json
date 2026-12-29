@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
+  "fonte": "Valor Econômico",
+  "ts": 1798544765.0
+ },
+ {
+  "titulo": "Petróleo sobe com novos incidentes envolvendo petroleiros no Estreito de Ormuz e risco de abastecimento",
+  "fonte": "ADVFN",
+  "ts": 1798544664.0
+ },
+ {
+  "titulo": "Por que a calma do petróleo após os ataques em Ormuz preocupa menos do que parece",
+  "fonte": "Invezz",
+  "ts": 1798541909.0
+ },
+ {
   "titulo": "A Nakilat denuncia danos em um metaneiro atingido por objetos no estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798539996.0
@@ -10,14 +25,19 @@
   "ts": 1798537968.0
  },
  {
-  "titulo": "Escalada no Estreito de Ormuz: ataques a navios e retórica de guerra elevam tensão global",
-  "fonte": "Plantão Brasil",
-  "ts": 1798537462.0
- },
- {
   "titulo": "WTI sobe para perto de US$ 80,50 com ataques no Estreito de Ormuz e impasse nas negociações entre EUA e Irã",
   "fonte": "www.tmgm.com",
   "ts": 1798537142.0
+ },
+ {
+  "titulo": "Petróleo Soma Ligeiro Avanço Com Situação Frágil em Ormuz a Deixar Mercados em Alerta",
+  "fonte": "Diario Economico",
+  "ts": 1798535772.0
+ },
+ {
+  "titulo": "Petróleo WTI se estabiliza em torno de US$ 80, com ataques em Ormuz limitando as perdas",
+  "fonte": "www.tmgm.com",
+  "ts": 1798534342.0
  },
  {
   "titulo": "A Índia confirma a morte de um marinheiro em um ataque com drone a um navio no Estreito de Ormuz",
@@ -28,11 +48,6 @@
   "titulo": "Irã acusa EUA de ameaçar a paz mundial em meio à escalada no Estreito de Ormuz",
   "fonte": "Brasil 247",
   "ts": 1798531798.0
- },
- {
-  "titulo": "Petróleo sobe ligeiramente com tensões no estreito de Ormuz em foco",
-  "fonte": "Jornal de Negócios",
-  "ts": 1798531362.0
  },
  {
   "titulo": "Guarda Revolucionária diz que três petroleiros bateram em minas em Ormuz",
@@ -58,20 +73,5 @@
   "titulo": "EUA destroem drone marítimo iraniano suspeito de tentar lançar minas no Estreito de Ormuz",
   "fonte": "ND Mais",
   "ts": 1798515816.0
- },
- {
-  "titulo": "Os EUA abateram um drone naval iraniano suspeito de colocar minas no Estreito de Ormuz",
-  "fonte": "Segunda Base",
-  "ts": 1798513965.0
- },
- {
-  "titulo": "EUA destroem drone naval iraniano suspeito de plantar minas no estreito de Ormuz",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798506900.0
- },
- {
-  "titulo": "Dois petroleiros são atingidos por projéteis perto de Omã em Hormuz; um tripulante fica ferido",
-  "fonte": "Painel Político",
-  "ts": 1798506715.0
  }
 ]
