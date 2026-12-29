@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo fecha em queda com mercado ponderando ataque em Cuba e conflitos no Oriente Médio",
+  "fonte": "Vitória News",
+  "ts": 1798573620.0
+ },
+ {
   "titulo": "Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada",
   "fonte": "CNN Brasil",
   "ts": 1798572127.0
@@ -8,11 +13,6 @@
   "titulo": "Petrobras (PETR4): Mero supera capacidade e chega a 804,6 mil bpd",
   "fonte": "Guia do Investidor",
   "ts": 1798571109.0
- },
- {
-  "titulo": "Plataforma P-82 da Petrobras sai de Singapura, viaja cerca de 72 dias e chega ao campo de Búzios hoje",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1798564680.0
  },
  {
   "titulo": "Fundo de petróleo Brent dos EUA divulga extrato de novembro",
