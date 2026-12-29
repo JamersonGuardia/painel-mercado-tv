@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo cai com dólar forte e apesar de ataques a petroleiros em Ormuz",
+  "fonte": "Valor Econômico",
+  "ts": 1798575083.0
+ },
+ {
   "titulo": "Metaneiro Bu Samra, da Nakilat, é atacado no Estreito de Ormuz sem feridos",
   "fonte": "Data Portuaria",
   "ts": 1798565120.0
@@ -8,11 +13,6 @@
   "titulo": "Os EUA destroem um drone iraniano em Hormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1798560153.0
- },
- {
-  "titulo": "Brent sobe após novos ataques a petroleiros no Estreito de Ormuz",
-  "fonte": "Traders Union",
-  "ts": 1798558695.0
  },
  {
   "titulo": "Um navio-tanque de GNL do Catar foi atacado no Estreito de Ormuz.",
