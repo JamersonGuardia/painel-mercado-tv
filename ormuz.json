@@ -1,8 +1,13 @@
 [
  {
+  "titulo": "Um navio-tanque de GNL do Catar foi atacado no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798557538.0
+ },
+ {
   "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
-  "fonte": "Jovem Pan",
-  "ts": 1798552856.0
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798554600.0
  },
  {
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
@@ -11,8 +16,8 @@
  },
  {
   "titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
-  "fonte": "Terra",
-  "ts": 1798549140.0
+  "fonte": "Notícias Agrícolas",
+  "ts": 1798549141.0
  },
  {
   "titulo": "Mídia iraniana relata explosões em três petroleiros no Estreito de Ormuz",
@@ -45,14 +50,14 @@
   "ts": 1798537968.0
  },
  {
+  "titulo": "Petróleo Soma Ligeiro Avanço Com Situação Frágil em Ormuz a Deixar Mercados em Alerta",
+  "fonte": "Diario Economico",
+  "ts": 1798537836.0
+ },
+ {
   "titulo": "WTI sobe para perto de US$ 80,50 com ataques no Estreito de Ormuz e impasse nas negociações entre EUA e Irã",
   "fonte": "www.tmgm.com",
   "ts": 1798537142.0
- },
- {
-  "titulo": "Petróleo Soma Ligeiro Avanço Com Situação Frágil em Ormuz a Deixar Mercados em Alerta",
-  "fonte": "Diario Economico",
-  "ts": 1798535772.0
  },
  {
   "titulo": "Petróleo WTI se estabiliza em torno de US$ 80, com ataques em Ormuz limitando as perdas",
@@ -68,10 +73,5 @@
   "titulo": "Irã acusa EUA de ameaçar a paz mundial em meio à escalada no Estreito de Ormuz",
   "fonte": "Brasil 247",
   "ts": 1798531798.0
- },
- {
-  "titulo": "Guarda Revolucionária diz que três petroleiros bateram em minas em Ormuz",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798531200.0
  }
 ]
