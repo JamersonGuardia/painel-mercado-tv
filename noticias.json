@@ -1,8 +1,23 @@
 [
  {
+  "titulo": "Petrobras leva mais uma gigante do petróleo ao campo de Búzios no pré-sal",
+  "fonte": "www.bra1.com.br",
+  "ts": 1798553406.0
+ },
+ {
+  "titulo": "Plataforma P-82 chega ao campo de Búzios, informa Petrobras",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1798552620.0
+ },
+ {
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
   "fonte": "TV Sim Brasil",
   "ts": 1798552581.0
+ },
+ {
+  "titulo": "Mercados nesta terça, minério, petróleo, notícia da Axia, B3 e de outras companhias",
+  "fonte": "Finance News",
+  "ts": 1798549556.0
  },
  {
   "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
@@ -13,11 +28,6 @@
   "titulo": "Petróleo sobe com novos incidentes envolvendo petroleiros no Estreito de Ormuz e risco de abastecimento",
   "fonte": "ADVFN",
   "ts": 1798544664.0
- },
- {
-  "titulo": "Mercados nesta terça, minério, petróleo, notícia da Axia, B3 e de outras companhias",
-  "fonte": "Finance News",
-  "ts": 1798542290.0
  },
  {
   "titulo": "Preços do petróleo sobem com negociações EUA-Irão novamente bloqueadas",
@@ -43,6 +53,11 @@
   "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
   "fonte": "Vietnam.vn",
   "ts": 1798537973.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio",
+  "fonte": "Bahia Na Política",
+  "ts": 1798532700.0
  },
  {
   "titulo": "É improvável que os preços do petróleo bruto Brent caiam significativamente em 2027 e podem ultrapassar os 110 dólares por barril se os conflitos se intensificarem.",
@@ -73,11 +88,6 @@
   "titulo": "Petróleo recua com Brent a US$90,15 e WTI a US$79,89",
   "fonte": "SpaceMoney",
   "ts": 1798496340.0
- },
- {
-  "titulo": "Preços do petróleo sobem com risco em Ormuz, 28 dez 2026",
-  "fonte": "CMB News",
-  "ts": 1798495470.0
  },
  {
   "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
@@ -113,15 +123,5 @@
   "titulo": "Brent se mantém acima de US$ 88, enquanto mercado de petróleo minimiza ataque dos EUA a Cuba",
   "fonte": "Traders Union",
   "ts": 1798472220.0
- },
- {
-  "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1798467720.0
- },
- {
-  "titulo": "Brent Crude Inicia Última Semana de 2026 Perto de US$ 91 com Negociações com Irã no Horizonte",
-  "fonte": "FinanceFeeds",
-  "ts": 1798459829.0
  }
 ]
