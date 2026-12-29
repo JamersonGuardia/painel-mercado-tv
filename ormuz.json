@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
+  "fonte": "Jovem Pan",
+  "ts": 1798552856.0
+ },
+ {
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
   "fonte": "TV Sim Brasil",
   "ts": 1798552581.0
@@ -8,11 +13,6 @@
   "titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
   "fonte": "Terra",
   "ts": 1798549140.0
- },
- {
-  "titulo": "Irã afirma que três petroleiros atingiram minas no Estreito de Ormuz",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1798546500.0
  },
  {
   "titulo": "Mídia iraniana relata explosões em três petroleiros no Estreito de Ormuz",

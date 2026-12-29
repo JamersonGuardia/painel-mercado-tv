@@ -20,6 +20,11 @@
   "ts": 1798549556.0
  },
  {
+  "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com os riscos marítimos.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798547499.0
+ },
+ {
   "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
   "fonte": "Valor Econômico",
   "ts": 1798544765.0
@@ -50,14 +55,14 @@
   "ts": 1798538304.0
  },
  {
+  "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador",
+  "fonte": "Traders Union",
+  "ts": 1798538040.0
+ },
+ {
   "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
   "fonte": "Vietnam.vn",
   "ts": 1798537973.0
- },
- {
-  "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio",
-  "fonte": "Bahia Na Política",
-  "ts": 1798532700.0
  },
  {
   "titulo": "É improvável que os preços do petróleo bruto Brent caiam significativamente em 2027 e podem ultrapassar os 110 dólares por barril se os conflitos se intensificarem.",
@@ -111,17 +116,12 @@
  },
  {
   "titulo": "Petróleo fecha em queda, apesar de ataque dos EUA a Cuba e tensão persistente no Oriente Médio",
-  "fonte": "BOL",
+  "fonte": "TNOnline",
   "ts": 1798488480.0
  },
  {
   "titulo": "O petróleo bruto Brent conseguirá manter a estabilidade diante das negociações entre EUA e Irã e dos riscos à segurança regional?",
   "fonte": "Traders Union",
   "ts": 1798478858.0
- },
- {
-  "titulo": "Brent se mantém acima de US$ 88, enquanto mercado de petróleo minimiza ataque dos EUA a Cuba",
-  "fonte": "Traders Union",
-  "ts": 1798472220.0
  }
 ]
