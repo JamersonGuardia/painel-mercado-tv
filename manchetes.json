@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Deputado do PL sobre ataque de Trump a Cuba: ‘Lula é o próximo’",
-  "fonte": "Estado de Minas",
-  "ts": 1798547520.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Milei viaja aos EUA para apoiar Trump após decisão de atacar Cuba",
-  "fonte": "G1",
-  "ts": 1798552942.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Alcolumbre autoriza aumento de 90% no auxílio-moradia dos senadores e uso de cota parlamentar para pagar serviços de IA",
   "fonte": "O GLOBO",
   "ts": 1798553377.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Na ONU, EUA compara Cuba com os Houthis e diz que 'Trump cumpriu seu dever' ao atacar",
+  "fonte": "G1",
+  "ts": 1798560560.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Deputado do PL sobre ataque de Trump a Cuba: ‘Lula é o próximo’",
+  "fonte": "Estado de Minas",
+  "ts": 1798547520.0,
   "secao": "Brasil"
  },
  {
@@ -30,9 +30,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Menino de 11 anos se torna novo líder espiritual da Mongólia",
+  "fonte": "CNN Brasil",
+  "ts": 1798548384.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Demissão no Banco do Brasil (BBAS3)? Lula se reúne com Tarciana Medeiros",
+  "fonte": "Investidor10",
+  "ts": 1798497785.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Com muitas ausências, Trump recebe aliados da América Latina na Flórida após ataque a Cuba",
   "fonte": "CNN Brasil",
   "ts": 1798559057.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Com previsão de calor de quase 40ºC, Rio ainda tem 38 mil cientes da Light sem luz",
+  "fonte": "O GLOBO",
+  "ts": 1798556368.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+  "fonte": "G1",
+  "ts": 1798487045.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin admite invasão do espaço aéreo da Finlândia por míssil russo; artefato foi abatido",
+  "titulo": "Trump recua e diz que não assinará lei que restringe chips à China",
   "fonte": "G1",
-  "ts": 1798487045.0,
+  "ts": 1798408575.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Menino de 11 anos se torna novo líder espiritual da Mongólia",
-  "fonte": "CNN Brasil",
-  "ts": 1798548384.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje",
-  "fonte": "CNN Brasil",
-  "ts": 1798542826.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Briga por chips pode favorecer o agro brasileiro",
-  "fonte": "Brazil Journal",
-  "ts": 1798476660.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+  "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
   "fonte": "G1",
-  "ts": 1798524019.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Equipes de resgate alemãs correm contra o tempo para encontrar seis pessoas nos escombros de prédio desabado",
-  "fonte": "Terra",
-  "ts": 1798540680.0,
+  "ts": 1798524663.0,
   "secao": "Mundo"
  }
 ]
