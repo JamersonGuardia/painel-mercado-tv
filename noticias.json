@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Plataforma P-82 da Petrobras sai de Singapura, viaja cerca de 72 dias e chega ao campo de Búzios hoje",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1798564680.0
+ },
+ {
+  "titulo": "Razão ouro/petróleo cai 44% em 2026: o ouro está barato?",
+  "fonte": "EBC Financial Group",
+  "ts": 1798560600.0
+ },
+ {
   "titulo": "Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras",
   "fonte": "eixos",
   "ts": 1798558088.0
@@ -113,15 +123,5 @@
   "titulo": "Preços do petróleo sobem com risco em Ormuz, 28 dez 2026",
   "fonte": "CMB News",
   "ts": 1798495470.0
- },
- {
-  "titulo": "Ouro, petróleo, soja e café fecham em baixa em 28 de dezembro de 2026; veja preços",
-  "fonte": "Imprensa 24h",
-  "ts": 1798494427.0
- },
- {
-  "titulo": "Petrobras serve de contrapeso positivo e Ibovespa fecha sessão estável",
-  "fonte": "InfoMoney",
-  "ts": 1798493820.0
  }
 ]
