@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo fecha em baixa após alta breve com ataque a Cuba",
+  "fonte": "Traders Union",
+  "ts": 1798496676.0
+ },
+ {
   "titulo": "Petróleo recua com Brent a US$90,15 e WTI a US$79,89",
   "fonte": "SpaceMoney",
   "ts": 1798496340.0
@@ -10,14 +15,24 @@
   "ts": 1798494427.0
  },
  {
-  "titulo": "Brent cai 0,72% para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1798492800.0
+  "titulo": "Petrobras serve de contrapeso positivo e Ibovespa fecha sessão estável",
+  "fonte": "InfoMoney",
+  "ts": 1798493820.0
  },
  {
-  "titulo": "Petróleo fecha em queda, apesar de ataque dos EUA a Cuba e tensão persistente no Oriente Médio",
-  "fonte": "UOL Economia",
-  "ts": 1798488480.0
+  "titulo": "Cotação do Brent cai 0,72% para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
+  "fonte": "Jornal Económico",
+  "ts": 1798493816.0
+ },
+ {
+  "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio; confira as cotações",
+  "fonte": "Money Times",
+  "ts": 1798491120.0
+ },
+ {
+  "titulo": "O petróleo bruto Brent conseguirá manter a estabilidade diante das negociações entre EUA e Irã e dos riscos à segurança regional?",
+  "fonte": "Traders Union",
+  "ts": 1798478858.0
  },
  {
   "titulo": "Petróleo registra estabilidade após disparada provocada por ataque dos Estados Unidos a Cuba",
@@ -38,11 +53,6 @@
   "titulo": "Petrobras assume 100% dos ativos de Tartaruga Verde e Espadarte após compra da fatia da Petronas anunciada por US$ 450 milhões",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798467720.0
- },
- {
-  "titulo": "Preços do Petróleo Se Estabilizam após Alta Repentina Causada por Ataque dos EUA a Cuba",
-  "fonte": "Forbes Brasil",
-  "ts": 1798464538.0
  },
  {
   "titulo": "Brent Crude Inicia Última Semana de 2026 Perto de US$ 91 com Negociações com Irã no Horizonte",
@@ -85,11 +95,6 @@
   "ts": 1798432004.0
  },
  {
-  "titulo": "Posto Econômico: Troca de Óleo Especializada a partir de R$ 80,00 reais",
-  "fonte": "Patrocínio Online",
-  "ts": 1798429506.0
- },
- {
   "titulo": "Preços globais do petróleo sob pressão pós-feriado com petróleo WTI caindo novamente abaixo da marca de US$ 80",
   "fonte": "TradingKey",
   "ts": 1798422804.0
@@ -118,10 +123,5 @@
   "titulo": "Da Fórmula 1 às ruas: PETRONAS fornece lubrificantes originais Mercedes-Benz no Brasil",
   "fonte": "Terra",
   "ts": 1798363860.0
- },
- {
-  "titulo": "Atualização do mercado em 27 de dezembro: o ouro SJC permanece inalterado em 135,5 milhões de VND/onça, o petróleo bruto Brent mantém-se em 90,8 USD/barril | NewZMoney",
-  "fonte": "Vietnam.vn",
-  "ts": 1798343341.0
  }
 ]

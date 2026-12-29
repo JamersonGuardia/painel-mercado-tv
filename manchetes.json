@@ -6,21 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente de Cuba participa de ato em Havana e nega negociação com os EUA: 'Não dialogamos sob pressão'",
+  "titulo": "Milhares de cubanos protestam em Havana contra ataque dos EUA; FOTOS",
   "fonte": "G1",
-  "ts": 1798485861.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mãe e filhos de 4 e 8 anos sofrem acidente após carro bater em ônibus em GO",
-  "fonte": "Metrópoles",
-  "ts": 1798460100.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rússia não vai concordar com um cessar-fogo permanente com a Ucrânia, diz chanceler",
-  "fonte": "CNN Brasil",
-  "ts": 1798427843.0,
+  "ts": 1798503726.0,
   "secao": "Mundo"
  },
  {
@@ -30,21 +18,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa Leão XIV quebra protocolo no Vaticano ao adotar um cão",
-  "fonte": "G1",
-  "ts": 1798491897.0,
+  "titulo": "Papa Leão 14 quebra protocolo no Vaticano ao adotar um cão",
+  "fonte": "UOL Notícias",
+  "ts": 1798487904.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Evandro anuncia novos secretários de Proteção Animal e das Licitações, com mudança na Etufor",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798477440.0,
+  "titulo": "Mãe e filhos de 4 e 8 anos sofrem acidente após carro bater em ônibus em GO",
+  "fonte": "Metrópoles",
+  "ts": 1798460100.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia bombardeia Rússia com míssil balístico de fabricação nacional pela primeira vez desde o início da guerra",
-  "fonte": "O GLOBO",
-  "ts": 1798419819.0,
+  "titulo": "Quem é Marco Rubio, o secretário de Trump que fez da queda do governo cubano uma obsessão política",
+  "fonte": "CartaCapital",
+  "ts": 1798467060.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Evandro anuncia ex-secretário de Elmano na Proteção Animal e muda comando das Licitações",
+  "fonte": "O POVO",
+  "ts": 1798475160.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia faz ataque contra Rússia apenas com mísseis de fabricação nacional pela 1ª vez, diz Zelensky",
+  "fonte": "CNN Brasil",
+  "ts": 1798393304.0,
   "secao": "Mundo"
  },
  {
@@ -60,27 +60,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Capixabas terão menos feriadões em 2027; veja calendário de folgas",
+  "titulo": "Em meio ao calor extremo, 36 mil clientes da Light estão sem luz no Rio, a maior parte em Copacabana e Ipanema",
   "fonte": "G1",
-  "ts": 1798441201.0,
+  "ts": 1798475352.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Eleições presidenciais: Radomir Saicic deve vencer disputa na Sérvia, aponta pesquisa",
+  "titulo": "Radomir Saicic é eleito presidente da Sérvia em meio a boicote da oposição",
   "fonte": "CNN Brasil",
-  "ts": 1798404376.0,
+  "ts": 1798414576.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Guarda municipal é detida suspeita de furto em shopping de Fortaleza",
-  "fonte": "O POVO",
-  "ts": 1798487266.0,
+  "titulo": "Ex-The Voice morre atropelado ao sair de van logo após escapar de colisão",
+  "fonte": "Metrópoles",
+  "ts": 1798494900.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Agora no g1",
-  "fonte": "G1",
-  "ts": 1798396215.0,
+  "titulo": "Autor de massacre e ladrão: quem são os condenados que foram enforcados no Japão",
+  "fonte": "R7",
+  "ts": 1798472029.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Janaína Figueiredo: Governos de direita boicotam declaração de apoio a Cuba na Celac",
-  "fonte": "UOL Notícias",
-  "ts": 1798477371.0,
+  "titulo": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+  "fonte": "G1",
+  "ts": 1798396215.0,
   "secao": "Mundo"
  }
 ]

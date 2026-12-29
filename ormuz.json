@@ -1,7 +1,32 @@
 [
  {
+  "titulo": "EUA destroem drone naval iraniano suspeito de plantar minas no estreito de Ormuz",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798506900.0
+ },
+ {
+  "titulo": "Dois petroleiros são atingidos por projéteis perto de Omã em Hormuz; um tripulante fica ferido",
+  "fonte": "Painel Político",
+  "ts": 1798506715.0
+ },
+ {
+  "titulo": "Os Estados Unidos destroem um drone marítimo iraniano suspeito de colocar minas em Ormuz",
+  "fonte": "Demócrata",
+  "ts": 1798506392.0
+ },
+ {
+  "titulo": "Petróleo estável enquanto riscos no Estreito de Ormuz persistem e negociações com Irã seguem paralisadas",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798506000.0
+ },
+ {
+  "titulo": "Trump dá ultimato ao Irã e eleva tensão no Estreito de Ormuz",
+  "fonte": "www.portalviu.com.br",
+  "ts": 1798503241.0
+ },
+ {
   "titulo": "Dois navios-tanque foram atingidos por projéteis perto de Omã enquanto atravessavam o Estreito de Ormuz, diz UKMTO",
-  "fonte": "UOL Notícias",
+  "fonte": "Notícias Agrícolas",
   "ts": 1798495061.0
  },
  {
@@ -12,7 +37,7 @@
  {
   "titulo": "Vazamentos de petróleo em Ormuz ameaçam ecossistemas marinhos, diz mídia",
   "fonte": "Tribuna do Sertão",
-  "ts": 1798485281.0
+  "ts": 1798485240.0
  },
  {
   "titulo": "Mais de 600 manchas de petróleo são registradas no estreito de Ormuz desde fevereiro",
@@ -30,6 +55,11 @@
   "ts": 1798461343.0
  },
  {
+  "titulo": "EUA atacam Havana, e mercado de petróleo segue atento a Ormuz",
+  "fonte": "energynews.pro",
+  "ts": 1798460677.0
+ },
+ {
   "titulo": "A tensão no Estreito de Ormuz aumenta, e o Irã intensifica seus gastos com defesa.",
   "fonte": "Vietnam.vn",
   "ts": 1798455335.0
@@ -43,35 +73,5 @@
   "titulo": "Irã diz que três petroleiros atingiram minas no estreito de Hormuz",
   "fonte": "UOL Notícias",
   "ts": 1798438595.0
- },
- {
-  "titulo": "Por que os preços do petróleo não vão disparar em 2026, apesar das tensões em Ormuz, e como será 2027?",
-  "fonte": "Vietnam.vn",
-  "ts": 1798415930.0
- },
- {
-  "titulo": "Safra 2026/2027: a guerra entre EUA, Israel e Irã, com fechamento do Estreito de Ormuz, levou a uma alta de adubos, diesel e fretes",
-  "fonte": "Jornal O Sul",
-  "ts": 1798412738.0
- },
- {
-  "titulo": "Dois petroleiros pegam fogo após colisão no Estreito de Ormuz",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1798409100.0
- },
- {
-  "titulo": "Mais de 112 navios sofrem avarias após violar normas em Ormuz, diz Marinha iraniana",
-  "fonte": "Brasil 247",
-  "ts": 1798396663.0
- },
- {
-  "titulo": "Dois petroleiros pegam fogo no Estreito de Ormuz após bater em minas navais",
-  "fonte": "MT HOJE",
-  "ts": 1798396303.0
- },
- {
-  "titulo": "Dois navios-tanque pegam fogo após choque com minas no Estreito de Ormuz",
-  "fonte": "noticiasdoplanalto.com.br",
-  "ts": 1798390887.0
  }
 ]
