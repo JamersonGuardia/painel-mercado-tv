@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada",
+  "fonte": "CNN Brasil",
+  "ts": 1798572127.0
+ },
+ {
+  "titulo": "Petrobras (PETR4): Mero supera capacidade e chega a 804,6 mil bpd",
+  "fonte": "Guia do Investidor",
+  "ts": 1798571109.0
+ },
+ {
   "titulo": "Plataforma P-82 da Petrobras sai de Singapura, viaja cerca de 72 dias e chega ao campo de Búzios hoje",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798564680.0
@@ -13,6 +23,11 @@
   "titulo": "Razão ouro/petróleo cai 44% em 2026: o ouro está barato?",
   "fonte": "EBC Financial Group",
   "ts": 1798560600.0
+ },
+ {
+  "titulo": "Brent sobe após novos ataques a petroleiros no Estreito de Ormuz",
+  "fonte": "Traders Union",
+  "ts": 1798558695.0
  },
  {
   "titulo": "Décima plataforma de Búzios chega ao megacampo do pré-sal, diz Petrobras",
@@ -95,11 +110,6 @@
   "ts": 1798537973.0
  },
  {
-  "titulo": "Petróleo fecha em queda mesmo com ataque dos EUA a Cuba e tensão no Oriente Médio",
-  "fonte": "Bahia Na Política",
-  "ts": 1798532700.0
- },
- {
   "titulo": "É improvável que os preços do petróleo bruto Brent caiam significativamente em 2027 e podem ultrapassar os 110 dólares por barril se os conflitos se intensificarem.",
   "fonte": "Vietnam.vn",
   "ts": 1798517712.0
@@ -113,15 +123,5 @@
   "titulo": "Preços dos combustíveis hoje, 29 de dezembro de 2026: o petróleo WTI cai, o petróleo Brent sobe ligeiramente.",
   "fonte": "Vietnam.vn",
   "ts": 1798505778.0
- },
- {
-  "titulo": "Carf derruba cobrança de R$ 298 milhões contra a Petrobras",
-  "fonte": "BM&C",
-  "ts": 1798498780.0
- },
- {
-  "titulo": "Petróleo fecha em baixa após alta breve com ataque a Cuba",
-  "fonte": "Traders Union",
-  "ts": 1798496676.0
  }
 ]

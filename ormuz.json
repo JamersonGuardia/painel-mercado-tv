@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Metaneiro Bu Samra, da Nakilat, é atacado no Estreito de Ormuz sem feridos",
+  "fonte": "Data Portuaria",
+  "ts": 1798565120.0
+ },
+ {
   "titulo": "Os EUA destroem um drone iraniano em Hormuz.",
   "fonte": "Vietnam.vn",
   "ts": 1798560153.0
+ },
+ {
+  "titulo": "Brent sobe após novos ataques a petroleiros no Estreito de Ormuz",
+  "fonte": "Traders Union",
+  "ts": 1798558695.0
  },
  {
   "titulo": "Um navio-tanque de GNL do Catar foi atacado no Estreito de Ormuz.",
@@ -60,18 +70,8 @@
   "ts": 1798537836.0
  },
  {
-  "titulo": "Escalada no Estreito de Ormuz: ataques a navios e retórica de guerra elevam tensão global",
-  "fonte": "Plantão Brasil",
-  "ts": 1798537462.0
- },
- {
   "titulo": "WTI sobe para perto de US$ 80,50 com ataques no Estreito de Ormuz e impasse nas negociações entre EUA e Irã",
   "fonte": "www.tmgm.com",
   "ts": 1798537142.0
- },
- {
-  "titulo": "Petróleo WTI se estabiliza em torno de US$ 80, com ataques em Ormuz limitando as perdas",
-  "fonte": "www.tmgm.com",
-  "ts": 1798534342.0
  }
 ]
