@@ -1,14 +1,26 @@
 [
  {
-  "titulo": "Piloto de lancha é preso após acidente com mortos em Búzios, no RJ",
+  "titulo": "Corpo de Diógenes, goleiro do Santos, é encontrado após acidente em Búzios",
   "fonte": "G1",
-  "ts": 1798628354.0,
+  "ts": 1798633072.0,
   "secao": "Brasil"
  },
  {
   "titulo": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
   "fonte": "G1",
   "ts": 1798617600.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Kassab anuncia nomes para equipe do Ministério das Cidades",
+  "fonte": "Poder360",
+  "ts": 1798579376.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Putin admite que míssil russo invadiu espaço aéreo da Finlândia",
+  "fonte": "Poder360",
+  "ts": 1798577247.0,
   "secao": "Mundo"
  },
  {
@@ -24,33 +36,33 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "GDF define calendário de 2027 de feriados e pontos facultativos",
+  "fonte": "Correio Braziliense",
+  "ts": 1798629679.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
+  "fonte": "G1",
+  "ts": 1798631864.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "“Paraíso” e “referência”: como a esquerda vendeu Cuba aos brasileiros",
   "fonte": "Gazeta do Povo",
   "ts": 1798587960.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Putin admite que míssil russo invadiu espaço aéreo da Finlândia",
-  "fonte": "Poder360",
-  "ts": 1798577247.0,
+  "titulo": "Afinal, quem manda na ditadura de Cuba?",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798588620.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula convida Jorge Viana para Ministério do Meio Ambiente e futuro de Marina ainda é incerto",
-  "fonte": "CNN Brasil",
-  "ts": 1798629698.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-  "fonte": "G1",
-  "ts": 1798624918.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Onda de calor extremo coloca 92% das cidades de MG em alerta; veja lista completa",
-  "fonte": "Rádio Itatiaia",
-  "ts": 1798558205.0,
+  "titulo": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
+  "fonte": "Jovem Pan",
+  "ts": 1798581640.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Do escritório ao Ritz-Carlton: deputados federais do Rio gastam R$ 3,4 milhões com imóveis, hotéis, refeições e segurança só em 2026",
-  "fonte": "Tempo Real",
-  "ts": 1798568638.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
-  "fonte": "G1",
-  "ts": 1798610400.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Diretor da Light diz, em reunião com comunidades, que companhia não fez investimentos para preparar o sistema para onda de calor",
-  "fonte": "O GLOBO",
-  "ts": 1798570820.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
-  "fonte": "UOL Notícias",
-  "ts": 1798613404.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798584179.0,
+  "titulo": "Onda de calor extremo coloca 92% das cidades de MG em alerta; veja lista completa",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1798558205.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Fontes afirmam que Trump recebeu informações da inteligência israelense sobre uma ameaça de drones por parte de Cuba",
   "fonte": "CNN Brasil",
   "ts": 1798585730.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Do escritório ao Ritz-Carlton: deputados federais do Rio gastam R$ 3,4 milhões com imóveis, hotéis, refeições e segurança só em 2026",
+  "fonte": "Tempo Real",
+  "ts": 1798568638.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
+  "fonte": "UOL Notícias",
+  "ts": 1798613404.0,
   "secao": "Mundo"
  }
 ]
