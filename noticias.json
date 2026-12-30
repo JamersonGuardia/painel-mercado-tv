@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
+  "fonte": "XTB.com",
+  "ts": 1798631440.0
+ },
+ {
   "titulo": "Petróleo cai mais de 2% após aumento de 8,5 milhões de barris nos estoques dos EUA",
   "fonte": "ADVFN",
   "ts": 1798630126.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha em queda com mercado ponderando ataque em Cuba e conflitos no Oriente Médio",
   "fonte": "TNOnline",
   "ts": 1798573620.0
- },
- {
-  "titulo": "Campo de Mero Mero supera 800 mil barris de petróleo/dia e ultrapassa capacidade projetada",
-  "fonte": "CNN Brasil",
-  "ts": 1798572127.0
  }
 ]
