@@ -35,6 +35,11 @@
   "ts": 1798617540.0
  },
  {
+  "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798613241.0
+ },
+ {
   "titulo": "ANP autoriza Petrobras a operar a Refinaria Presidente Getúlio Vargas, no Paraná",
   "fonte": "atlaspublico.com.br",
   "ts": 1798612352.0
@@ -75,6 +80,11 @@
   "ts": 1798584310.0
  },
  {
+  "titulo": "Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1798581420.0
+ },
+ {
   "titulo": "Ouro e petróleo caem, soja e milho sobem em 29/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798579856.0
@@ -83,11 +93,6 @@
   "titulo": "Petróleo fecha em queda mesmo após novos ataques a petroleiros no Golfo",
   "fonte": "BPMoney",
   "ts": 1798578959.0
- },
- {
-  "titulo": "Cotação do Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta",
-  "fonte": "Observador",
-  "ts": 1798578720.0
  },
  {
   "titulo": "Petróleo recua: Brent cai 0,87% a US$89,37 mesmo com ataques no Golfo",
@@ -118,10 +123,5 @@
   "titulo": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
   "fonte": "NeoFeed",
   "ts": 1798575180.0
- },
- {
-  "titulo": "Campo de Mero supera 804 mil barris diários de petróleo, informa Petrobras",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1798575060.0
  }
 ]
