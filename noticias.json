@@ -1,18 +1,23 @@
 [
  {
+  "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
+  "fonte": "Jornal Económico",
+  "ts": 1798668377.0
+ },
+ {
   "titulo": "10 maiores altas do Ibovespa em 2026: Petrobras e pares despontam sob tensão global",
   "fonte": "Valor Investe",
   "ts": 1798668237.0
  },
  {
+  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
+  "fonte": "Acionista.com.br",
+  "ts": 1798666293.0
+ },
+ {
   "titulo": "Petróleo cai 3% e ouro recua; café sobe em 30/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798666112.0
- },
- {
-  "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
-  "fonte": "Portal Impala",
-  "ts": 1798665716.0
  },
  {
   "titulo": "Petróleo tem queda pelo 5º pregão consecutivo, mas acumula ganhos de 40% no ano",
@@ -118,10 +123,5 @@
   "titulo": "ANP autoriza Petrobras a operar a Refinaria Presidente Getúlio Vargas, no Paraná",
   "fonte": "atlaspublico.com.br",
   "ts": 1798612352.0
- },
- {
-  "titulo": "Petróleo WTI cai pelo quinto dia abaixo da marca de US$ 80, atinge mínima de quase meio mês",
-  "fonte": "TradingKey",
-  "ts": 1798595635.0
  }
 ]
