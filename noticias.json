@@ -45,6 +45,11 @@
   "ts": 1798576080.0
  },
  {
+  "titulo": "Contratos futuros do petróleo Brent recuam com foco na pressão dos EUA sobre o Irã e nos riscos à oferta",
+  "fonte": "Traders Union",
+  "ts": 1798575760.0
+ },
+ {
   "titulo": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
   "fonte": "NeoFeed",
   "ts": 1798575180.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1798538603.0
- },
- {
-  "titulo": "Brent cai para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
-  "fonte": "Jornal de Angola",
-  "ts": 1798538304.0
  }
 ]
