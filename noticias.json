@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1798665060.0
+ },
+ {
   "titulo": "Petróleo tem queda pelo 5º pregão consecutivo, mas acumula ganhos de 40% no ano",
   "fonte": "Money Times",
   "ts": 1798663560.0
@@ -18,6 +23,11 @@
   "titulo": "Estoques de petróleo nos EUA sobem e Brent cai mais de 2%",
   "fonte": "TV Sim Brasil",
   "ts": 1798650954.0
+ },
+ {
+  "titulo": "Petróleo cai 3% com aumento dos estoques nos EUA; preços ainda apresentam forte alta no ano",
+  "fonte": "Portal do Holanda",
+  "ts": 1798650600.0
  },
  {
   "titulo": "Estoques de petróleo dos EUA sobem: por que o total cai?",
@@ -75,6 +85,11 @@
   "ts": 1798617540.0
  },
  {
+  "titulo": "O índice VN-Index sobe para 1.571 pontos, o ouro na SJC permanece estável em 134,4 milhões de VND e o petróleo Brent cai para US$ 89,37 | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1798613331.0
+ },
+ {
   "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
   "fonte": "Vietnam.vn",
   "ts": 1798613241.0
@@ -108,20 +123,5 @@
   "titulo": "Petróleo encarece mais em euros. Moeda deixa europeus \"mais expostos\" a choque",
   "fonte": "Jornal de Negócios",
   "ts": 1798587000.0
- },
- {
-  "titulo": "Petrobras — Empresa de energia",
-  "fonte": "Energynews.pro",
-  "ts": 1798586732.0
- },
- {
-  "titulo": "Preços do petróleo recuam após novo ataque no Estreito de Ormuz",
-  "fonte": "boca.com.br",
-  "ts": 1798584310.0
- },
- {
-  "titulo": "Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1798581420.0
  }
 ]

@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Quem é Maria Clara Coutinho, viúva do goleiro do Santos Diógenes da Silva",
+  "titulo": "Marinha coloca bandeira vermelha e suspende passeios de barco em Arraial do Cabo após 4 mortes em acidente com lanchas em Búzios",
   "fonte": "G1",
-  "ts": 1798644901.0,
+  "ts": 1798635749.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Roger Waters desembarca em Brasília para show na posse de Lula.",
-  "fonte": "Metrópoles",
-  "ts": 1798638540.0,
+  "titulo": "Grávida passa mal durante trilha no Pico Paraná; ela ficou conhecida após abandonar amigo na mesma montanha",
+  "fonte": "GZH",
+  "ts": 1798655254.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Grávida passa mal durante trilha no Pico Paraná; ela ficou conhecida após abandonar amigo na mesma montanha",
-  "fonte": "GZH",
-  "ts": 1798655254.0,
+  "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
+  "fonte": "G1",
+  "ts": 1798610400.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
   "fonte": "G1",
   "ts": 1798649920.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo cassa aposentadoria de ex-diretor-geral da PRF condenado pelo 8/1",
+  "fonte": "R7",
+  "ts": 1798639972.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Família na Inglaterra é condenada por manter 84 cães em condições tão ruins que fizeram policial vomitar",
+  "fonte": "BBC",
+  "ts": 1798654782.0,
   "secao": "Mundo"
  },
  {
@@ -60,39 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
-  "fonte": "G1",
-  "ts": 1798610400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "13 conquistas que fizeram de 2026 um ano histórico para os brasileiros",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1798626660.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Prioridade do 2º mandato será combate a facções que ameaçam e expulsam moradores de casa, diz Elmano",
   "fonte": "G1",
   "ts": 1798630973.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
-  "fonte": "UOL Notícias",
-  "ts": 1798613404.0,
+  "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798583137.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula sanciona Lei do Streaming com restrições às plataformas",
-  "fonte": "O Antagonista",
-  "ts": 1798647600.0,
+  "titulo": "Brasília se prepara para sediar mais uma posse presidencial",
+  "fonte": "Correio Braziliense",
+  "ts": 1798617600.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Janaína Figueiredo: Novo Congresso americano impõe corrida contra o tempo entre Cuba e EUA",
-  "fonte": "UOL Notícias",
-  "ts": 1798569064.0,
+  "titulo": "13 conquistas que fizeram de 2026 um ano histórico para os brasileiros",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1798626660.0,
   "secao": "Mundo"
  }
 ]
