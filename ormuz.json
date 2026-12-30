@@ -1,8 +1,23 @@
 [
  {
-  "titulo": "Médio Oriente: Ataques atingem dois petroleiros no estreito de Ormuz",
-  "fonte": "Executive Digest",
-  "ts": 1798607520.0
+  "titulo": "Ataques atingem petroleiros na Arábia Saudita e no estreito de Ormuz",
+  "fonte": "Expresso",
+  "ts": 1798620214.0
+ },
+ {
+  "titulo": "Irã rejeita a ampliação da missão naval sul-coreana perto do estreito de Ormuz",
+  "fonte": "Demócrata",
+  "ts": 1798617509.0
+ },
+ {
+  "titulo": "Ataques atingem dois petroleiros no estreito de Ormuz",
+  "fonte": "RTP",
+  "ts": 1798616192.0
+ },
+ {
+  "titulo": "Dois petroleiros recebem impactos de projéteis em Ormuz e a refinaria saudita de Jizan",
+  "fonte": "Demócrata",
+  "ts": 1798610427.0
  },
  {
   "titulo": "Os preços do petróleo recuaram ligeiramente, apesar dos recentes acontecimentos no Estreito de Ormuz.",
@@ -30,6 +45,11 @@
   "ts": 1798576800.0
  },
  {
+  "titulo": "Petróleo cai apesar de ataques a navios em Ormuz e rejeição do Irã a negociações diretas",
+  "fonte": "Bom Dia Mercado",
+  "ts": 1798575320.0
+ },
+ {
   "titulo": "Petróleo cai com dólar forte e apesar de ataques a petroleiros em Ormuz",
   "fonte": "Valor Econômico",
   "ts": 1798575083.0
@@ -53,25 +73,5 @@
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
   "fonte": "TV Sim Brasil",
   "ts": 1798552581.0
- },
- {
-  "titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
-  "fonte": "Notícias Agrícolas",
-  "ts": 1798549141.0
- },
- {
-  "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
-  "fonte": "diariodenoticias.com.br",
-  "ts": 1798547268.0
- },
- {
-  "titulo": "Mídia iraniana relata explosões em três petroleiros no Estreito de Ormuz",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1798546500.0
- },
- {
-  "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
-  "fonte": "Valor Econômico",
-  "ts": 1798544765.0
  }
 ]

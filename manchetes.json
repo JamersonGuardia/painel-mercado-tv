@@ -1,14 +1,38 @@
 [
  {
+  "titulo": "Piloto de lancha é preso após acidente com mortos em Búzios, no RJ",
+  "fonte": "G1",
+  "ts": 1798628354.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA violaram direito internacional ao atacar Cuba? E quais podem ser as consequências para Trump",
+  "fonte": "G1",
+  "ts": 1798617600.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Governo Trump emite alerta de segurança para Réveillon no Rio de Janeiro",
   "fonte": "Revista Fórum",
   "ts": 1798587375.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula telefona para presidente de Cuba e presta solidariedade",
-  "fonte": "Agência Brasil",
-  "ts": 1798589820.0,
+  "titulo": "Afinal, quem manda na ditadura de Cuba?",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798588620.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Do escritório ao Ritz-Carlton: deputados federais do Rio gastam R$ 3,4 milhões com imóveis, hotéis, refeições e segurança só em 2026",
+  "fonte": "Tempo Real",
+  "ts": 1798568638.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Putin admite que míssil russo invadiu espaço aéreo da Finlândia",
+  "fonte": "Poder360",
+  "ts": 1798577247.0,
   "secao": "Mundo"
  },
  {
@@ -18,21 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Fontes afirmam que Trump recebeu informações da inteligência israelense sobre uma ameaça de drones por parte de Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798585730.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798584179.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Finlândia compra radar anti-drones de 80 milhões após míssil russo entrar no espaço aéreo do país",
-  "fonte": "Euronews.com",
-  "ts": 1798536366.0,
+  "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798583137.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
+  "titulo": "Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
   "fonte": "G1",
-  "ts": 1798610400.0,
+  "ts": 1798613421.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798584179.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+  "fonte": "Agência Brasil",
+  "ts": 1798539600.0,
   "secao": "Mundo"
  },
  {
@@ -54,45 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Equipes de resgate alemãs correm contra o tempo para encontrar seis pessoas nos escombros de prédio desabado",
-  "fonte": "Terra",
-  "ts": 1798540680.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798583520.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar um governo",
-  "fonte": "UOL Notícias",
-  "ts": 1798554977.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
+  "titulo": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
   "fonte": "G1",
-  "ts": 1798556749.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
-  "fonte": "Poder360",
-  "ts": 1798583137.0,
+  "ts": 1798610400.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo inicia processo para acionar lei de reciprocidade contra UE",
-  "fonte": "CNN Brasil",
-  "ts": 1798573893.0,
+  "titulo": "Governo Lula aciona Lei de Reciprocidade em relação à União Europeia",
+  "fonte": "Jovem Pan",
+  "ts": 1798577874.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
-  "fonte": "BBC",
-  "ts": 1798568234.0,
+  "titulo": "Canadá, Brasil e México se uniram em defesa de Cuba contra Trump. Entenda o porquê dessa estratégia",
+  "fonte": "Estadão",
+  "ts": 1798619400.0,
   "secao": "Mundo"
  }
 ]
