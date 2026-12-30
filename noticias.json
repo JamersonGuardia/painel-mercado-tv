@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
+  "fonte": "InfoMoney",
+  "ts": 1798661739.0
+ },
+ {
   "titulo": "Estoques de petróleo nos EUA sobem e Brent cai mais de 2%",
   "fonte": "TV Sim Brasil",
   "ts": 1798650954.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha em queda mesmo após novos ataques a petroleiros no Golfo",
   "fonte": "BPMoney",
   "ts": 1798578959.0
- },
- {
-  "titulo": "Petróleo recua: Brent cai 0,87% a US$89,37 mesmo com ataques no Golfo",
-  "fonte": "ativovirtual.com.br",
-  "ts": 1798577300.0
  }
 ]
