@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Bombeiros encontram corpo de goleiro do Santos em local de acidente com lancha em Búzios",
-  "fonte": "CNN Brasil",
-  "ts": 1798643204.0,
+  "titulo": "Irmão de Diógenes, goleiro da base do Palmeiras sobreviveu a acidente que matou jogador do Santos em Búzios",
+  "fonte": "G1",
+  "ts": 1798642265.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula convida Jorge Viana para Ministério do Meio Ambiente e futuro de Marina ainda é incerto",
-  "fonte": "CNN Brasil",
-  "ts": 1798629698.0,
+  "titulo": "Roger Waters desembarca em Brasília para show na posse de Lula",
+  "fonte": "Metrópoles",
+  "ts": 1798638540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
+  "titulo": "Presidente de Cuba diz que drones mostrados em fotos pelos EUA não representavam 'nenhuma ameaça'",
   "fonte": "G1",
-  "ts": 1798625622.0,
+  "ts": 1798637207.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
-  "fonte": "UOL Notícias",
-  "ts": 1798613404.0,
+  "titulo": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798629730.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ucrânia resgata 223 mineiros presos após ataque da Rússia às vésperas de cessar-fogo de Ano Novo",
-  "fonte": "CNN Brasil",
-  "ts": 1798623926.0,
+  "titulo": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
+  "fonte": "G1",
+  "ts": 1798631864.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
-  "fonte": "CNN Brasil",
-  "ts": 1798643543.0,
+  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
+  "fonte": "UOL Notícias",
+  "ts": 1798613404.0,
   "secao": "Mundo"
  },
  {
@@ -66,27 +66,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
-  "fonte": "G1",
-  "ts": 1798631864.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "EBC decide transmitir shows da posse de Lula após polêmica com Roger Waters",
-  "fonte": "Metrópoles",
-  "ts": 1798619400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798629730.0,
+  "titulo": "‘Teremos Cuba livre’, afirma Trump a 18 presidentes no Escudo das Américas",
+  "fonte": "Diário do Poder",
+  "ts": 1798625580.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Falta de luz fecha bares no Rio, provoca prejuízo milionário e preocupa hotéis às vésperas do réveillon",
   "fonte": "G1",
   "ts": 1798606801.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
+  "fonte": "CNN Brasil",
+  "ts": 1798643543.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
+  "fonte": "G1",
+  "ts": 1798637602.0,
   "secao": "Brasil"
  },
  {
