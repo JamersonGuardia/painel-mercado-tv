@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Goleiro Diógenes, do Santos, morre em acidente com lancha em Búzios",
-  "fonte": "G1",
-  "ts": 1798633072.0,
+  "titulo": "Bombeiros encontram corpo de goleiro do Santos em local de acidente com lancha em Búzios",
+  "fonte": "CNN Brasil",
+  "ts": 1798643204.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
-  "fonte": "G1",
-  "ts": 1798610400.0,
+  "titulo": "Lula convida Jorge Viana para Ministério do Meio Ambiente e futuro de Marina ainda é incerto",
+  "fonte": "CNN Brasil",
+  "ts": 1798629698.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "GDF define calendário de 2027 de feriados e pontos facultativos",
-  "fonte": "Correio Braziliense",
-  "ts": 1798629420.0,
+  "titulo": "Alcolumbre reajusta cota parlamentar e auxílio-moradia",
+  "fonte": "Poder360",
+  "ts": 1798573976.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
+  "fonte": "UOL Notícias",
+  "ts": 1798613404.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
+  "fonte": "G1",
+  "ts": 1798610400.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
-  "fonte": "Estadão",
-  "ts": 1798562433.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
-  "fonte": "G1",
-  "ts": 1798613421.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Falta de luz fecha bares no Rio, provoca prejuízo milionário e preocupa hotéis às vésperas do réveillon",
-  "fonte": "G1",
-  "ts": 1798606801.0,
+  "titulo": "GDF define calendário de 2027 de feriados e pontos facultativos",
+  "fonte": "Correio Braziliense",
+  "ts": 1798629420.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Saiba quais são todos os ministros já confirmados para o Lula 4",
-  "fonte": "Poder360",
-  "ts": 1798626855.0,
+  "titulo": "“Paraíso” e “referência”: como a esquerda vendeu Cuba aos brasileiros",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798587960.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo cassa aposentadoria de Silvinei Vasques, ex-chefe da PRF",
-  "fonte": "UOL Notícias",
-  "ts": 1798640647.0,
+  "titulo": "EBC decide transmitir shows da posse de Lula após polêmica com Roger Waters",
+  "fonte": "Metrópoles",
+  "ts": 1798619400.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +84,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
-  "fonte": "Jovem Pan",
-  "ts": 1798581640.0,
+  "titulo": "Falta de luz fecha bares no Rio, provoca prejuízo milionário e preocupa hotéis às vésperas do réveillon",
+  "fonte": "G1",
+  "ts": 1798606801.0,
   "secao": "Brasil"
  },
  {

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Campo de petróleo no mar do Brasil passa de 800 mil barris por dia e supera o que a Petrobras havia projetado",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1798639560.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1798635278.0
@@ -118,10 +123,5 @@
   "titulo": "WTI perde 1,2% e Brent cai 0,92% com risco geopolítico",
   "fonte": "SpaceMoney",
   "ts": 1798576080.0
- },
- {
-  "titulo": "Contratos futuros do petróleo Brent recuam com foco na pressão dos EUA sobre o Irã e nos riscos à oferta",
-  "fonte": "Traders Union",
-  "ts": 1798575760.0
  }
 ]
