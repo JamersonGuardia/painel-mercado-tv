@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Quem é Maria Clara Coutinho, viúva do goleiro do Santos Diógenes da Silva",
-  "fonte": "G1",
-  "ts": 1798644901.0,
+  "titulo": "Goleiro Diógenes, do Santos, morre aos 25 anos no auge da carreira após tragédia com lancha em Búzios",
+  "fonte": "O GLOBO",
+  "ts": 1798633954.0,
   "secao": "Brasil"
  },
  {
@@ -24,15 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Bombeiros iniciam descida de grávida que passou mal no Pico Paraná; jovem é a mesma que abandonou amigo na montanha há 1 ano",
+  "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 16 futuros ministros; veja lista",
   "fonte": "G1",
-  "ts": 1798660094.0,
+  "ts": 1798668293.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
-  "fonte": "G1",
-  "ts": 1798649920.0,
+  "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
+  "fonte": "CNN Brasil",
+  "ts": 1798643543.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
-  "fonte": "CNN Brasil",
-  "ts": 1798643543.0,
+  "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+  "fonte": "G1",
+  "ts": 1798649920.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Na véspera do réveillon, Ipanema e Copacabana seguem parcialmente sem energia; veja bairros afetados",
+  "fonte": "G1",
+  "ts": 1798645842.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
+  "fonte": "G1",
+  "ts": 1798666785.0,
   "secao": "Mundo"
  },
  {
@@ -60,18 +72,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Na véspera do réveillon, Ipanema e Copacabana seguem parcialmente sem energia; veja bairros afetados",
-  "fonte": "G1",
-  "ts": 1798645842.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
-  "fonte": "G1",
-  "ts": 1798631864.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Prioridade do 2º mandato será combate a facções que ameaçam e expulsam moradores de casa, diz Elmano",
   "fonte": "G1",
   "ts": 1798630973.0,
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula sanciona Lei do Streaming com restrições às plataformas",
-  "fonte": "O Antagonista",
-  "ts": 1798647600.0,
+  "titulo": "‘Eu me garanto, não sou fraca’, disse Thayane Smith dois dias antes de voltar ao Pico Paraná e precisar de resgate",
+  "fonte": "G1",
+  "ts": 1798662602.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Janaína Figueiredo: Novo Congresso americano impõe corrida contra o tempo entre Cuba e EUA",
-  "fonte": "UOL Notícias",
-  "ts": 1798569064.0,
+  "titulo": "Rússia diz ter duplicado os avanços territoriais na Ucrânia, mas os números contam uma história bem pior",
+  "fonte": "CNN Portugal",
+  "ts": 1798462860.0,
   "secao": "Mundo"
  }
 ]

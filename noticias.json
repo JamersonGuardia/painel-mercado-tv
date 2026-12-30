@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
+  "fonte": "Acionista.com.br",
+  "ts": 1798666293.0
+ },
+ {
   "titulo": "Petróleo cai 3% e ouro recua; café sobe em 30/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798666112.0
@@ -45,6 +50,11 @@
   "ts": 1798650600.0
  },
  {
+  "titulo": "Petróleo cai apesar de ataques reivindicados por houthis",
+  "fonte": "Claudio Dantas",
+  "ts": 1798648228.0
+ },
+ {
   "titulo": "Estoques de petróleo dos EUA sobem: por que o total cai?",
   "fonte": "EBC Financial Group",
   "ts": 1798646460.0
@@ -85,11 +95,6 @@
   "ts": 1798625831.0
  },
  {
-  "titulo": "Petrobras (PETR4) é alvo; queda do petróleo e dólar é tendência",
-  "fonte": "Acionista.com.br",
-  "ts": 1798625050.0
- },
- {
   "titulo": "Perspectivas para o petróleo Brent: pressão vendedora predomina enquanto condições de sobrevenda limitam a recuperação imediata",
   "fonte": "Traders Union",
   "ts": 1798622327.0
@@ -98,6 +103,11 @@
   "titulo": "Petróleo cai mais de 1% enquanto investidores ignoram ataques recentes",
   "fonte": "Money Times",
   "ts": 1798617540.0
+ },
+ {
+  "titulo": "O índice VN-Index sobe para 1.571 pontos, o ouro na SJC permanece estável em 134,4 milhões de VND e o petróleo Brent cai para US$ 89,37 | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1798613331.0
  },
  {
   "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo WTI cai pelo quinto dia abaixo da marca de US$ 80, atinge mínima de quase meio mês",
   "fonte": "TradingKey",
   "ts": 1798595635.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje, 30 de dezembro de 2026: tanto o petróleo bruto WTI quanto o Brent caem.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798595488.0
- },
- {
-  "titulo": "O que está por trás da recente queda de 4,8% no preço do petróleo Brent?",
-  "fonte": "Traders Union",
-  "ts": 1798588307.0
  }
 ]
