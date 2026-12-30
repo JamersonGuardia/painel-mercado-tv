@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petróleo encarece mais em euros. Moeda deixa europeus \"mais expostos\" a choque",
+  "fonte": "Jornal de Negócios",
+  "ts": 1798587053.0
+ },
+ {
+  "titulo": "Preços do petróleo recuam após novo ataque no Estreito de Ormuz",
+  "fonte": "boca.com.br",
+  "ts": 1798584310.0
+ },
+ {
   "titulo": "Ouro e petróleo caem, soja e milho sobem em 29/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798579856.0
@@ -113,15 +123,5 @@
   "titulo": "Brent cai para 90,15 dólares perante dúvidas sobre diálogo EUA-Irão",
   "fonte": "Jornal de Angola",
   "ts": 1798538304.0
- },
- {
-  "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador",
-  "fonte": "Traders Union",
-  "ts": 1798538040.0
- },
- {
-  "titulo": "Os preços do petróleo bruto dispararam em meio a preocupações com o aumento dos riscos marítimos.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798537973.0
  }
 ]

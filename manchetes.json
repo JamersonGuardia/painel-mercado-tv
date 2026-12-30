@@ -1,14 +1,26 @@
 [
  {
-  "titulo": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes",
-  "fonte": "G1",
-  "ts": 1798572567.0,
+  "titulo": "Boletim UOL em 8: Brasil inicia processo de reciprocidade contra a UE",
+  "fonte": "UOL Notícias",
+  "ts": 1798578000.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Em reunião da ONU, EUA citam 4 condições para suspender embargo a Cuba",
   "fonte": "Poder360",
   "ts": 1798566168.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes",
+  "fonte": "G1",
+  "ts": 1798572567.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar um governo",
+  "fonte": "UOL Notícias",
+  "ts": 1798554977.0,
   "secao": "Mundo"
  },
  {
@@ -21,30 +33,6 @@
   "titulo": "Governo cubano detém opositores após ataques dos Estados Unidos",
   "fonte": "G1",
   "ts": 1798574243.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Debate europeu sobre fim de gaiolas amplia risco de barreiras não-tarifárias ao frango",
-  "fonte": "Agrimidia",
-  "ts": 1798456556.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar um governo",
-  "fonte": "UOL Notícias",
-  "ts": 1798554977.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Camilo Santana anuncia Chagas Vieira como secretário-executivo da Casa Civil",
-  "fonte": "G1",
-  "ts": 1798570066.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
-  "fonte": "G1",
-  "ts": 1798581693.0,
   "secao": "Mundo"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Acidente entre carro, caminhão e carreta de combustível interdita BR-381 e mata motorista em MG",
+  "titulo": "Anvisa determina recolhimento de lote de água Indaiá",
   "fonte": "G1",
-  "ts": 1798542557.0,
+  "ts": 1798552030.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
   "fonte": "Poder360",
   "ts": 1798558412.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Acidente entre carro, caminhão e carreta de combustível interdita BR-381 e mata motorista em MG",
+  "fonte": "G1",
+  "ts": 1798542557.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
+  "fonte": "Agência Brasil",
+  "ts": 1798539600.0,
   "secao": "Mundo"
  }
 ]
