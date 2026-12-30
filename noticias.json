@@ -5,6 +5,11 @@
   "ts": 1798635278.0
  },
  {
+  "titulo": "Petróleo Brent recua quase 5% enquanto indicadores técnicos seguem negativos",
+  "fonte": "Traders Union",
+  "ts": 1798632463.0
+ },
+ {
   "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
   "fonte": "XTB.com",
   "ts": 1798631440.0
@@ -33,6 +38,11 @@
   "titulo": "Petróleo cai mais de 1% enquanto investidores ignoram ataques recentes",
   "fonte": "Money Times",
   "ts": 1798617540.0
+ },
+ {
+  "titulo": "O índice VN-Index sobe para 1.571 pontos, o ouro na SJC permanece estável em 134,4 milhões de VND e o petróleo Brent cai para US$ 89,37 | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1798613331.0
  },
  {
   "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
@@ -113,15 +123,5 @@
   "titulo": "WTI perde 1,2% e Brent cai 0,92% com risco geopolítico",
   "fonte": "SpaceMoney",
   "ts": 1798576080.0
- },
- {
-  "titulo": "Contratos futuros do petróleo Brent recuam com foco na pressão dos EUA sobre o Irã e nos riscos à oferta",
-  "fonte": "Traders Union",
-  "ts": 1798575760.0
- },
- {
-  "titulo": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
-  "fonte": "NeoFeed",
-  "ts": 1798575180.0
  }
 ]

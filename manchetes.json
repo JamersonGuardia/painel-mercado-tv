@@ -1,26 +1,14 @@
 [
  {
-  "titulo": "Corpo de Diógenes, goleiro do Santos, é encontrado após acidente em Búzios",
+  "titulo": "Goleiro Diógenes, do Santos, morre em acidente com lancha em Búzios",
   "fonte": "G1",
   "ts": 1798633072.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa Leão XIV pede diálogo entre EUA e Cuba: 'É mais urgente do que nunca'",
-  "fonte": "G1",
-  "ts": 1798626293.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "À CNN, Kassab explica decisão de assumir ministério no Lula 4: \"Governo de união nacional\"",
-  "fonte": "CNN Brasil",
-  "ts": 1798566994.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump diz que Rubio mantém \"conversas muito boas\" com autoridades de Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798607220.0,
+  "titulo": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
+  "fonte": "Agência Brasil",
+  "ts": 1798633680.0,
   "secao": "Mundo"
  },
  {
@@ -30,21 +18,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Rubio conversou com neto de Raúl Castro para propor acordo sobre Cuba, diz fonte",
-  "fonte": "CNN Brasil",
-  "ts": 1798636227.0,
+  "titulo": "Ao lado de Bukele e Milei, Trump promete 'Cuba livre' e 'eliminar o comunismo' do Hemisfério Ocidental",
+  "fonte": "G1",
+  "ts": 1798625622.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Alcolumbre reajusta cota parlamentar e auxílio-moradia",
-  "fonte": "Poder360",
-  "ts": 1798573976.0,
+  "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
+  "fonte": "Estadão",
+  "ts": 1798562433.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão que derrubou prédio e matou 8 na Alemanha pode ter sido causada por morador",
-  "fonte": "G1",
-  "ts": 1798613421.0,
+  "titulo": "Ucrânia resgata 223 mineiros presos após ataque da Rússia às vésperas de cessar-fogo de Ano Novo",
+  "fonte": "CNN Brasil",
+  "ts": 1798623926.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Canadá, Brasil e México se uniram em defesa de Cuba contra Trump. Entenda o porquê dessa estratégia",
-  "fonte": "Estadão",
-  "ts": 1798619400.0,
+  "titulo": "Rubio conversou com neto de Raúl Castro para propor acordo sobre Cuba, diz fonte",
+  "fonte": "CNN Brasil",
+  "ts": 1798636227.0,
   "secao": "Mundo"
  },
  {
@@ -72,18 +60,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
-  "fonte": "Jovem Pan",
-  "ts": 1798581640.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "VÍDEO: em pleno de verão, tempestade de granizo faz ruas virarem 'rios de gelo' na Argentina",
-  "fonte": "G1",
-  "ts": 1798631864.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Falta de luz fecha bares no Rio, provoca prejuízo milionário e preocupa hotéis às vésperas do réveillon",
   "fonte": "G1",
   "ts": 1798606801.0,
@@ -93,6 +69,30 @@
   "titulo": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
   "fonte": "BBC",
   "ts": 1798620625.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Saiba quais são todos os ministros já confirmados para o Lula 4",
+  "fonte": "Poder360",
+  "ts": 1798626855.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798629730.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Onda de calor extremo coloca 92% das cidades de MG em alerta; veja lista completa",
+  "fonte": "Rádio Itatiaia",
+  "ts": 1798558205.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "13 conquistas que fizeram de 2026 um ano histórico para os brasileiros",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1798626660.0,
   "secao": "Mundo"
  }
 ]
