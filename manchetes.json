@@ -1,26 +1,26 @@
 [
  {
-  "titulo": "Daniel Vorcaro é levado da Papuda a hospital em Brasília após dores abdominais fortes",
-  "fonte": "G1",
-  "ts": 1798572567.0,
+  "titulo": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
+  "fonte": "Poder360",
+  "ts": 1798580894.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Em reunião da ONU, EUA citam 4 condições para suspender embargo a Cuba",
-  "fonte": "Poder360",
-  "ts": 1798566168.0,
+  "titulo": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
+  "fonte": "G1",
+  "ts": 1798587769.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798584227.0,
+  "titulo": "Ataque dos EUA a Cuba divide direita e esquerda no Brasil; veja quem apoia e quem condena Trump",
+  "fonte": "ND Mais",
+  "ts": 1798495034.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Governo cubano detém opositores após ataques dos Estados Unidos",
+  "titulo": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
   "fonte": "G1",
-  "ts": 1798574243.0,
+  "ts": 1798581693.0,
   "secao": "Mundo"
  },
  {
@@ -36,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
-  "fonte": "Poder360",
-  "ts": 1798580894.0,
+  "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798584227.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Governo cubano detém opositores após ataques dos Estados Unidos",
+  "fonte": "G1",
+  "ts": 1798574243.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798583520.0,
   "secao": "Brasil"
  },
  {
@@ -48,33 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
-  "fonte": "G1",
-  "ts": 1798556749.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba: a revolução que destruiu um país, mas sobrevive como mito",
-  "fonte": "Estadão",
-  "ts": 1798579582.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
-  "fonte": "Poder360",
-  "ts": 1798576061.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque a igreja em Moçambique deixa ao menos 34 cristãos decapitados às vésperas do Natal",
-  "fonte": "O GLOBO",
-  "ts": 1798558103.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Apreço da esquerda por Cuba reúne amizade de Lula e Fidel e sentimento anti-EUA",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798509600.0,
+  "titulo": "Vorcaro é internado em hospital em Brasília após sentir dores abdominais",
+  "fonte": "CNN Brasil",
+  "ts": 1798572427.0,
   "secao": "Brasil"
  },
  {
@@ -84,9 +72,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
+  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
   "fonte": "G1",
-  "ts": 1798577007.0,
+  "ts": 1798556749.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataque a igreja em Moçambique deixa ao menos 34 cristãos decapitados às vésperas do Natal",
+  "fonte": "O GLOBO",
+  "ts": 1798558103.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+  "fonte": "Poder360",
+  "ts": 1798576061.0,
   "secao": "Brasil"
  },
  {

@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços do petróleo recuam após novo ataque no Estreito de Ormuz",
+  "fonte": "boca.com.br",
+  "ts": 1798584310.0
+ },
+ {
   "titulo": "Estados Unidos destroem drone marítimo do Irã no estreito de Ormuz",
   "fonte": "R7",
   "ts": 1798578390.0
@@ -68,10 +73,5 @@
   "titulo": "Fechamento do Estreito de Ormuz provoca escassez e disparada do preço do querosene de aviação e obriga companhias aéreas a cortar voos",
   "fonte": "Avi-Go",
   "ts": 1798541970.0
- },
- {
-  "titulo": "Por que a calma do petróleo após os ataques em Ormuz preocupa menos do que parece",
-  "fonte": "Invezz",
-  "ts": 1798541909.0
  }
 ]
