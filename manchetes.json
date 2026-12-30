@@ -18,15 +18,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798629730.0,
+  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
+  "fonte": "Estadão",
+  "ts": 1798642980.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Roger Waters desembarca em Brasília para show na posse de Lula.",
   "fonte": "Metrópoles",
   "ts": 1798638540.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Kim Jong-un promete ampliar capacidade de mísseis de longo alcance após ataque dos EUA a Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798629730.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Na véspera do réveillon, Ipanema e Copacabana seguem parcialmente sem energia; veja bairros afetados",
+  "fonte": "G1",
+  "ts": 1798645842.0,
   "secao": "Brasil"
  },
  {
@@ -48,27 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Na véspera do réveillon, Ipanema e Copacabana seguem parcialmente sem energia; veja bairros afetados",
-  "fonte": "G1",
-  "ts": 1798645842.0,
+  "titulo": "Thayane, que abandonou amigo no Paraná há quase um ano, aguarda resgate na mesma montanha",
+  "fonte": "Jovem Pan",
+  "ts": 1798651494.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
-  "fonte": "UOL Notícias",
-  "ts": 1798613404.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Grávida que aguarda resgate no Pico Paraná é mulher que abandonou Betinho quando ele desapareceu na mesma montanha há um ano",
-  "fonte": "G1",
-  "ts": 1798646231.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
-  "fonte": "Estadão",
-  "ts": 1798642980.0,
+  "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798583137.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "‘Teremos Cuba livre’, afirma Trump a 18 presidentes no Escudo das Américas",
-  "fonte": "Diário do Poder",
-  "ts": 1798625580.0,
+  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
+  "fonte": "UOL Notícias",
+  "ts": 1798613404.0,
   "secao": "Mundo"
  },
  {

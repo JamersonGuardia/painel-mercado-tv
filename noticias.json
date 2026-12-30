@@ -10,14 +10,14 @@
   "ts": 1798646460.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798642090.0
+ },
+ {
   "titulo": "Campo de petróleo no mar do Brasil passa de 800 mil barris por dia e supera o que a Petrobras havia projetado",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798639560.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798635278.0
  },
  {
   "titulo": "Petróleo Brent recua quase 5% enquanto indicadores técnicos seguem negativos",
@@ -45,6 +45,11 @@
   "ts": 1798625831.0
  },
  {
+  "titulo": "Petrobras (PETR4) é alvo; queda do petróleo e dólar é tendência",
+  "fonte": "Acionista.com.br",
+  "ts": 1798625050.0
+ },
+ {
   "titulo": "Perspectivas para o petróleo Brent: pressão vendedora predomina enquanto condições de sobrevenda limitam a recuperação imediata",
   "fonte": "Traders Union",
   "ts": 1798622327.0
@@ -55,14 +60,14 @@
   "ts": 1798617540.0
  },
  {
-  "titulo": "O índice VN-Index sobe para 1.571 pontos, o ouro na SJC permanece estável em 134,4 milhões de VND e o petróleo Brent cai para US$ 89,37 | NewZMoney",
-  "fonte": "Vietnam.vn",
-  "ts": 1798613331.0
- },
- {
   "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
   "fonte": "Vietnam.vn",
   "ts": 1798613241.0
+ },
+ {
+  "titulo": "ANP autoriza Petrobras a operar a Refinaria Presidente Getúlio Vargas, no Paraná",
+  "fonte": "atlaspublico.com.br",
+  "ts": 1798612352.0
  },
  {
   "titulo": "Petróleo WTI cai pelo quinto dia abaixo da marca de US$ 80, atinge mínima de quase meio mês",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo recua: Brent cai 0,87% a US$89,37 mesmo com ataques no Golfo",
   "fonte": "ativovirtual.com.br",
   "ts": 1798577300.0
- },
- {
-  "titulo": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo",
-  "fonte": "InfoMoney",
-  "ts": 1798577055.0
  }
 ]
