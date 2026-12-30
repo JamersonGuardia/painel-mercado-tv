@@ -5,6 +5,11 @@
   "ts": 1798635278.0
  },
  {
+  "titulo": "Petróleo Brent recua quase 5% enquanto indicadores técnicos seguem negativos",
+  "fonte": "Traders Union",
+  "ts": 1798632463.0
+ },
+ {
   "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
   "fonte": "XTB.com",
   "ts": 1798631440.0
@@ -118,10 +123,5 @@
   "titulo": "Contratos futuros do petróleo Brent recuam com foco na pressão dos EUA sobre o Irã e nos riscos à oferta",
   "fonte": "Traders Union",
   "ts": 1798575760.0
- },
- {
-  "titulo": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
-  "fonte": "NeoFeed",
-  "ts": 1798575180.0
  }
 ]

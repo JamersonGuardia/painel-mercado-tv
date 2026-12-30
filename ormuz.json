@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Coreia do Sul estende e amplia sua missão naval em direção ao Estreito de Ormuz",
+  "fonte": "Data Portuaria",
+  "ts": 1798644324.0
+ },
+ {
   "titulo": "Ataques atingem petroleiros na Arábia Saudita e no estreito de Ormuz",
   "fonte": "Expresso",
   "ts": 1798620214.0
@@ -68,10 +73,5 @@
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
   "fonte": "TV Sim Brasil",
   "ts": 1798552581.0
- },
- {
-  "titulo": "Irã comenta ataque dos EUA a Cuba, Coreia do Sul amplia operações perto de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798552233.0
  }
 ]
