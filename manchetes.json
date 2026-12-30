@@ -1,20 +1,8 @@
 [
  {
-  "titulo": "Irmão de Diógenes, goleiro da base do Palmeiras sobreviveu a acidente que matou jogador do Santos em Búzios",
-  "fonte": "G1",
-  "ts": 1798642265.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Papa Leão XIV pede diálogo urgente entre EUA e Cuba",
-  "fonte": "Agência Brasil",
-  "ts": 1798633680.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Roger Waters desembarca em Brasília para show na posse de Lula",
-  "fonte": "Metrópoles",
-  "ts": 1798638540.0,
+  "titulo": "Goleiro Diógenes, do Santos, morre aos 25 anos no auge da carreira após tragédia com lancha em Búzios",
+  "fonte": "O GLOBO",
+  "ts": 1798645376.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Alcolumbre reajusta cota parlamentar e auxílio-moradia",
-  "fonte": "Poder360",
-  "ts": 1798573976.0,
+  "titulo": "A menos de 48 horas do réveillon, 37,3 mil clientes da Light estão sem luz no Rio",
+  "fonte": "O GLOBO",
+  "ts": 1798636772.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,45 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
-  "fonte": "G1",
-  "ts": 1798610400.0,
+  "titulo": "Governo cassa aposentadoria de ex-diretor-geral da PRF condenado pelo 8/1",
+  "fonte": "R7",
+  "ts": 1798639972.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Braço direito de Trump, Rubio ligou para neto de ditador de Cuba após ataque a Havana",
+  "fonte": "R7",
+  "ts": 1798643447.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula escolhe os 3 comandantes das Forças Armadas; saiba quem são",
+  "fonte": "Poder360",
+  "ts": 1798626742.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798583137.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Roger Waters desembarca em Brasília para show na posse de Lula.",
+  "fonte": "Metrópoles",
+  "ts": 1798638540.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
+  "fonte": "UOL Notícias",
+  "ts": 1798613404.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
+  "fonte": "Estadão",
+  "ts": 1798562433.0,
   "secao": "Brasil"
  },
  {
@@ -54,39 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Polícia apura se explosão de prédio que matou 8 na Alemanha foi intencional",
-  "fonte": "UOL Notícias",
-  "ts": 1798613404.0,
+  "titulo": "13 conquistas que fizeram de 2026 um ano histórico para os brasileiros",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1798626660.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "“Paraíso” e “referência”: como a esquerda vendeu Cuba aos brasileiros",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798587960.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "‘Teremos Cuba livre’, afirma Trump a 18 presidentes no Escudo das Américas",
-  "fonte": "Diário do Poder",
-  "ts": 1798625580.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Falta de luz fecha bares no Rio, provoca prejuízo milionário e preocupa hotéis às vésperas do réveillon",
+  "titulo": "Governo dos EUA emite alerta de segurança para o Réveillon de Copacabana",
   "fonte": "G1",
-  "ts": 1798606801.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
-  "fonte": "CNN Brasil",
-  "ts": 1798643543.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
-  "fonte": "G1",
-  "ts": 1798637602.0,
+  "ts": 1798610400.0,
   "secao": "Brasil"
  },
  {
