@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Médio Oriente: Ataques atingem dois petroleiros no estreito de Ormuz",
+  "fonte": "Executive Digest",
+  "ts": 1798607520.0
+ },
+ {
+  "titulo": "Os preços do petróleo recuaram ligeiramente, apesar dos recentes acontecimentos no Estreito de Ormuz.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798598443.0
+ },
+ {
+  "titulo": "Bloqueio iraniano de Ormuz acelera virada global para energia limpa",
+  "fonte": "O Cafezinho",
+  "ts": 1798590600.0
+ },
+ {
   "titulo": "Preços do petróleo recuam após novo ataque no Estreito de Ormuz",
   "fonte": "boca.com.br",
   "ts": 1798584310.0
@@ -35,24 +50,19 @@
   "ts": 1798557538.0
  },
  {
-  "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1798554600.0
- },
- {
   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026",
   "fonte": "TV Sim Brasil",
   "ts": 1798552581.0
  },
  {
-  "titulo": "Irã comenta ataque dos EUA a Cuba, Coreia do Sul amplia operações perto de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798552233.0
- },
- {
   "titulo": "Ataque com drone mata marinheiro indiano no Estreito de Ormuz",
   "fonte": "Notícias Agrícolas",
   "ts": 1798549141.0
+ },
+ {
+  "titulo": "Irã diz que três petroleiros atingiram minas no Estreito de Ormuz",
+  "fonte": "diariodenoticias.com.br",
+  "ts": 1798547268.0
  },
  {
   "titulo": "Mídia iraniana relata explosões em três petroleiros no Estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA",
   "fonte": "Valor Econômico",
   "ts": 1798544765.0
- },
- {
-  "titulo": "Petróleo sobe com novos incidentes envolvendo petroleiros no Estreito de Ormuz e risco de abastecimento",
-  "fonte": "ADVFN",
-  "ts": 1798544664.0
- },
- {
-  "titulo": "Fechamento do Estreito de Ormuz provoca escassez e disparada do preço do querosene de aviação e obriga companhias aéreas a cortar voos",
-  "fonte": "Avi-Go",
-  "ts": 1798541970.0
  }
 ]

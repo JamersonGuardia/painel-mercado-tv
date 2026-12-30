@@ -1,86 +1,38 @@
 [
  {
-  "titulo": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
-  "fonte": "Poder360",
-  "ts": 1798580894.0,
+  "titulo": "Governo Trump emite alerta de segurança para Réveillon no Rio de Janeiro",
+  "fonte": "Revista Fórum",
+  "ts": 1798587375.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
-  "fonte": "G1",
-  "ts": 1798587769.0,
+  "titulo": "Lula telefona para presidente de Cuba e presta solidariedade",
+  "fonte": "Agência Brasil",
+  "ts": 1798589820.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Ataque dos EUA a Cuba divide direita e esquerda no Brasil; veja quem apoia e quem condena Trump",
-  "fonte": "ND Mais",
-  "ts": 1798495034.0,
+  "titulo": "Diretor da Light diz, em reunião com comunidades, que companhia não fez investimentos para preparar o sistema para onda de calor",
+  "fonte": "O GLOBO",
+  "ts": 1798570820.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump recebeu alerta de Israel sobre possível ataque de drones iranianos a Mar-a-Lago a partir de Cuba, diz agência",
-  "fonte": "G1",
-  "ts": 1798581693.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Light admite que não preparou rede para calor extremo no Rio; pedido para economizar energia gera vaias",
-  "fonte": "G1",
-  "ts": 1798574968.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar um governo",
-  "fonte": "UOL Notícias",
-  "ts": 1798554977.0,
+  "titulo": "Fontes afirmam que Trump recebeu informações da inteligência israelense sobre uma ameaça de drones por parte de Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798585730.0,
   "secao": "Mundo"
  },
  {
   "titulo": "Grave e perigoso cenário de tempestades de chuva e vendavais nesta quarta",
   "fonte": "MetSul Meteorologia",
-  "ts": 1798584227.0,
+  "ts": 1798584179.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Governo cubano detém opositores após ataques dos Estados Unidos",
-  "fonte": "G1",
-  "ts": 1798574243.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798583520.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
-  "fonte": "BBC",
-  "ts": 1798568234.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vorcaro é internado em hospital em Brasília após sentir dores abdominais",
-  "fonte": "CNN Brasil",
-  "ts": 1798572427.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Mais de 90% da perda econômica de Cuba veio do próprio regime, diz estudo",
-  "fonte": "Poder360",
-  "ts": 1798558412.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
-  "fonte": "G1",
-  "ts": 1798556749.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataque a igreja em Moçambique deixa ao menos 34 cristãos decapitados às vésperas do Natal",
-  "fonte": "O GLOBO",
-  "ts": 1798558103.0,
+  "titulo": "Finlândia compra radar anti-drones de 80 milhões após míssil russo entrar no espaço aéreo do país",
+  "fonte": "Euronews.com",
+  "ts": 1798536366.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +42,57 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-  "fonte": "Agência Brasil",
-  "ts": 1798539600.0,
+  "titulo": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
+  "fonte": "G1",
+  "ts": 1798610400.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Kassab anuncia nomes para equipe do Ministério das Cidades",
+  "fonte": "Poder360",
+  "ts": 1798579376.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Equipes de resgate alemãs correm contra o tempo para encontrar seis pessoas nos escombros de prédio desabado",
+  "fonte": "Terra",
+  "ts": 1798540680.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798583520.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Rei da Espanha encarrega líder da direita Núñez Feijóo de formar um governo",
+  "fonte": "UOL Notícias",
+  "ts": 1798554977.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Onda de calor deve se prolongar até 7 de janeiro; veja áreas afetadas em MAPA",
+  "fonte": "G1",
+  "ts": 1798556749.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump reúne líderes das Américas após ataque a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798583137.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Governo inicia processo para acionar lei de reciprocidade contra UE",
+  "fonte": "CNN Brasil",
+  "ts": 1798573893.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Por que cachorro dado de presente ao papa causa controvérsia no Vaticano",
+  "fonte": "BBC",
+  "ts": 1798568234.0,
   "secao": "Mundo"
  }
 ]
