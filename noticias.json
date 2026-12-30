@@ -35,6 +35,11 @@
   "ts": 1798617540.0
  },
  {
+  "titulo": "O índice VN-Index sobe para 1.571 pontos, o ouro na SJC permanece estável em 134,4 milhões de VND e o petróleo Brent cai para US$ 89,37 | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1798613331.0
+ },
+ {
   "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
   "fonte": "Vietnam.vn",
   "ts": 1798613241.0
@@ -118,10 +123,5 @@
   "titulo": "Contratos futuros do petróleo Brent recuam com foco na pressão dos EUA sobre o Irã e nos riscos à oferta",
   "fonte": "Traders Union",
   "ts": 1798575760.0
- },
- {
-  "titulo": "Diesel subsidiado estica (por enquanto) o ganho de Petrobras e distribuidoras",
-  "fonte": "NeoFeed",
-  "ts": 1798575180.0
  }
 ]
