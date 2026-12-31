@@ -1,8 +1,23 @@
 [
  {
+  "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
+  "fonte": "CNN Brasil",
+  "ts": 1798745688.0
+ },
+ {
+  "titulo": "Petróleo dispara quase 7% com temor de novos ataques dos EUA ao Irã",
+  "fonte": "UOL Economia",
+  "ts": 1798738332.0
+ },
+ {
   "titulo": "Sindcomb responde à lista de 81 postos com combustível reprovado pela ANP",
   "fonte": "Ururau Notícias",
   "ts": 1798737380.0
+ },
+ {
+  "titulo": "Petróleo dispara mais de 5% após Irã relatar ataques a petroleiros com minas e Trump avaliar novos ataques",
+  "fonte": "CEO Economy",
+  "ts": 1798732664.0
  },
  {
   "titulo": "Petrobras compra de Shell, ONGC e Brava 0,86% da jazida de Jubarte",
@@ -20,14 +35,9 @@
   "ts": 1798729233.0
  },
  {
-  "titulo": "Trump avalia outro ataque maciço ao Irã: os preços globais do petróleo terão um novo rali?",
-  "fonte": "TradingKey",
-  "ts": 1798724198.0
- },
- {
-  "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
+  "titulo": "Petróleo fecha em forte alta com possível retomada de ataques ao Irã e salta mais de 40% no ano",
   "fonte": "Portal do Holanda",
-  "ts": 1798723920.0
+  "ts": 1798722000.0
  },
  {
   "titulo": "Petróleo Brent sobe cerca de 5,5%, enquanto as negociações permanecem abaixo das principais médias móveis no pregão",
@@ -95,11 +105,6 @@
   "ts": 1798694545.0
  },
  {
-  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798694291.0
- },
- {
   "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
   "fonte": "TradingKey",
   "ts": 1798681791.0
@@ -118,10 +123,5 @@
   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
   "fonte": "Jornal O Sul",
   "ts": 1798674002.0
- },
- {
-  "titulo": "Petróleo Brent despenca 4,78% a US$ 85,10 com recuo dos juros dos Treasuries em toda a curva",
-  "fonte": "CEO Economy",
-  "ts": 1798670700.0
  }
 ]
