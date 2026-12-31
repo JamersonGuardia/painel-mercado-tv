@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "'Ninguém quer uma guerra': cubano relata noite de bombardeio dos EUA e diz ter esperança de mudança",
+  "titulo": "Por que Trump terá dificuldade para replicar em Cuba o que fez na Venezuela",
   "fonte": "G1",
-  "ts": 1798686002.0,
+  "ts": 1798693200.0,
   "secao": "Mundo"
  },
  {
@@ -18,21 +18,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
-  "fonte": "Estadão",
-  "ts": 1798642980.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula se irrita com divulgação antecipada da lista de ministros",
-  "fonte": "Poder360",
-  "ts": 1798679837.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
   "fonte": "CNN Brasil",
   "ts": 1798643543.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
+  "fonte": "CNN Brasil",
+  "ts": 1798668410.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
+  "fonte": "Estadão",
+  "ts": 1798642980.0,
   "secao": "Mundo"
  },
  {
@@ -48,21 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes descarta aplicação de lei da dosimetria e mantém pena de Bolsonaro em 27 anos e 3 meses de prisão",
-  "fonte": "CNN Brasil",
-  "ts": 1798653854.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
-  "fonte": "G1",
-  "ts": 1798676832.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Prefeitura de Porto Alegre cancela festa de Réveillon após palco desabar durante temporal; VÍDEO captou o momento",
-  "fonte": "G1",
-  "ts": 1798673212.0,
+  "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
+  "fonte": "Poder360",
+  "ts": 1798655066.0,
   "secao": "Brasil"
  },
  {
@@ -72,15 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
-  "fonte": "CNN Brasil",
-  "ts": 1798668410.0,
+  "titulo": "Prefeitura de Porto Alegre cancela festa de Réveillon após palco desabar durante temporal; VÍDEO captou o momento",
+  "fonte": "G1",
+  "ts": 1798673212.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Em teste de lealdade, Trump recebe líderes da América Latina na Flórida após ataques a Cuba dividirem potências mundiais",
-  "fonte": "O GLOBO",
-  "ts": 1798666909.0,
+  "titulo": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
+  "fonte": "G1",
+  "ts": 1798676832.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
+  "titulo": "Kim Jong-un anuncia mais mísseis após ataque dos EUA a Cuba",
+  "fonte": "Poder360",
+  "ts": 1798657466.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Cidade de SP registra 37,4°C e bate recorde histórico de calor em dezembro nesta quarta",
   "fonte": "G1",
-  "ts": 1798649920.0,
+  "ts": 1798662390.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ucrânia resgata 223 mineiros presos após ataque da Rússia às vésperas de cessar-fogo de Ano Novo",
+  "fonte": "CNN Brasil",
+  "ts": 1798623926.0,
   "secao": "Mundo"
  }
 ]
