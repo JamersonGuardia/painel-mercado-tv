@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
+  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
+  "fonte": "O POVO",
+  "ts": 1798741233.0,
   "secao": "Brasil"
  },
  {
@@ -24,21 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
-  "fonte": "O POVO",
-  "ts": 1798741233.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
   "fonte": "CNN Brasil",
-  "ts": 1798749667.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fora do governo, Marina rebate fala de Lula sobre cansaço: ‘Não posso concordar’",
-  "fonte": "CartaCapital",
-  "ts": 1798718580.0,
+  "ts": 1798700438.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "A poucas horas da virada, 17 mil imóveis estão sem luz no Rio; veja bairros mais afetados",
+  "titulo": "Sem citar Marina, Janones diz que “ninguém deve nada a ninguém”",
+  "fonte": "Poder360",
+  "ts": 1798732316.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
+  "fonte": "G1",
+  "ts": 1798721077.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "A menos de 12 horas da virada, Leme volta a ficar sem luz; moradores protestam e comércio acumula prejuízos",
   "fonte": "O GLOBO",
-  "ts": 1798750092.0,
+  "ts": 1798735709.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Evandro Leitão anuncia mais quatro mudanças no primeiro escalão da Prefeitura de Fortaleza",
+  "fonte": "Diário do Nordeste",
+  "ts": 1798750560.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+  "fonte": "CNN Brasil",
+  "ts": 1798749667.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
   "fonte": "O Tempo",
   "ts": 1798715514.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-  "fonte": "G1",
-  "ts": 1798721077.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
-  "fonte": "CNN Brasil",
-  "ts": 1798732757.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
-  "fonte": "R7",
-  "ts": 1798693201.0,
+  "titulo": "Xi diz que China atingiu principais metas econômicas de 2026",
+  "fonte": "UOL Economia",
+  "ts": 1798730054.0,
   "secao": "Mundo"
  }
 ]

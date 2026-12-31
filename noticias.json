@@ -1,11 +1,16 @@
 [
  {
+  "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1798757356.0
+ },
+ {
   "titulo": "Petróleo Brent salta 7,1% no fechamento de 31/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798752458.0
  },
  {
-  "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
+  "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano | Finanças",
   "fonte": "Valor Econômico",
   "ts": 1798751590.0
  },
@@ -118,10 +123,5 @@
   "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 68% — e há uma 'surpresa' fora do radar do petróleo",
   "fonte": "Seu Dinheiro",
   "ts": 1798708320.0
- },
- {
-  "titulo": "Petróleo sobe com ameaça de novos ataques contra o Irã",
-  "fonte": "Traders Union",
-  "ts": 1798701773.0
  }
 ]
