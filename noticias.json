@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Sindcomb responde à lista de 81 postos com combustível reprovado pela ANP",
+  "fonte": "Ururau Notícias",
+  "ts": 1798737380.0
+ },
+ {
   "titulo": "Petrobras compra de Shell, ONGC e Brava 0,86% da jazida de Jubarte",
   "fonte": "energynews.pro",
   "ts": 1798730434.0
@@ -13,6 +18,11 @@
   "titulo": "BMW culpou a troca de óleo pelo defeito no motor V8; dono morreu no meio do processo e a viúva continuou e venceu",
   "fonte": "Notícias Automotivas",
   "ts": 1798729233.0
+ },
+ {
+  "titulo": "Trump avalia outro ataque maciço ao Irã: os preços globais do petróleo terão um novo rali?",
+  "fonte": "TradingKey",
+  "ts": 1798724198.0
  },
  {
   "titulo": "Petróleo Brent sobe cerca de 5,5%, enquanto as negociações permanecem abaixo das principais médias móveis no pregão",
@@ -80,11 +90,6 @@
   "ts": 1798694545.0
  },
  {
-  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798694291.0
- },
- {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798684366.0
@@ -118,10 +123,5 @@
   "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
   "fonte": "Jornal Económico",
   "ts": 1798668377.0
- },
- {
-  "titulo": "10 maiores altas do Ibovespa em 2026: Petrobras e pares despontam sob tensão global",
-  "fonte": "Valor Investe",
-  "ts": 1798668237.0
  }
 ]
