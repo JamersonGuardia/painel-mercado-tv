@@ -30,15 +30,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+  "fonte": "CNN Brasil",
+  "ts": 1798749667.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fora do governo, Marina rebate fala de Lula sobre cansaço: ‘Não posso concordar’",
+  "fonte": "CartaCapital",
+  "ts": 1798718580.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
   "fonte": "Poder360",
   "ts": 1798725365.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "SANTARÉM PEDE SOCORRO",
-  "fonte": "ICL Notícias",
-  "ts": 1798657162.0,
+  "titulo": "A poucas horas da virada, 17 mil imóveis estão sem luz no Rio; veja bairros mais afetados",
+  "fonte": "O GLOBO",
+  "ts": 1798750092.0,
   "secao": "Brasil"
  },
  {
@@ -48,33 +60,21 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "SANTARÉM PEDE SOCORRO",
+  "fonte": "ICL Notícias",
+  "ts": 1798657162.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
+  "fonte": "UOL Notícias",
+  "ts": 1798744444.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
   "fonte": "O Tempo",
   "ts": 1798715514.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
-  "fonte": "CNN Brasil",
-  "ts": 1798701263.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-  "fonte": "Estadão",
-  "ts": 1798694340.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
-  "fonte": "InfoMoney",
-  "ts": 1798730670.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
-  "fonte": "CNN Brasil",
-  "ts": 1798732757.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Celina Leão confirma presença na posse de Lula",
-  "fonte": "Correio Braziliense",
-  "ts": 1798721400.0,
+  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
+  "fonte": "CNN Brasil",
+  "ts": 1798732757.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Al Jazeera diz que cinegrafista morreu em ataque contra hotel no Sudão",
-  "fonte": "UOL Notícias",
-  "ts": 1798682980.0,
+  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
+  "fonte": "R7",
+  "ts": 1798693201.0,
   "secao": "Mundo"
  }
 ]

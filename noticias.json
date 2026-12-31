@@ -20,6 +20,11 @@
   "ts": 1798750800.0
  },
  {
+  "titulo": "Petróleo salta quase 50% em 2026 com tensão no Irã",
+  "fonte": "Jornal de Brasília",
+  "ts": 1798750682.0
+ },
+ {
   "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1798749900.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo sobe com ameaça de novos ataques contra o Irã",
   "fonte": "Traders Union",
   "ts": 1798701773.0
- },
- {
-  "titulo": "MERCOSUR: petróleo acumula quinta queda seguida com WTI a US$ 76,36 y Brent a US$ 84,32",
-  "fonte": "Prensa Mercosur",
-  "ts": 1798698574.0
  }
 ]
