@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 59% — e há uma 'surpresa' fora do radar do petróleo",
+  "fonte": "Seu Dinheiro",
+  "ts": 1798708320.0
+ },
+ {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798707767.0
+ },
+ {
   "titulo": "MERCOSUR: petróleo acumula quinta queda seguida com WTI a US$ 76,36 y Brent a US$ 84,32",
   "fonte": "Prensa Mercosur",
   "ts": 1798698574.0
@@ -8,6 +18,11 @@
   "titulo": "Os preços do ouro despencaram 17%, enquanto os preços do petróleo subiram mais de 40% antes do final de 2026.",
   "fonte": "Vietnam.vn",
   "ts": 1798694545.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798694291.0
  },
  {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
@@ -100,11 +115,6 @@
   "ts": 1798646460.0
  },
  {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798642090.0
- },
- {
   "titulo": "Campo de petróleo no mar do Brasil passa de 800 mil barris por dia e supera o que a Petrobras havia projetado",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798639560.0
@@ -113,15 +123,5 @@
   "titulo": "Petróleo Brent recua quase 5% enquanto indicadores técnicos seguem negativos",
   "fonte": "Traders Union",
   "ts": 1798632463.0
- },
- {
-  "titulo": "Ações hoje (30/12): Ibovespa tenta fechar o ano nos 168 mil pontos com petróleo e minério em queda",
-  "fonte": "Portal Canaã",
-  "ts": 1798632060.0
- },
- {
-  "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
-  "fonte": "XTB.com",
-  "ts": 1798631440.0
  }
 ]
