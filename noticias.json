@@ -20,6 +20,11 @@
   "ts": 1798729233.0
  },
  {
+  "titulo": "Trump avalia outro ataque maciço ao Irã: os preços globais do petróleo terão um novo rali?",
+  "fonte": "TradingKey",
+  "ts": 1798724198.0
+ },
+ {
   "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
   "fonte": "Portal do Holanda",
   "ts": 1798723920.0
@@ -90,14 +95,19 @@
   "ts": 1798694545.0
  },
  {
-  "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
+  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
   "fonte": "Vietnam.vn",
-  "ts": 1798684366.0
+  "ts": 1798694291.0
  },
  {
   "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
   "fonte": "TradingKey",
   "ts": 1798681791.0
+ },
+ {
+  "titulo": "Os preços do petróleo caíram 3% devido a um aumento inesperado nos estoques dos EUA.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798679185.0
  },
  {
   "titulo": "Preços do petróleo sobem 4% com ameaças houthis e risco de ataque ao Irã",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo Brent despenca 4,78% a US$ 85,10 com recuo dos juros dos Treasuries em toda a curva",
   "fonte": "CEO Economy",
   "ts": 1798670700.0
- },
- {
-  "titulo": "Novo ministro do Meio Ambiente é mais ‘pró-petróleo’ que Marina Silva",
-  "fonte": "SBT News",
-  "ts": 1798669353.0
- },
- {
-  "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
-  "fonte": "Jornal Económico",
-  "ts": 1798668377.0
  }
 ]
