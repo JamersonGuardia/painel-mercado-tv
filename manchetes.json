@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA não têm indícios de que Cuba esteja desenvolvendo mísseis citados por Trump, diz agência",
+  "titulo": "EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
   "fonte": "G1",
-  "ts": 1798726070.0,
+  "ts": 1798729256.0,
   "secao": "Mundo"
  },
  {
@@ -48,33 +48,21 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Light diz que pagará indenizações por prejuízos pela falta de luz; veja como pedir",
+  "fonte": "G1",
+  "ts": 1798700400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "António Guterres deixa comando da ONU após dez anos em meio à crise do multilateralismo",
+  "fonte": "Terra",
+  "ts": 1798710780.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
   "fonte": "O Tempo",
   "ts": 1798715514.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
-  "fonte": "G1",
-  "ts": 1798729256.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
-  "fonte": "CNN Brasil",
-  "ts": 1798731955.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "António Guterres deixa comando da ONU após dez anos no cargo",
-  "fonte": "CNN Brasil",
-  "ts": 1798707622.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Novo ministro da Justiça escolhe seu número 2 na pasta",
-  "fonte": "Metrópoles",
-  "ts": 1798722600.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Light diz que pagará indenizações por prejuízos pela falta de luz; veja como pedir",
-  "fonte": "G1",
-  "ts": 1798700400.0,
+  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
+  "fonte": "CNN Brasil",
+  "ts": 1798731955.0,
   "secao": "Brasil"
  },
  {
   "titulo": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
   "fonte": "G1",
   "ts": 1798731283.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Novo ministro da Justiça escolhe seu número 2 na pasta",
+  "fonte": "Metrópoles",
+  "ts": 1798722600.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula e seus oprimidos de estimação",
+  "fonte": "Estadão",
+  "ts": 1798696920.0,
   "secao": "Mundo"
  }
 ]
