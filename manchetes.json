@@ -8,7 +8,7 @@
  {
   "titulo": "Avaliação da CIA conclui que drones de Cuba não conseguem chegar aos EUA e contradiz justificativa de Trump para ataques, diz CNN",
   "fonte": "O GLOBO",
-  "ts": 1798717790.0,
+  "ts": 1798719559.0,
   "secao": "Mundo"
  },
  {
@@ -18,15 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
+  "titulo": "Avalanche deixa 65 mortos na Índia, diz governo",
   "fonte": "G1",
-  "ts": 1798722410.0,
+  "ts": 1798704825.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "De Ana Castela a Léo Santana: os cachês milionários que as prefeituras vão pagar aos cantores no réveillon",
-  "fonte": "O GLOBO",
-  "ts": 1798700474.0,
+  "titulo": "Porto Alegre contabiliza cem ocorrências no trânsito, bloqueios e risco de falta d' água após temporal",
+  "fonte": "GZH",
+  "ts": 1798714693.0,
   "secao": "Brasil"
  },
  {
@@ -36,45 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após temporal, prefeitura de Porto Alegre transfere festa de Réveillon no Parque Maurício Sirotsky Sobrinho para domingo",
-  "fonte": "GZH",
-  "ts": 1798674385.0,
+  "titulo": "De Ana Castela a Léo Santana: os cachês milionários que as prefeituras vão pagar aos cantores no réveillon",
+  "fonte": "O GLOBO",
+  "ts": 1798700474.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avalanche deixa 65 mortos na Índia, diz governo",
+  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
   "fonte": "G1",
-  "ts": 1798716231.0,
+  "ts": 1798699653.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula anuncia seus 41 ministros, um recorde; leia a lista completa",
-  "fonte": "Poder360",
-  "ts": 1798679837.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "QUIZ: teste seus conhecimentos sobre as principais notícias de 2026",
-  "fonte": "G1",
-  "ts": 1798696800.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Polícia faz operação contra vereadores investigados por participação na morte de prefeito de Rio Bonito (RJ)",
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
   "fonte": "CNN Brasil",
-  "ts": 1798716655.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-  "fonte": "G1",
-  "ts": 1798721077.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
-  "fonte": "Poder360",
-  "ts": 1798655066.0,
+  "ts": 1798700438.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem é Diógenes, goleiro do Santos que está desaparecido após acidente com lanchas",
-  "fonte": "Jovem Pan",
-  "ts": 1798590990.0,
+  "titulo": "Lula divulga ministros para 4º mandato, com 3 cearenses",
+  "fonte": "O POVO",
+  "ts": 1798668360.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
   "fonte": "G1",
-  "ts": 1798699653.0,
+  "ts": 1798721077.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Polícia faz operação contra vereadores investigados por participação na morte de prefeito de Rio Bonito (RJ)",
+  "fonte": "CNN Brasil",
+  "ts": 1798716655.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
+  "fonte": "G1",
+  "ts": 1798722410.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
+  "fonte": "Poder360",
+  "ts": 1798655066.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "QUIZ: teste seus conhecimentos sobre as principais notícias de 2026",
+  "fonte": "G1",
+  "ts": 1798696800.0,
   "secao": "Mundo"
  }
 ]
