@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Mulher que morreu durante tempestade no RS estava grávida; vítima era passageira de carro atingido por árvore",
+  "titulo": "Quem era a mulher que morreu após queda de cobertura de galpão durante tempestade no RS; outros 3 ficam feridos",
   "fonte": "G1",
-  "ts": 1798713929.0,
+  "ts": 1798720254.0,
   "secao": "Brasil"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
-  "fonte": "G1",
-  "ts": 1798699653.0,
+  "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
+  "fonte": "CNN Brasil",
+  "ts": 1798701263.0,
   "secao": "Mundo"
  },
  {
@@ -42,33 +42,21 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+  "fonte": "G1",
+  "ts": 1798699653.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
+  "fonte": "O Tempo",
+  "ts": 1798715514.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "EUA x Cuba: veículos militares e soldados são posicionados em Havana",
   "fonte": "G1",
   "ts": 1798729256.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Light diz que pagará indenizações por prejuízos pela falta de luz; veja como pedir",
-  "fonte": "G1",
-  "ts": 1798700400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-  "fonte": "G1",
-  "ts": 1798721077.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Novo ministro da Justiça escolhe seu número 2 na pasta",
-  "fonte": "Metrópoles",
-  "ts": 1798722600.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
-  "fonte": "CNN Brasil",
-  "ts": 1798701263.0,
   "secao": "Mundo"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-  "fonte": "Estadão",
-  "ts": 1798694340.0,
+  "titulo": "Novo ministro da Justiça escolhe seu número 2 na pasta",
+  "fonte": "Metrópoles",
+  "ts": 1798722600.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
   "fonte": "G1",
   "ts": 1798722410.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Light diz que pagará indenizações por prejuízos pela falta de luz; veja como pedir",
+  "fonte": "G1",
+  "ts": 1798700400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
+  "fonte": "G1",
+  "ts": 1798731283.0,
   "secao": "Mundo"
  }
 ]
