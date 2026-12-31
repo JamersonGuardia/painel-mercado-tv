@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã afirma que mais sete petroleiros pegaram fogo após atingir minas em Ormuz",
+  "fonte": "Tribuna do Sertão",
+  "ts": 1798722420.0
+ },
+ {
   "titulo": "Irã diz que 13 navios atingiram minas nas últimas duas noites perto de Ormuz",
   "fonte": "G1",
   "ts": 1798717948.0
@@ -68,10 +73,5 @@
   "titulo": "Dois petroleiros recebem impactos de projéteis em Ormuz e a refinaria saudita de Jizan",
   "fonte": "Demócrata",
   "ts": 1798610427.0
- },
- {
-  "titulo": "Os preços do petróleo recuaram ligeiramente, apesar dos recentes acontecimentos no Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798598443.0
  }
 ]
