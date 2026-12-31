@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "MERCOSUR: petróleo acumula quinta queda seguida com WTI a US$ 76,36 y Brent a US$ 84,32",
+  "fonte": "Prensa Mercosur",
+  "ts": 1798698574.0
+ },
+ {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798684366.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo cai mais de 2% após aumento de 8,5 milhões de barris nos estoques dos EUA",
   "fonte": "ADVFN",
   "ts": 1798630126.0
- },
- {
-  "titulo": "Petrobras (PETR4): recorde em 2027 depende de petróleo e execução",
-  "fonte": "Guia do Investidor",
-  "ts": 1798629927.0
  }
 ]

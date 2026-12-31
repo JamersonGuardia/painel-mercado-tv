@@ -55,6 +55,11 @@
   "ts": 1798588392.0
  },
  {
+  "titulo": "Preços do petróleo recuam após novo ataque no Estreito de Ormuz",
+  "fonte": "boca.com.br",
+  "ts": 1798584310.0
+ },
+ {
   "titulo": "Estados Unidos destroem drone marítimo do Irã no estreito de Ormuz",
   "fonte": "R7",
   "ts": 1798578390.0
@@ -68,10 +73,5 @@
   "titulo": "Petróleo cai apesar de ataques a navios em Ormuz e rejeição do Irã a negociações diretas",
   "fonte": "Bom Dia Mercado",
   "ts": 1798575320.0
- },
- {
-  "titulo": "Petróleo cai com dólar forte e apesar de ataques a petroleiros em Ormuz",
-  "fonte": "Valor Econômico",
-  "ts": 1798575083.0
  }
 ]

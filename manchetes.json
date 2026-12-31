@@ -42,15 +42,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
+  "fonte": "G1",
+  "ts": 1798666785.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
+  "fonte": "CNN Brasil",
+  "ts": 1798672785.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
   "fonte": "Estadão",
   "ts": 1798642980.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
-  "fonte": "CNN Brasil",
-  "ts": 1798668410.0,
+  "titulo": "Prefeitura de Porto Alegre cancela festa de Réveillon após palco desabar durante temporal; VÍDEO captou o momento",
+  "fonte": "G1",
+  "ts": 1798673212.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Prefeitura de Porto Alegre cancela festa de Réveillon após palco desabar durante temporal; VÍDEO captou o momento",
-  "fonte": "G1",
-  "ts": 1798673212.0,
+  "titulo": "Lula confirma Fonteles na Educação, Freixo nos Direitos Humanos e João Campos na Ciência; veja todos os nomes",
+  "fonte": "CNN Brasil",
+  "ts": 1798668410.0,
   "secao": "Brasil"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
-  "fonte": "G1",
-  "ts": 1798666785.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Cidade de SP registra 37,4°C e bate recorde histórico de calor em dezembro nesta quarta",
-  "fonte": "G1",
-  "ts": 1798662390.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
-  "fonte": "G1",
-  "ts": 1798676832.0,
+  "titulo": "Em teste de lealdade, Trump recebe líderes da América Latina na Flórida após ataques a Cuba dividirem potências mundiais",
+  "fonte": "O GLOBO",
+  "ts": 1798666909.0,
   "secao": "Mundo"
  }
 ]
