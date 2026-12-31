@@ -10,6 +10,11 @@
   "ts": 1798709315.0
  },
  {
+  "titulo": "O preço do petróleo Brent continuará subindo em meio ao forte momentum e aos sinais técnicos de sobrecompra?",
+  "fonte": "Traders Union",
+  "ts": 1798708781.0
+ },
+ {
   "titulo": "Nem só de Petrobras viveu a bolsa em 2026: estas 5 ações subiram até 59% — e há uma 'surpresa' fora do radar do petróleo",
   "fonte": "Seu Dinheiro",
   "ts": 1798708320.0
@@ -17,7 +22,12 @@
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1798707767.0
+  "ts": 1798707837.0
+ },
+ {
+  "titulo": "Petróleo sobe com ameaça de novos ataques contra o Irã",
+  "fonte": "Traders Union",
+  "ts": 1798701773.0
  },
  {
   "titulo": "MERCOSUR: petróleo acumula quinta queda seguida com WTI a US$ 76,36 y Brent a US$ 84,32",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo cai apesar de ataques reivindicados por houthis",
   "fonte": "Claudio Dantas",
   "ts": 1798648228.0
- },
- {
-  "titulo": "Estoques de petróleo dos EUA sobem: por que o total cai?",
-  "fonte": "EBC Financial Group",
-  "ts": 1798646460.0
- },
- {
-  "titulo": "Campo de petróleo no mar do Brasil passa de 800 mil barris por dia e supera o que a Petrobras havia projetado",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1798639560.0
  }
 ]
