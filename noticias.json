@@ -85,11 +85,6 @@
   "ts": 1798632463.0
  },
  {
-  "titulo": "Ações hoje (30/12): Ibovespa tenta fechar o ano nos 168 mil pontos com petróleo e minério em queda",
-  "fonte": "Portal Canaã",
-  "ts": 1798632060.0
- },
- {
   "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
   "fonte": "XTB.com",
   "ts": 1798631440.0
@@ -123,5 +118,10 @@
   "titulo": "Petróleo cai mais de 1% enquanto investidores ignoram ataques recentes",
   "fonte": "Money Times",
   "ts": 1798617540.0
+ },
+ {
+  "titulo": "O índice VN-Index sobe para 1.571 pontos, o ouro na SJC permanece estável em 134,4 milhões de VND e o petróleo Brent cai para US$ 89,37 | NewZMoney",
+  "fonte": "Vietnam.vn",
+  "ts": 1798613331.0
  }
 ]
