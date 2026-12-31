@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irã diz que 13 navios atingiram minas nas últimas duas noites perto de Ormuz",
+  "fonte": "G1",
+  "ts": 1798717948.0
+ },
+ {
   "titulo": "Irão afirma que 13 navios colidiram com minas em Ormuz",
   "fonte": "Correio da Manhã Canadá",
   "ts": 1798711550.0
@@ -68,10 +73,5 @@
   "titulo": "Bloqueio iraniano de Ormuz acelera virada global para energia limpa",
   "fonte": "O Cafezinho",
   "ts": 1798590600.0
- },
- {
-  "titulo": "UKMTO informa que petroleiro foi atingido por projétil não identificado no Estreito de Ormuz",
-  "fonte": "www.tmgm.com",
-  "ts": 1798588392.0
  }
 ]

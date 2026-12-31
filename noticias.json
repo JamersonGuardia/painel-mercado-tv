@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços do petróleo subiram com força nesta quinta-feira, 31, após informações da mídia norte-americana de que o presidente Donald Trump estaria avaliando lançar uma nova série de grandes ataques contra o Irã.⁣ ⁣ Por volta das 6h25 no horário de Br",
+  "fonte": "Instagram",
+  "ts": 1798718184.0
+ },
+ {
   "titulo": "Petróleo dispara 6% após notícia de que Trump avalia seriamente novos ataques ao Irã",
   "fonte": "Invezz",
   "ts": 1798717117.0
@@ -37,7 +42,7 @@
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
-  "ts": 1798707837.0
+  "ts": 1798707767.0
  },
  {
   "titulo": "Petróleo sobe com ameaça de novos ataques contra o Irã",
@@ -53,11 +58,6 @@
   "titulo": "Os preços do ouro despencaram 17%, enquanto os preços do petróleo subiram mais de 40% antes do final de 2026.",
   "fonte": "Vietnam.vn",
   "ts": 1798694545.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798694291.0
  },
  {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
@@ -95,11 +95,6 @@
   "ts": 1798669353.0
  },
  {
-  "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
-  "fonte": "Jornal Económico",
-  "ts": 1798668377.0
- },
- {
   "titulo": "10 maiores altas do Ibovespa em 2026: Petrobras e pares despontam sob tensão global",
   "fonte": "Valor Investe",
   "ts": 1798668237.0
@@ -113,6 +108,11 @@
   "titulo": "Petróleo cai 3% e ouro recua; café sobe em 30/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798666112.0
+ },
+ {
+  "titulo": "Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
+  "fonte": "Notícias ao Minuto",
+  "ts": 1798665060.0
  },
  {
   "titulo": "Petróleo cai 3% com aumento dos estoques nos EUA; preços ainda apresentam forte alta no ano",

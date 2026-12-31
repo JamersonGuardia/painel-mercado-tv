@@ -1,32 +1,20 @@
 [
  {
-  "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista",
+  "titulo": "Passagem de ciclone deixou dois mortos, mais de 1,2 milhão sem luz no RS e cancelou Réveillon de Porto Alegre",
   "fonte": "G1",
-  "ts": 1798668293.0,
+  "ts": 1798686840.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Davi x Golias: como o poderio militar de Cuba e EUA se comparam",
-  "fonte": "G1",
-  "ts": 1798704000.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "De Ana Castela a Léo Santana: os cachês milionários que as prefeituras vão pagar aos cantores no réveillon",
+  "titulo": "Avaliação da CIA conclui que drones de Cuba não conseguem chegar aos EUA e contradiz justificativa de Trump para ataques, diz CNN",
   "fonte": "O GLOBO",
-  "ts": 1798700474.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "QUIZ: teste seus conhecimentos sobre as principais notícias de 2026",
-  "fonte": "G1",
-  "ts": 1798696800.0,
+  "ts": 1798717790.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula e seus oprimidos de estimação",
-  "fonte": "Estadão",
-  "ts": 1798696920.0,
+  "titulo": "Lula anuncia seus 41 ministros, um recorde; leia a lista completa",
+  "fonte": "Poder360",
+  "ts": 1798679837.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "EUA orientam cidadãos sobre riscos na virada em Copacabana; brasileiros reagem",
-  "fonte": "Diário do Rio",
-  "ts": 1798633474.0,
+  "titulo": "De Ana Castela a Léo Santana: os cachês milionários que as prefeituras vão pagar aos cantores no réveillon",
+  "fonte": "O GLOBO",
+  "ts": 1798700474.0,
   "secao": "Brasil"
  },
  {
@@ -48,21 +36,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
-  "fonte": "Poder360",
-  "ts": 1798655066.0,
+  "titulo": "Lula e seus oprimidos de estimação",
+  "fonte": "Estadão",
+  "ts": 1798696920.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Quase três semanas após assumir cargo, novo premier de Israel tem dificuldades para fazer Netanyahu deixar residência oficial",
-  "fonte": "O GLOBO",
-  "ts": 1798661941.0,
+  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
+  "fonte": "Estadão",
+  "ts": 1798642980.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Prefeitura de Porto Alegre cancela festa de Réveillon após palco desabar durante temporal; VÍDEO captou o momento",
-  "fonte": "G1",
-  "ts": 1798673212.0,
+  "titulo": "EUA orientam cidadãos sobre riscos na virada em Copacabana; brasileiros reagem",
+  "fonte": "Diário do Rio",
+  "ts": 1798633474.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Lula e seus oprimidos de estimação",
+  "fonte": "Estadão",
+  "ts": 1798696920.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula divulga ministros para 4º mandato, com 3 cearenses",
+  "fonte": "O POVO",
+  "ts": 1798668360.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem é Diógenes, goleiro do Santos que está desaparecido após acidente com lanchas",
-  "fonte": "Jovem Pan",
-  "ts": 1798590990.0,
+  "titulo": "Palco desaba e Festa do Réveillon 2027 em Porto Alegre é cancelada pela prefeitura",
+  "fonte": "Terra",
+  "ts": 1798682454.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão no caso Odebrecht",
-  "fonte": "G1",
-  "ts": 1798696342.0,
+  "titulo": "Quase três semanas após assumir cargo, novo premier de Israel tem dificuldades para fazer Netanyahu deixar residência oficial",
+  "fonte": "O GLOBO",
+  "ts": 1798661941.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Vendavais de 134 km/h varrem estado, causam mortes e deixam milhões sem luz",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798668828.0,
+  "titulo": "Moraes rejeita dosimetria e mantém pena de 27 anos de Bolsonaro",
+  "fonte": "Poder360",
+  "ts": 1798655066.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa Leão XIV aceita renúncia de cardeal espanhol acusado de má conduta sexual",
-  "fonte": "CNN Brasil",
-  "ts": 1798644560.0,
+  "titulo": "QUIZ: teste seus conhecimentos sobre as principais notícias de 2026",
+  "fonte": "G1",
+  "ts": 1798696800.0,
   "secao": "Mundo"
  }
 ]
