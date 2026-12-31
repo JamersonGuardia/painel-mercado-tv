@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
-  "fonte": "O POVO",
-  "ts": 1798741233.0,
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
+  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
+  "fonte": "O POVO",
+  "ts": 1798741233.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
-  "fonte": "G1",
-  "ts": 1798728653.0,
+  "titulo": "SANTARÉM PEDE SOCORRO",
+  "fonte": "ICL Notícias",
+  "ts": 1798657162.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "SANTARÉM PEDE SOCORRO",
-  "fonte": "ICL Notícias",
-  "ts": 1798657162.0,
+  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
+  "fonte": "O Tempo",
+  "ts": 1798715514.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Rio chega ao último dia do ano sob calor de 40°C e com milhares de imóveis sem luz",
-  "fonte": "O GLOBO",
-  "ts": 1798702200.0,
+  "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
+  "fonte": "Estadão",
+  "ts": 1798694340.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
+  "fonte": "InfoMoney",
+  "ts": 1798730670.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
+  "fonte": "CNN Brasil",
+  "ts": 1798732757.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-  "fonte": "Estadão",
-  "ts": 1798694340.0,
+  "titulo": "Celina Leão confirma presença na posse de Lula",
+  "fonte": "Correio Braziliense",
+  "ts": 1798721400.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Al Jazeera diz que cinegrafista morreu em ataque contra hotel no Sudão",
   "fonte": "UOL Notícias",
   "ts": 1798682980.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
-  "fonte": "O Tempo",
-  "ts": 1798715514.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "QUIZ: teste seus conhecimentos sobre as principais notícias de 2026",
-  "fonte": "G1",
-  "ts": 1798696800.0,
   "secao": "Mundo"
  }
 ]

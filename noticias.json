@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo Brent salta 7,1% no fechamento de 31/12/2026",
+  "fonte": "Imprensa 24h",
+  "ts": 1798752458.0
+ },
+ {
   "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
   "fonte": "Valor Econômico",
   "ts": 1798751590.0
@@ -118,10 +123,5 @@
   "titulo": "MERCOSUR: petróleo acumula quinta queda seguida com WTI a US$ 76,36 y Brent a US$ 84,32",
   "fonte": "Prensa Mercosur",
   "ts": 1798698574.0
- },
- {
-  "titulo": "Os preços do ouro despencaram 17%, enquanto os preços do petróleo subiram mais de 40% antes do final de 2026.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798694545.0
  }
 ]
