@@ -80,6 +80,11 @@
   "ts": 1798694545.0
  },
  {
+  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798694291.0
+ },
+ {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798684366.0
@@ -118,10 +123,5 @@
   "titulo": "10 maiores altas do Ibovespa em 2026: Petrobras e pares despontam sob tensão global",
   "fonte": "Valor Investe",
   "ts": 1798668237.0
- },
- {
-  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
-  "fonte": "Acionista.com.br",
-  "ts": 1798666293.0
  }
 ]
