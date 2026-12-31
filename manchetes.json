@@ -24,6 +24,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
+  "fonte": "Poder360",
+  "ts": 1798725365.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
   "fonte": "G1",
   "ts": 1798728653.0,
@@ -33,18 +45,6 @@
   "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
   "fonte": "G1",
   "ts": 1798699653.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rio chega ao último dia do ano sob calor de 40°C e com milhares de imóveis sem luz",
-  "fonte": "O GLOBO",
-  "ts": 1798702200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
-  "fonte": "Poder360",
-  "ts": 1798725365.0,
   "secao": "Mundo"
  },
  {
@@ -60,21 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-  "fonte": "Estadão",
-  "ts": 1798694340.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Avalanche deixa 65 mortos na Índia, diz governo",
-  "fonte": "G1",
-  "ts": 1798704825.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
-  "fonte": "O Tempo",
-  "ts": 1798715514.0,
+  "titulo": "Rio chega ao último dia do ano sob calor de 40°C e com milhares de imóveis sem luz",
+  "fonte": "O GLOBO",
+  "ts": 1798702200.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
+  "titulo": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
+  "fonte": "Estadão",
+  "ts": 1798694340.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Al Jazeera diz que cinegrafista morreu em ataque contra hotel no Sudão",
   "fonte": "UOL Notícias",
   "ts": 1798682980.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
+  "fonte": "O Tempo",
+  "ts": 1798715514.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "QUIZ: teste seus conhecimentos sobre as principais notícias de 2026",
+  "fonte": "G1",
+  "ts": 1798696800.0,
   "secao": "Mundo"
  }
 ]

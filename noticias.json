@@ -1,6 +1,21 @@
 [
  {
-  "titulo": "Brent sobe 7,13% e fecha 2026 a US$ 90,33 com tensão EUA-Irã",
+  "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
+  "fonte": "Valor Econômico",
+  "ts": 1798751590.0
+ },
+ {
+  "titulo": "Petróleo fecha 2026 em alta com Brent a US$ 90,33 após ameaças dos EUA",
+  "fonte": "Tribuna do Paraná",
+  "ts": 1798751220.0
+ },
+ {
+  "titulo": "Petróleo sobe com risco de ataques dos EUA ao Irã",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798750800.0
+ },
+ {
+  "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1798749900.0
  },
@@ -108,20 +123,5 @@
   "titulo": "Os preços do ouro despencaram 17%, enquanto os preços do petróleo subiram mais de 40% antes do final de 2026.",
   "fonte": "Vietnam.vn",
   "ts": 1798694545.0
- },
- {
-  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798694291.0
- },
- {
-  "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
-  "fonte": "TradingKey",
-  "ts": 1798681791.0
- },
- {
-  "titulo": "Os preços do petróleo caíram 3% devido a um aumento inesperado nos estoques dos EUA.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798679185.0
  }
 ]
