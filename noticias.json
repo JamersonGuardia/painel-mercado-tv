@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
+  "fonte": "TradingKey",
+  "ts": 1798681791.0
+ },
+ {
   "titulo": "Os preços do petróleo caíram 3% devido a um aumento inesperado nos estoques dos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798679185.0
@@ -30,6 +35,11 @@
   "ts": 1798666112.0
  },
  {
+  "titulo": "Petróleo cai 3% com aumento dos estoques nos EUA; preços ainda apresentam forte alta no ano",
+  "fonte": "UOL Economia",
+  "ts": 1798665006.0
+ },
+ {
   "titulo": "Petróleo tem queda pelo 5º pregão consecutivo, mas acumula ganhos de 40% no ano",
   "fonte": "Money Times",
   "ts": 1798663560.0
@@ -58,11 +68,6 @@
   "titulo": "Estoques de petróleo nos EUA sobem e Brent cai mais de 2%",
   "fonte": "TV Sim Brasil",
   "ts": 1798650954.0
- },
- {
-  "titulo": "Petróleo cai 3% com aumento dos estoques nos EUA; preços ainda apresentam forte alta no ano",
-  "fonte": "Portal do Holanda",
-  "ts": 1798650600.0
  },
  {
   "titulo": "Petróleo cai apesar de ataques reivindicados por houthis",
@@ -113,11 +118,6 @@
   "titulo": "Brent e WTI recuam após forte alta dos estoques de petróleo nos EUA",
   "fonte": "Invezz",
   "ts": 1798625831.0
- },
- {
-  "titulo": "Petrobras (PETR4) é alvo; queda do petróleo e dólar é tendência",
-  "fonte": "Acionista.com.br",
-  "ts": 1798625050.0
  },
  {
   "titulo": "Perspectivas para o petróleo Brent: pressão vendedora predomina enquanto condições de sobrevenda limitam a recuperação imediata",

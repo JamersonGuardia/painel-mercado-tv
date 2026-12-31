@@ -1,6 +1,6 @@
 [
  {
-  "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 16 futuros ministros; veja lista",
+  "titulo": "Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista",
   "fonte": "G1",
   "ts": 1798668293.0,
   "secao": "Brasil"
@@ -18,6 +18,18 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
+  "fonte": "Estadão",
+  "ts": 1798642980.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem é Moses Rodrigues, deputado cearense anunciado como novo ministro do Turismo",
+  "fonte": "G1",
+  "ts": 1798668558.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Netanyahu se recusa a deixar residência oficial de Israel, e novo premiê se abriga em hotel",
   "fonte": "G1",
   "ts": 1798660930.0,
@@ -30,21 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Deixando a ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
+  "titulo": "VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
   "fonte": "G1",
-  "ts": 1798676223.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
-  "fonte": "CNN Brasil",
-  "ts": 1798672785.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
-  "fonte": "Estadão",
-  "ts": 1798642980.0,
+  "ts": 1798666785.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: Avião militar ultrapassa pista de aeroporto e explode no Equador",
+  "titulo": "Trump avalia nova rodada de 'grandes ataques' contra o Irã, diz jornal",
   "fonte": "G1",
-  "ts": 1798666785.0,
+  "ts": 1798676832.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula diz que chamará Marina Silva para conversar e quer que ela faça representação internacional",
+  "fonte": "CNN Brasil",
+  "ts": 1798672785.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Deixando a ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
+  "fonte": "G1",
+  "ts": 1798676223.0,
   "secao": "Mundo"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Bombeiros encontram Thayane e começam resgate da vítima em montanha no Paraná",
-  "fonte": "Jovem Pan",
-  "ts": 1798660349.0,
+  "titulo": "Cidade de São Paulo atinge 37,4°C e bate recorde de calor durante El Ñino; maior temperatura para dezembro em quase 85 anos",
+  "fonte": "CNN Brasil",
+  "ts": 1798674217.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Kim Jong-un admite que posicionou mísseis balísticos intercontinentais com alcance para atingir os EUA",
   "fonte": "G1",
   "ts": 1798649920.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Vendavais de 134 km/h varrem estado, causam mortes e deixam milhões sem luz",
-  "fonte": "MetSul Meteorologia",
-  "ts": 1798668828.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "13 conquistas que fizeram de 2026 um ano histórico para os brasileiros",
-  "fonte": "Partido dos Trabalhadores",
-  "ts": 1798626660.0,
   "secao": "Mundo"
  }
 ]
