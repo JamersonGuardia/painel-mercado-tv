@@ -1,13 +1,18 @@
 [
  {
+  "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798684366.0
+ },
+ {
+  "titulo": "Preços do petróleo caem pelo quinto dia seguido com aumento de estoques nos EUA",
+  "fonte": "boca.com.br",
+  "ts": 1798683978.0
+ },
+ {
   "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
   "fonte": "TradingKey",
   "ts": 1798681791.0
- },
- {
-  "titulo": "Os preços do petróleo caíram 3% devido a um aumento inesperado nos estoques dos EUA.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798679185.0
  },
  {
   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
@@ -65,7 +70,7 @@
   "ts": 1798655920.0
  },
  {
-  "titulo": "Estoques de petróleo nos EUA sobem e Brent cai mais de 2%",
+  "titulo": "Petróleo fecha em queda de mais de 3% na 5ª sessão seguida com estoques dos EUA",
   "fonte": "TV Sim Brasil",
   "ts": 1798650954.0
  },
@@ -118,10 +123,5 @@
   "titulo": "Brent e WTI recuam após forte alta dos estoques de petróleo nos EUA",
   "fonte": "Invezz",
   "ts": 1798625831.0
- },
- {
-  "titulo": "Petrobras (PETR4) é alvo; queda do petróleo e dólar é tendência",
-  "fonte": "Acionista.com.br",
-  "ts": 1798625050.0
  }
 ]
