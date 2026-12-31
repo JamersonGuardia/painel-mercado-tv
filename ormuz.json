@@ -11,6 +11,11 @@
  },
  {
   "titulo": "Irã diz que 13 navios atingiram minas nas últimas duas noites perto de Ormuz",
+  "fonte": "Folha de Pernambuco",
+  "ts": 1798718400.0
+ },
+ {
+  "titulo": "Irã diz que 13 navios atingiram minas navais e 'pegaram fogo' em Ormuz nas últimas 48h",
   "fonte": "G1",
   "ts": 1798717948.0
  },
@@ -33,11 +38,6 @@
   "titulo": "Rota Marítima do Norte pode crescer 20% em meio à queda no tráfego de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1798692740.0
- },
- {
-  "titulo": "A tensão em Ormuz aumenta, um navio cargueiro de veículos pega fogo no Golfo de Omã.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798690527.0
  },
  {
   "titulo": "O Irã adverte a Coreia do Sul sobre planos de enviar tropas para perto do Estreito de Ormuz.",
