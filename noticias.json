@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços do petróleo caíram 3% devido a um aumento inesperado nos estoques dos EUA.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798679185.0
+ },
+ {
   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
   "fonte": "Jornal O Sul",
   "ts": 1798674002.0
@@ -118,10 +123,5 @@
   "titulo": "Perspectivas para o petróleo Brent: pressão vendedora predomina enquanto condições de sobrevenda limitam a recuperação imediata",
   "fonte": "Traders Union",
   "ts": 1798622327.0
- },
- {
-  "titulo": "Petróleo cai mais de 1% enquanto investidores ignoram ataques recentes",
-  "fonte": "Money Times",
-  "ts": 1798617540.0
  }
 ]
