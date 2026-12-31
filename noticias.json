@@ -85,11 +85,6 @@
   "ts": 1798684366.0
  },
  {
-  "titulo": "Preços do petróleo caem pelo quinto dia seguido com aumento de estoques nos EUA",
-  "fonte": "boca.com.br",
-  "ts": 1798683978.0
- },
- {
   "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
   "fonte": "TradingKey",
   "ts": 1798681791.0
@@ -123,5 +118,10 @@
   "titulo": "10 maiores altas do Ibovespa em 2026: Petrobras e pares despontam sob tensão global",
   "fonte": "Valor Investe",
   "ts": 1798668237.0
+ },
+ {
+  "titulo": "PETR4 no radar e a pressão inflacionária com petróleo a US$117",
+  "fonte": "Acionista.com.br",
+  "ts": 1798666293.0
  }
 ]

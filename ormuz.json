@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Quatro petroleiros atingidos em três dias em Ormuz: UKMTO fala em projéteis, Irão atribui explosões a minas",
+  "fonte": "Envanter Medya",
+  "ts": 1798733100.0
+ },
+ {
   "titulo": "Irã afirma que 13 navios atingiram minas navais em Ormuz nas últimas 48 horas",
   "fonte": "Vero Notícias",
   "ts": 1798724856.0
@@ -21,8 +26,8 @@
  },
  {
   "titulo": "Irão afirma que 13 navios colidiram com minas em Ormuz",
-  "fonte": "Correio da Manhã Canadá",
-  "ts": 1798711550.0
+  "fonte": "Lusa",
+  "ts": 1798711500.0
  },
  {
   "titulo": "O Irã cifra em cinco os navios-tanque incendiados ao tentar atravessar o estreito de Ormuz",
@@ -38,11 +43,6 @@
   "titulo": "Rota Marítima do Norte pode crescer 20% em meio à queda no tráfego de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1798692740.0
- },
- {
-  "titulo": "O Irã adverte a Coreia do Sul sobre planos de enviar tropas para perto do Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798684375.0
  },
  {
   "titulo": "Trump considera novos ataques ao Irã com tensões no Estreito de Ormuz",

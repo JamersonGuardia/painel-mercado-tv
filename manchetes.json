@@ -24,21 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
-  "fonte": "G1",
-  "ts": 1798728653.0,
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
   "fonte": "CNN Brasil",
-  "ts": 1798712063.0,
+  "ts": 1798701263.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Tempestade derruba palco do Réveillon de Porto Alegre no Harmonia",
-  "fonte": "Correio do Povo",
-  "ts": 1798714815.0,
+  "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
+  "fonte": "G1",
+  "ts": 1798728653.0,
   "secao": "Brasil"
  },
  {
@@ -48,27 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "António Guterres deixa comando da ONU após dez anos no cargo",
-  "fonte": "CNN Brasil",
-  "ts": 1798707622.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Light diz que pagará indenizações por prejuízos pela falta de luz; veja como pedir",
   "fonte": "G1",
   "ts": 1798700400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
+  "titulo": "'Viagem no tempo': 37 voos vão decolar em 2027 e pousar em 2026; entenda",
   "fonte": "G1",
-  "ts": 1798722410.0,
+  "ts": 1798731283.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-  "fonte": "G1",
-  "ts": 1798721077.0,
+  "titulo": "António Guterres deixa comando da ONU após dez anos no cargo",
+  "fonte": "CNN Brasil",
+  "ts": 1798707622.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Virada dupla: 6 destinos em que é possível celebrar o Réveillon duas vezes",
-  "fonte": "UOL",
-  "ts": 1798619460.0,
+  "titulo": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
+  "fonte": "G1",
+  "ts": 1798722410.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Quem é Diógenes, goleiro do Santos que está desaparecido após acidente com lanchas",
+  "fonte": "Jovem Pan",
+  "ts": 1798590990.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
+  "fonte": "G1",
+  "ts": 1798721077.0,
   "secao": "Mundo"
  }
 ]
