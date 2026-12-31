@@ -70,6 +70,16 @@
   "ts": 1798670700.0
  },
  {
+  "titulo": "Novo ministro do Meio Ambiente é mais ‘pró-petróleo’ que Marina Silva",
+  "fonte": "SBT News",
+  "ts": 1798669353.0
+ },
+ {
+  "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
+  "fonte": "Jornal Económico",
+  "ts": 1798668377.0
+ },
+ {
   "titulo": "10 maiores altas do Ibovespa em 2026: Petrobras e pares despontam sob tensão global",
   "fonte": "Valor Investe",
   "ts": 1798668237.0
@@ -83,11 +93,6 @@
   "titulo": "Petróleo cai 3% e ouro recua; café sobe em 30/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798666112.0
- },
- {
-  "titulo": "Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
-  "fonte": "Notícias ao Minuto",
-  "ts": 1798665060.0
  },
  {
   "titulo": "Petróleo cai 3% com aumento dos estoques nos EUA; preços ainda apresentam forte alta no ano",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo Brent opera em baixa com aumento dos estoques de petróleo bruto dos EUA em meio às persistentes tensões na Ásia Ocidental",
   "fonte": "Traders Union",
   "ts": 1798655920.0
- },
- {
-  "titulo": "Petróleo fecha em queda de mais de 3% na 5ª sessão seguida com estoques dos EUA",
-  "fonte": "TV Sim Brasil",
-  "ts": 1798650954.0
  }
 ]
