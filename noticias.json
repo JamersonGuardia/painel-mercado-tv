@@ -40,11 +40,6 @@
   "ts": 1798694545.0
  },
  {
-  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798694291.0
- },
- {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798684366.0
@@ -58,6 +53,11 @@
   "titulo": "Preços do petróleo saltam mais de 3% enquanto Trump considera retomar ataques militares contra o Irã",
   "fonte": "TradingKey",
   "ts": 1798681791.0
+ },
+ {
+  "titulo": "Preços do petróleo sobem 4% com ameaças houthis e risco de ataque ao Irã",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798679040.0
  },
  {
   "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",

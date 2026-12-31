@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Da captura de Maduro a Paris em chamas: os 6 fatos que abalaram a geopolítica em 2026",
+  "titulo": "Eleições, Copa do Mundo, guerras, missão lunar e mais: a retrospectiva de 2026 em VÍDEO",
   "fonte": "G1",
-  "ts": 1798707034.0,
+  "ts": 1798691449.0,
   "secao": "Mundo"
  },
  {
@@ -30,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump avalia novos ataques ao Irã, dizem fontes",
+  "titulo": "Novo premiê de Israel vive em hotel enquanto Netanyahu se recusa a deixar residência oficial",
   "fonte": "CNN Brasil",
-  "ts": 1798688084.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula divulga ministros para 4º mandato, com 3 cearenses",
-  "fonte": "O POVO",
-  "ts": 1798668360.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Quase três semanas após assumir cargo, novo premier de Israel tem dificuldades para fazer Netanyahu deixar residência oficial",
-  "fonte": "O GLOBO",
-  "ts": 1798661941.0,
+  "ts": 1798643543.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
-  "fonte": "Estadão",
-  "ts": 1798642980.0,
+  "titulo": "Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
+  "fonte": "G1",
+  "ts": 1798708135.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ex-presidente do Panamá é condenado a 10 anos de prisão pelo caso Odebrecht",
-  "fonte": "UOL Notícias",
-  "ts": 1798682115.0,
+  "titulo": "Forças Armadas de Cuba, antes temidas, hoje enfrentam dificuldades até para conseguir combustível",
+  "fonte": "Estadão",
+  "ts": 1798642980.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula divulga ministros para 4º mandato, com 3 cearenses",
+  "fonte": "O POVO",
+  "ts": 1798668360.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Quem é Miguel Díaz-Canel, 'discípulo predileto' de Raúl Castro que governa Cuba",
+  "fonte": "BBC",
+  "ts": 1798576904.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Avalanche soterra dezenas de pessoas na Índia, e autoridade diz temer cerca de 60 mortos",
-  "fonte": "G1",
-  "ts": 1798704825.0,
+  "titulo": "Avalanche pode ter soterrado ao menos 60 pessoas na Caxemira",
+  "fonte": "UOL Notícias",
+  "ts": 1798709216.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem é Diógenes, goleiro do Santos que está desaparecido após acidente com lanchas",
-  "fonte": "Jovem Pan",
-  "ts": 1798590990.0,
+  "titulo": "Vendavais de 134 km/h varrem estado, causam mortes e deixam milhões sem luz",
+  "fonte": "MetSul Meteorologia",
+  "ts": 1798668828.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "De saída da ONU, Guterres diz que Brasil tem 'autoridade moral' em meio a tensões internacionais",
-  "fonte": "G1",
-  "ts": 1798676223.0,
+  "titulo": "Em teste de lealdade, Trump recebe líderes da América Latina na Flórida após ataques a Cuba dividirem potências mundiais",
+  "fonte": "O GLOBO",
+  "ts": 1798666909.0,
   "secao": "Mundo"
  }
 ]
