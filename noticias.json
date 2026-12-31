@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo dispara 6% após notícia de que Trump avalia seriamente novos ataques ao Irã",
+  "fonte": "Invezz",
+  "ts": 1798717117.0
+ },
+ {
+  "titulo": "Preços do petróleo sobem 6% após notícia de que Trump avalia novos ataques contra o Irã; commodity caminha para maior alta anual em cinco anos",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798716480.0
+ },
+ {
+  "titulo": "Petróleo sobe para 90 dólares com risco de ataques ao Irão",
+  "fonte": "XTB.com",
+  "ts": 1798714611.0
+ },
+ {
   "titulo": "Petróleo Brent volta a valorizar com possibilidade de novos ataques dos EUA ao Irão",
   "fonte": "Jornal Económico",
   "ts": 1798710024.0
@@ -38,6 +53,11 @@
   "titulo": "Os preços do ouro despencaram 17%, enquanto os preços do petróleo subiram mais de 40% antes do final de 2026.",
   "fonte": "Vietnam.vn",
   "ts": 1798694545.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798694291.0
  },
  {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
@@ -100,28 +120,8 @@
   "ts": 1798665006.0
  },
  {
-  "titulo": "Petróleo tem queda pelo 5º pregão consecutivo, mas acumula ganhos de 40% no ano",
-  "fonte": "Money Times",
-  "ts": 1798663560.0
- },
- {
-  "titulo": "Petróleo cai pela 5ª sessão seguida com estoques em alta nos EUA e excesso de oferta",
-  "fonte": "BPMoney",
-  "ts": 1798662814.0
- },
- {
-  "titulo": "Petróleo cai pela quinta sessão seguida com excesso de oferta e estoques nos EUA",
-  "fonte": "InfoMoney",
-  "ts": 1798661739.0
- },
- {
-  "titulo": "Plataforma P-82 vai ampliar produção de petróleo em Búzios",
-  "fonte": "Tribuna Online",
-  "ts": 1798656462.0
- },
- {
-  "titulo": "Petróleo Brent opera em baixa com aumento dos estoques de petróleo bruto dos EUA em meio às persistentes tensões na Ásia Ocidental",
-  "fonte": "Traders Union",
-  "ts": 1798655920.0
+  "titulo": "Petróleo registra quinta queda seguida por aumento nos estoques nos EUA",
+  "fonte": "boca.com.br",
+  "ts": 1798663877.0
  }
 ]
