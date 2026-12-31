@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "O Irã cifra em cinco os navios-tanque incendiados ao tentar atravessar o estreito de Ormuz",
+  "fonte": "Demócrata",
+  "ts": 1798705830.0
+ },
+ {
   "titulo": "Oriente Médio, Estreito de Ormuz, El Niño: veja o que pode impactar nos preços das matérias-primas em 2027",
   "fonte": "O GLOBO",
   "ts": 1798700400.0
@@ -8,6 +13,11 @@
   "titulo": "Rota Marítima do Norte pode crescer 20% em meio à queda no tráfego de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1798692740.0
+ },
+ {
+  "titulo": "A tensão em Ormuz aumenta, um navio cargueiro de veículos pega fogo no Golfo de Omã.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798690527.0
  },
  {
   "titulo": "Trump considera novos ataques ao Irã com tensões no Estreito de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Preços do petróleo recuam após novo ataque no Estreito de Ormuz",
   "fonte": "boca.com.br",
   "ts": 1798584310.0
- },
- {
-  "titulo": "Estados Unidos destroem drone marítimo do Irã no estreito de Ormuz",
-  "fonte": "R7",
-  "ts": 1798578390.0
- },
- {
-  "titulo": "Dois petroleiros são atingidos por projéteis no estreito de Ormuz, perto de Omã",
-  "fonte": "Portal NN1",
-  "ts": 1798576800.0
  }
 ]
