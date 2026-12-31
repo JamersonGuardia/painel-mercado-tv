@@ -40,6 +40,11 @@
   "ts": 1798694545.0
  },
  {
+  "titulo": "Preços dos combustíveis hoje (31 de dezembro): Os preços mundiais do petróleo continuam a cair quase 3%.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798694291.0
+ },
+ {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798684366.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo fecha em queda de mais de 3% na 5ª sessão seguida com estoques dos EUA",
   "fonte": "TV Sim Brasil",
   "ts": 1798650954.0
- },
- {
-  "titulo": "Petróleo cai apesar de ataques reivindicados por houthis",
-  "fonte": "Claudio Dantas",
-  "ts": 1798648228.0
  }
 ]
