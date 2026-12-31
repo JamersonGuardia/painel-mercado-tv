@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
+  "fonte": "Jornal O Sul",
+  "ts": 1798674002.0
+ },
+ {
   "titulo": "Cotação do Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
   "fonte": "Jornal Económico",
   "ts": 1798668377.0
@@ -80,6 +85,11 @@
   "ts": 1798632463.0
  },
  {
+  "titulo": "Ações hoje (30/12): Ibovespa tenta fechar o ano nos 168 mil pontos com petróleo e minério em queda",
+  "fonte": "Portal Canaã",
+  "ts": 1798632060.0
+ },
+ {
   "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
   "fonte": "XTB.com",
   "ts": 1798631440.0
@@ -113,15 +123,5 @@
   "titulo": "Petróleo cai mais de 1% enquanto investidores ignoram ataques recentes",
   "fonte": "Money Times",
   "ts": 1798617540.0
- },
- {
-  "titulo": "Os preços mundiais do petróleo despencaram inesperadamente, enquanto os estoques de petróleo dos EUA aumentaram em 8,5 milhões de barris.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798613241.0
- },
- {
-  "titulo": "ANP autoriza Petrobras a operar a Refinaria Presidente Getúlio Vargas, no Paraná",
-  "fonte": "atlaspublico.com.br",
-  "ts": 1798612352.0
  }
 ]
