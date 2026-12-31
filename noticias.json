@@ -5,6 +5,11 @@
   "ts": 1798698574.0
  },
  {
+  "titulo": "Os preços do ouro despencaram 17%, enquanto os preços do petróleo subiram mais de 40% antes do final de 2026.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798694545.0
+ },
+ {
   "titulo": "Os preços do petróleo caíram 3% devido ao aumento dos estoques nos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798684366.0
@@ -118,10 +123,5 @@
   "titulo": "Preço do petróleo recua com o Brent nos 85,09 USD",
   "fonte": "XTB.com",
   "ts": 1798631440.0
- },
- {
-  "titulo": "Petróleo cai mais de 2% após aumento de 8,5 milhões de barris nos estoques dos EUA",
-  "fonte": "ADVFN",
-  "ts": 1798630126.0
  }
 ]
