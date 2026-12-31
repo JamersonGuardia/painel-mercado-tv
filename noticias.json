@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Brent sobe 7,13% e fecha 2026 a US$ 90,33 com tensão EUA-Irã",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798749900.0
+ },
+ {
   "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
   "fonte": "CNN Brasil",
   "ts": 1798745688.0
@@ -13,6 +18,11 @@
   "titulo": "Sindcomb responde à lista de 81 postos com combustível reprovado pela ANP",
   "fonte": "Ururau Notícias",
   "ts": 1798737380.0
+ },
+ {
+  "titulo": "Petróleo dispara mais de 5% após Irã relatar ataques a petroleiros com minas e Trump avaliar novos ataques",
+  "fonte": "CEO Economy",
+  "ts": 1798732664.0
  },
  {
   "titulo": "Petrobras compra de Shell, ONGC e Brava 0,86% da jazida de Jubarte",
@@ -113,15 +123,5 @@
   "titulo": "Os preços do petróleo caíram 3% devido a um aumento inesperado nos estoques dos EUA.",
   "fonte": "Vietnam.vn",
   "ts": 1798679185.0
- },
- {
-  "titulo": "Preços do petróleo sobem 4% com ameaças houthis e risco de ataque ao Irã",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1798679040.0
- },
- {
-  "titulo": "Wall Street prevê queda no preço do petróleo em 2027 com volta de exportações do Oriente Médio",
-  "fonte": "Jornal O Sul",
-  "ts": 1798674002.0
  }
 ]

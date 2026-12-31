@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
-  "fonte": "G1",
-  "ts": 1798728653.0,
+  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
+  "fonte": "O POVO",
+  "ts": 1798741233.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
-  "fonte": "O Tempo",
-  "ts": 1798715514.0,
+  "titulo": "Réveillon da Paulista terá R$ 4,7 milhões em cachês pagos aos artistas pela Prefeitura de SP; veja valores",
+  "fonte": "G1",
+  "ts": 1798728653.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
-  "fonte": "CNN Brasil",
-  "ts": 1798701263.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula escolhe novos comandantes das Forças Armadas e pretere generais mais antigos",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798639800.0,
+  "titulo": "Rio chega ao último dia do ano sob calor de 40°C e com milhares de imóveis sem luz",
+  "fonte": "O GLOBO",
+  "ts": 1798702200.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marco Aurélio escolhe Giamundo para nº 2 da Justiça de Lula",
-  "fonte": "Poder360",
-  "ts": 1798732616.0,
+  "titulo": "SANTARÉM PEDE SOCORRO",
+  "fonte": "ICL Notícias",
+  "ts": 1798657162.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
-  "fonte": "G1",
-  "ts": 1798721077.0,
+  "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
+  "fonte": "CNN Brasil",
+  "ts": 1798701263.0,
   "secao": "Mundo"
  },
  {
@@ -84,9 +72,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Frente fria, calor de 31°C e virada com guarda-chuva: a combinação meteorológica que vai marcar a chegada de 2027 no Brasil",
+  "titulo": "MG decreta catraca livre aos domingos e feriados no transporte metropolitano",
+  "fonte": "O Tempo",
+  "ts": 1798715514.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba solta líder opositor detido após ataque dos EUA; ONG diz que ele seguirá em prisão domiciliar",
+  "fonte": "G1",
+  "ts": 1798721077.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
   "fonte": "CNN Brasil",
-  "ts": 1798721155.0,
+  "ts": 1798700438.0,
   "secao": "Brasil"
  },
  {
