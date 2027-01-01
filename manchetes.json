@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Resultado da Mega da Virada: saiba quais foram os números sorteados",
-  "fonte": "Poder360",
-  "ts": 1798823526.0,
+  "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+  "fonte": "G1",
+  "ts": 1798812804.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-  "fonte": "G1",
-  "ts": 1798819670.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Réveillon de guerra: Europa tem morte, centenas de presos e policiais atacados com fogos",
-  "fonte": "R7",
-  "ts": 1798810820.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Temporal em Foz do Iguaçu teve ventos de 122 km/h e derrubou árvores e postes",
   "fonte": "H2FOZ",
   "ts": 1798719832.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
-  "fonte": "Estadão",
-  "ts": 1798731960.0,
+  "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1798805977.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Morre o português António Damásio, referência mundial da neurociência",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798756500.0,
+  "titulo": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
+  "fonte": "Vatican News",
+  "ts": 1798796389.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
-  "fonte": "G1",
-  "ts": 1798805113.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Porto Alegre decreta situação de emergência após temporal",
-  "fonte": "Agência Brasil",
-  "ts": 1798745100.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
-  "fonte": "Vatican News",
-  "ts": 1798796389.0,
+  "titulo": "Réveillon de guerra: Europa tem morte, centenas de presos e policiais atacados com fogos",
+  "fonte": "R7",
+  "ts": 1798810820.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
-  "fonte": "Terra",
-  "ts": 1798797780.0,
+  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
+  "fonte": "Estadão",
+  "ts": 1798731960.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Chuva no RS: mais de 130 mil imóveis seguem sem luz após tempestade que deixou dois mortos e 17 feridos",
+  "fonte": "G1",
+  "ts": 1798799095.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Morre António Damásio, aos 82 anos, um dos maiores especialistas da neurociência",
+  "fonte": "O GLOBO",
+  "ts": 1798764708.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Bombeiros procuram desaparecidos após barco virar em Arraial do Cabo; dois podem ter nadado em direção a ilha",
+  "fonte": "G1",
+  "ts": 1798806708.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+  "fonte": "G1",
+  "ts": 1798805113.0,
   "secao": "Mundo"
  }
 ]
