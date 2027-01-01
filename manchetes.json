@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
-  "fonte": "G1",
-  "ts": 1798753048.0,
+  "titulo": "Caixa fora do ar: correria pela Mega da Virada derruba site e aplicativo a horas do fim das apostas",
+  "fonte": "ND Mais",
+  "ts": 1798735004.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
+  "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
   "fonte": "G1",
-  "ts": 1798761244.0,
+  "ts": 1798753048.0,
   "secao": "Brasil"
  },
  {
@@ -24,45 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
+  "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
   "fonte": "G1",
-  "ts": 1798749843.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-  "fonte": "Poder360",
-  "ts": 1798752726.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Guterres deixa ONU enfraquecida e dividida após uma década como secretário-geral",
-  "fonte": "CartaCapital",
-  "ts": 1798720740.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
-  "fonte": "O POVO",
-  "ts": 1798741233.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
-  "fonte": "G1",
-  "ts": 1798699653.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Nas últimas horas de 2026, 19,7 mil clientes da Light ainda estão sem energia no Rio; Recreio e Copacabana lideram ocorrências",
-  "fonte": "O GLOBO",
-  "ts": 1798763451.0,
+  "ts": 1798761244.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +36,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lei que institui Tarifa Zero aos domingos na Grande BH é promulgada",
-  "fonte": "Estado de Minas",
-  "ts": 1798738260.0,
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Guterres deixa ONU enfraquecida e dividida após uma década como secretário-geral",
+  "fonte": "CartaCapital",
+  "ts": 1798720740.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+  "fonte": "Poder360",
+  "ts": 1798752726.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
+  "fonte": "G1",
+  "ts": 1798749843.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Nas últimas horas de 2026, 19,7 mil clientes da Light ainda estão sem energia no Rio; Recreio e Copacabana lideram ocorrências",
+  "fonte": "O GLOBO",
+  "ts": 1798763451.0,
   "secao": "Brasil"
  },
  {
@@ -87,6 +75,18 @@
   "titulo": "SANTARÉM PEDE SOCORRO",
   "fonte": "ICL Notícias",
   "ts": 1798657162.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+  "fonte": "G1",
+  "ts": 1798699653.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
+  "fonte": "O POVO",
+  "ts": 1798741233.0,
   "secao": "Brasil"
  },
  {
