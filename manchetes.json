@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Desabamento durante festa de Réveillon mata médica e deixa feridos em Salvador",
-  "fonte": "CNN Brasil",
-  "ts": 1798806236.0,
+  "titulo": "Conheça beach club de Salvador onde médica morreu e 12 pessoas ficaram feridas no Réveillon; ingresso custou mais de R$ 1 mil",
+  "fonte": "G1",
+  "ts": 1798801767.0,
   "secao": "Brasil"
  },
  {
@@ -30,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Réveillon de guerra: Europa tem morte, centenas de presos e policiais atacados com fogos",
+  "titulo": "Mundo celebra a chegada de 2027 com espetáculos de luzes e fogos; veja imagens",
   "fonte": "R7",
-  "ts": 1798810820.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
-  "fonte": "UOL Notícias",
-  "ts": 1798819000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
-  "fonte": "Estadão",
-  "ts": 1798731960.0,
+  "ts": 1798799631.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
-  "fonte": "G1",
-  "ts": 1798805113.0,
+  "titulo": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
+  "fonte": "Terra",
+  "ts": 1798803660.0,
   "secao": "Mundo"
  },
  {
@@ -66,15 +54,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
-  "fonte": "G1",
-  "ts": 1798800352.0,
+  "titulo": "Eleições, crises e guerra: 2027 pode ser o ano em que a Europa que conhecemos pode desaparecer",
+  "fonte": "Estadão",
+  "ts": 1798792200.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Primeira manhã de 2027 tem mais de 42 mil imóveis sem luz no Rio; número dobrou em 12 horas",
-  "fonte": "O GLOBO",
-  "ts": 1798809718.0,
+  "titulo": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
+  "fonte": "UOL Notícias",
+  "ts": 1798819000.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula redesenha ministérios para o quarto mandato; veja quem ganha e quem perde espaço",
-  "fonte": "Terra",
-  "ts": 1798790400.0,
+  "titulo": "Primeira manhã de 2027 tem mais de 42 mil imóveis sem luz no Rio; número dobrou em 12 horas",
+  "fonte": "O GLOBO",
+  "ts": 1798809718.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Ataques israelenses em Gaza matam 13 pessoas, incluindo duas crianças",
-  "fonte": "UOL Notícias",
-  "ts": 1798797706.0,
+  "titulo": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
+  "fonte": "G1",
+  "ts": 1798800352.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Pará terá reforço no combate aos incêndios com R$ 103,1 milhões em recursos federais",
+  "fonte": "Partido dos Trabalhadores",
+  "ts": 1798739160.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
+  "fonte": "Terra",
+  "ts": 1798797780.0,
   "secao": "Mundo"
  }
 ]
