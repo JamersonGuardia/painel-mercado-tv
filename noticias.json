@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
+  "fonte": "CGN",
+  "ts": 1798835640.0
+ },
+ {
   "titulo": "Dono manda Lamborghini do Catar a Londres de avião só para trocar o óleo; só o transporte custou R$ 170 mil",
   "fonte": "Notícias Automotivas",
   "ts": 1798833645.0
@@ -118,10 +123,5 @@
   "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
   "fonte": "Acionista.com.br",
   "ts": 1798747908.0
- },
- {
-  "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
-  "fonte": "UOL Economia",
-  "ts": 1798747200.0
  }
 ]
