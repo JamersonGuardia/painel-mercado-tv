@@ -10,7 +10,7 @@
   "ts": 1798752458.0
  },
  {
-  "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano | Finanças",
+  "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
   "fonte": "Valor Econômico",
   "ts": 1798751590.0
  },
@@ -80,6 +80,11 @@
   "ts": 1798729233.0
  },
  {
+  "titulo": "Trump avalia outro ataque maciço ao Irã: os preços globais do petróleo terão um novo rali?",
+  "fonte": "TradingKey",
+  "ts": 1798724198.0
+ },
+ {
   "titulo": "Petróleo Brent sobe cerca de 5,5%, enquanto as negociações permanecem abaixo das principais médias móveis no pregão",
   "fonte": "Traders Union",
   "ts": 1798719169.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo Brent volta a valorizar com possibilidade de novos ataques dos EUA ao Irão",
   "fonte": "Jornal Económico",
   "ts": 1798710024.0
- },
- {
-  "titulo": "Petróleo dispara mais de 5% na manhã de quinta-feira com tensões entre EUA e Irã",
-  "fonte": "ADVFN",
-  "ts": 1798709315.0
  }
 ]

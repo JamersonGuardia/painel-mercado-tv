@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "A poucas horas do fim do prazo para apostas na Mega da Virada, site da Caixa volta a ficar indisponível",
-  "fonte": "O GLOBO",
-  "ts": 1798748238.0,
+  "titulo": "Mega da Virada 2026: prazo para apostas regulares já acabou; bolões vão até as 9h de sexta",
+  "fonte": "G1",
+  "ts": 1798765200.0,
   "secao": "Brasil"
  },
  {
@@ -12,27 +12,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "\"Vários lares porto-alegrenses entrarão o ano sem água e sem luz\", avalia Sebastião Melo",
-  "fonte": "GZH",
-  "ts": 1798752535.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "EUA x Cuba: VÍDEO mostra veículos militares e soldados posicionados na Praça da Revolução em Havana",
-  "fonte": "G1",
-  "ts": 1798729256.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
   "fonte": "G1",
   "ts": 1798761244.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
-  "fonte": "CNN Brasil",
-  "ts": 1798749667.0,
+  "titulo": "Presidente de Cuba afirma que divergências com os EUA poderiam ser resolvidas com 'diálogo respeitoso'",
+  "fonte": "CartaCapital",
+  "ts": 1798744980.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +30,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
-  "fonte": "G1",
-  "ts": 1798749843.0,
+  "titulo": "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
+  "fonte": "UOL Notícias",
+  "ts": 1798744444.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
+  "titulo": "\"Vários lares porto-alegrenses entrarão o ano sem água e sem luz\", avalia Sebastião Melo",
+  "fonte": "GZH",
+  "ts": 1798752535.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Guterres deixa ONU enfraquecida e dividida após uma década como secretário-geral",
-  "fonte": "CartaCapital",
-  "ts": 1798720740.0,
+  "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
+  "fonte": "G1",
+  "ts": 1798767790.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
-  "fonte": "R7",
-  "ts": 1798693201.0,
+  "titulo": "Trump troca embaixador interino na ONU e fala em promover 'paz por meio da força'",
+  "fonte": "UOL Notícias",
+  "ts": 1798752940.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "António Guterres deixa comando da ONU após dez anos no cargo",
+  "fonte": "CNN Brasil",
+  "ts": 1798707622.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
-  "fonte": "UOL Notícias",
-  "ts": 1798744444.0,
+  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
+  "fonte": "R7",
+  "ts": 1798693201.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
   "fonte": "G1",
-  "ts": 1798699653.0,
+  "ts": 1798749843.0,
   "secao": "Mundo"
  }
 ]
