@@ -1,32 +1,44 @@
 [
  {
-  "titulo": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
+  "titulo": "Chuva no RS: mais de 130 mil imóveis seguem sem luz após tempestade que deixou dois mortos e 17 feridos",
+  "fonte": "G1",
+  "ts": 1798799095.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "A 145 km de Cuba, cidade de Key West mantém a calma dias após ataque dos EUA: 'Nunca tivemos medo de vir um drone'",
+  "fonte": "O GLOBO",
+  "ts": 1798785000.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+  "fonte": "G1",
+  "ts": 1798761937.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
+  "fonte": "G1",
+  "ts": 1798801387.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+  "fonte": "Poder360",
+  "ts": 1798752726.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Eleições, crises e guerra: 2027 pode ser o ano em que a Europa que conhecemos pode desaparecer",
   "fonte": "Estadão",
   "ts": 1798792200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Presidente de Cuba afirma que divergências com os EUA poderiam ser resolvidas com 'diálogo respeitoso'",
-  "fonte": "CartaCapital",
-  "ts": 1798744980.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
+  "titulo": "Seis girassóis, 400 toalhas e brinde à meia-noite: veja os pedidos dos artistas para o réveillon de Copacabana",
   "fonte": "G1",
-  "ts": 1798753048.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
-  "fonte": "InfoMoney",
-  "ts": 1798730670.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula 4 vai começar com promessas ainda não cumpridas de terceiro mandato",
-  "fonte": "UOL Notícias",
-  "ts": 1798792200.0,
+  "ts": 1798788888.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Saiba como foram os shows de drones no réveillon de Copacabana",
-  "fonte": "O GLOBO",
-  "ts": 1798786801.0,
+  "titulo": "Lula 4 vai começar com promessas ainda não cumpridas de terceiro mandato",
+  "fonte": "UOL Notícias",
+  "ts": 1798792200.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
-  "fonte": "G1",
-  "ts": 1798767790.0,
+  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+  "fonte": "CNN Brasil",
+  "ts": 1798738867.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Nas últimas horas de 2026, 20,5 mil clientes da Light ainda estão sem energia no Rio; Recreio e Copacabana lideram ocorrências",
-  "fonte": "O GLOBO",
-  "ts": 1798763451.0,
+  "titulo": "Rio começa o ano com mais de 39 mil endereços sem luz, segundo a Light",
+  "fonte": "G1",
+  "ts": 1798801585.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ano novo: capitais brasileiras celebram a chegada de 2027 com shows e fogos",
-  "fonte": "Metrópoles",
-  "ts": 1798772520.0,
+  "titulo": "Médica de 27 anos morre e dez ficam feridos após desabamento em festa de Réveillon em Salvador",
+  "fonte": "Jornal Correio",
+  "ts": 1798799361.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
   "fonte": "Estadão",
   "ts": 1798731960.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
-  "fonte": "G1",
-  "ts": 1798761937.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Da queda de avião ao desafio no gelo da Antártida: as fotos que marcaram a região de Campinas em 2026",
-  "fonte": "G1",
-  "ts": 1798751655.0,
   "secao": "Mundo"
  }
 ]
