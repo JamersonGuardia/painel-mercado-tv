@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
+  "fonte": "www.diarioeconomico.co.mz",
+  "ts": 1798790253.0
+ },
+ {
   "titulo": "Preços dos combustíveis hoje, 1º de janeiro de 2027: O preço do petróleo bruto dispara, e os preços da gasolina e do diesel no mercado interno aumentam pela segunda vez consecutiva.",
   "fonte": "Vietnam.vn",
   "ts": 1798779365.0
@@ -118,10 +123,5 @@
   "titulo": "Preços do petróleo sobem 6% após notícia de que Trump avalia novos ataques contra o Irã; commodity caminha para maior alta anual em cinco anos",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798716480.0
- },
- {
-  "titulo": "Petróleo sobe para 90 dólares com risco de ataques ao Irão",
-  "fonte": "XTB.com",
-  "ts": 1798714611.0
  }
 ]
