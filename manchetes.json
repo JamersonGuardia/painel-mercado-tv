@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
-  "fonte": "Estadão",
-  "ts": 1798817160.0,
+  "titulo": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia",
+  "fonte": "G1",
+  "ts": 1798834128.0,
   "secao": "Brasil"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
-  "fonte": "G1",
-  "ts": 1798767790.0,
+  "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
+  "fonte": "Vatican News",
+  "ts": 1798798722.0,
   "secao": "Mundo"
  },
  {
@@ -42,27 +42,39 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
-  "fonte": "Vatican News",
-  "ts": 1798798722.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após réveillon, Light desliga energia por 'segurança' e deixa 18,4 mil clientes em Copacabana sem luz; no Rio, número chega a 38,8 mil",
-  "fonte": "G1",
-  "ts": 1798801585.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Mundo celebra a chegada de 2027 com espetáculos de luzes e fogos; veja imagens",
   "fonte": "R7",
   "ts": 1798828091.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Comlurb recolhe 1.250 toneladas de lixo no réveillon em Copacabana",
+  "titulo": "\"Não é possível, nesse momento\", diz CEEE Equatorial sobre prazo para volta da luz no RS",
+  "fonte": "GZH",
+  "ts": 1798830715.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
   "fonte": "G1",
-  "ts": 1798814255.0,
+  "ts": 1798708135.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+  "fonte": "Agência Brasil",
+  "ts": 1798817400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Reino Unido anuncia retirada de pessoal diplomático do Irã",
+  "fonte": "UOL Notícias",
+  "ts": 1798834655.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Réveillon deixa 1,6 mil toneladas de lixo no Rio; Copacabana concentra quase metade do total",
+  "fonte": "O GLOBO",
+  "ts": 1798811021.0,
   "secao": "Brasil"
  },
  {
@@ -75,18 +87,6 @@
   "titulo": "Bombeiros encontram barco e mergulhadores tentam encontrar três desaparecidos",
   "fonte": "O GLOBO",
   "ts": 1798825617.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
-  "fonte": "G1",
-  "ts": 1798723415.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798808520.0,
   "secao": "Brasil"
  },
  {
