@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Dono manda Lamborghini do Catar a Londres de avião só para trocar o óleo; só o transporte custou R$ 170 mil",
+  "fonte": "Notícias Automotivas",
+  "ts": 1798833645.0
+ },
+ {
   "titulo": "Os preços mundiais do petróleo dispararam na última sessão de negociação do ano; que cenários nos aguardam em 2027?",
   "fonte": "Vietnam.vn",
   "ts": 1798824605.0
@@ -43,6 +48,11 @@
   "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
   "fonte": "IDNFinancials",
   "ts": 1798790400.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
+  "fonte": "Acionista.com.br",
+  "ts": 1798790352.0
  },
  {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
@@ -113,15 +123,5 @@
   "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
   "fonte": "UOL Economia",
   "ts": 1798747200.0
- },
- {
-  "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
-  "fonte": "CNN Brasil",
-  "ts": 1798745688.0
- },
- {
-  "titulo": "Ataques dos EUA e conflito no Oriente Médio ampliam o risco de oferta para os contratos futuros de petróleo Brent",
-  "fonte": "Traders Union",
-  "ts": 1798740166.0
  }
 ]

@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Resultado da Mega da Virada: saiba quais foram os números sorteados",
-  "fonte": "Poder360",
-  "ts": 1798823526.0,
+  "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+  "fonte": "G1",
+  "ts": 1798812804.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-  "fonte": "G1",
-  "ts": 1798819670.0,
+  "titulo": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
+  "fonte": "Estadão",
+  "ts": 1798817160.0,
   "secao": "Brasil"
  },
  {
@@ -24,33 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem era a médica que morreu em desabamento durante réveillon em Salvador",
-  "fonte": "Estadão",
-  "ts": 1798817160.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
+  "titulo": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
   "fonte": "G1",
-  "ts": 1798767790.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
-  "fonte": "G1",
-  "ts": 1798823493.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1798805977.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
-  "fonte": "CNN Brasil",
-  "ts": 1798730381.0,
+  "ts": 1798819670.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após réveillon, Light desliga energia por 'segurança' e deixa 18,4 mil clientes em Copacabana sem luz; no Rio, número chega a 38,8 mil",
+  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
   "fonte": "G1",
-  "ts": 1798801585.0,
+  "ts": 1798823493.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz que não há planos de ataque iminente ao Irã, mas que regime está “se comportando mal”",
+  "fonte": "CNN Brasil",
+  "ts": 1798801614.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
+  "fonte": "CNN Brasil",
+  "ts": 1798730381.0,
   "secao": "Brasil"
  },
  {
@@ -72,21 +60,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon deixa 1,6 mil toneladas de lixo no Rio; Copacabana concentra quase metade do total",
-  "fonte": "O GLOBO",
-  "ts": 1798822268.0,
+  "titulo": "Comlurb recolhe 1.250 toneladas de lixo no réveillon em Copacabana",
+  "fonte": "G1",
+  "ts": 1798814255.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Colômbia autoriza bombardeios contra \"alvos narcoterroristas\" em meio a onda de violência",
-  "fonte": "CNN Brasil",
-  "ts": 1798810896.0,
+  "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+  "fonte": "G1",
+  "ts": 1798831056.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "\"Não é possível, nesse momento\", diz CEEE Equatorial sobre prazo para volta da luz no RS",
-  "fonte": "GZH",
-  "ts": 1798830715.0,
+  "titulo": "Após réveillon, Light desliga energia por 'segurança' e deixa 18,4 mil clientes em Copacabana sem luz; no Rio, número chega a 38,8 mil",
+  "fonte": "G1",
+  "ts": 1798801585.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz acreditar que família Castro vai deixar Cuba após ofensiva dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1798804463.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798808520.0,
   "secao": "Brasil"
  },
  {
