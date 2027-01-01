@@ -30,18 +30,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
-  "fonte": "Poder360",
-  "ts": 1798725365.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
-  "fonte": "Estadão",
-  "ts": 1798743600.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
   "fonte": "G1",
   "ts": 1798767790.0,
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
-  "fonte": "Estadão",
-  "ts": 1798731960.0,
+  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
+  "fonte": "Poder360",
+  "ts": 1798725365.0,
   "secao": "Mundo"
  },
  {
@@ -66,15 +54,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Motorista de Uber é preso após cobrar R$ 148 mil de idosa de 90 anos por corrida simples",
-  "fonte": "R7",
-  "ts": 1798779601.0,
+  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
+  "fonte": "Estadão",
+  "ts": 1798731960.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
-  "fonte": "G1",
-  "ts": 1798761937.0,
+  "titulo": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
+  "fonte": "Estadão",
+  "ts": 1798743600.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-  "fonte": "Poder360",
-  "ts": 1798752726.0,
+  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+  "fonte": "G1",
+  "ts": 1798761937.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Da queda de avião ao desafio no gelo da Antártida: as fotos que marcaram a região de Campinas em 2026",
   "fonte": "G1",
   "ts": 1798751655.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Ano novo: capitais brasileiras celebram a chegada de 2027 com shows e fogos",
+  "fonte": "Metrópoles",
+  "ts": 1798772520.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Motorista de Uber é preso após cobrar R$ 148 mil de idosa de 90 anos por corrida simples",
+  "fonte": "R7",
+  "ts": 1798779601.0,
   "secao": "Mundo"
  }
 ]
