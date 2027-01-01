@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
+  "fonte": "IDNFinancials",
+  "ts": 1798790400.0
+ },
+ {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
   "fonte": "www.diarioeconomico.co.mz",
   "ts": 1798790253.0
@@ -25,11 +30,6 @@
   "ts": 1798753200.0
  },
  {
-  "titulo": "Petróleo Brent salta 7,1% no fechamento de 31/12/2026",
-  "fonte": "Imprensa 24h",
-  "ts": 1798752458.0
- },
- {
   "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
   "fonte": "Valor Econômico",
   "ts": 1798751590.0
@@ -53,6 +53,11 @@
   "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1798749900.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
+  "fonte": "Acionista.com.br",
+  "ts": 1798747908.0
  },
  {
   "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo dispara 6% após notícia de que Trump avalia seriamente novos ataques ao Irã",
   "fonte": "Invezz",
   "ts": 1798717117.0
- },
- {
-  "titulo": "Preços do petróleo sobem 6% após notícia de que Trump avalia novos ataques contra o Irã; commodity caminha para maior alta anual em cinco anos",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1798716480.0
  }
 ]
