@@ -30,6 +30,11 @@
   "ts": 1798753200.0
  },
  {
+  "titulo": "Petróleo Brent salta 7,1% no fechamento de 31/12/2026",
+  "fonte": "Imprensa 24h",
+  "ts": 1798752458.0
+ },
+ {
   "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
   "fonte": "Valor Econômico",
   "ts": 1798751590.0
@@ -118,10 +123,5 @@
   "titulo": "Os preços do petróleo subiram com força nesta quinta-feira, 31, após informações da mídia norte-americana de que o presidente Donald Trump estaria avaliando lançar uma nova série de grandes ataques contra o Irã.⁣ ⁣ Por volta das 6h25 no horário de Br",
   "fonte": "Instagram",
   "ts": 1798718184.0
- },
- {
-  "titulo": "Petróleo dispara 6% após notícia de que Trump avalia seriamente novos ataques ao Irã",
-  "fonte": "Invezz",
-  "ts": 1798717117.0
  }
 ]
