@@ -24,15 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
-  "fonte": "G1",
-  "ts": 1798753048.0,
+  "titulo": "Casal atingido por árvore em Erechim estava a caminho de Passo Fundo para passar a virada do ano com a família",
+  "fonte": "GZH",
+  "ts": 1798749759.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
-  "fonte": "UOL Notícias",
-  "ts": 1798744444.0,
+  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
+  "fonte": "InfoMoney",
+  "ts": 1798730670.0,
   "secao": "Mundo"
  },
  {
@@ -42,27 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Havana tem veículos militares e soldados nas ruas dias após ataque dos EUA a Cuba",
-  "fonte": "CNN Brasil",
-  "ts": 1798747545.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Risco à saúde: calorão põe 97 cidades de MG em alerta para baixa umidade",
-  "fonte": "Estado de Minas",
-  "ts": 1798749840.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Trump troca embaixador interino na ONU e fala em promover 'paz por meio da força'",
   "fonte": "UOL Notícias",
   "ts": 1798752940.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
+  "titulo": "Nas últimas horas de 2026, 19,7 mil clientes da Light ainda estão sem energia no Rio; Recreio e Copacabana lideram ocorrências",
+  "fonte": "O GLOBO",
+  "ts": 1798763451.0,
   "secao": "Brasil"
  },
  {
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
+  "fonte": "R7",
+  "ts": 1798693201.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
   "fonte": "G1",
   "ts": 1798749843.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
-  "fonte": "G1",
-  "ts": 1798761937.0,
+  "titulo": "Risco à saúde: calorão põe 97 cidades de MG em alerta para baixa umidade",
+  "fonte": "Estado de Minas",
+  "ts": 1798749840.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
-  "fonte": "G1",
-  "ts": 1798723415.0,
+  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
+  "fonte": "Poder360",
+  "ts": 1798725365.0,
   "secao": "Mundo"
  }
 ]
