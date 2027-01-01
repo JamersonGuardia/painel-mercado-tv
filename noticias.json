@@ -2,7 +2,7 @@
  {
   "titulo": "Energia: Petróleo fecha 2026 a US$ 90, com alta de 48%",
   "fonte": "Portal Terra da Luz",
-  "ts": 1798807844.0
+  "ts": 1798807797.0
  },
  {
   "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%",
@@ -23,6 +23,11 @@
   "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
   "fonte": "IDNFinancials",
   "ts": 1798790400.0
+ },
+ {
+  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
+  "fonte": "Acionista.com.br",
+  "ts": 1798790352.0
  },
  {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras (PETR4) fecha 2026 a R$ 41,80: o que esperar das ações e dos dividendos em 2027?",
   "fonte": "O Petróleo",
   "ts": 1798729363.0
- },
- {
-  "titulo": "BMW culpou a troca de óleo pelo defeito no motor V8; dono morreu no meio do processo e a viúva continuou e venceu",
-  "fonte": "Notícias Automotivas",
-  "ts": 1798729233.0
  }
 ]
