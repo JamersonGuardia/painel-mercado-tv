@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Energia: Petróleo fecha 2026 a US$ 90, com alta de 48%",
+  "fonte": "Portal Terra da Luz",
+  "ts": 1798807844.0
+ },
+ {
   "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%",
   "fonte": "IDNFinancials",
   "ts": 1798797600.0
+ },
+ {
+  "titulo": "Petróleo salta mais de 40% em 2026 com tensão no Irã",
+  "fonte": "ES Brasil",
+  "ts": 1798797575.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -28,11 +38,6 @@
   "titulo": "Petróleo dispara 7% com Trump avaliando novos ataques ao Irã e Teerã diz estar \"pronto para a guerra\"",
   "fonte": "CEO Economy",
   "ts": 1798765086.0
- },
- {
-  "titulo": "Petróleo encerra 2026 com alta de 48% devido a conflitos no Oriente Médio",
-  "fonte": "boca.com.br",
-  "ts": 1798761083.0
  },
  {
   "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",
@@ -118,10 +123,5 @@
   "titulo": "BMW culpou a troca de óleo pelo defeito no motor V8; dono morreu no meio do processo e a viúva continuou e venceu",
   "fonte": "Notícias Automotivas",
   "ts": 1798729233.0
- },
- {
-  "titulo": "Trump avalia outro ataque maciço ao Irã: os preços globais do petróleo terão um novo rali?",
-  "fonte": "TradingKey",
-  "ts": 1798724198.0
  }
 ]

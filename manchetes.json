@@ -24,45 +24,21 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
+  "fonte": "Estadão",
+  "ts": 1798754400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Raúl Castro rompe silêncio após ataque dos EUA a Cuba, e Irã nega fornecimento de armas à ilha",
+  "fonte": "Terra",
+  "ts": 1798801260.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
   "fonte": "Poder360",
   "ts": 1798752726.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
-  "fonte": "G1",
-  "ts": 1798801387.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Seis girassóis, 400 toalhas e brinde à meia-noite: veja os pedidos dos artistas para o réveillon de Copacabana",
-  "fonte": "G1",
-  "ts": 1798788888.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Raúl Castro fala pela 1ª vez após ataque dos EUA a Cuba, mas não o menciona",
-  "fonte": "UOL Notícias",
-  "ts": 1798781314.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula 4 vai começar com promessas ainda não cumpridas de terceiro mandato",
-  "fonte": "UOL Notícias",
-  "ts": 1798805662.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
-  "fonte": "CNN Brasil",
-  "ts": 1798738867.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rio começa 2027 com 23,6 mil clientes da Light sem luz, em 137 bairros; Barra, Recreio e Copacabana têm mais ocorrências",
-  "fonte": "O GLOBO",
-  "ts": 1798778279.0,
   "secao": "Brasil"
  },
  {
@@ -72,9 +48,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Quem era a médica de 27 anos que morreu após desabamento de estrutura em festa de Réveillon em Salvador",
+  "titulo": "Saiba como foram os shows de drones no réveillon de Copacabana",
+  "fonte": "O GLOBO",
+  "ts": 1798786801.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
   "fonte": "G1",
-  "ts": 1798796092.0,
+  "ts": 1798801387.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Rio começa 2027 com 23,6 mil clientes da Light sem luz, em 137 bairros; Barra, Recreio e Copacabana têm mais ocorrências",
+  "fonte": "O GLOBO",
+  "ts": 1798778279.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+  "fonte": "CNN Brasil",
+  "ts": 1798738867.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Médica de 27 anos morre e dez ficam feridos após desabamento em festa de Réveillon em Salvador",
+  "fonte": "Jornal Correio",
+  "ts": 1798799361.0,
   "secao": "Brasil"
  },
  {
