@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798794273.0
+ },
+ {
   "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
   "fonte": "IDNFinancials",
   "ts": 1798790400.0
@@ -58,11 +63,6 @@
   "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã",
   "fonte": "Gazeta do Povo",
   "ts": 1798749900.0
- },
- {
-  "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
-  "fonte": "Acionista.com.br",
-  "ts": 1798747908.0
  },
  {
   "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
