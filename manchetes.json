@@ -1,14 +1,14 @@
 [
  {
-  "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
-  "fonte": "G1",
-  "ts": 1798812804.0,
+  "titulo": "Resultado da Mega da Virada: saiba quais foram os números sorteados",
+  "fonte": "Poder360",
+  "ts": 1798823526.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
-  "fonte": "G1",
-  "ts": 1798807481.0,
+  "titulo": "A 145 km de Cuba, cidade de Key West mantém a calma dias após ataque dos EUA: 'Nunca tivemos medo de vir um drone'",
+  "fonte": "O GLOBO",
+  "ts": 1798785000.0,
   "secao": "Mundo"
  },
  {
@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Presidente de Cuba afirma que divergências com os EUA poderiam ser resolvidas com 'diálogo respeitoso'",
-  "fonte": "CartaCapital",
-  "ts": 1798744980.0,
+  "titulo": "\"Vamos superar\": Raúl Castro se manifesta pela primeira vez após ataques dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1798808055.0,
   "secao": "Mundo"
  },
  {
@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva no RS: mais de 130 mil imóveis seguem sem luz após tempestade que deixou dois mortos e 17 feridos",
-  "fonte": "G1",
-  "ts": 1798799095.0,
+  "titulo": "Temporal em Foz do Iguaçu teve ventos de 122 km/h e derrubou árvores e postes",
+  "fonte": "H2FOZ",
+  "ts": 1798719832.0,
   "secao": "Brasil"
  },
  {
@@ -54,18 +54,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
-  "fonte": "G1",
-  "ts": 1798805113.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Temporal em Foz do Iguaçu teve ventos de 122 km/h e derrubou árvores e postes",
-  "fonte": "H2FOZ",
-  "ts": 1798719832.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Morre o português António Damásio, referência mundial da neurociência",
   "fonte": "Folha de S.Paulo",
   "ts": 1798756500.0,
@@ -78,21 +66,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
-  "fonte": "Terra",
-  "ts": 1798797780.0,
+  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+  "fonte": "G1",
+  "ts": 1798805113.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Embarcação pesqueira naufraga em Cabo Frio (RJ) e deixa três pessoas desaparecidas",
-  "fonte": "CNN Brasil",
-  "ts": 1798803702.0,
+  "titulo": "Porto Alegre decreta situação de emergência após temporal",
+  "fonte": "Agência Brasil",
+  "ts": 1798745100.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
-  "fonte": "G1",
-  "ts": 1798801387.0,
+  "titulo": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
+  "fonte": "Vatican News",
+  "ts": 1798796389.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabalhador se acidenta na Esplanada e Lula intervém para garantir atendimento",
+  "fonte": "Correio Braziliense",
+  "ts": 1798770240.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
+  "fonte": "Terra",
+  "ts": 1798797780.0,
   "secao": "Mundo"
  }
 ]

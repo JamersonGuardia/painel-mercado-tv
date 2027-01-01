@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços mundiais do petróleo dispararam na última sessão de negociação do ano; que cenários nos aguardam em 2027?",
+  "fonte": "Vietnam.vn",
+  "ts": 1798824605.0
+ },
+ {
   "titulo": "Petróleo em 2026 sobe 48% e Brent fecha a US$ 90,33; veja quanto o barril encareceu em reais",
   "fonte": "melhorinvestimento.net",
   "ts": 1798819474.0
@@ -38,11 +43,6 @@
   "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
   "fonte": "IDNFinancials",
   "ts": 1798790400.0
- },
- {
-  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
-  "fonte": "Acionista.com.br",
-  "ts": 1798790352.0
  },
  {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
@@ -105,6 +105,11 @@
   "ts": 1798749900.0
  },
  {
+  "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
+  "fonte": "Acionista.com.br",
+  "ts": 1798747908.0
+ },
+ {
   "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
   "fonte": "UOL Economia",
   "ts": 1798747200.0
@@ -118,10 +123,5 @@
   "titulo": "Ataques dos EUA e conflito no Oriente Médio ampliam o risco de oferta para os contratos futuros de petróleo Brent",
   "fonte": "Traders Union",
   "ts": 1798740166.0
- },
- {
-  "titulo": "Petróleo dispara quase 7% com temor de novos ataques dos EUA ao Irã",
-  "fonte": "UOL Economia",
-  "ts": 1798738332.0
  }
 ]
