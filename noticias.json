@@ -30,6 +30,11 @@
   "ts": 1798765086.0
  },
  {
+  "titulo": "Petróleo encerra 2026 com alta de 48% devido a conflitos no Oriente Médio",
+  "fonte": "boca.com.br",
+  "ts": 1798761083.0
+ },
+ {
   "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",
   "fonte": "melhorinvestimento.net",
   "ts": 1798757356.0
@@ -118,10 +123,5 @@
   "titulo": "Trump avalia outro ataque maciço ao Irã: os preços globais do petróleo terão um novo rali?",
   "fonte": "TradingKey",
   "ts": 1798724198.0
- },
- {
-  "titulo": "Petróleo Brent sobe cerca de 5,5%, enquanto as negociações permanecem abaixo das principais médias móveis no pregão",
-  "fonte": "Traders Union",
-  "ts": 1798719169.0
  }
 ]
