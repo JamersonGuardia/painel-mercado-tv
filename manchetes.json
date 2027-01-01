@@ -1,8 +1,20 @@
 [
  {
-  "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
+  "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
   "fonte": "G1",
-  "ts": 1798753048.0,
+  "ts": 1798761244.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ano Novo: 10 países já celebram a chegada de 2027",
+  "fonte": "Poder360",
+  "ts": 1798757418.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Porto Alegre decreta situação de emergência após temporal",
+  "fonte": "GZH",
+  "ts": 1798739563.0,
   "secao": "Brasil"
  },
  {
@@ -18,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano Novo: 10 países já celebram a chegada de 2027",
-  "fonte": "Poder360",
-  "ts": 1798757418.0,
+  "titulo": "Guterres deixa ONU enfraquecida e dividida após uma década como secretário-geral",
+  "fonte": "CartaCapital",
+  "ts": 1798720740.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Guterres deixa ONU enfraquecida e dividida após uma década como secretário-geral",
-  "fonte": "CartaCapital",
-  "ts": 1798720740.0,
+  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
+  "fonte": "G1",
+  "ts": 1798699653.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
-  "fonte": "R7",
-  "ts": 1798693201.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "A poucas horas da virada, 17 mil imóveis estão sem luz no Rio; veja bairros mais afetados",
-  "fonte": "O GLOBO",
-  "ts": 1798750092.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
-  "fonte": "G1",
-  "ts": 1798699653.0,
+  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
+  "fonte": "CNN Brasil",
+  "ts": 1798749667.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
-  "fonte": "CNN Brasil",
-  "ts": 1798749667.0,
+  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
+  "fonte": "G1",
+  "ts": 1798749843.0,
   "secao": "Mundo"
  },
  {
@@ -78,15 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
-  "fonte": "G1",
-  "ts": 1798749843.0,
+  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
+  "fonte": "R7",
+  "ts": 1798693201.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Evandro Leitão anuncia mais quatro mudanças no primeiro escalão da Prefeitura de Fortaleza",
-  "fonte": "Diário do Nordeste",
-  "ts": 1798750560.0,
+  "titulo": "A menos de 12 horas da virada, Leme volta a ficar sem luz; moradores protestam e comércio acumula prejuízos",
+  "fonte": "O GLOBO",
+  "ts": 1798735709.0,
   "secao": "Brasil"
  },
  {
