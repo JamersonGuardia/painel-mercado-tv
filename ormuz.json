@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "O mecanismo da dívida no G7 que o bloqueio do estreito de Ormuz acionou",
+  "fonte": "www.band.com.br",
+  "ts": 1798837200.0
+ },
+ {
   "titulo": "Incêndio atinge dois navios-tanque no estreito de Ormuz",
   "fonte": "Tribuna do Sertão",
   "ts": 1798825361.0
@@ -68,10 +73,5 @@
   "titulo": "O Irã cifra em cinco os navios-tanque incendiados ao tentar atravessar o estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798705830.0
- },
- {
-  "titulo": "Irã diz que sete navios-tanque pegaram fogo após atingir minas navais em Ormuz",
-  "fonte": "www.tmgm.com",
-  "ts": 1798701406.0
  }
 ]
