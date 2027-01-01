@@ -36,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Réveillon de Copacabana atrai 2,6 milhões de pessoas, diz Riotur; no Rio todo, 5 milhões festejam 2027",
-  "fonte": "G1",
-  "ts": 1798772409.0,
+  "titulo": "À espera dos shows da virada, família encara apagão e festeja volta de luz em Copacabana",
+  "fonte": "O GLOBO",
+  "ts": 1798765236.0,
   "secao": "Brasil"
  },
  {
@@ -48,27 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "À espera dos shows da virada, família encara apagão e festeja volta de luz em Copacabana",
-  "fonte": "O GLOBO",
-  "ts": 1798765236.0,
+  "titulo": "Réveillon de Copacabana atrai 2,6 milhões de pessoas, diz Riotur; no Rio todo, 5 milhões festejam 2027",
+  "fonte": "G1",
+  "ts": 1798772409.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
   "fonte": "R7",
   "ts": 1798693201.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Trump troca embaixador interino na ONU e fala em promover 'paz por meio da força'",
-  "fonte": "UOL Notícias",
-  "ts": 1798752940.0,
   "secao": "Mundo"
  },
  {
@@ -84,15 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
-  "fonte": "G1",
-  "ts": 1798761937.0,
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
   "secao": "Brasil"
  },
  {
   "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
   "fonte": "Poder360",
   "ts": 1798725365.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+  "fonte": "G1",
+  "ts": 1798761937.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
+  "fonte": "G1",
+  "ts": 1798723415.0,
   "secao": "Mundo"
  }
 ]

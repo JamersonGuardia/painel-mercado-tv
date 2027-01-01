@@ -45,11 +45,6 @@
   "ts": 1798749900.0
  },
  {
-  "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
-  "fonte": "Acionista.com.br",
-  "ts": 1798747908.0
- },
- {
   "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
   "fonte": "UOL Economia",
   "ts": 1798747200.0
@@ -123,5 +118,10 @@
   "titulo": "Petróleo sobe para 90 dólares com risco de ataques ao Irão",
   "fonte": "XTB.com",
   "ts": 1798714611.0
+ },
+ {
+  "titulo": "Brent cai 5,46% após ataque `limitado` de Israel ao Irão",
+  "fonte": "RTP",
+  "ts": 1798712850.0
  }
 ]
