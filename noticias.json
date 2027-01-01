@@ -25,11 +25,6 @@
   "ts": 1798790400.0
  },
  {
-  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
-  "fonte": "Acionista.com.br",
-  "ts": 1798790352.0
- },
- {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
   "fonte": "Diario Economico",
   "ts": 1798790230.0
@@ -43,6 +38,11 @@
   "titulo": "Petróleo dispara 7% com Trump avaliando novos ataques ao Irã e Teerã diz estar \"pronto para a guerra\"",
   "fonte": "CEO Economy",
   "ts": 1798765086.0
+ },
+ {
+  "titulo": "Petróleo encerra 2026 com alta de 48% devido a conflitos no Oriente Médio",
+  "fonte": "boca.com.br",
+  "ts": 1798761083.0
  },
  {
   "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",

@@ -12,18 +12,6 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-  "fonte": "Poder360",
-  "ts": 1798752726.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Eleições, crises e guerra: 2027 pode ser o ano em que a Europa que conhecemos pode desaparecer",
-  "fonte": "Estadão",
-  "ts": 1798792200.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
   "fonte": "G1",
   "ts": 1798761937.0,
@@ -42,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
-  "fonte": "G1",
-  "ts": 1798800352.0,
+  "titulo": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
+  "fonte": "Terra",
+  "ts": 1798803660.0,
   "secao": "Mundo"
  },
  {
@@ -54,21 +42,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Alemanha: réveillon tem mais de 400 prisões e 2 mortos por fogos",
-  "fonte": "Terra",
-  "ts": 1798803660.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Rio começa 2027 com 23,6 mil clientes da Light sem luz, em 137 bairros; Barra, Recreio e Copacabana têm mais ocorrências",
-  "fonte": "O GLOBO",
-  "ts": 1798778279.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Equipes de resgate buscam sobreviventes após avalanche soterrar vilarejo na Caxemira indiana",
   "fonte": "G1",
   "ts": 1798801387.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+  "fonte": "Poder360",
+  "ts": 1798752726.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Eleições, crises e guerra: 2027 pode ser o ano em que a Europa que conhecemos pode desaparecer",
+  "fonte": "Estadão",
+  "ts": 1798792200.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
+  "fonte": "UOL Notícias",
+  "ts": 1798807224.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA tentaram derrubar governos 23 vezes na América Latina durante a Guerra Fria; Brasil está na lista",
+  "fonte": "G1",
+  "ts": 1798800352.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã ameaça guerra \"dolorosa\" no Oriente Médio caso EUA realizem um novo ataque",
-  "fonte": "CNN Brasil",
-  "ts": 1798738867.0,
+  "titulo": "Ano Novo: 10 países já celebram a chegada de 2027",
+  "fonte": "Poder360",
+  "ts": 1798757418.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Pai e filho morrem após explosão de artefato improvisado durante comemoração de Ano Novo em São Bernardo do Campo, na Grande SP",
-  "fonte": "G1",
-  "ts": 1798800712.0,
+  "titulo": "Explosão de artefato mata pai, filho e genro durante comemoração de Réveillon em São Bernardo do Campo (SP); vídeo mostra momento",
+  "fonte": "CNN Brasil",
+  "ts": 1798809640.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
-  "fonte": "Estadão",
-  "ts": 1798731960.0,
+  "titulo": "Trump diz que não há planos de ataque iminente ao Irã, mas que regime está “se comportando mal”",
+  "fonte": "CNN Brasil",
+  "ts": 1798801614.0,
   "secao": "Mundo"
  }
 ]
