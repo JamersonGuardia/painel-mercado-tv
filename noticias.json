@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Petrobras reduz em 20,9% preço médio do QAV a partir de hoje",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798813680.0
+ },
+ {
   "titulo": "Energia: Petróleo fecha 2026 a US$ 90, com alta de 48%",
   "fonte": "Portal Terra da Luz",
   "ts": 1798807797.0
@@ -13,6 +18,11 @@
   "titulo": "Petróleo salta mais de 40% em 2026 com tensão no Irã",
   "fonte": "ES Brasil",
   "ts": 1798797575.0
+ },
+ {
+  "titulo": "Preço do petróleo Brent se consolida em meio a momentum misto e sinais de sobrecompra",
+  "fonte": "Traders Union",
+  "ts": 1798795423.0
  },
  {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
@@ -38,11 +48,6 @@
   "titulo": "Petróleo dispara 7% com Trump avaliando novos ataques ao Irã e Teerã diz estar \"pronto para a guerra\"",
   "fonte": "CEO Economy",
   "ts": 1798765086.0
- },
- {
-  "titulo": "Petróleo encerra 2026 com alta de 48% devido a conflitos no Oriente Médio",
-  "fonte": "boca.com.br",
-  "ts": 1798761083.0
  },
  {
   "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",
@@ -118,10 +123,5 @@
   "titulo": "Petrobras compra de Shell, ONGC e Brava 0,86% da jazida de Jubarte",
   "fonte": "energynews.pro",
   "ts": 1798730434.0
- },
- {
-  "titulo": "Petrobras (PETR4) fecha 2026 a R$ 41,80: o que esperar das ações e dos dividendos em 2027?",
-  "fonte": "O Petróleo",
-  "ts": 1798729363.0
  }
 ]
