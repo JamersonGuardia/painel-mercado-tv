@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
+  "titulo": "Quase 900 mil pessoas foram afetadas por temporais no RS, diz Defesa Civil; duas morreram e 17 ficaram feridas",
   "fonte": "G1",
-  "ts": 1798761244.0,
+  "ts": 1798753048.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Porto Alegre decreta situação de emergência após temporal",
-  "fonte": "GZH",
-  "ts": 1798739563.0,
+  "titulo": "Réveillon de Copacabana deve reunir 2,5 milhões de pessoas para shows e queima de fogos",
+  "fonte": "G1",
+  "ts": 1798761244.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
-  "fonte": "O POVO",
-  "ts": 1798741233.0,
+  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
+  "fonte": "CNN Brasil",
+  "ts": 1798700438.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
+  "fonte": "G1",
+  "ts": 1798749843.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+  "fonte": "Poder360",
+  "ts": 1798752726.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +48,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
-  "fonte": "CNN Brasil",
-  "ts": 1798700438.0,
+  "titulo": "General cearense assumirá comando do Exército no governo Lula 4",
+  "fonte": "O POVO",
+  "ts": 1798741233.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-  "fonte": "Poder360",
-  "ts": 1798752726.0,
+  "titulo": "Nas últimas horas de 2026, 19,7 mil clientes da Light ainda estão sem energia no Rio; Recreio e Copacabana lideram ocorrências",
+  "fonte": "O GLOBO",
+  "ts": 1798763451.0,
   "secao": "Brasil"
  },
  {
@@ -66,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
-  "fonte": "G1",
-  "ts": 1798749843.0,
+  "titulo": "Avalanche na Caxemira indiana deixa ao menos 65 mortos e 60 desaparecidos",
+  "fonte": "UOL Notícias",
+  "ts": 1798744444.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
   "fonte": "R7",
   "ts": 1798693201.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "A menos de 12 horas da virada, Leme volta a ficar sem luz; moradores protestam e comércio acumula prejuízos",
-  "fonte": "O GLOBO",
-  "ts": 1798735709.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
-  "fonte": "InfoMoney",
-  "ts": 1798730670.0,
   "secao": "Mundo"
  }
 ]

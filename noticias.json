@@ -40,6 +40,11 @@
   "ts": 1798749900.0
  },
  {
+  "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
+  "fonte": "UOL Economia",
+  "ts": 1798747200.0
+ },
+ {
   "titulo": "Petróleo sobe 7% enquanto Trump avalia retomar ataques ao Irã",
   "fonte": "CNN Brasil",
   "ts": 1798745688.0
@@ -78,11 +83,6 @@
   "titulo": "BMW culpou a troca de óleo pelo defeito no motor V8; dono morreu no meio do processo e a viúva continuou e venceu",
   "fonte": "Notícias Automotivas",
   "ts": 1798729233.0
- },
- {
-  "titulo": "Petróleo fecha em forte alta com possível retomada de ataques ao Irã e salta mais de 40% no ano",
-  "fonte": "Portal do Holanda",
-  "ts": 1798722000.0
  },
  {
   "titulo": "Petróleo Brent sobe cerca de 5,5%, enquanto as negociações permanecem abaixo das principais médias móveis no pregão",
