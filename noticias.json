@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preços dos combustíveis hoje, 1º de janeiro de 2027: O preço do petróleo bruto dispara, e os preços da gasolina e do diesel no mercado interno aumentam pela segunda vez consecutiva.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798779365.0
+ },
+ {
   "titulo": "Petróleo dispara 7% com Trump avaliando novos ataques ao Irã e Teerã diz estar \"pronto para a guerra\"",
   "fonte": "CEO Economy",
   "ts": 1798765086.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo sobe para 90 dólares com risco de ataques ao Irão",
   "fonte": "XTB.com",
   "ts": 1798714611.0
- },
- {
-  "titulo": "Brent cai 5,46% após ataque `limitado` de Israel ao Irão",
-  "fonte": "RTP",
-  "ts": 1798712850.0
  }
 ]

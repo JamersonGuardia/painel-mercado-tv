@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
-  "fonte": "G1",
-  "ts": 1798767790.0,
+  "titulo": "Havana tem veículos militares e soldados nas ruas dias após ataque dos EUA a Cuba",
+  "fonte": "CNN Brasil",
+  "ts": 1798747545.0,
   "secao": "Mundo"
  },
  {
@@ -60,21 +60,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
-  "fonte": "Poder360",
-  "ts": 1798752726.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
-  "fonte": "R7",
-  "ts": 1798693201.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Lula entrega seis ministérios a partidos que apoiaram Flávio Bolsonaro no 2º turno",
   "fonte": "CNN Brasil",
   "ts": 1798700438.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
+  "fonte": "G1",
+  "ts": 1798767790.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+  "fonte": "Poder360",
+  "ts": 1798752726.0,
   "secao": "Brasil"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
-  "fonte": "Poder360",
-  "ts": 1798725365.0,
+  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
+  "fonte": "G1",
+  "ts": 1798723415.0,
   "secao": "Mundo"
  }
 ]
