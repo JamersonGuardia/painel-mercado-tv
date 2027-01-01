@@ -1,6 +1,6 @@
 [
  {
-  "titulo": "Mega da Virada 2026: confira os números sorteados",
+  "titulo": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
   "fonte": "G1",
   "ts": 1798812804.0,
   "secao": "Brasil"
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Chuva no RS: mais de 130 mil imóveis seguem sem luz após tempestade que deixou dois mortos e 17 feridos",
-  "fonte": "G1",
-  "ts": 1798799095.0,
+  "titulo": "Desabamento durante festa de Réveillon mata médica e deixa feridos em Salvador",
+  "fonte": "CNN Brasil",
+  "ts": 1798806236.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
-  "fonte": "UOL Notícias",
-  "ts": 1798807224.0,
+  "titulo": "Chuva no RS: mais de 130 mil imóveis seguem sem luz após tempestade que deixou dois mortos e 17 feridos",
+  "fonte": "G1",
+  "ts": 1798799095.0,
   "secao": "Brasil"
  },
  {
@@ -36,15 +36,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Por R$ 400, Réveillon do PCO brinda com espumante, Internacional e Bee Gees",
+  "fonte": "UOL Notícias",
+  "ts": 1798819000.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
+  "fonte": "Estadão",
+  "ts": 1798731960.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Seis girassóis, 400 toalhas e brinde à meia-noite: veja os pedidos dos artistas para o réveillon de Copacabana",
   "fonte": "G1",
   "ts": 1798788888.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Eleições, crises e guerra: 2027 pode ser o ano em que a Europa que conhecemos pode desaparecer",
-  "fonte": "Estadão",
-  "ts": 1798792200.0,
+  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+  "fonte": "G1",
+  "ts": 1798805113.0,
   "secao": "Mundo"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
-  "fonte": "Estadão",
-  "ts": 1798754400.0,
+  "titulo": "Primeira manhã de 2027 tem mais de 42 mil imóveis sem luz no Rio; número dobrou em 12 horas",
+  "fonte": "O GLOBO",
+  "ts": 1798809718.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Primeira manhã de 2027 tem mais de 42 mil imóveis sem luz no Rio; número dobrou em 12 horas",
-  "fonte": "O GLOBO",
-  "ts": 1798809718.0,
+  "titulo": "Lula redesenha ministérios para o quarto mandato; veja quem ganha e quem perde espaço",
+  "fonte": "Terra",
+  "ts": 1798790400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Leão XIV: “Bem-vindos ao ano da graça do Senhor”",
-  "fonte": "Vatican News",
-  "ts": 1798796389.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Conheça beach club de Salvador onde médica morreu e 12 pessoas ficaram feridas no Réveillon; ingresso custou mais de R$ 1 mil",
-  "fonte": "G1",
-  "ts": 1798801767.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ano Novo: 10 países já celebram a chegada de 2027",
-  "fonte": "Poder360",
-  "ts": 1798757418.0,
+  "titulo": "Ataques israelenses em Gaza matam 13 pessoas, incluindo duas crianças",
+  "fonte": "UOL Notícias",
+  "ts": 1798797706.0,
   "secao": "Mundo"
  }
 ]
