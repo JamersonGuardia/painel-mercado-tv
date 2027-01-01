@@ -18,18 +18,6 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
-  "fonte": "Poder360",
-  "ts": 1798725365.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
-  "fonte": "Estadão",
-  "ts": 1798743600.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Forças Armadas de Cuba, temidas no passado, hoje mal conseguem peças e combustível",
   "fonte": "R7",
   "ts": 1798693201.0,
@@ -39,6 +27,18 @@
   "titulo": "Saiba como foram os shows de drones no réveillon de Copacabana",
   "fonte": "O GLOBO",
   "ts": 1798786801.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "ONU começa 2027 sem escolher seu secretário-geral",
+  "fonte": "Poder360",
+  "ts": 1798725365.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
+  "fonte": "Estadão",
+  "ts": 1798743600.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +60,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Ano novo: capitais brasileiras celebram a chegada de 2027 com shows e fogos",
-  "fonte": "Metrópoles",
-  "ts": 1798772520.0,
+  "titulo": "Simaria retorna aos palcos em Manaus após quatro anos e emociona fãs no Réveillon",
+  "fonte": "G1",
+  "ts": 1798779567.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
-  "fonte": "InfoMoney",
-  "ts": 1798730670.0,
+  "titulo": "Motorista de Uber é preso após cobrar R$ 148 mil de idosa de 90 anos por corrida simples",
+  "fonte": "R7",
+  "ts": 1798779601.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +78,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Da queda de avião ao desafio no gelo da Antártida: as fotos que marcaram a região de Campinas em 2026",
-  "fonte": "G1",
-  "ts": 1798751655.0,
+  "titulo": "Isolados por dias, sobreviventes revelam avalanche que deixou 65 mortos no Himalaia",
+  "fonte": "InfoMoney",
+  "ts": 1798730670.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump pressiona por investigações federais sobre Cuba com base em lei da época da Guerra Fria",
-  "fonte": "CNN Brasil",
-  "ts": 1798764309.0,
+  "titulo": "Da queda de avião ao desafio no gelo da Antártida: as fotos que marcaram a região de Campinas em 2026",
+  "fonte": "G1",
+  "ts": 1798751655.0,
   "secao": "Mundo"
  }
 ]

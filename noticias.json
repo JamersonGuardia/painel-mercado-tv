@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%",
+  "fonte": "IDNFinancials",
+  "ts": 1798797600.0
+ },
+ {
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1798794273.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo Brent sobe cerca de 5,5%, enquanto as negociações permanecem abaixo das principais médias móveis no pregão",
   "fonte": "Traders Union",
   "ts": 1798719169.0
- },
- {
-  "titulo": "Os preços do petróleo subiram com força nesta quinta-feira, 31, após informações da mídia norte-americana de que o presidente Donald Trump estaria avaliando lançar uma nova série de grandes ataques contra o Irã.⁣ ⁣ Por volta das 6h25 no horário de Br",
-  "fonte": "Instagram",
-  "ts": 1798718184.0
  }
 ]

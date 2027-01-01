@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Estreito de Ormuz: Irã diz que 13 embarcações são atingidas",
+  "fonte": "ES Brasil",
+  "ts": 1798797457.0
+ },
+ {
   "titulo": "Petronet LNG renova força maior por bloqueio de Ormuz que afeta a QatarEnergy",
   "fonte": "Data Portuaria",
   "ts": 1798779924.0
@@ -68,10 +73,5 @@
   "titulo": "A tensão em Ormuz aumenta, um navio cargueiro de veículos pega fogo no Golfo de Omã.",
   "fonte": "Vietnam.vn",
   "ts": 1798690527.0
- },
- {
-  "titulo": "O Irã adverte a Coreia do Sul sobre planos de enviar tropas para perto do Estreito de Ormuz.",
-  "fonte": "Vietnam.vn",
-  "ts": 1798684375.0
  }
 ]
