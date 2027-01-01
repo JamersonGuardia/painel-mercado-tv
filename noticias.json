@@ -10,6 +10,11 @@
   "ts": 1798807797.0
  },
  {
+  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
+  "fonte": "GZH",
+  "ts": 1798805933.0
+ },
+ {
   "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%",
   "fonte": "IDNFinancials",
   "ts": 1798797600.0
@@ -23,11 +28,6 @@
   "titulo": "Preço do petróleo Brent se consolida em meio a momentum misto e sinais de sobrecompra",
   "fonte": "Traders Union",
   "ts": 1798795423.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798794273.0
  },
  {
   "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
@@ -90,6 +90,11 @@
   "ts": 1798749900.0
  },
  {
+  "titulo": "Petrobras (PETR4) pode disparar? BTG vê alta de 52,3% mesmo após tombo bilionário",
+  "fonte": "Acionista.com.br",
+  "ts": 1798747908.0
+ },
+ {
   "titulo": "Preços do petróleo saltam mais de 40% no acumulado do ano",
   "fonte": "UOL Economia",
   "ts": 1798747200.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo dispara mais de 5% após Irã relatar ataques a petroleiros com minas e Trump avaliar novos ataques",
   "fonte": "CEO Economy",
   "ts": 1798732664.0
- },
- {
-  "titulo": "Petrobras compra de Shell, ONGC e Brava 0,86% da jazida de Jubarte",
-  "fonte": "energynews.pro",
-  "ts": 1798730434.0
  }
 ]
