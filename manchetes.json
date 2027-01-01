@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "A 145 km de Cuba, cidade de Key West mantém a calma dias após ataque dos EUA: 'Nunca tivemos medo de vir um drone'",
-  "fonte": "O GLOBO",
-  "ts": 1798785000.0,
+  "titulo": "Raúl Castro afirma que Cuba vencerá 'todos os obstáculos' em sua primeira mensagem após ataque dos EUA",
+  "fonte": "G1",
+  "ts": 1798807481.0,
   "secao": "Mundo"
  },
  {
@@ -18,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "\"Vamos superar\": Raúl Castro se manifesta pela primeira vez após ataques dos EUA",
-  "fonte": "CNN Brasil",
-  "ts": 1798808055.0,
+  "titulo": "Presidente de Cuba afirma que divergências com os EUA poderiam ser resolvidas com 'diálogo respeitoso'",
+  "fonte": "CartaCapital",
+  "ts": 1798744980.0,
   "secao": "Mundo"
  },
  {
@@ -42,15 +42,27 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Eleições, crises e guerra: 2027 pode ser o ano em que a Europa que conhecemos pode desaparecer",
+  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
   "fonte": "Estadão",
-  "ts": 1798792200.0,
+  "ts": 1798731960.0,
   "secao": "Mundo"
  },
  {
   "titulo": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
   "fonte": "Estadão",
   "ts": 1798792200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
+  "fonte": "G1",
+  "ts": 1798805113.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Temporal em Foz do Iguaçu teve ventos de 122 km/h e derrubou árvores e postes",
+  "fonte": "H2FOZ",
+  "ts": 1798719832.0,
   "secao": "Brasil"
  },
  {
@@ -66,27 +78,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Ano Novo: 10 países já celebram a chegada de 2027",
-  "fonte": "Poder360",
-  "ts": 1798757418.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Embarcação pesqueira naufraga em Cabo Frio (RJ) e deixa três pessoas desaparecidas",
-  "fonte": "CNN Brasil",
-  "ts": 1798803702.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
   "fonte": "Terra",
   "ts": 1798797780.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Fux sugere fim das turmas do STF, limite para decisões individuais e mudança em sistema de votação do plenário",
-  "fonte": "O GLOBO",
-  "ts": 1798815841.0,
+  "titulo": "Embarcação pesqueira naufraga em Cabo Frio (RJ) e deixa três pessoas desaparecidas",
+  "fonte": "CNN Brasil",
+  "ts": 1798803702.0,
   "secao": "Brasil"
  },
  {
