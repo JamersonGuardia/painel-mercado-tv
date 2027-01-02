@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Mega da Virada: 35 apostas do RS acertam a quina entre jogos individuais e bolões; veja cidades e onde foram feitas",
-  "fonte": "G1",
-  "ts": 1798825232.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ex-negociador nuclear do Irã foi morto em ataques, diz mídia estatal iraniana",
-  "fonte": "G1",
-  "ts": 1798855621.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
   "fonte": "Agência Brasil",
   "ts": 1798835280.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ex-negociador nuclear do Irã é morto em ataque, diz mídia iraniana",
+  "fonte": "CNN Brasil",
+  "ts": 1798855996.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
+  "fonte": "G1",
+  "ts": 1798823493.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
-  "fonte": "Terra",
-  "ts": 1798825980.0,
+  "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
+  "fonte": "O POVO",
+  "ts": 1798848240.0,
   "secao": "Brasil"
  },
  {
@@ -42,27 +42,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "China diz que retaliará EUA após proibição de carros chineses",
-  "fonte": "Poder360",
-  "ts": 1798811526.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-  "fonte": "Estadão",
-  "ts": 1798837200.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
   "fonte": "R7",
   "ts": 1798838720.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Porto Alegre decreta situação de emergência após temporal com ventos superiores a 100 km/h",
-  "fonte": "Correio do Povo",
-  "ts": 1798823531.0,
+  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
+  "fonte": "Campo Grande News",
+  "ts": 1798815540.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Lula ignora apelo de artistas por Marina Silva e vira alvo de críticas",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798829760.0,
+  "titulo": "Prefeitos planejam ação conjunta para pressionar concessionárias por maior agilidade na normalização do fornecimento de luz",
+  "fonte": "GZH",
+  "ts": 1798856195.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
-  "fonte": "Terra",
-  "ts": 1798797780.0,
+  "titulo": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
+  "fonte": "G1",
+  "ts": 1798799401.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Artefato que explodiu e matou pai, filho e genro em São Bernardo (SP) era de 'grande porte', diz polícia",
-  "fonte": "CNN Brasil",
-  "ts": 1798818706.0,
+  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+  "fonte": "Estadão",
+  "ts": 1798837200.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Opinião - Álvaro Machado Dias: Morreu António Damásio, venceu o corticocentrismo",
   "fonte": "Folha de S.Paulo",
   "ts": 1798838580.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula ignora apelo de artistas por Marina Silva e vira alvo de críticas",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798829760.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Líder dos democratas diz que Senado usará todos os instrumentos constitucionais para encerrar a guerra com o Irã",
+  "fonte": "O GLOBO",
+  "ts": 1798849895.0,
   "secao": "Mundo"
  }
 ]
