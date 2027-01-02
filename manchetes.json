@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
-  "fonte": "Terra",
-  "ts": 1798825980.0,
+  "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
+  "fonte": "O POVO",
+  "ts": 1798848240.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
-  "fonte": "O POVO",
-  "ts": 1798848240.0,
+  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+  "fonte": "Terra",
+  "ts": 1798825980.0,
   "secao": "Brasil"
  },
  {
@@ -36,21 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
-  "fonte": "O GLOBO",
-  "ts": 1798843489.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
-  "fonte": "G1",
-  "ts": 1798862423.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Prefeitos planejam ação conjunta para pressionar concessionárias por maior agilidade na normalização do fornecimento de luz",
   "fonte": "GZH",
   "ts": 1798856195.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã diz que EUA e Israel atacaram instalação nuclear de Fordow",
+  "fonte": "UOL Notícias",
+  "ts": 1798860089.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
+  "fonte": "O GLOBO",
+  "ts": 1798843489.0,
   "secao": "Brasil"
  },
  {
@@ -72,6 +72,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+  "fonte": "Agência Brasil",
+  "ts": 1798808400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
+  "fonte": "G1",
+  "ts": 1798862423.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
   "fonte": "Estadão",
   "ts": 1798837200.0,
@@ -81,18 +93,6 @@
   "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
   "fonte": "R7",
   "ts": 1798838720.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-  "fonte": "Agência Brasil",
-  "ts": 1798808400.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ataques de Israel matam 15 pessoas em Gaza, entre elas duas crianças, dizem autoridades palestinas",
-  "fonte": "G1",
-  "ts": 1798799401.0,
   "secao": "Mundo"
  }
 ]
