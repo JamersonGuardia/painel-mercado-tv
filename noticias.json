@@ -7,12 +7,17 @@
  {
   "titulo": "Ataques ao Irão podem fazer disparar os preços do petróleo e dos combustíveis, alertam analistas",
   "fonte": "CNN Portugal",
-  "ts": 1798858424.0
+  "ts": 1798858588.0
  },
  {
   "titulo": "Preços da gasolina e do diesel hoje, 2 de janeiro: Previsão de queda nos preços mundiais do petróleo.",
   "fonte": "Vietnam.vn",
   "ts": 1798857838.0
+ },
+ {
+  "titulo": "Petrobras reduz preço do querosene de aviação às distribuidoras em 20,9% a partir de janeiro",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1798855920.0
  },
  {
   "titulo": "Petrobras conclui compra de área de Argonauta e amplia participação em Jubarte para 98,11%",
@@ -118,10 +123,5 @@
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
   "fonte": "Diario Economico",
   "ts": 1798790230.0
- },
- {
-  "titulo": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo",
-  "fonte": "CNN Brasil",
-  "ts": 1798784328.0
  }
 ]
