@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Mega da Virada: Bolão de R$ 232 mil no PR acerta só um número",
-  "fonte": "G1",
-  "ts": 1798841769.0,
+  "titulo": "Empresário que venceu a Mega da Virada participou de 5.630 jogos e diz que tinha estratégia",
+  "fonte": "O GLOBO",
+  "ts": 1798836018.0,
   "secao": "Brasil"
  },
  {
@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
-  "fonte": "G1",
-  "ts": 1798823493.0,
+  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+  "fonte": "Terra",
+  "ts": 1798825980.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +48,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Calor e risco de tempestades no Sul e Sudeste marcam 1º dia do ano",
+  "titulo": "Porto Alegre decreta situação de emergência após temporal com ventos superiores a 100 km/h",
+  "fonte": "Correio do Povo",
+  "ts": 1798823531.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Meteoro atinge Vulcão de Fogo? Clarão corta o céu e chama atenção na web",
+  "fonte": "Estado de Minas",
+  "ts": 1798812180.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
   "fonte": "Poder360",
-  "ts": 1798808226.0,
+  "ts": 1798818726.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Comlurb recolhe 753 toneladas de lixo no réveillon em Copacabana",
-  "fonte": "G1",
-  "ts": 1798814255.0,
+  "titulo": "Lula ignora apelo de artistas por Marina Silva e vira alvo de críticas",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798829760.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Artefato que explodiu e matou pai, filho e genro em São Bernardo (SP) era de 'grande porte', diz polícia",
-  "fonte": "CNN Brasil",
-  "ts": 1798818706.0,
+  "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+  "fonte": "Agência Brasil",
+  "ts": 1798817400.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
-  "fonte": "R7",
-  "ts": 1798838720.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798808520.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
-  "fonte": "Terra",
-  "ts": 1798797780.0,
+  "titulo": "Líder dos democratas diz que Senado usará todos os instrumentos constitucionais para encerrar a guerra com o Irã",
+  "fonte": "O GLOBO",
+  "ts": 1798849895.0,
   "secao": "Mundo"
  }
 ]

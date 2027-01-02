@@ -20,6 +20,11 @@
   "ts": 1798847241.0
  },
  {
+  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
+  "fonte": "Jornal O Sul",
+  "ts": 1798841689.0
+ },
+ {
   "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
   "fonte": "CGN",
   "ts": 1798835640.0
@@ -80,6 +85,11 @@
   "ts": 1798790400.0
  },
  {
+  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
+  "fonte": "Acionista.com.br",
+  "ts": 1798790352.0
+ },
+ {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
   "fonte": "Diario Economico",
   "ts": 1798790230.0
@@ -113,15 +123,5 @@
   "titulo": "Petróleo Brent salta 7,1% no fechamento de 31/12/2026",
   "fonte": "Imprensa 24h",
   "ts": 1798752458.0
- },
- {
-  "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano",
-  "fonte": "Valor Econômico",
-  "ts": 1798751590.0
- },
- {
-  "titulo": "Petróleo fecha 2026 em alta com Brent a US$ 90,33 após ameaças dos EUA",
-  "fonte": "Tribuna do Paraná",
-  "ts": 1798751220.0
  }
 ]
