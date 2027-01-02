@@ -40,6 +40,11 @@
   "ts": 1798845175.0
  },
  {
+  "titulo": "EUA suspendem apoio naval no Estreito de Ormuz enquanto Irã ameaça terminais de petróleo",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798844400.0
+ },
+ {
   "titulo": "Irã diz que dois superpetroleiros pegaram fogo após atingirem minas em Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798842600.0
@@ -68,10 +73,5 @@
   "titulo": "Estreito de Ormuz: Irã diz que 13 embarcações são atingidas",
   "fonte": "comunhao.com.br",
   "ts": 1798797472.0
- },
- {
-  "titulo": "Petronet LNG renova força maior por bloqueio de Ormuz que afeta a QatarEnergy",
-  "fonte": "Data Portuaria",
-  "ts": 1798779924.0
  }
 ]

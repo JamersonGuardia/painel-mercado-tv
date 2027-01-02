@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Óleo lubrificante dispara +17,26% e conserto sobe +9,21%, enquanto pneus caem -4,87% — custo real é R$ 1,48/km",
+  "fonte": "PIRANOT",
+  "ts": 1798879200.0
+ },
+ {
   "titulo": "Mercado de óleos para engrenagens de turbinas eólicas na Argentina: Tamanho, Tendências e Previsão até 2035",
   "fonte": "IndexBox",
   "ts": 1798878074.0
@@ -118,10 +123,5 @@
   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
   "fonte": "GZH",
   "ts": 1798805933.0
- },
- {
-  "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%",
-  "fonte": "IDNFinancials",
-  "ts": 1798797600.0
  }
 ]
