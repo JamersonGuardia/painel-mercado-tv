@@ -1,5 +1,30 @@
 [
  {
+  "titulo": "EUA suspendem proteção a navios no Estreito de Ormuz após ataques ao Irã",
+  "fonte": "Vero Notícias",
+  "ts": 1798897617.0
+ },
+ {
+  "titulo": "Tráfego no Estreito de Ormuz é interrompido após ataques ao Irã",
+  "fonte": "Portal VV8",
+  "ts": 1798897608.0
+ },
+ {
+  "titulo": "Estreito de Ormuz tem tráfego paralisado após ataques ao Irã",
+  "fonte": "Metrópoles",
+  "ts": 1798897260.0
+ },
+ {
+  "titulo": "Ataques dos EUA fecham Estreito de Ormuz e paralisam fluxo de petróleo",
+  "fonte": "Brasil 247",
+  "ts": 1798897254.0
+ },
+ {
+  "titulo": "As Forças Armadas dos EUA informaram a empresas de navegação neste sábado que suspenderam o apoio de segurança a embarcações que pretendem cruzar o estreito de Hormuz, depois que Washington lançou novos ataques aéreos contra o Irã. A info",
+  "fonte": "Instagram",
+  "ts": 1798896621.0
+ },
+ {
   "titulo": "Ataques ao Irã travam saída de navios pelo Estreito de Ormuz",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1798895041.0
@@ -30,11 +55,6 @@
   "ts": 1798892922.0
  },
  {
-  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques dos EUA e Israel ao Irã; Teerã ameaça atingir portos petrolíferos do Golfo",
-  "fonte": "O GLOBO",
-  "ts": 1798892922.0
- },
- {
   "titulo": "Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas",
   "fonte": "InfoMoney",
   "ts": 1798892449.0
@@ -53,25 +73,5 @@
   "titulo": "EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã, diz agência",
   "fonte": "Folha de S.Paulo",
   "ts": 1798891020.0
- },
- {
-  "titulo": "EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã",
-  "fonte": "TV Sim Brasil",
-  "ts": 1798889955.0
- },
- {
-  "titulo": "Tráfego em Ormuz paralisa e portos suspendem operações",
-  "fonte": "ECO",
-  "ts": 1798889636.0
- },
- {
-  "titulo": "Irã diz que 13 navios bateram em minas perto de Ormuz em duas noites",
-  "fonte": "O Cafezinho",
-  "ts": 1798884000.0
- },
- {
-  "titulo": "EUA suspendem proteção a navios no estreito de Ormuz",
-  "fonte": "ECO",
-  "ts": 1798883653.0
  }
 ]
