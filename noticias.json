@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Preço do petróleo vai a US$ 99 no fim de semana após ataques ao Irã; veja o barril em reais",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1798917618.0
+ },
+ {
   "titulo": "Analistas esperam barril do petróleo acima dos US$ 100 na reabertura",
   "fonte": "Valor Econômico",
   "ts": 1798914750.0
@@ -45,6 +50,11 @@
   "ts": 1798898143.0
  },
  {
+  "titulo": "Preço do petróleo deve disparar para US$100 após ataques dos EUA ao Irã",
+  "fonte": "InfoMoney",
+  "ts": 1798897601.0
+ },
+ {
   "titulo": "Em meio a novos ataques, analistas dizem que os preços do petróleo podem ultrapassar os US$ 100 novamente",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798895340.0
@@ -68,6 +78,11 @@
   "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
   "fonte": "G1",
   "ts": 1798889123.0
+ },
+ {
+  "titulo": "Óleo lubrificante dispara +17,26% e conserto sobe +9,21%, enquanto pneus caem -4,87% — custo real é R$ 1,48/km",
+  "fonte": "PIRANOT",
+  "ts": 1798879200.0
  },
  {
   "titulo": "Mercado de óleos para engrenagens de turbinas eólicas na Argentina: Tamanho, Tendências e Previsão até 2035",
@@ -108,20 +123,5 @@
   "titulo": "Petrobras reduz preço do querosene de aviação às distribuidoras em 20,9% a partir de janeiro",
   "fonte": "CPG Click Petróleo e Gás",
   "ts": 1798855920.0
- },
- {
-  "titulo": "Petrobras conclui compra de área de Argonauta e amplia participação em Jubarte para 98,11%",
-  "fonte": "CPG Click Petróleo e Gás",
-  "ts": 1798854780.0
- },
- {
-  "titulo": "Brent a US$ 90,33: petróleo reabre domingo após novos ataques ao Irã",
-  "fonte": "ativovirtual.com.br",
-  "ts": 1798849997.0
- },
- {
-  "titulo": "Petróleo tem maior alta anual desde 2021 e mercado segue atento à guerra com o Irã",
-  "fonte": "Traders Union",
-  "ts": 1798849529.0
  }
 ]

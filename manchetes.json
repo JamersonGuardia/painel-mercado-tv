@@ -1,20 +1,20 @@
 [
  {
-  "titulo": "Imagens mostram maquiador deixando boate antes de ser encontrado morto em SP",
+  "titulo": "Inmet alerta para tempestade com possibilidade de granizo em mais de 120 cidades da Paraíba; veja lista",
   "fonte": "G1",
-  "ts": 1798912489.0,
+  "ts": 1798889540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem é Mojtaba Khamenei, líder supremo do Irã que Trump diz ter sido morto em ataque",
+  "titulo": "Trump diz que líder supremo do Irã, Mojtaba Khamenei, está morto; regime iraniano ainda não confirmou",
   "fonte": "G1",
-  "ts": 1798911785.0,
+  "ts": 1798911120.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Inmet emite aviso de perigo para tempestade em 21 Estados no sábado",
-  "fonte": "Poder360",
-  "ts": 1798836426.0,
+  "titulo": "Edu Hyde, maquiador de famosos, é encontrado morto em calçada na zona oeste de São Paulo",
+  "fonte": "Estadão",
+  "ts": 1798901762.0,
   "secao": "Brasil"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Embarcaram para Tel Aviv e voltaram para Nova Jersey: como o fechamento do céu no Oriente Médio criou um 'voo fantasma' de 6 horas",
-  "fonte": "CNN Brasil",
-  "ts": 1798900486.0,
+  "titulo": "Cinco embaixadas dos EUA são atacadas no Oriente Médio pelo Irã",
+  "fonte": "CartaCapital",
+  "ts": 1798900800.0,
   "secao": "Mundo"
  },
  {
@@ -42,15 +42,27 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Embarcaram para Tel Aviv e voltaram para Nova Jersey: como o fechamento do céu no Oriente Médio criou um 'voo fantasma' de 6 horas",
+  "fonte": "CNN Brasil",
+  "ts": 1798900352.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Leia a íntegra da proposta de Fux para mudar o Regimento do STF",
+  "fonte": "Poder360",
+  "ts": 1798832254.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Itamaraty emite alerta e orienta brasileiros a evitarem viagens para países do Oriente Médio após ataques ao Irã",
   "fonte": "G1",
   "ts": 1798910545.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-  "fonte": "Estadão",
-  "ts": 1798837200.0,
+  "titulo": "Justiça manda soltar Lindemberg Alves, que ficará livre até 4 de janeiro",
+  "fonte": "O GLOBO",
+  "ts": 1798904052.0,
   "secao": "Brasil"
  },
  {
@@ -60,15 +72,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Justiça manda soltar Lindemberg Alves após reconhecer que viagem ao litoral de SP durante saída temporária estava autorizada",
-  "fonte": "G1",
-  "ts": 1798902061.0,
+  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
+  "fonte": "Campo Grande News",
+  "ts": 1798815540.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cinco embaixadas dos EUA são atacadas no Oriente Médio pelo Irã",
-  "fonte": "CartaCapital",
-  "ts": 1798900800.0,
+  "titulo": "Macron entra na guerra contra o Irã ao lado de Estados Unidos e Israel",
+  "fonte": "Brasil 247",
+  "ts": 1798914457.0,
   "secao": "Mundo"
  },
  {
@@ -81,18 +93,6 @@
   "titulo": "União Europeia convoca reunião de emergência para tratar sobre guerra no Irã",
   "fonte": "CNN Brasil",
   "ts": 1798903489.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Frente fria faz temperatura cair a partir deste sábado, podendo trazer chuva e levar embora onda de calor extremo",
-  "fonte": "O GLOBO",
-  "ts": 1798875000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Homem joga tinta vermelha sobre quadro ‘A Noite Estrelada’, de Van Gogh, em Nova York",
-  "fonte": "Estadão",
-  "ts": 1798856426.0,
   "secao": "Mundo"
  }
 ]
