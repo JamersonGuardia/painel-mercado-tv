@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia",
-  "fonte": "G1",
-  "ts": 1798834128.0,
+  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
+  "fonte": "CNN Brasil",
+  "ts": 1798730381.0,
   "secao": "Brasil"
  },
  {
@@ -24,27 +24,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
+  "titulo": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia",
   "fonte": "G1",
-  "ts": 1798823493.0,
+  "ts": 1798834128.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
-  "fonte": "BBC",
-  "ts": 1798815341.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
-  "fonte": "CNN Brasil",
-  "ts": 1798730381.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
-  "fonte": "Vatican News",
-  "ts": 1798798722.0,
+  "titulo": "Opinião - Álvaro Machado Dias: Morreu António Damásio, venceu o corticocentrismo",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798838580.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Mundo celebra a chegada de 2027 com espetáculos de luzes e fogos; veja imagens",
-  "fonte": "R7",
-  "ts": 1798828091.0,
+  "titulo": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
+  "fonte": "BBC",
+  "ts": 1798815341.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
-  "fonte": "G1",
-  "ts": 1798802081.0,
+  "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
+  "fonte": "Vatican News",
+  "ts": 1798798722.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
+  "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
   "fonte": "G1",
-  "ts": 1798723415.0,
+  "ts": 1798802081.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798808520.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Mundo celebra a chegada de 2027 com espetáculos de luzes e fogos; veja imagens",
+  "fonte": "R7",
+  "ts": 1798847461.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave",
+  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
   "fonte": "G1",
-  "ts": 1798834311.0,
+  "ts": 1798723415.0,
   "secao": "Mundo"
  }
 ]

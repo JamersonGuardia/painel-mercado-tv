@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "Petróleo sobe 48% em 2026 e novos ataques ao Irã deixam mercado em alerta",
+  "fonte": "Terra Brasil Notícias",
+  "ts": 1798849511.0
+ },
+ {
+  "titulo": "Preços dos combustíveis hoje (2 de janeiro de 2027): Previsão de queda nos preços mundiais do petróleo.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798847241.0
+ },
+ {
+  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
+  "fonte": "Jornal O Sul",
+  "ts": 1798841689.0
+ },
+ {
   "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
   "fonte": "CGN",
   "ts": 1798835640.0
@@ -108,20 +123,5 @@
   "titulo": "Petróleo fecha 2026 em alta com Brent a US$ 90,33 após ameaças dos EUA",
   "fonte": "Tribuna do Paraná",
   "ts": 1798751220.0
- },
- {
-  "titulo": "Petróleo sobe com risco de ataques dos EUA ao Irã",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798750800.0
- },
- {
-  "titulo": "Petróleo salta quase 50% em 2026 com tensão no Irã",
-  "fonte": "Jornal de Brasília",
-  "ts": 1798750682.0
- },
- {
-  "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã",
-  "fonte": "Gazeta do Povo",
-  "ts": 1798749900.0
  }
 ]
