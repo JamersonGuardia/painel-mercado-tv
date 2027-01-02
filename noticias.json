@@ -40,11 +40,6 @@
   "ts": 1798845998.0
  },
  {
-  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
-  "fonte": "Jornal O Sul",
-  "ts": 1798841689.0
- },
- {
   "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
   "fonte": "CGN",
   "ts": 1798835640.0
@@ -105,11 +100,6 @@
   "ts": 1798790400.0
  },
  {
-  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
-  "fonte": "Acionista.com.br",
-  "ts": 1798790352.0
- },
- {
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
   "fonte": "Diario Economico",
   "ts": 1798790230.0
@@ -123,5 +113,15 @@
   "titulo": "Preços dos combustíveis hoje, 1º de janeiro de 2027: O preço do petróleo bruto dispara, e os preços da gasolina e do diesel no mercado interno aumentam pela segunda vez consecutiva.",
   "fonte": "Vietnam.vn",
   "ts": 1798779365.0
+ },
+ {
+  "titulo": "Petróleo encerra 2026 com alta de 48% devido a conflitos no Oriente Médio",
+  "fonte": "boca.com.br",
+  "ts": 1798761083.0
+ },
+ {
+  "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",
+  "fonte": "melhorinvestimento.net",
+  "ts": 1798757356.0
  }
 ]
