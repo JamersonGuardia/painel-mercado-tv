@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Tráfego em Ormuz paralisa e portos suspendem operações",
+  "fonte": "ECO",
+  "ts": 1798889636.0
+ },
+ {
   "titulo": "Irã diz que 13 navios bateram em minas perto de Ormuz em duas noites",
   "fonte": "O Cafezinho",
   "ts": 1798884000.0
@@ -68,10 +73,5 @@
   "titulo": "Irã comunica incêndios em dois superpetroleiros por minas navais no estreito de Ormuz",
   "fonte": "Demócrata",
   "ts": 1798823069.0
- },
- {
-  "titulo": "Estreito de Ormuz: Irã diz que 13 embarcações são atingidas",
-  "fonte": "comunhao.com.br",
-  "ts": 1798797472.0
  }
 ]

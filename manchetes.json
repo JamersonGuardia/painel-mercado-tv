@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
-  "fonte": "O GLOBO",
-  "ts": 1798843489.0,
+  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
+  "fonte": "Campo Grande News",
+  "ts": 1798815540.0,
   "secao": "Brasil"
  },
  {
@@ -12,15 +12,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
-  "fonte": "Campo Grande News",
-  "ts": 1798815540.0,
+  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
+  "fonte": "O GLOBO",
+  "ts": 1798843489.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "VÍDEO: repórter é atingida por bombardeio durante entrada ao vivo no Iraque",
+  "titulo": "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
   "fonte": "G1",
   "ts": 1798886087.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Prefeitos planejam ação conjunta para pressionar concessionárias por maior agilidade na normalização do fornecimento de luz",
+  "fonte": "GZH",
+  "ts": 1798856195.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Manifestante joga tinta vermelha sobre o quadro 'A Noite Estrelada', de Van Gogh, em Nova York",
+  "fonte": "Casa Vogue",
+  "ts": 1798862261.0,
   "secao": "Mundo"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Como está o abastecimento de água e luz em Porto Alegre após temporal",
-  "fonte": "GZH",
-  "ts": 1798844049.0,
+  "titulo": "Salário-paternidade começa a valer nesta sexta-feira (1º); saiba quem tem direito e como pedir",
+  "fonte": "Jovem Pan",
+  "ts": 1798839770.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +72,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
-  "fonte": "G1",
-  "ts": 1798851054.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1798805977.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula terá mais espaço para governar e ala radical do bolsonarismo ficará isolada, diz Abranches",
-  "fonte": "Estadão",
-  "ts": 1798878600.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
-  "fonte": "G1",
-  "ts": 1798870992.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
   "fonte": "Agência Brasil",
   "ts": 1798835280.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
-  "fonte": "Terra",
-  "ts": 1798797780.0,
+  "titulo": "Irã diz que atacará qualquer petroleiro que atracar nos golfos Pérsico e de Omã no fim da tarde de sábado",
+  "fonte": "CNN Brasil",
+  "ts": 1798858512.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Notícias",
+  "fonte": "CGE-SP",
+  "ts": 1798838813.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1798805977.0,
   "secao": "Mundo"
  }
 ]
