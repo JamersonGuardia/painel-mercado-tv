@@ -50,11 +50,6 @@
   "ts": 1798845998.0
  },
  {
-  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
-  "fonte": "Jornal O Sul",
-  "ts": 1798841689.0
- },
- {
   "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
   "fonte": "CGN",
   "ts": 1798835640.0
@@ -123,5 +118,10 @@
   "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
   "fonte": "Diario Economico",
   "ts": 1798790230.0
+ },
+ {
+  "titulo": "Análise: a \"frágil torre de Jenga\" que ainda segura os preços do petróleo",
+  "fonte": "CNN Brasil",
+  "ts": 1798784328.0
  }
 ]
