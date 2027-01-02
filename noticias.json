@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Em meio a novos ataques, analistas dizem que os preços do petróleo podem ultrapassar os US$ 100 novamente",
+  "fonte": "Times Brasil | CNBC",
+  "ts": 1798895340.0
+ },
+ {
   "titulo": "Economia: Ataques ao Irã podem elevar o petróleo",
   "fonte": "Portal Terra da Luz",
   "ts": 1798894538.0
@@ -23,11 +28,6 @@
   "titulo": "Brent pode chegar perto de US$ 100 com ataques ao Irã",
   "fonte": "SpaceMoney",
   "ts": 1798889880.0
- },
- {
-  "titulo": "Óleo lubrificante dispara +17,26% e conserto sobe +9,21%, enquanto pneus caem -4,87% — custo real é R$ 1,48/km",
-  "fonte": "PIRANOT",
-  "ts": 1798879200.0
  },
  {
   "titulo": "Mercado de óleos para engrenagens de turbinas eólicas na Argentina: Tamanho, Tendências e Previsão até 2035",
@@ -100,9 +100,9 @@
   "ts": 1798848599.0
  },
  {
-  "titulo": "Daniel Camargos: Lula pretere Marina e dá à Petrobras um aliado no Ministério do Meio Ambiente",
-  "fonte": "CartaCapital",
-  "ts": 1798848420.0
+  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
+  "fonte": "Jornal O Sul",
+  "ts": 1798841689.0
  },
  {
   "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
