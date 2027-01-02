@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Ataque contra o Irã pode elevar petróleo Brent a US$ 100",
+  "fonte": "Blog do Robson Pires",
+  "ts": 1798912448.0
+ },
+ {
   "titulo": "Petróleo pode chegar a US$ 100 após ataques ao Irã",
   "fonte": "Blog do Waldiney Passos",
   "ts": 1798905914.0
@@ -15,9 +20,19 @@
   "ts": 1798903756.0
  },
  {
+  "titulo": "Brent chega a US$ 99,07 neste sábado com Ormuz parado",
+  "fonte": "SpaceMoney",
+  "ts": 1798902660.0
+ },
+ {
   "titulo": "Até onde o preço do petróleo pode subir após ataques ao Irã?",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1798899123.0
+ },
+ {
+  "titulo": "Brent pode voltar a U.S.$ 100 com ameaça ao tráfego no Golfo Pérsico",
+  "fonte": "Traders Union",
+  "ts": 1798898143.0
  },
  {
   "titulo": "Em meio a novos ataques, analistas dizem que os preços do petróleo podem ultrapassar os US$ 100 novamente",
@@ -108,20 +123,5 @@
   "titulo": "Petróleo sobe 48% em 2026 e novos ataques ao Irã deixam mercado em alerta",
   "fonte": "Terra Brasil Notícias",
   "ts": 1798849511.0
- },
- {
-  "titulo": "Petróleo sobe 48% em 2026 e guerra com Irã ainda dita preço",
-  "fonte": "SpaceMoney",
-  "ts": 1798849200.0
- },
- {
-  "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
-  "fonte": "InfoMoney",
-  "ts": 1798848599.0
- },
- {
-  "titulo": "Daniel Camargos: Lula pretere Marina e dá à Petrobras um aliado no Ministério do Meio Ambiente",
-  "fonte": "CartaCapital",
-  "ts": 1798848420.0
  }
 ]
