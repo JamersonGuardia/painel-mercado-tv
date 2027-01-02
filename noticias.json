@@ -1,8 +1,18 @@
 [
  {
+  "titulo": "Petrobras conclui compra de área de Argonauta e amplia participação em Jubarte para 98,11%",
+  "fonte": "CPG Click Petróleo e Gás",
+  "ts": 1798854780.0
+ },
+ {
   "titulo": "Brent a US$ 90,33: petróleo reabre domingo após novos ataques ao Irã",
   "fonte": "ativovirtual.com.br",
   "ts": 1798849997.0
+ },
+ {
+  "titulo": "Petróleo tem maior alta anual desde 2021 e mercado segue atento à guerra com o Irã",
+  "fonte": "Traders Union",
+  "ts": 1798849529.0
  },
  {
   "titulo": "Petróleo sobe 48% em 2026 e novos ataques ao Irã deixam mercado em alerta",
@@ -113,15 +123,5 @@
   "titulo": "Petróleo Brent sobe 7,13% no último pregão e fecha 2026 com alta de 48%; veja o barril em reais",
   "fonte": "melhorinvestimento.net",
   "ts": 1798757356.0
- },
- {
-  "titulo": "Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33",
-  "fonte": "redeutv.com.br",
-  "ts": 1798753200.0
- },
- {
-  "titulo": "Petróleo Brent salta 7,1% no fechamento de 31/12/2026",
-  "fonte": "Imprensa 24h",
-  "ts": 1798752458.0
  }
 ]
