@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem são os líderes iranianos mortos em ataque de Israel e EUA",
-  "fonte": "Poder360",
-  "ts": 1798900448.0,
+  "titulo": "Trump diz que líder supremo do Irã, Mojtaba Khamenei, está morto; regime iraniano ainda não confirmou",
+  "fonte": "G1",
+  "ts": 1798911120.0,
   "secao": "Mundo"
  },
  {
@@ -18,27 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques dos EUA e Israel ao Irã, que ameaça atingir portos petrolíferos do Golfo",
+  "titulo": "Após ofensiva dos EUA e de Israel, Irã ataca países vizinhos; Trump diz que não quer negociar",
+  "fonte": "Estadão",
+  "ts": 1798896960.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Sem luz há 48 horas, moradores do Leme improvisam mudanças e acumulam prejuízos: 'Parece fim do mundo'",
   "fonte": "O GLOBO",
-  "ts": 1798904509.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "No Rio, 17 mil seguem sem luz; prédio de Copacabana recorre a ‘chupeta’ para ter água",
-  "fonte": "G1",
-  "ts": 1798900461.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Embarcaram para Tel Aviv e voltaram para Nova Jersey: como o fechamento do céu no Oriente Médio criou um 'voo fantasma' de 6 horas",
-  "fonte": "CNN Brasil",
-  "ts": 1798900486.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "São Paulo sai da onda de calor e tem queda nas temperaturas; veja previsão",
-  "fonte": "Jovem Pan",
-  "ts": 1798895999.0,
+  "ts": 1798912750.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
-  "fonte": "Campo Grande News",
-  "ts": 1798815540.0,
+  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+  "fonte": "Estadão",
+  "ts": 1798837200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Explosões são ouvidas em Dubai; Arábia Saudita intercepta cinco mísseis iranianos",
+  "fonte": "Jovem Pan",
+  "ts": 1798856395.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "São Paulo sai da onda de calor e tem queda nas temperaturas; veja previsão",
+  "fonte": "Jovem Pan",
+  "ts": 1798895999.0,
   "secao": "Brasil"
  },
  {
@@ -60,39 +60,39 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Caso Thays: mototaxista confessa morte de estudante desaparecida em viagem do Recife para João Pessoa",
-  "fonte": "G1",
-  "ts": 1798905302.0,
+  "titulo": "Justiça manda soltar Lindemberg Alves, que ficará livre até 4 de janeiro",
+  "fonte": "O GLOBO",
+  "ts": 1798904052.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Repórter é atingida por bombardeio no Iraque durante entrada ao vivo; veja o vídeo",
-  "fonte": "R7",
-  "ts": 1798896463.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Lula deixa fora do governo aliados que ajudaram a construir seu projeto em São Paulo",
-  "fonte": "Jornal Correio",
-  "ts": 1798876800.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Homem joga tinta vermelha em \"A Noite Estrelada\", de Van Gogh, em museu de Nova York",
-  "fonte": "GZH",
-  "ts": 1798896033.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-  "fonte": "Estadão",
-  "ts": 1798837200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã ataca base britânica em Chipre; França envia navio de guerra",
+  "titulo": "Projéteis são abatidos em Chipre, elevando temor de guerra ampliada",
   "fonte": "Folha de S.Paulo",
   "ts": 1798900380.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Moradores voltam a fazer protestos por falta de luz no RS após iniciarem 2027 no escuro",
+  "fonte": "GZH",
+  "ts": 1798896913.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Manifestante joga tinta vermelha sobre ‘A Noite Estrelada’, de Van Gogh, em museu de Nova York; vídeo",
+  "fonte": "O GLOBO",
+  "ts": 1798882212.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
+  "fonte": "Campo Grande News",
+  "ts": 1798815540.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Repórter passa por cirurgia de emergência após ser atingida por bombardeio durante transmissão ao vivo no Iraque; vídeo",
+  "fonte": "O GLOBO",
+  "ts": 1798897532.0,
   "secao": "Mundo"
  }
 ]

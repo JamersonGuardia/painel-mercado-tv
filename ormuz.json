@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Irão volta a fechar o Estreito de Ormuz: preço do petróleo arrisca ultrapassar US$100?",
+  "fonte": "IDNFinancials",
+  "ts": 1798912800.0
+ },
+ {
   "titulo": "Irã amplia restrições em Hormuz e veta carregamento de petróleo e gás",
   "fonte": "UOL Notícias",
   "ts": 1798911333.0
@@ -8,6 +13,11 @@
   "titulo": "Crise no estreito de Ormuz pode pesar no bolso dos brasileiros",
   "fonte": "CNN Brasil",
   "ts": 1798906069.0
+ },
+ {
+  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques ao Irã",
+  "fonte": "Bnews",
+  "ts": 1798905333.0
  },
  {
   "titulo": "Irã diz que novos ataques dos EUA inviabilizaram proposta de reabertura de Ormuz",
@@ -63,15 +73,5 @@
   "titulo": "Tráfego no Estreito de Ormuz é interrompido após ataques ao Irã",
   "fonte": "Portal VV8",
   "ts": 1798897608.0
- },
- {
-  "titulo": "Estreito de Ormuz tem tráfego paralisado após ataques ao Irã",
-  "fonte": "Metrópoles",
-  "ts": 1798897260.0
- },
- {
-  "titulo": "Ataques dos EUA fecham Estreito de Ormuz e paralisam fluxo de petróleo",
-  "fonte": "Brasil 247",
-  "ts": 1798897254.0
  }
 ]
