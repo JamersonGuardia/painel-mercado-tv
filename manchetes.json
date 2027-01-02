@@ -24,9 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
-  "fonte": "Terra",
-  "ts": 1798825980.0,
+  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
+  "fonte": "O GLOBO",
+  "ts": 1798843489.0,
   "secao": "Brasil"
  },
  {
@@ -36,9 +36,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Prefeitos planejam ação conjunta para pressionar concessionárias por maior agilidade na normalização do fornecimento de luz",
-  "fonte": "GZH",
-  "ts": 1798856195.0,
+  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
+  "fonte": "Campo Grande News",
+  "ts": 1798815540.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
+  "fonte": "G1",
+  "ts": 1798871725.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+  "fonte": "Terra",
+  "ts": 1798825980.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
-  "fonte": "O GLOBO",
-  "ts": 1798843489.0,
+  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+  "fonte": "Estadão",
+  "ts": 1798837200.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
-  "fonte": "Campo Grande News",
-  "ts": 1798815540.0,
+  "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+  "fonte": "Agência Brasil",
+  "ts": 1798808400.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-  "fonte": "Agência Brasil",
-  "ts": 1798808400.0,
+  "titulo": "Calor e risco de tempestades no Sul e Sudeste marcam 1º dia do ano",
+  "fonte": "Poder360",
+  "ts": 1798808226.0,
   "secao": "Brasil"
  },
  {
   "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
   "fonte": "G1",
   "ts": 1798862423.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-  "fonte": "Estadão",
-  "ts": 1798837200.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
-  "fonte": "R7",
-  "ts": 1798838720.0,
   "secao": "Mundo"
  }
 ]

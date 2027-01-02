@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços do petróleo oscilam drasticamente, e o Bitcoin cai abaixo de 47.000.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798872147.0
+ },
+ {
   "titulo": "Analistas preveem novo salto do petróleo após Trump atacar o Irã",
   "fonte": "TV Sim Brasil",
   "ts": 1798864252.0
@@ -53,11 +58,6 @@
   "titulo": "Ataques ao Irã ameaçam provocar novo salto do petróleo, além de “ciclo de hostilidades crescentes em toda região”, dizem analistas",
   "fonte": "CNN Brasil",
   "ts": 1798845998.0
- },
- {
-  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
-  "fonte": "Jornal O Sul",
-  "ts": 1798841689.0
  },
  {
   "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
@@ -120,8 +120,8 @@
   "ts": 1798790400.0
  },
  {
-  "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas",
-  "fonte": "Acionista.com.br",
-  "ts": 1798790352.0
+  "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
+  "fonte": "Diario Economico",
+  "ts": 1798790230.0
  }
 ]
