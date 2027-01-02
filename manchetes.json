@@ -1,26 +1,26 @@
 [
  {
-  "titulo": "Inmet alerta para tempestade com possibilidade de granizo em mais de 120 cidades da Paraíba; veja lista",
+  "titulo": "Imagens mostram maquiador deixando boate antes de ser encontrado morto em SP",
   "fonte": "G1",
-  "ts": 1798889540.0,
+  "ts": 1798912489.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump diz que líder supremo do Irã, Mojtaba Khamenei, está morto; regime iraniano ainda não confirmou",
+  "titulo": "Quem é Mojtaba Khamenei, líder supremo do Irã que Trump diz ter sido morto em ataque",
   "fonte": "G1",
-  "ts": 1798911120.0,
+  "ts": 1798911785.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Maquiador Edu Hyde é encontrado morto na região central de SP",
-  "fonte": "Jovem Pan",
-  "ts": 1798896768.0,
+  "titulo": "Inmet emite aviso de perigo para tempestade em 21 Estados no sábado",
+  "fonte": "Poder360",
+  "ts": 1798836426.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Após ofensiva dos EUA e de Israel, Irã ataca países vizinhos; Trump diz que não quer negociar",
+  "titulo": "Ataques do Irã a petroleiros mudaram a forma como o petróleo é transportado",
   "fonte": "Estadão",
-  "ts": 1798896960.0,
+  "ts": 1798895355.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Novo Congresso dos EUA pode parar Trump? Entenda o que muda no domingo (3)",
+  "titulo": "Embarcaram para Tel Aviv e voltaram para Nova Jersey: como o fechamento do céu no Oriente Médio criou um 'voo fantasma' de 6 horas",
   "fonte": "CNN Brasil",
-  "ts": 1798883990.0,
+  "ts": 1798900486.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosões são ouvidas em Dubai; Arábia Saudita intercepta cinco mísseis iranianos",
-  "fonte": "Jovem Pan",
-  "ts": 1798856395.0,
+  "titulo": "Novo Congresso dos EUA pode parar Trump? Entenda o que muda no domingo (3)",
+  "fonte": "CNN Brasil",
+  "ts": 1798883990.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Projéteis são abatidos em Chipre, elevando temor de guerra ampliada",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798900380.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Moradores voltam a fazer protestos por falta de luz no RS após iniciarem 2027 no escuro",
+  "titulo": "Homem joga tinta vermelha em \"A Noite Estrelada\", de Van Gogh, em museu de Nova York",
   "fonte": "GZH",
-  "ts": 1798896913.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Manifestante joga tinta vermelha sobre ‘A Noite Estrelada’, de Van Gogh, em museu de Nova York; vídeo",
-  "fonte": "O GLOBO",
-  "ts": 1798882212.0,
+  "ts": 1798896033.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Repórter passa por cirurgia de emergência após ser atingida por bombardeio durante transmissão ao vivo no Iraque; vídeo",
-  "fonte": "O GLOBO",
-  "ts": 1798897532.0,
+  "titulo": "União Europeia convoca reunião de emergência para tratar sobre guerra no Irã",
+  "fonte": "CNN Brasil",
+  "ts": 1798903489.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Caso Thays: mototaxista confessa morte de estudante desaparecida em viagem do Recife para João Pessoa",
+  "fonte": "G1",
+  "ts": 1798905302.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã ataca base britânica em Chipre; França envia navio de guerra",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798900380.0,
   "secao": "Mundo"
  }
 ]

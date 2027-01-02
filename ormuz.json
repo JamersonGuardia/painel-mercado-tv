@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Porto do Açu chega a 1 milhão de barris por dia após bloqueio de Ormuz",
+  "fonte": "CompreRural",
+  "ts": 1798915149.0
+ },
+ {
   "titulo": "Irão volta a fechar o Estreito de Ormuz: preço do petróleo arrisca ultrapassar US$100?",
   "fonte": "IDNFinancials",
   "ts": 1798912800.0
@@ -15,11 +20,6 @@
   "ts": 1798906069.0
  },
  {
-  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques ao Irã",
-  "fonte": "Bnews",
-  "ts": 1798905333.0
- },
- {
   "titulo": "Irã diz que novos ataques dos EUA inviabilizaram proposta de reabertura de Ormuz",
   "fonte": "Vero Notícias",
   "ts": 1798905153.0
@@ -28,11 +28,6 @@
   "titulo": "EUA interrompem apoio a navios no estreito de Ormuz após ataques ao Irã",
   "fonte": "O Tempo",
   "ts": 1798904888.0
- },
- {
-  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques dos EUA e Israel ao Irã, que ameaça atingir portos petrolíferos do Golfo",
-  "fonte": "O GLOBO",
-  "ts": 1798904509.0
  },
  {
   "titulo": "EUA suspendem apoio de segurança a navios no Estreito de Ormuz",
@@ -73,5 +68,10 @@
   "titulo": "Tráfego no Estreito de Ormuz é interrompido após ataques ao Irã",
   "fonte": "Portal VV8",
   "ts": 1798897608.0
+ },
+ {
+  "titulo": "Estreito de Ormuz tem tráfego paralisado após ataques ao Irã",
+  "fonte": "Metrópoles",
+  "ts": 1798897260.0
  }
 ]

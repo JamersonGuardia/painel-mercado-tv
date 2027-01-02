@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Analistas esperam barril do petróleo acima dos US$ 100 na reabertura",
+  "fonte": "Valor Econômico",
+  "ts": 1798914750.0
+ },
+ {
   "titulo": "Ataque contra o Irã pode elevar petróleo Brent a US$ 100",
   "fonte": "Blog do Robson Pires",
   "ts": 1798912448.0
@@ -25,6 +30,11 @@
   "ts": 1798902660.0
  },
  {
+  "titulo": "Economia: Ataques ao Irã podem elevar o petróleo Analistas ouvidos pela CNN preveem aumento acentuado na reabertura; Brent fechou 2026 a US$ 90,33 e pode ir a US$ 100 se a energia da região for atingida",
+  "fonte": "Portal Terra da Luz",
+  "ts": 1798901699.0
+ },
+ {
   "titulo": "Até onde o preço do petróleo pode subir após ataques ao Irã?",
   "fonte": "ISTOÉ DINHEIRO",
   "ts": 1798899123.0
@@ -38,11 +48,6 @@
   "titulo": "Em meio a novos ataques, analistas dizem que os preços do petróleo podem ultrapassar os US$ 100 novamente",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798895340.0
- },
- {
-  "titulo": "Economia: Ataques ao Irã podem elevar o petróleo Analistas ouvidos pela CNN preveem aumento acentuado na reabertura; Brent fechou 2026 a US$ 90,33 e pode ir a US$ 100 se a energia da região for atingida",
-  "fonte": "Portal Terra da Luz",
-  "ts": 1798894538.0
  },
  {
   "titulo": "Petrobras (PETR4) prevê até US$ 60 bilhões em dividendos até 2031; veja o que esperar",
@@ -118,10 +123,5 @@
   "titulo": "Petróleo tem maior alta anual desde 2021 e mercado segue atento à guerra com o Irã",
   "fonte": "Traders Union",
   "ts": 1798849529.0
- },
- {
-  "titulo": "Petróleo sobe 48% em 2026 e novos ataques ao Irã deixam mercado em alerta",
-  "fonte": "Terra Brasil Notícias",
-  "ts": 1798849511.0
  }
 ]
