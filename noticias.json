@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Até onde o preço do petróleo pode subir após ataques ao Irã?",
+  "fonte": "ISTOÉ DINHEIRO",
+  "ts": 1798899123.0
+ },
+ {
   "titulo": "Em meio a novos ataques, analistas dizem que os preços do petróleo podem ultrapassar os US$ 100 novamente",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798895340.0
@@ -28,6 +33,11 @@
   "titulo": "Brent pode chegar perto de US$ 100 com ataques ao Irã",
   "fonte": "SpaceMoney",
   "ts": 1798889880.0
+ },
+ {
+  "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+  "fonte": "G1",
+  "ts": 1798889123.0
  },
  {
   "titulo": "Mercado de óleos para engrenagens de turbinas eólicas na Argentina: Tamanho, Tendências e Previsão até 2035",
@@ -113,15 +123,5 @@
   "titulo": "Dono manda Lamborghini do Catar a Londres de avião só para trocar o óleo; só o transporte custou R$ 170 mil",
   "fonte": "Notícias Automotivas",
   "ts": 1798833645.0
- },
- {
-  "titulo": "Preocupações com interrupções no abastecimento sustentam o sentimento em relação ao petróleo Brent, enquanto a incerteza geopolítica influencia os mercados de petróleo",
-  "fonte": "Traders Union",
-  "ts": 1798826557.0
- },
- {
-  "titulo": "Os preços mundiais do petróleo dispararam na última sessão de negociação do ano; que cenários nos aguardam em 2027?",
-  "fonte": "Vietnam.vn",
-  "ts": 1798824605.0
  }
 ]

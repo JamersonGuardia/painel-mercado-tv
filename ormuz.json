@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "EUA suspendem apoio a navios no Estreito de Ormuz",
+  "fonte": "Revista Oeste",
+  "ts": 1798899722.0
+ },
+ {
+  "titulo": "Irã revela acordo secreto para liberar Estreito de Ormuz antes de novos ataques dos EUA",
+  "fonte": "CNN Brasil",
+  "ts": 1798899286.0
+ },
+ {
   "titulo": "EUA suspendem proteção a navios no Estreito de Ormuz após ataques ao Irã",
   "fonte": "Vero Notícias",
   "ts": 1798897617.0
@@ -63,15 +73,5 @@
   "titulo": "Incêndio atinge superpetroleiros após explosões no Estreito de Ormuz",
   "fonte": "Diário Político",
   "ts": 1798891897.0
- },
- {
-  "titulo": "Riscos no Estreito de Ormuz aumentam após EUA suspenderem apoio à navegação",
-  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-  "ts": 1798891380.0
- },
- {
-  "titulo": "EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã, diz agência",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798891020.0
  }
 ]
