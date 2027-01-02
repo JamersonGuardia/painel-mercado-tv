@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Tráfego no Estreito de Ormuz volta a parar depois de ataques ao Irã",
+  "fonte": "Revista Oeste",
+  "ts": 1798900263.0
+ },
+ {
   "titulo": "EUA suspendem apoio a navios no Estreito de Ormuz",
   "fonte": "Revista Oeste",
   "ts": 1798899722.0
@@ -68,10 +73,5 @@
   "titulo": "Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas",
   "fonte": "InfoMoney",
   "ts": 1798892449.0
- },
- {
-  "titulo": "Incêndio atinge superpetroleiros após explosões no Estreito de Ormuz",
-  "fonte": "Diário Político",
-  "ts": 1798891897.0
  }
 ]

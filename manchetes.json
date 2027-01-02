@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Apagão no Rio: cidade ainda tem mais de 30 mil imóveis sem luz; mais um bueiro explode em Copacabana",
-  "fonte": "O GLOBO",
-  "ts": 1798887500.0,
+  "titulo": "Edu Hyde, maquiador de famosos, é encontrado morto em calçada na Zona Oeste de SP",
+  "fonte": "G1",
+  "ts": 1798891407.0,
   "secao": "Brasil"
  },
  {
@@ -12,21 +12,21 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Três dias após tempestade com duas mortes, mais de 80 mil imóveis seguem sem luz no RS",
-  "fonte": "G1",
-  "ts": 1798887297.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques dos EUA e Israel ao Irã, que ameaça atingir portos petrolíferos do Golfo",
-  "fonte": "O GLOBO",
-  "ts": 1798892922.0,
-  "secao": "Mundo"
- },
- {
   "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
   "fonte": "Agência Brasil",
   "ts": 1798835280.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+  "fonte": "G1",
+  "ts": 1798899299.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Apagão no Rio: cidade ainda tem mais de 30 mil imóveis sem luz; mais um bueiro explode em Copacabana",
+  "fonte": "O GLOBO",
+  "ts": 1798891002.0,
   "secao": "Brasil"
  },
  {
@@ -42,33 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Diante de uma nova ordem política, Trump demonstra que ainda pode definir a agenda",
-  "fonte": "Estadão",
-  "ts": 1798890420.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Edu Hyde, maquiador de famosos, é encontrado morto em calçada na Zona Oeste de SP",
-  "fonte": "G1",
-  "ts": 1798891407.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
-  "fonte": "BBC",
-  "ts": 1798841111.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Pela primeira vez, Brasil terá posse presidencial em 5 de janeiro; veja roteiro completo",
-  "fonte": "CNN Brasil",
-  "ts": 1798870526.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Três instalações nucleares do Irã foram alvo de ataques dos EUA e de Israel",
-  "fonte": "G1",
-  "ts": 1798891021.0,
+  "titulo": "Casa Branca diz que Irã tinha planos para matar Trump e JD Vance",
+  "fonte": "Poder360",
+  "ts": 1798895533.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +54,33 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Manifestante joga tinta sobre 'A Noite Estrelada', de Van Gogh, no MoMA; veja",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798855020.0,
+  "titulo": "Diante de uma nova ordem política, Trump demonstra que ainda pode definir a agenda",
+  "fonte": "Estadão",
+  "ts": 1798890420.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Prefeitos planejam ação conjunta para pressionar concessionárias por maior agilidade na normalização do fornecimento de luz",
+  "fonte": "GZH",
+  "ts": 1798856195.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Embaixadas dos EUA no Iraque, Arábia Saudita e Bahrein são alvos de ataques com drones",
+  "fonte": "G1",
+  "ts": 1798876953.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Inmet emite aviso de perigo para tempestade em 21 Estados no sábado",
+  "fonte": "Poder360",
+  "ts": 1798836426.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
+  "fonte": "BBC",
+  "ts": 1798841111.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
-  "fonte": "G1",
-  "ts": 1798851280.0,
+  "titulo": "Manifestante joga tinta sobre 'A Noite Estrelada', de Van Gogh, no MoMA; veja",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798855020.0,
   "secao": "Mundo"
  }
 ]
