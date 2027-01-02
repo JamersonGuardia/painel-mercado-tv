@@ -6,21 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Explosões são registradas em Teerã",
-  "fonte": "G1",
-  "ts": 1798843299.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
-  "fonte": "G1",
-  "ts": 1798823493.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
-  "fonte": "Poder360",
-  "ts": 1798833640.0,
+  "titulo": "EUA atacaram Irã com mísseis e drones em \"proporções raramente vistas na era moderna da guerra\", diz Trump",
+  "fonte": "CNN Brasil",
+  "ts": 1798845715.0,
   "secao": "Mundo"
  },
  {
@@ -30,15 +18,15 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
-  "fonte": "R7",
-  "ts": 1798838720.0,
+  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
+  "fonte": "Poder360",
+  "ts": 1798833640.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
-  "fonte": "CNN Brasil",
-  "ts": 1798730381.0,
+  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
+  "fonte": "G1",
+  "ts": 1798823493.0,
   "secao": "Brasil"
  },
  {
@@ -48,9 +36,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "\"Não é possível, nesse momento\", diz CEEE Equatorial sobre prazo para volta da luz no RS",
-  "fonte": "GZH",
-  "ts": 1798830715.0,
+  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
+  "fonte": "CNN Brasil",
+  "ts": 1798730381.0,
   "secao": "Brasil"
  },
  {
@@ -60,27 +48,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Bombeiros encontram barco e mergulhadores tentam encontrar três desaparecidos",
-  "fonte": "O GLOBO",
-  "ts": 1798825617.0,
+  "titulo": "Porto Alegre decreta situação de emergência após temporal com ventos superiores a 100 km/h",
+  "fonte": "Correio do Povo",
+  "ts": 1798823531.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cidades ao redor do mundo já comemoram o Ano-Novo com fogos de artifício; veja onde já é 2027",
-  "fonte": "Estadão",
-  "ts": 1798731960.0,
+  "titulo": "Mundo celebra a chegada de 2027 com espetáculos de luzes e fogos; veja imagens",
+  "fonte": "R7",
+  "ts": 1798828091.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Comlurb recolhe 753 toneladas de lixo no réveillon em Copacabana",
+  "titulo": "Após réveillon, Light desliga energia por 'segurança' e deixa 18,4 mil clientes em Copacabana sem luz; no Rio, número chega a 38,8 mil",
   "fonte": "G1",
-  "ts": 1798814255.0,
+  "ts": 1798801585.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Reino Unido anuncia retirada de pessoal diplomático do Irã",
-  "fonte": "UOL Notícias",
-  "ts": 1798834655.0,
+  "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+  "fonte": "G1",
+  "ts": 1798802081.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Bombardeio militar contra grupo narcotraficante deixa 29 mortos na Colômbia",
+  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
   "fonte": "G1",
-  "ts": 1798831056.0,
+  "ts": 1798723415.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Réveillon deixa 1,6 mil toneladas de lixo no Rio; Copacabana concentra quase metade do total",
+  "fonte": "O GLOBO",
+  "ts": 1798811021.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Caminhão explode em Nova York e deixa 8 feridos, 2 em estado grave",
+  "fonte": "G1",
+  "ts": 1798834311.0,
   "secao": "Mundo"
  }
 ]
