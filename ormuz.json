@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Aiatolá ordena continuar ataques; Irã fecha Hormuz e destrói refinarias no Golfo",
+  "fonte": "Diário Causa Operária",
+  "ts": 1798917060.0
+ },
+ {
+  "titulo": "Estreito de Ormuz está outra vez fechado: \"Quando os mercados financeiros abrirem na segunda-feira o preço do petróleo vai disparar\"",
+  "fonte": "CNN Portugal",
+  "ts": 1798916417.0
+ },
+ {
   "titulo": "Porto do Açu chega a 1 milhão de barris por dia após bloqueio de Ormuz",
   "fonte": "CompreRural",
   "ts": 1798915149.0
@@ -18,6 +28,11 @@
   "titulo": "Crise no estreito de Ormuz pode pesar no bolso dos brasileiros",
   "fonte": "CNN Brasil",
   "ts": 1798906069.0
+ },
+ {
+  "titulo": "Tráfego no Estreito de Ormuz volta a parar após ataques ao Irã",
+  "fonte": "Bnews",
+  "ts": 1798905333.0
  },
  {
   "titulo": "Irã diz que novos ataques dos EUA inviabilizaram proposta de reabertura de Ormuz",
@@ -58,20 +73,5 @@
   "titulo": "Irã revela acordo secreto para liberar Estreito de Ormuz antes de novos ataques dos EUA",
   "fonte": "CNN Brasil",
   "ts": 1798899286.0
- },
- {
-  "titulo": "EUA suspendem proteção a navios no Estreito de Ormuz após ataques ao Irã",
-  "fonte": "Vero Notícias",
-  "ts": 1798897617.0
- },
- {
-  "titulo": "Tráfego no Estreito de Ormuz é interrompido após ataques ao Irã",
-  "fonte": "Portal VV8",
-  "ts": 1798897608.0
- },
- {
-  "titulo": "Estreito de Ormuz tem tráfego paralisado após ataques ao Irã",
-  "fonte": "Metrópoles",
-  "ts": 1798897260.0
  }
 ]

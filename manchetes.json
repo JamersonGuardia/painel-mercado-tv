@@ -36,6 +36,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "São Paulo sai da onda de calor e tem queda nas temperaturas; veja previsão",
+  "fonte": "Jovem Pan",
+  "ts": 1798895999.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Itamaraty emite alerta e orienta brasileiros a evitarem viagens para países do Oriente Médio após ataques ao Irã",
+  "fonte": "G1",
+  "ts": 1798910545.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
   "fonte": "Estadão",
   "ts": 1798837200.0,
@@ -48,9 +60,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "São Paulo sai da onda de calor e tem queda nas temperaturas; veja previsão",
-  "fonte": "Jovem Pan",
-  "ts": 1798895999.0,
+  "titulo": "Justiça manda soltar Lindemberg Alves após reconhecer que viagem ao litoral de SP durante saída temporária estava autorizada",
+  "fonte": "G1",
+  "ts": 1798902061.0,
   "secao": "Brasil"
  },
  {
@@ -60,21 +72,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Justiça manda soltar Lindemberg Alves, que ficará livre até 4 de janeiro",
-  "fonte": "O GLOBO",
-  "ts": 1798904052.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Homem joga tinta vermelha em \"A Noite Estrelada\", de Van Gogh, em museu de Nova York",
-  "fonte": "GZH",
-  "ts": 1798896033.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
-  "fonte": "Campo Grande News",
-  "ts": 1798815540.0,
+  "titulo": "Caso Thays: mototaxista confessa morte de estudante desaparecida em viagem do Recife para João Pessoa",
+  "fonte": "G1",
+  "ts": 1798905302.0,
   "secao": "Brasil"
  },
  {
@@ -84,15 +84,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Caso Thays: mototaxista confessa morte de estudante desaparecida em viagem do Recife para João Pessoa",
-  "fonte": "G1",
-  "ts": 1798905302.0,
+  "titulo": "Frente fria faz temperatura cair a partir deste sábado, podendo trazer chuva e levar embora onda de calor extremo",
+  "fonte": "O GLOBO",
+  "ts": 1798875000.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã ataca base britânica em Chipre; França envia navio de guerra",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798900380.0,
+  "titulo": "Homem joga tinta vermelha sobre quadro ‘A Noite Estrelada’, de Van Gogh, em Nova York",
+  "fonte": "Estadão",
+  "ts": 1798856426.0,
   "secao": "Mundo"
  }
 ]
