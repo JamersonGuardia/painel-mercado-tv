@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Economia: Ataques ao Irã podem elevar o petróleo",
+  "fonte": "Portal Terra da Luz",
+  "ts": 1798894538.0
+ },
+ {
+  "titulo": "Petróleo pode chegar a US$ 100 após ataques ao Irã",
+  "fonte": "NCNews",
+  "ts": 1798893715.0
+ },
+ {
   "titulo": "Petrobras (PETR4) prevê até US$ 60 bilhões em dividendos até 2031; veja o que esperar",
   "fonte": "O Petróleo",
   "ts": 1798891047.0
@@ -13,6 +23,11 @@
   "titulo": "Brent pode chegar perto de US$ 100 com ataques ao Irã",
   "fonte": "SpaceMoney",
   "ts": 1798889880.0
+ },
+ {
+  "titulo": "Óleo lubrificante dispara +17,26% e conserto sobe +9,21%, enquanto pneus caem -4,87% — custo real é R$ 1,48/km",
+  "fonte": "PIRANOT",
+  "ts": 1798879200.0
  },
  {
   "titulo": "Mercado de óleos para engrenagens de turbinas eólicas na Argentina: Tamanho, Tendências e Previsão até 2035",
@@ -108,20 +123,5 @@
   "titulo": "Os preços mundiais do petróleo dispararam na última sessão de negociação do ano; que cenários nos aguardam em 2027?",
   "fonte": "Vietnam.vn",
   "ts": 1798824605.0
- },
- {
-  "titulo": "Petróleo em 2026 sobe 48% e Brent fecha a US$ 90,33; veja quanto o barril encareceu em reais",
-  "fonte": "melhorinvestimento.net",
-  "ts": 1798819474.0
- },
- {
-  "titulo": "Petrobras reduz em 20,9% preço médio do QAV a partir de hoje",
-  "fonte": "Times Brasil | CNBC",
-  "ts": 1798813680.0
- },
- {
-  "titulo": "Energia: Petróleo fecha 2026 a US$ 90, com alta de 48%",
-  "fonte": "Portal Terra da Luz",
-  "ts": 1798807797.0
  }
 ]
