@@ -1,5 +1,10 @@
 [
  {
+  "titulo": "Os preços do petróleo disparam e o Bitcoin cai abaixo de US$ 47.000 após o mais recente ataque ao Irã.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798875981.0
+ },
+ {
   "titulo": "Os preços do petróleo oscilam drasticamente, e o Bitcoin cai abaixo de 47.000.",
   "fonte": "Vietnam.vn",
   "ts": 1798872147.0
@@ -118,10 +123,5 @@
   "titulo": "Excedente de petróleo em 2027 no horizonte, mercado prepara-se para nova turbulência",
   "fonte": "IDNFinancials",
   "ts": 1798790400.0
- },
- {
-  "titulo": "Investigadores Transformam PVC Descartado em Matéria-Prima Para Produção de Lubrificantes",
-  "fonte": "Diario Economico",
-  "ts": 1798790230.0
  }
 ]

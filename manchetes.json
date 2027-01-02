@@ -6,21 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Trump: EUA atingiram local onde estava o Líder Supremo do Irã, Mojtaba Khamenei",
-  "fonte": "CNN Brasil",
-  "ts": 1798860658.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
-  "fonte": "O POVO",
-  "ts": 1798848240.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Entra em vigor lei do Reino Unido que proíbe venda de cigarros a nascidos a partir de 2009",
+  "titulo": "Aeroporto de Dubai, um dos mais movimentados do mundo, cancela voos após ataques dos EUA e Israel ao Irã",
   "fonte": "G1",
-  "ts": 1798850645.0,
+  "ts": 1798869035.0,
   "secao": "Mundo"
  },
  {
@@ -30,9 +18,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
-  "fonte": "Poder360",
-  "ts": 1798833640.0,
+  "titulo": "Vai completar 18 anos no Reino Unido em 2027? Você nunca poderá comprar cigarros",
+  "fonte": "CNN Brasil",
+  "ts": 1798813814.0,
   "secao": "Mundo"
  },
  {
@@ -42,21 +30,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
-  "fonte": "G1",
-  "ts": 1798871725.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Trabalhador cai durante montagem de estrutura para posse de Lula",
-  "fonte": "Terra",
-  "ts": 1798825980.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã diz que EUA e Israel atacaram instalação nuclear de Fordow",
-  "fonte": "UOL Notícias",
-  "ts": 1798860089.0,
+  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
+  "fonte": "Poder360",
+  "ts": 1798833640.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +42,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Como os cubanos chegam a quase 70 anos de revolução, dias após o ataque dos EUA a Havana",
-  "fonte": "BBC",
-  "ts": 1798833431.0,
+  "titulo": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
+  "fonte": "G1",
+  "ts": 1798871725.0,
   "secao": "Mundo"
  },
  {
-  "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
-  "fonte": "Agência Brasil",
-  "ts": 1798808400.0,
+  "titulo": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+  "fonte": "G1",
+  "ts": 1798851054.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
-  "fonte": "Vatican News",
-  "ts": 1798798722.0,
+  "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
+  "fonte": "G1",
+  "ts": 1798870992.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +66,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Como os cubanos chegam a quase 70 anos de revolução, dias após o ataque dos EUA a Havana",
+  "fonte": "BBC",
+  "ts": 1798833431.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Veja quem são os novos secretários regionais de Fortaleza",
+  "fonte": "O POVO",
+  "ts": 1798848240.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
   "fonte": "G1",
   "ts": 1798862423.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Porto Alegre decreta situação de emergência após temporal com ventos superiores a 100 km/h",
+  "fonte": "Correio do Povo",
+  "ts": 1798823531.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Papa no Angelus: a paz já existe e é dom de Deus",
+  "fonte": "Vatican News",
+  "ts": 1798798722.0,
   "secao": "Mundo"
  }
 ]
