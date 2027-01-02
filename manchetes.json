@@ -1,44 +1,20 @@
 [
  {
+  "titulo": "Três dias após tempestade com duas mortes, mais de 80 mil imóveis seguem sem luz no RS",
+  "fonte": "G1",
+  "ts": 1798887297.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ataques ao Irã: FOTOS e VÍDEOS vídeos mostram bombardeios e retaliação do país",
+  "fonte": "G1",
+  "ts": 1798890326.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Mega da Virada premia sete apostas e MS fica fora do rateio milionário",
   "fonte": "Campo Grande News",
   "ts": 1798815540.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Ministro iraniano diz que líder supremo do país está vivo; Mojtaba Khamenei foi alvo de ataque dos EUA",
-  "fonte": "G1",
-  "ts": 1798885070.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
-  "fonte": "O GLOBO",
-  "ts": 1798843489.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
-  "fonte": "G1",
-  "ts": 1798886087.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Prefeitos planejam ação conjunta para pressionar concessionárias por maior agilidade na normalização do fornecimento de luz",
-  "fonte": "GZH",
-  "ts": 1798856195.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Manifestante joga tinta vermelha sobre o quadro 'A Noite Estrelada', de Van Gogh, em Nova York",
-  "fonte": "Casa Vogue",
-  "ts": 1798862261.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
-  "fonte": "Agência Brasil",
-  "ts": 1798817400.0,
   "secao": "Brasil"
  },
  {
@@ -48,15 +24,27 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-  "fonte": "Estadão",
-  "ts": 1798837200.0,
+  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
+  "fonte": "O GLOBO",
+  "ts": 1798843489.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
-  "fonte": "Poder360",
-  "ts": 1798833640.0,
+  "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
+  "fonte": "G1",
+  "ts": 1798870992.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+  "fonte": "Agência Brasil",
+  "ts": 1798817400.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
+  "fonte": "BBC",
+  "ts": 1798841111.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,33 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Irã proíbe petroleiros no Golfo e ameaça destruir terminal que não obedecer",
+  "fonte": "UOL Notícias",
+  "ts": 1798871743.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+  "fonte": "Estadão",
+  "ts": 1798837200.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
   "fonte": "G1",
   "ts": 1798851280.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula terá mais espaço para governar e ala radical do bolsonarismo ficará isolada, diz Abranches",
+  "fonte": "Estadão",
+  "ts": 1798878600.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "VÍDEO: repórter de TV é atingida por bombardeio durante entrada ao vivo no Iraque",
+  "fonte": "G1",
+  "ts": 1798886087.0,
   "secao": "Mundo"
  },
  {
@@ -78,21 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Irã diz que atacará qualquer petroleiro que atracar nos golfos Pérsico e de Omã no fim da tarde de sábado",
+  "titulo": "Irã estava \"acelerando\" planos para matar Trump e outras autoridades, diz Casa Branca",
   "fonte": "CNN Brasil",
-  "ts": 1798858512.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Notícias",
-  "fonte": "CGE-SP",
-  "ts": 1798838813.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1798805977.0,
+  "ts": 1798873233.0,
   "secao": "Mundo"
  }
 ]

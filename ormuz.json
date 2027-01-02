@@ -1,5 +1,25 @@
 [
  {
+  "titulo": "Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas",
+  "fonte": "InfoMoney",
+  "ts": 1798892449.0
+ },
+ {
+  "titulo": "Incêndio atinge superpetroleiros após explosões no Estreito de Ormuz",
+  "fonte": "Diário Político",
+  "ts": 1798891897.0
+ },
+ {
+  "titulo": "Riscos no Estreito de Ormuz aumentam após EUA suspenderem apoio à navegação",
+  "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+  "ts": 1798891380.0
+ },
+ {
+  "titulo": "EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã, diz agência",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798891020.0
+ },
+ {
   "titulo": "Tráfego em Ormuz paralisa e portos suspendem operações",
   "fonte": "ECO",
   "ts": 1798889636.0
@@ -53,25 +73,5 @@
   "titulo": "Irã diz que dois superpetroleiros pegaram fogo após atingirem minas em Ormuz",
   "fonte": "Times Brasil | CNBC",
   "ts": 1798842600.0
- },
- {
-  "titulo": "O mecanismo da dívida no G7 que o bloqueio do estreito de Ormuz acionou",
-  "fonte": "Band",
-  "ts": 1798837200.0
- },
- {
-  "titulo": "Incêndio atinge dois navios-tanque no estreito de Ormuz",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1798825320.0
- },
- {
-  "titulo": "Colisão causa incêndio em dois navios-tanque a leste de Ormuz",
-  "fonte": "Tribuna do Agreste",
-  "ts": 1798825320.0
- },
- {
-  "titulo": "Irã comunica incêndios em dois superpetroleiros por minas navais no estreito de Ormuz",
-  "fonte": "Demócrata",
-  "ts": 1798823069.0
  }
 ]

@@ -1,5 +1,15 @@
 [
  {
+  "titulo": "Petrobras (PETR4) prevê até US$ 60 bilhões em dividendos até 2031; veja o que esperar",
+  "fonte": "O Petróleo",
+  "ts": 1798891047.0
+ },
+ {
+  "titulo": "Os preços do petróleo podem chegar a US$ 100 por barril em decorrência da renovação das tensões com o Irã.",
+  "fonte": "Vietnam.vn",
+  "ts": 1798890639.0
+ },
+ {
   "titulo": "Brent pode chegar perto de US$ 100 com ataques ao Irã",
   "fonte": "SpaceMoney",
   "ts": 1798889880.0
@@ -80,9 +90,14 @@
   "ts": 1798848420.0
  },
  {
-  "titulo": "Governo lança programa para revitalizar produção de petróleo e gás em terra",
-  "fonte": "Jornal O Sul",
-  "ts": 1798841689.0
+  "titulo": "Homem bate a cabeça após cair em valeta de troca de óleo em posto na BR-277, em Cascavel",
+  "fonte": "CGN",
+  "ts": 1798835640.0
+ },
+ {
+  "titulo": "Dono manda Lamborghini do Catar a Londres de avião só para trocar o óleo; só o transporte custou R$ 170 mil",
+  "fonte": "Notícias Automotivas",
+  "ts": 1798833645.0
  },
  {
   "titulo": "Preocupações com interrupções no abastecimento sustentam o sentimento em relação ao petróleo Brent, enquanto a incerteza geopolítica influencia os mercados de petróleo",
@@ -108,20 +123,5 @@
   "titulo": "Energia: Petróleo fecha 2026 a US$ 90, com alta de 48%",
   "fonte": "Portal Terra da Luz",
   "ts": 1798807797.0
- },
- {
-  "titulo": "Petróleo hoje: siga ao vivo o valor da cotação",
-  "fonte": "GZH",
-  "ts": 1798805933.0
- },
- {
-  "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%",
-  "fonte": "IDNFinancials",
-  "ts": 1798797600.0
- },
- {
-  "titulo": "Petróleo salta mais de 40% em 2026 com tensão no Irã",
-  "fonte": "ES Brasil",
-  "ts": 1798797575.0
  }
 ]
