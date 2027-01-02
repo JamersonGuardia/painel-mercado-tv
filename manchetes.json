@@ -1,8 +1,8 @@
 [
  {
-  "titulo": "Empresário que venceu a Mega da Virada participou de 5.630 jogos e diz que tinha estratégia",
-  "fonte": "O GLOBO",
-  "ts": 1798836018.0,
+  "titulo": "Mega da Virada: Bolão de R$ 232 mil no PR acerta só um número",
+  "fonte": "G1",
+  "ts": 1798841769.0,
   "secao": "Brasil"
  },
  {
@@ -12,9 +12,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Temporal provoca destruição em Foz do Iguaçu (PR), deixa milhares de imóveis sem energia e cancela Réveillon",
-  "fonte": "CNN Brasil",
-  "ts": 1798730381.0,
+  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+  "fonte": "Agência Brasil",
+  "ts": 1798835280.0,
   "secao": "Brasil"
  },
  {
@@ -24,33 +24,9 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Sobe para 13 o número de feridos em desabamento que matou médica durante festa de Réveillon na Bahia",
+  "titulo": "Trabalhador sofre queda durante montagem de estrutura para posse em Brasília",
   "fonte": "G1",
-  "ts": 1798834128.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Opinião - Álvaro Machado Dias: Morreu António Damásio, venceu o corticocentrismo",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798838580.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Porto Alegre decreta situação de emergência após temporal com ventos superiores a 100 km/h",
-  "fonte": "Correio do Povo",
-  "ts": 1798823531.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
-  "fonte": "BBC",
-  "ts": 1798815341.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Após réveillon, Light desliga energia por 'segurança' e deixa 18,4 mil clientes em Copacabana sem luz; no Rio, número chega a 38,8 mil",
-  "fonte": "G1",
-  "ts": 1798801585.0,
+  "ts": 1798823493.0,
   "secao": "Brasil"
  },
  {
@@ -60,9 +36,33 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
-  "fonte": "Agência Brasil",
-  "ts": 1798817400.0,
+  "titulo": "Apagão no Rio: cidade ainda tem quase 36 mil imóveis sem luz; Copacabana, onde houve um panelaço hoje, é o local mais atingido",
+  "fonte": "O GLOBO",
+  "ts": 1798843489.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Raúl Castro afirma que Cuba 'superará os obstáculos', enquanto Trump diz que os Castros podem deixar o país",
+  "fonte": "BBC",
+  "ts": 1798815341.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Calor e risco de tempestades no Sul e Sudeste marcam 1º dia do ano",
+  "fonte": "Poder360",
+  "ts": 1798808226.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Ano Novo: mundo celebra chegada de 2027 com festividades espetaculares",
+  "fonte": "BBC",
+  "ts": 1798812851.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Comlurb recolhe 753 toneladas de lixo no réveillon em Copacabana",
+  "fonte": "G1",
+  "ts": 1798814255.0,
   "secao": "Brasil"
  },
  {
@@ -72,27 +72,27 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Artefato que explodiu e matou pai, filho e genro em São Bernardo (SP) era de 'grande porte', diz polícia",
+  "fonte": "CNN Brasil",
+  "ts": 1798818706.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Grécia proíbe acesso de menores de 15 anos às redes sociais",
+  "fonte": "R7",
+  "ts": 1798838720.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Fux propõe fim das turmas do STF e exigência de oito votos para aprovar liminares",
   "fonte": "Gazeta do Povo",
   "ts": 1798808520.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Mundo celebra a chegada de 2027 com espetáculos de luzes e fogos; veja imagens",
-  "fonte": "R7",
-  "ts": 1798847461.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Réveillon deixa 1,6 mil toneladas de lixo no Rio; Copacabana concentra quase metade do total",
-  "fonte": "O GLOBO",
-  "ts": 1798811021.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Em mensagem de Ano Novo, Xi Jinping cita 'laços de sangue' e Taiwan ao defender 'reunificação nacional'",
-  "fonte": "G1",
-  "ts": 1798723415.0,
+  "titulo": "Gaza: ataques israelenses matam 13 pessoas, incluindo duas crianças, no primeiro dia do ano",
+  "fonte": "Terra",
+  "ts": 1798797780.0,
   "secao": "Mundo"
  }
 ]
