@@ -18,33 +18,21 @@
   "secao": "Brasil"
  },
  {
+  "titulo": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências",
+  "fonte": "G1",
+  "ts": 1798876953.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Janeiro terá chuvas acima da média no Nordeste e em áreas do Sudeste",
+  "fonte": "Agência Brasil",
+  "ts": 1798817400.0,
+  "secao": "Brasil"
+ },
+ {
   "titulo": "Irã estava \"acelerando\" planos para matar Trump e outras autoridades, diz Casa Branca",
   "fonte": "CNN Brasil",
   "ts": 1798873233.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
-  "fonte": "Agência Brasil",
-  "ts": 1798835280.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-  "fonte": "BBC",
-  "ts": 1798805977.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Calor e risco de tempestades no Sul e Sudeste marcam 1º dia do ano",
-  "fonte": "Poder360",
-  "ts": 1798808226.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
-  "fonte": "Poder360",
-  "ts": 1798833640.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Embaixadas dos EUA no Iraque e na Arábia Saudita são alvos de ataques com drones, dizem agências",
-  "fonte": "G1",
-  "ts": 1798876953.0,
+  "titulo": "Cuba confirma produção de drones militares em área atacada pelos EUA",
+  "fonte": "Poder360",
+  "ts": 1798833640.0,
   "secao": "Mundo"
  },
  {
@@ -66,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
-  "fonte": "G1",
-  "ts": 1798870992.0,
+  "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1798805977.0,
   "secao": "Mundo"
  },
  {
@@ -78,9 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
+  "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
   "fonte": "G1",
-  "ts": 1798862423.0,
+  "ts": 1798870992.0,
   "secao": "Mundo"
  },
  {
@@ -93,6 +81,18 @@
   "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
   "fonte": "G1",
   "ts": 1798851280.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Lula ignora apelo de artistas por Marina Silva e vira alvo de críticas",
+  "fonte": "Gazeta do Povo",
+  "ts": 1798829760.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Irã proíbe petroleiros no Golfo e ameaça destruir que descumprirem",
+  "fonte": "UOL Notícias",
+  "ts": 1798871743.0,
   "secao": "Mundo"
  }
 ]

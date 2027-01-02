@@ -1,5 +1,20 @@
 [
  {
+  "titulo": "EUA suspendem proteção a navios no estreito de Ormuz",
+  "fonte": "ECO",
+  "ts": 1798883653.0
+ },
+ {
+  "titulo": "Irã informa que dois superpetroleiros pegaram fogo em Ormuz após serem atingidos por minas navais",
+  "fonte": "Tribuna do Norte",
+  "ts": 1798883640.0
+ },
+ {
+  "titulo": "Fluxo de petróleo por Ormuz caiu para 9,1 milhões de barris por dia no 3º trimestre de 2026",
+  "fonte": "Site GLP4",
+  "ts": 1798882175.0
+ },
+ {
   "titulo": "O estreito de Ormuz, à beira do fechamento: os Estados Unidos retiram a proteção aos navios e desaconselham atravessar o estreito",
   "fonte": "Demócrata",
   "ts": 1798879521.0
@@ -58,20 +73,5 @@
   "titulo": "Quatro petroleiros atingidos em três dias em Ormuz: UKMTO fala em projéteis, Irão atribui explosões a minas",
   "fonte": "Envanter Medya",
   "ts": 1798733100.0
- },
- {
-  "titulo": "Irã afirma que 13 navios atingiram minas navais em Ormuz nas últimas 48 horas",
-  "fonte": "Vero Notícias",
-  "ts": 1798724856.0
- },
- {
-  "titulo": "Irã afirma que mais sete petroleiros pegaram fogo após atingir minas em Ormuz",
-  "fonte": "Tribuna do Sertão",
-  "ts": 1798722420.0
- },
- {
-  "titulo": "Irã diz que 13 navios atingiram minas nas últimas duas noites perto de Ormuz",
-  "fonte": "Folha de Pernambuco",
-  "ts": 1798718400.0
  }
 ]
