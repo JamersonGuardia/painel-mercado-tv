@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Quem são os líderes iranianos mortos em ataque de Israel e EUA",
-  "fonte": "Poder360",
-  "ts": 1798900448.0,
+  "titulo": "Sem tocar o chão para devastar 9 quarteirões: como funciona a \"Mãe de Todas as Bombas\" usada pelos EUA no Irã",
+  "fonte": "CNN Brasil",
+  "ts": 1798907957.0,
   "secao": "Mundo"
  },
  {
@@ -24,6 +24,18 @@
   "secao": "Mundo"
  },
  {
+  "titulo": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
+  "fonte": "Estadão",
+  "ts": 1798837200.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Repórter é atingida por bombardeio no Iraque durante entrada ao vivo; veja o vídeo",
+  "fonte": "R7",
+  "ts": 1798896463.0,
+  "secao": "Mundo"
+ },
+ {
   "titulo": "Apagão no Rio: cidade ainda tem mais de 30 mil imóveis sem luz; mais um bueiro explode em Copacabana",
   "fonte": "O GLOBO",
   "ts": 1798891002.0,
@@ -36,15 +48,15 @@
   "secao": "Mundo"
  },
  {
-  "titulo": "Após recordes de calor, São Paulo deve ter temperatura abaixo de 30°C nos próximos dias",
-  "fonte": "Folha de S.Paulo",
-  "ts": 1798876800.0,
+  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+  "fonte": "Agência Brasil",
+  "ts": 1798835280.0,
   "secao": "Brasil"
  },
  {
-  "titulo": "Cinco embaixadas dos EUA são atacadas no Oriente Médio pelo Irã",
-  "fonte": "CartaCapital",
-  "ts": 1798900800.0,
+  "titulo": "EUA adotam cautela sobre possível morte de aiatolá e não explicam suposta ameaça iraniana com fentanil",
+  "fonte": "G1",
+  "ts": 1798906324.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +66,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Repórter passa por cirurgia de emergência após ser atingida por bombardeio durante transmissão ao vivo no Iraque; vídeo",
-  "fonte": "O GLOBO",
-  "ts": 1798897532.0,
+  "titulo": "Homem joga tinta vermelha sobre quadro ‘A Noite Estrelada’, de Van Gogh, em Nova York",
+  "fonte": "Estadão",
+  "ts": 1798856426.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Após recordes de calor, São Paulo deve ter temperatura abaixo de 30°C nos próximos dias",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798876800.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Projéteis são abatidos em Chipre, elevando temor de guerra ampliada",
+  "fonte": "Folha de S.Paulo",
+  "ts": 1798900380.0,
   "secao": "Mundo"
  },
  {
@@ -66,33 +90,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Homem joga tinta vermelha sobre quadro ‘A Noite Estrelada’, de Van Gogh, em Nova York",
-  "fonte": "Estadão",
-  "ts": 1798856426.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
-  "fonte": "Agência Brasil",
-  "ts": 1798835280.0,
-  "secao": "Brasil"
- },
- {
   "titulo": "Cuba abre visita a complexo bombardeado pelos EUA e diz que drones eram para defesa",
   "fonte": "BBC",
   "ts": 1798841111.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Frente fria faz temperatura cair a partir deste sábado, podendo trazer chuva e levar embora onda de calor extremo",
-  "fonte": "O GLOBO",
-  "ts": 1798875000.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Mojtaba Khamenei: o que faz um líder supremo do Irã?",
-  "fonte": "G1",
-  "ts": 1798901059.0,
   "secao": "Mundo"
  }
 ]

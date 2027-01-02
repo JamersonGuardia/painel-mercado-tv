@@ -50,11 +50,6 @@
   "ts": 1798889123.0
  },
  {
-  "titulo": "Óleo lubrificante dispara +17,26% e conserto sobe +9,21%, enquanto pneus caem -4,87% — custo real é R$ 1,48/km",
-  "fonte": "PIRANOT",
-  "ts": 1798879200.0
- },
- {
   "titulo": "Mercado de óleos para engrenagens de turbinas eólicas na Argentina: Tamanho, Tendências e Previsão até 2035",
   "fonte": "IndexBox",
   "ts": 1798878074.0
@@ -123,5 +118,10 @@
   "titulo": "Petróleo: o que esperar dos preços após novo ataque dos EUA ao Irã",
   "fonte": "InfoMoney",
   "ts": 1798848599.0
+ },
+ {
+  "titulo": "Daniel Camargos: Lula pretere Marina e dá à Petrobras um aliado no Ministério do Meio Ambiente",
+  "fonte": "CartaCapital",
+  "ts": 1798848420.0
  }
 ]
