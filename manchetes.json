@@ -6,9 +6,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Aeroporto de Dubai, um dos mais movimentados do mundo, cancela voos após ataques dos EUA e Israel ao Irã",
+  "titulo": "Irã afirma que líder supremo está vivo; Mojtaba Khamenei foi alvo de ataque de EUA e Israel",
   "fonte": "G1",
-  "ts": 1798869035.0,
+  "ts": 1798885070.0,
   "secao": "Mundo"
  },
  {
@@ -42,9 +42,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Vai completar 18 anos no Reino Unido em 2027? Você nunca poderá comprar cigarros",
+  "titulo": "Irã estava \"acelerando\" planos para matar Trump e outras autoridades, diz Casa Branca",
   "fonte": "CNN Brasil",
-  "ts": 1798813814.0,
+  "ts": 1798873233.0,
   "secao": "Mundo"
  },
  {
@@ -54,9 +54,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
+  "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
   "fonte": "G1",
-  "ts": 1798871725.0,
+  "ts": 1798851280.0,
   "secao": "Mundo"
  },
  {
@@ -66,21 +66,9 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Papa Leão XIV faz apelo pela paz e condena 'culto ao poder' na primeira missa do ano",
-  "fonte": "G1",
-  "ts": 1798851280.0,
-  "secao": "Mundo"
- },
- {
-  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
-  "fonte": "Agência Brasil",
-  "ts": 1798835280.0,
-  "secao": "Brasil"
- },
- {
-  "titulo": "Irã proíbe petroleiros no Golfo e ameaça destruir que descumprirem",
-  "fonte": "UOL Notícias",
-  "ts": 1798871743.0,
+  "titulo": "Por que, a partir de agora, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+  "fonte": "BBC",
+  "ts": 1798805977.0,
   "secao": "Mundo"
  },
  {
@@ -90,9 +78,21 @@
   "secao": "Brasil"
  },
  {
-  "titulo": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
-  "fonte": "G1",
-  "ts": 1798870992.0,
+  "titulo": "Irã proíbe petroleiros no Golfo e ameaça destruir que descumprirem",
+  "fonte": "UOL Notícias",
+  "ts": 1798871743.0,
+  "secao": "Mundo"
+ },
+ {
+  "titulo": "Mulher morre em festa de Ano Novo em Salvador após desabamento em bar",
+  "fonte": "Agência Brasil",
+  "ts": 1798835280.0,
+  "secao": "Brasil"
+ },
+ {
+  "titulo": "Líder dos democratas diz que Senado usará todos os instrumentos constitucionais para encerrar a guerra com o Irã",
+  "fonte": "O GLOBO",
+  "ts": 1798849895.0,
   "secao": "Mundo"
  }
 ]
